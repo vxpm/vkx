@@ -1203,11 +1203,11 @@ class Context:
                 else:
                     if requirements.op == "or":
                         out.writeln(
-                            "/// This extensions requires at least one of the following: "
+                            "/// This extension requires at least one of the following: "
                         )
                     else:
                         out.writeln(
-                            "/// This extensions requires all of the following: "
+                            "/// This extension requires all of the following: "
                         )
 
                     for req in requirements.values:

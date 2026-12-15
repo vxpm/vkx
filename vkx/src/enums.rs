@@ -428,7 +428,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     /// - Extension [`KHR_Display`](Extension::KHR_Display)
     #[doc(alias = "VK_KHR_display_swapchain")]
@@ -491,7 +491,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Version 1.1 with appropriate features AND Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_video_queue")]
@@ -502,7 +502,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
     /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2) OR Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_video_decode_queue")]
@@ -541,7 +541,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`KHR_DepthStencilResolve`](Extension::KHR_DepthStencilResolve)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_dynamic_rendering")]
@@ -553,7 +553,7 @@ pub enum Extension {
     /// Promoted to core in version 1.1.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_multiview")]
@@ -603,7 +603,7 @@ pub enum Extension {
     /// Promoted to core in version 1.1.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_memory_capabilities")]
@@ -615,7 +615,7 @@ pub enum Extension {
     /// Promoted to core in version 1.1.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_memory")]
@@ -626,7 +626,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_ExternalMemory`](Extension::KHR_ExternalMemory)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_memory_win32")]
@@ -637,7 +637,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_ExternalMemory`](Extension::KHR_ExternalMemory)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_memory_fd")]
@@ -658,7 +658,7 @@ pub enum Extension {
     /// Promoted to core in version 1.1.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_semaphore_capabilities")]
@@ -688,7 +688,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_ExternalSemaphore`](Extension::KHR_ExternalSemaphore)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_semaphore_fd")]
@@ -700,7 +700,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_push_descriptor")]
@@ -712,7 +712,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_float16_int8")]
@@ -724,7 +724,7 @@ pub enum Extension {
     /// Promoted to core in version 1.1.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) AND Extension [`KHR_StorageBufferStorageClass`](Extension::KHR_StorageBufferStorageClass)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_16bit_storage")]
@@ -752,7 +752,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - ((Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) AND Extension [`KHR_Maintenance2`](Extension::KHR_Maintenance2)) OR Version 1.1 with appropriate features) AND Extension [`KHR_ImageFormatList`](Extension::KHR_ImageFormatList)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_imageless_framebuffer")]
@@ -764,7 +764,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_Multiview`](Extension::KHR_Multiview) AND Extension [`KHR_Maintenance2`](Extension::KHR_Maintenance2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_create_renderpass2")]
@@ -775,7 +775,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
@@ -788,7 +788,7 @@ pub enum Extension {
     /// Promoted to core in version 1.1.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_fence_capabilities")]
@@ -818,7 +818,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_ExternalFence`](Extension::KHR_ExternalFence)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_fence_fd")]
@@ -830,7 +830,7 @@ pub enum Extension {
     /// Intended for development tooling.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_performance_query")]
@@ -858,7 +858,7 @@ pub enum Extension {
     /// Promoted to core in version 1.1.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) AND Extension [`KHR_StorageBufferStorageClass`](Extension::KHR_StorageBufferStorageClass)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_variable_pointers")]
@@ -879,7 +879,7 @@ pub enum Extension {
     /// Promoted to core in version 1.1.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetMemoryRequirements2`](Extension::KHR_GetMemoryRequirements2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_dedicated_allocation")]
@@ -897,7 +897,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_bfloat16")]
@@ -930,7 +930,7 @@ pub enum Extension {
     /// Promoted to core in version 1.1.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_Maintenance1`](Extension::KHR_Maintenance1) AND Extension [`KHR_BindMemory2`](Extension::KHR_BindMemory2) AND Extension [`KHR_GetMemoryRequirements2`](Extension::KHR_GetMemoryRequirements2) AND Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2))
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_sampler_ycbcr_conversion")]
@@ -948,7 +948,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_portability_subset")]
@@ -960,7 +960,7 @@ pub enum Extension {
     /// Promoted to core in version 1.1.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_maintenance3")]
@@ -989,7 +989,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) AND Extension [`KHR_StorageBufferStorageClass`](Extension::KHR_StorageBufferStorageClass)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_8bit_storage")]
@@ -1001,7 +1001,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_atomic_int64")]
@@ -1012,7 +1012,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_clock")]
@@ -1033,7 +1033,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_global_priority")]
@@ -1045,7 +1045,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_driver_properties")]
@@ -1057,7 +1057,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_float_controls")]
@@ -1069,7 +1069,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_CreateRenderpass2`](Extension::KHR_CreateRenderpass2)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_depth_stencil_resolve")]
@@ -1080,7 +1080,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     /// - Extension [`KHR_Maintenance2`](Extension::KHR_Maintenance2) OR Version 1.1 with appropriate features
     /// - Extension [`KHR_ImageFormatList`](Extension::KHR_ImageFormatList) OR Version 1.2 with appropriate features
@@ -1093,7 +1093,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_timeline_semaphore")]
@@ -1105,7 +1105,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_vulkan_memory_model")]
@@ -1117,7 +1117,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_terminate_invocation")]
@@ -1128,7 +1128,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`KHR_CreateRenderpass2`](Extension::KHR_CreateRenderpass2)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_fragment_shading_rate")]
@@ -1139,7 +1139,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_constant_data")]
@@ -1151,7 +1151,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_DynamicRendering`](Extension::KHR_DynamicRendering)
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_dynamic_rendering_local_read")]
@@ -1162,7 +1162,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
     /// - Extension [`KHR_ShaderConstantData`](Extension::KHR_ShaderConstantData)
     #[doc(alias = "VK_KHR_shader_abort")]
@@ -1173,7 +1173,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - (Version 1.1 with appropriate features AND Extension [`KHR_VulkanMemoryModel`](Extension::KHR_VulkanMemoryModel)) OR Version 1.2 with appropriate features
     /// - Extension [`KHR_ShaderMaximalReconvergence`](Extension::KHR_ShaderMaximalReconvergence)
     #[doc(alias = "VK_KHR_shader_quad_control")]
@@ -1185,7 +1185,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Version 1.1 with appropriate features
     /// - Extension [`KHR_ShaderFloatControls`](Extension::KHR_ShaderFloatControls)
     #[doc(alias = "VK_KHR_spirv_1_4")]
@@ -1196,7 +1196,7 @@ pub enum Extension {
     /// Instance level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Version 1.1 with appropriate features
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
     #[doc(alias = "VK_KHR_surface_protected_capabilities")]
@@ -1208,7 +1208,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`KHR_CreateRenderpass2`](Extension::KHR_CreateRenderpass2)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_separate_depth_stencil_layouts")]
@@ -1219,7 +1219,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     /// - Extension [`KHR_PresentId`](Extension::KHR_PresentId)
     #[doc(alias = "VK_KHR_present_wait")]
@@ -1231,7 +1231,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_uniform_buffer_standard_layout")]
@@ -1243,7 +1243,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) AND Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_buffer_device_address")]
@@ -1261,7 +1261,7 @@ pub enum Extension {
     /// Intended for development tooling.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_pipeline_executable_properties")]
@@ -1280,7 +1280,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_integer_dot_product")]
@@ -1304,7 +1304,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_present_id")]
@@ -1315,7 +1315,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
     /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2) OR Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_video_encode_queue")]
@@ -1327,7 +1327,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_synchronization2")]
@@ -1338,7 +1338,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - ((((Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`KHR_BufferDeviceAddress`](Extension::KHR_BufferDeviceAddress)) OR Version 1.2 with appropriate features) AND Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2) AND Extension [`EXT_ExtendedDynamicState`](Extension::EXT_ExtendedDynamicState))
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_device_address_commands")]
@@ -1349,7 +1349,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_fragment_shader_barycentric")]
@@ -1370,7 +1370,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_zero_initialize_workgroup_memory")]
@@ -1381,7 +1381,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_workgroup_memory_explicit_layout")]
@@ -1393,7 +1393,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_copy_commands2")]
@@ -1405,7 +1405,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_format_feature_flags2")]
@@ -1451,7 +1451,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_subgroup_rotate")]
@@ -1472,7 +1472,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Version 1.1 with appropriate features AND Extension [`KHR_DynamicRendering`](Extension::KHR_DynamicRendering)
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_maintenance5")]
@@ -1483,7 +1483,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
     /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
@@ -1495,7 +1495,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
     /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
@@ -1517,7 +1517,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Version 1.4 with appropriate features
     /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
     /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
@@ -1529,7 +1529,7 @@ pub enum Extension {
     /// Instance level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
     #[doc(alias = "VK_KHR_surface_maintenance1")]
@@ -1540,7 +1540,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
@@ -1561,7 +1561,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_cooperative_matrix")]
@@ -1572,7 +1572,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_compute_shader_derivatives")]
@@ -1620,7 +1620,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_vertex_attribute_divisor")]
@@ -1638,7 +1638,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_unified_image_layouts")]
@@ -1650,7 +1650,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Version 1.1 with appropriate features
     /// - Extension [`KHR_ShaderFloatControls`](Extension::KHR_ShaderFloatControls)
     #[doc(alias = "VK_KHR_shader_float_controls2")]
@@ -1662,7 +1662,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_index_type_uint8")]
@@ -1674,7 +1674,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_line_rasterization")]
@@ -1685,7 +1685,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_calibrated_timestamps")]
@@ -1697,7 +1697,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_expect_assume")]
@@ -1718,7 +1718,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) AND Extension [`KHR_BufferDeviceAddress`](Extension::KHR_BufferDeviceAddress)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_copy_memory_indirect")]
@@ -1738,7 +1738,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
     /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2) OR Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_video_encode_quantization_map")]
@@ -1749,7 +1749,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_relaxed_extended_instruction")]
@@ -1769,7 +1769,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_device_fault")]
@@ -1789,7 +1789,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_fma")]
@@ -1800,7 +1800,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_maintenance9")]
@@ -1829,7 +1829,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_depth_clamp_zero_one")]
@@ -1840,7 +1840,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_robustness2")]
@@ -1860,7 +1860,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
     /// - Extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands)
     #[doc(alias = "VK_KHR_opacity_micromap")]
@@ -1871,7 +1871,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_maintenance10")]
@@ -1882,7 +1882,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
     /// - Extension [`KHR_PipelineLibrary`](Extension::KHR_PipelineLibrary)
     #[doc(alias = "VK_KHR_pipeline_library_group_handles")]
@@ -1893,7 +1893,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_maintenance11")]
@@ -1904,7 +1904,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_extended_flags")]
@@ -1984,7 +1984,7 @@ pub enum Extension {
     /// Intended for OpenGL emulation, Direct3D emulation, development tooling.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_transform_feedback")]
@@ -2033,7 +2033,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_AMD_texture_gather_bias_lod")]
@@ -2066,7 +2066,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_corner_sampled_image")]
@@ -2152,7 +2152,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_texture_compression_astc_hdr")]
@@ -2163,7 +2163,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_astc_decode_mode")]
@@ -2175,7 +2175,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_pipeline_robustness")]
@@ -2186,7 +2186,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_conditional_rendering")]
@@ -2230,7 +2230,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`EXT_DisplaySurfaceCounter`](Extension::EXT_DisplaySurfaceCounter)
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     #[doc(alias = "VK_EXT_display_control")]
@@ -2268,7 +2268,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_Multiview`](Extension::KHR_Multiview)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NVX_multiview_per_view_attributes")]
@@ -2285,7 +2285,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_discard_rectangles")]
@@ -2296,7 +2296,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_conservative_rasterization")]
@@ -2308,7 +2308,7 @@ pub enum Extension {
     /// Intended for Direct3D emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_depth_clip_enable")]
@@ -2338,7 +2338,7 @@ pub enum Extension {
     /// Intended for OpenGL emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_IMG_relaxed_line_rasterization")]
@@ -2378,7 +2378,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_ExternalMemory`](Extension::KHR_ExternalMemory)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_queue_family_foreign")]
@@ -2396,7 +2396,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - (Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion) AND Extension [`KHR_ExternalMemory`](Extension::KHR_ExternalMemory) AND Extension [`KHR_DedicatedAllocation`](Extension::KHR_DedicatedAllocation)) OR Version 1.1 with appropriate features
     /// - Extension [`EXT_QueueFamilyForeign`](Extension::EXT_QueueFamilyForeign)
     #[doc(alias = "VK_ANDROID_external_memory_android_hardware_buffer")]
@@ -2408,7 +2408,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_sampler_filter_minmax")]
@@ -2426,7 +2426,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_AMD_gpa_interface")]
@@ -2437,7 +2437,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - (Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2) AND Extension [`KHR_Spirv14`](Extension::KHR_Spirv14) AND Extension [`EXT_ExtendedDynamicState`](Extension::EXT_ExtendedDynamicState)) OR Version 1.3 with appropriate features
     /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
     /// - Extension [`KHR_PipelineLibrary`](Extension::KHR_PipelineLibrary)
@@ -2449,7 +2449,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags) OR Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)) AND (Extension [`KHR_BufferDeviceAddress`](Extension::KHR_BufferDeviceAddress) OR Version 1.2 with appropriate features)
     /// - Version 1.4 with appropriate features
     #[doc(alias = "VK_EXT_descriptor_heap")]
@@ -2473,7 +2473,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) AND Extension [`KHR_Maintenance1`](Extension::KHR_Maintenance1)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_inline_uniform_block")]
@@ -2490,7 +2490,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_sample_locations")]
@@ -2501,7 +2501,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_blend_operation_advanced")]
@@ -2545,7 +2545,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - ((Extension [`KHR_BindMemory2`](Extension::KHR_BindMemory2) AND Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) AND Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)) OR Version 1.1 with appropriate features) AND Extension [`KHR_ImageFormatList`](Extension::KHR_ImageFormatList)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_EXT_image_drm_format_modifier")]
@@ -2563,7 +2563,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) AND Extension [`KHR_Maintenance3`](Extension::KHR_Maintenance3)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_descriptor_indexing")]
@@ -2581,7 +2581,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_shading_rate_image")]
@@ -2593,7 +2593,7 @@ pub enum Extension {
     /// Deprecated by [`Self::KHR_RayTracingPipeline`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) AND Extension [`KHR_GetMemoryRequirements2`](Extension::KHR_GetMemoryRequirements2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_ray_tracing")]
@@ -2604,7 +2604,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_representative_fragment_test")]
@@ -2637,7 +2637,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_elapsed_timer_query")]
@@ -2655,7 +2655,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_ExternalMemory`](Extension::KHR_ExternalMemory)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_external_memory_host")]
@@ -2680,7 +2680,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_CalibratedTimestamps`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_calibrated_timestamps")]
@@ -2691,7 +2691,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_AMD_shader_core_properties")]
@@ -2709,7 +2709,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_VertexAttributeDivisor`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_vertex_attribute_divisor")]
@@ -2720,7 +2720,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     /// - Extension [`GGP_StreamDescriptorSurface`](Extension::GGP_StreamDescriptorSurface)
     #[doc(alias = "VK_GGP_frame_token")]
@@ -2750,7 +2750,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_ComputeShaderDerivatives`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_compute_shader_derivatives")]
@@ -2761,7 +2761,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_mesh_shader")]
@@ -2773,7 +2773,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_FragmentShaderBarycentric`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_fragment_shader_barycentric")]
@@ -2784,7 +2784,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_shader_image_footprint")]
@@ -2795,7 +2795,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_scissor_exclusive")]
@@ -2806,7 +2806,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_device_diagnostic_checkpoints")]
@@ -2817,7 +2817,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     /// - Extension [`KHR_PresentId2`](Extension::KHR_PresentId2)
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
@@ -2830,7 +2830,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_INTEL_shader_integer_functions2")]
@@ -2848,7 +2848,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_pci_bus_info")]
@@ -2859,7 +2859,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
@@ -2889,7 +2889,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_fragment_density_map")]
@@ -2901,7 +2901,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_scalar_block_layout")]
@@ -2943,7 +2943,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_AMD_device_coherent_memory")]
@@ -2954,7 +2954,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_image_atomic_int64")]
@@ -2965,7 +2965,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_memory_budget")]
@@ -2976,7 +2976,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_memory_priority")]
@@ -2987,7 +2987,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_DedicatedAllocation`](Extension::KHR_DedicatedAllocation) AND Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_dedicated_allocation_image_aliasing")]
@@ -2999,7 +2999,7 @@ pub enum Extension {
     /// Deprecated by [`Self::KHR_BufferDeviceAddress`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_buffer_device_address")]
@@ -3032,7 +3032,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_cooperative_matrix")]
@@ -3043,7 +3043,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`NV_FramebufferMixedSamples`](Extension::NV_FramebufferMixedSamples)
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_coverage_reduction_mode")]
@@ -3054,7 +3054,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_fragment_shader_interlock")]
@@ -3065,7 +3065,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_ycbcr_image_arrays")]
@@ -3077,7 +3077,7 @@ pub enum Extension {
     /// Intended for OpenGL emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_provoking_vertex")]
@@ -3088,7 +3088,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
@@ -3112,7 +3112,7 @@ pub enum Extension {
     /// Intended for CAD tooling.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_line_rasterization")]
@@ -3123,7 +3123,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_atomic_float")]
@@ -3135,7 +3135,7 @@ pub enum Extension {
     /// Promoted to core in version 1.2.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_host_query_reset")]
@@ -3147,7 +3147,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_IndexTypeUint8`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_index_type_uint8")]
@@ -3159,7 +3159,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_extended_dynamic_state")]
@@ -3171,7 +3171,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - ((Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`KHR_CopyCommands2`](Extension::KHR_CopyCommands2) AND Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2))
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_host_image_copy")]
@@ -3182,7 +3182,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_MapMemory2`](Extension::KHR_MapMemory2)
     /// - Version 1.4 with appropriate features
     #[doc(alias = "VK_EXT_map_memory_placed")]
@@ -3203,7 +3203,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_SurfaceMaintenance1`].
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
     #[doc(alias = "VK_EXT_surface_maintenance1")]
@@ -3215,7 +3215,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_SwapchainMaintenance1`].
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     /// - Extension [`EXT_SurfaceMaintenance1`](Extension::EXT_SurfaceMaintenance1)
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
@@ -3228,7 +3228,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_demote_to_helper_invocation")]
@@ -3239,7 +3239,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Version 1.1 with appropriate features AND Extension [`KHR_BufferDeviceAddress`](Extension::KHR_BufferDeviceAddress)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_NV_device_generated_commands")]
@@ -3250,7 +3250,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_inherited_viewport_scissor")]
@@ -3262,7 +3262,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_texel_buffer_alignment")]
@@ -3280,7 +3280,7 @@ pub enum Extension {
     /// Intended for Direct3D emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_depth_bias_control")]
@@ -3292,7 +3292,7 @@ pub enum Extension {
     /// Intended for development tooling.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_device_memory_report")]
@@ -3313,7 +3313,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_Robustness2`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_robustness2")]
@@ -3325,7 +3325,7 @@ pub enum Extension {
     /// Intended for OpenGL emulation, Direct3D emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_custom_border_color")]
@@ -3336,7 +3336,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_texture_compression_astc_3d")]
@@ -3353,7 +3353,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
@@ -3367,7 +3367,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_private_data")]
@@ -3379,7 +3379,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_pipeline_creation_cache_control")]
@@ -3390,7 +3390,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_device_diagnostics_config")]
@@ -3407,7 +3407,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_queue_perf_hint")]
@@ -3418,7 +3418,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_image_processing3")]
@@ -3429,7 +3429,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_shader_multiple_wait_queues")]
@@ -3440,7 +3440,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_split_barrier")]
@@ -3451,7 +3451,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_cuda_kernel_launch")]
@@ -3485,7 +3485,7 @@ pub enum Extension {
     /// Deprecated by [`Self::EXT_DescriptorHeap`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (((Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`KHR_BufferDeviceAddress`](Extension::KHR_BufferDeviceAddress) AND Extension [`EXT_DescriptorIndexing`](Extension::EXT_DescriptorIndexing)) OR Version 1.2 with appropriate features) AND Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_descriptor_buffer")]
@@ -3496,7 +3496,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     /// - Extension [`KHR_PipelineLibrary`](Extension::KHR_PipelineLibrary)
     #[doc(alias = "VK_EXT_graphics_pipeline_library")]
@@ -3507,7 +3507,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_AMD_shader_early_and_late_fragment_tests")]
@@ -3537,7 +3537,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_ycbcr_2plane_444_formats")]
@@ -3557,7 +3557,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_CopyCommands2`](Extension::KHR_CopyCommands2)
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_QCOM_rotated_copy_commands")]
@@ -3569,7 +3569,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_image_robustness")]
@@ -3580,7 +3580,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_image_compression_control")]
@@ -3592,7 +3592,7 @@ pub enum Extension {
     /// Intended for OpenGL emulation, Direct3D emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_attachment_feedback_loop_layout")]
@@ -3604,7 +3604,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_4444_formats")]
@@ -3616,7 +3616,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_DeviceFault`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_device_fault")]
@@ -3628,7 +3628,7 @@ pub enum Extension {
     /// Promoted to [`Self::EXT_RasterizationOrderAttachmentAccess`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_rasterization_order_attachment_access")]
@@ -3639,7 +3639,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_rgba10x6_formats")]
@@ -3679,7 +3679,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_vertex_input_dynamic_state")]
@@ -3690,7 +3690,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_physical_device_drm")]
@@ -3702,7 +3702,7 @@ pub enum Extension {
     /// Intended for debugging, development tooling.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
     #[doc(alias = "VK_EXT_device_address_binding_report")]
@@ -3714,7 +3714,7 @@ pub enum Extension {
     /// Intended for OpenGL emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_depth_clip_control")]
@@ -3726,7 +3726,7 @@ pub enum Extension {
     /// Intended for OpenGL emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_primitive_topology_list_restart")]
@@ -3747,7 +3747,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities) AND Extension [`KHR_ExternalMemory`](Extension::KHR_ExternalMemory)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_FUCHSIA_external_memory")]
@@ -3758,7 +3758,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
     /// - Extension [`KHR_ExternalSemaphore`](Extension::KHR_ExternalSemaphore)
     #[doc(alias = "VK_FUCHSIA_external_semaphore")]
@@ -3769,7 +3769,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`FUCHSIA_ExternalMemory`](Extension::FUCHSIA_ExternalMemory)
     /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_FUCHSIA_buffer_collection")]
@@ -3780,7 +3780,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_CreateRenderpass2`](Extension::KHR_CreateRenderpass2) OR Version 1.2 with appropriate features) AND Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_HUAWEI_subpass_shading")]
@@ -3791,7 +3791,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
     /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2) OR Version 1.3 with appropriate features
     #[doc(alias = "VK_HUAWEI_invocation_mask")]
@@ -3802,7 +3802,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_ExternalMemory`](Extension::KHR_ExternalMemory)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_external_memory_rdma")]
@@ -3813,7 +3813,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_pipeline_properties")]
@@ -3824,7 +3824,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_frame_boundary")]
@@ -3835,7 +3835,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_CreateRenderpass2`](Extension::KHR_CreateRenderpass2) AND Extension [`KHR_DepthStencilResolve`](Extension::KHR_DepthStencilResolve)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_EXT_multisampled_render_to_single_sampled")]
@@ -3847,7 +3847,7 @@ pub enum Extension {
     /// Promoted to core in version 1.3.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_extended_dynamic_state2")]
@@ -3867,7 +3867,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_color_write_enable")]
@@ -3889,7 +3889,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_GlobalPriority`].
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`EXT_GlobalPriority`](Extension::EXT_GlobalPriority)
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_global_priority_query")]
@@ -3900,7 +3900,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
     /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_VALVE_video_encode_rgb_conversion")]
@@ -3911,7 +3911,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_image_view_min_lod")]
@@ -3922,7 +3922,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_multi_draw")]
@@ -3934,7 +3934,7 @@ pub enum Extension {
     /// Intended for OpenGL emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_Maintenance1`](Extension::KHR_Maintenance1) AND Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_image_2d_view_of_3d")]
@@ -3955,7 +3955,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_OpacityMicromap`].
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
     /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2) OR Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_opacity_micromap")]
@@ -3983,7 +3983,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_HUAWEI_cluster_culling_shader")]
@@ -4032,7 +4032,7 @@ pub enum Extension {
     /// Intended for Direct3D emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_Maintenance1`](Extension::KHR_Maintenance1) AND Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_image_sliced_view_of_3d")]
@@ -4044,7 +4044,7 @@ pub enum Extension {
     /// Intended for Direct3D emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_VALVE_descriptor_set_host_mapping")]
@@ -4056,7 +4056,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_DepthClampZeroOne`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_depth_clamp_zero_one")]
@@ -4068,7 +4068,7 @@ pub enum Extension {
     /// Intended for Direct3D emulation, OpenGL emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_non_seamless_cube_map")]
@@ -4079,7 +4079,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_ARM_render_pass_striped")]
@@ -4091,7 +4091,7 @@ pub enum Extension {
     /// Promoted to [`Self::EXT_FragmentDensityMapOffset`].
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     /// - Extension [`EXT_FragmentDensityMap`](Extension::EXT_FragmentDensityMap)
     #[doc(alias = "VK_QCOM_fragment_density_map_offset")]
@@ -4103,7 +4103,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_CopyMemoryIndirect`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`KHR_BufferDeviceAddress`](Extension::KHR_BufferDeviceAddress)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_NV_copy_memory_indirect")]
@@ -4115,7 +4115,7 @@ pub enum Extension {
     /// Promoted to [`Self::EXT_MemoryDecompression`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`KHR_BufferDeviceAddress`](Extension::KHR_BufferDeviceAddress)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_NV_memory_decompression")]
@@ -4144,7 +4144,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_linear_color_attachment")]
@@ -4165,7 +4165,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     #[doc(alias = "VK_EXT_image_compression_control_swapchain")]
@@ -4176,7 +4176,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_QCOM_image_processing")]
@@ -4187,7 +4187,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_nested_command_buffer")]
@@ -4198,7 +4198,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - (Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion) AND Extension [`KHR_ExternalMemory`](Extension::KHR_ExternalMemory) AND Extension [`KHR_DedicatedAllocation`](Extension::KHR_DedicatedAllocation)) OR Version 1.1 with appropriate features
     /// - Extension [`EXT_QueueFamilyForeign`](Extension::EXT_QueueFamilyForeign)
     #[doc(alias = "VK_OHOS_external_memory")]
@@ -4209,7 +4209,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_ExternalMemory`](Extension::KHR_ExternalMemory)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_external_memory_acquire_unmodified")]
@@ -4220,7 +4220,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_extended_dynamic_state3")]
@@ -4231,7 +4231,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_subpass_merge_feedback")]
@@ -4257,7 +4257,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`EXT_PipelineCreationCacheControl`](Extension::EXT_PipelineCreationCacheControl)
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_shader_module_identifier")]
@@ -4268,7 +4268,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_rasterization_order_attachment_access")]
@@ -4279,7 +4279,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - ((Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2) AND Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2))
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_NV_optical_flow")]
@@ -4291,7 +4291,7 @@ pub enum Extension {
     /// Intended for OpenGL emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_legacy_dithering")]
@@ -4303,7 +4303,7 @@ pub enum Extension {
     /// Promoted to core in version 1.4.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_pipeline_protected_access")]
@@ -4324,7 +4324,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_AMD_anti_lag")]
@@ -4335,7 +4335,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
     /// - (Version 1.4 with appropriate features OR Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags) OR Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5))
     #[doc(alias = "VK_AMDX_dense_geometry_format")]
@@ -4346,7 +4346,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`KHR_DynamicRendering`](Extension::KHR_DynamicRendering)
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_shader_object")]
@@ -4357,7 +4357,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_tile_properties")]
@@ -4368,7 +4368,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_SEC_amigo_profiling")]
@@ -4379,7 +4379,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_multiview_per_view_viewports")]
@@ -4400,7 +4400,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_cooperative_vector")]
@@ -4411,7 +4411,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_extended_sparse_address_space")]
@@ -4423,7 +4423,7 @@ pub enum Extension {
     /// Intended for Direct3D emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_Maintenance3`](Extension::KHR_Maintenance3)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_mutable_descriptor_type")]
@@ -4450,7 +4450,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_shader_core_builtins")]
@@ -4462,7 +4462,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_PipelineLibraryGroupHandles`].
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
     /// - Extension [`KHR_PipelineLibrary`](Extension::KHR_PipelineLibrary)
     #[doc(alias = "VK_EXT_pipeline_library_group_handles")]
@@ -4473,7 +4473,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features) AND Extension [`KHR_DynamicRendering`](Extension::KHR_DynamicRendering)
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_dynamic_rendering_unused_attachments")]
@@ -4484,7 +4484,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Version 1.2 with appropriate features OR Extension [`KHR_TimelineSemaphore`](Extension::KHR_TimelineSemaphore)
     /// - Extension [`KHR_PresentId`](Extension::KHR_PresentId) OR Extension [`KHR_PresentId2`](Extension::KHR_PresentId2)
     #[doc(alias = "VK_NV_low_latency2")]
@@ -4495,7 +4495,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Version 1.3 with appropriate features
     /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags) OR Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
     /// - Extension [`KHR_DeferredHostOperations`](Extension::KHR_DeferredHostOperations)
@@ -4516,7 +4516,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_multiview_per_view_render_areas")]
@@ -4528,7 +4528,7 @@ pub enum Extension {
     /// Deprecated by [`Self::EXT_DescriptorHeap`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_Maintenance6`](Extension::KHR_Maintenance6)
     /// - Version 1.4 with appropriate features
     #[doc(alias = "VK_NV_per_stage_descriptor_set")]
@@ -4557,7 +4557,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_ycbcr_degamma")]
@@ -4568,7 +4568,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`EXT_FilterCubic`](Extension::EXT_FilterCubic)
     /// - Version 1.2 with appropriate features OR Extension [`EXT_SamplerFilterMinmax`](Extension::EXT_SamplerFilterMinmax)
     #[doc(alias = "VK_QCOM_filter_cubic_clamp")]
@@ -4580,7 +4580,7 @@ pub enum Extension {
     /// Intended for OpenGL emulation, Direct3D emulation.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     /// - Extension [`EXT_AttachmentFeedbackLoopLayout`](Extension::EXT_AttachmentFeedbackLoopLayout)
     #[doc(alias = "VK_EXT_attachment_feedback_loop_dynamic_state")]
@@ -4591,7 +4591,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - (Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion) AND Extension [`KHR_ExternalMemory`](Extension::KHR_ExternalMemory) AND Extension [`KHR_DedicatedAllocation`](Extension::KHR_DedicatedAllocation)) OR Version 1.1 with appropriate features
     /// - Extension [`EXT_QueueFamilyForeign`](Extension::EXT_QueueFamilyForeign)
     #[doc(alias = "VK_QNX_external_memory_screen_buffer")]
@@ -4602,7 +4602,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_MSFT_layered_driver")]
@@ -4622,7 +4622,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetMemoryRequirements2`](Extension::KHR_GetMemoryRequirements2) AND Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_tile_memory_heap")]
@@ -4633,7 +4633,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Extension [`KHR_BufferDeviceAddress`](Extension::KHR_BufferDeviceAddress)
     #[doc(alias = "VK_EXT_memory_decompression")]
@@ -4644,7 +4644,7 @@ pub enum Extension {
     /// Instance level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Display`](Extension::KHR_Display)
     /// - Extension [`KHR_GetDisplayProperties2`](Extension::KHR_GetDisplayProperties2)
     #[doc(alias = "VK_NV_display_stereo")]
@@ -4655,7 +4655,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_raw_access_chains")]
@@ -4672,7 +4672,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_command_buffer_inheritance")]
@@ -4683,7 +4683,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_shader_atomic_float16_vector")]
@@ -4694,7 +4694,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_replicated_composites")]
@@ -4714,7 +4714,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_float8")]
@@ -4725,7 +4725,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_ray_tracing_validation")]
@@ -4754,7 +4754,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - (Extension [`KHR_BufferDeviceAddress`](Extension::KHR_BufferDeviceAddress) OR Version 1.2 with appropriate features) AND (Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags) OR Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5))
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_device_generated_commands")]
@@ -4766,7 +4766,7 @@ pub enum Extension {
     /// Intended for Direct3D emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_MESA_image_alignment_control")]
@@ -4792,7 +4792,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_depth_clamp_control")]
@@ -4812,7 +4812,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     /// - Extension [`EXT_HdrMetadata`](Extension::EXT_HdrMetadata)
@@ -4842,7 +4842,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_IMG_filter_linear_2d")]
@@ -4853,7 +4853,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_ExternalMemory`](Extension::KHR_ExternalMemory)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_external_memory_metal")]
@@ -4865,7 +4865,7 @@ pub enum Extension {
     /// Intended for development tooling.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_performance_counters_by_region")]
@@ -4877,7 +4877,7 @@ pub enum Extension {
     /// Intended for development tooling.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_shader_instrumentation")]
@@ -4889,7 +4889,7 @@ pub enum Extension {
     /// Promoted to [`Self::KHR_Maintenance9`].
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_vertex_attribute_robustness")]
@@ -4900,7 +4900,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_format_pack")]
@@ -4911,7 +4911,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - (Version 1.4 with appropriate features OR Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags) OR Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5))
     /// - Extension [`EXT_FragmentDensityMap`](Extension::EXT_FragmentDensityMap)
     #[doc(alias = "VK_VALVE_fragment_density_map_layered")]
@@ -4922,7 +4922,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_present_metering")]
@@ -4933,7 +4933,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     /// - Extension [`EXT_MultisampledRenderToSingleSampled`](Extension::EXT_MultisampledRenderToSingleSampled)
     #[doc(alias = "VK_EXT_multisampled_render_to_swapchain")]
@@ -4944,7 +4944,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     /// - Extension [`EXT_FragmentDensityMap`](Extension::EXT_FragmentDensityMap)
     /// - Extension [`KHR_CreateRenderpass2`](Extension::KHR_CreateRenderpass2) OR Version 1.2 with appropriate features
@@ -4957,7 +4957,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_zero_initialize_device_memory")]
@@ -4968,7 +4968,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_64bit_indexing")]
@@ -4979,7 +4979,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_custom_resolve")]
@@ -5017,7 +5017,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_SEC_pipeline_cache_incremental_mode")]
@@ -5028,7 +5028,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_uniform_buffer_unsized_array")]
@@ -5039,7 +5039,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_compute_occupancy_priority")]
@@ -5059,7 +5059,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_subgroup_partitioned")]
@@ -5079,7 +5079,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_ocp_microscaling_types")]
@@ -5090,7 +5090,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     /// - Extension [`KHR_ShaderFloat16Int8`](Extension::KHR_ShaderFloat16Int8) OR Version 1.2 with appropriate features
     #[doc(alias = "VK_VALVE_shader_mixed_float_dot_product")]
@@ -5107,7 +5107,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_data_graph_neural_accelerator_statistics")]
@@ -5119,7 +5119,7 @@ pub enum Extension {
     /// Intended for OpenGL emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_primitive_restart_index")]
@@ -5130,7 +5130,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_image_tiling_control")]
@@ -5150,7 +5150,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Version 1.3 with appropriate features
     /// - Extension [`EXT_PrivateData`](Extension::EXT_PrivateData)
     #[doc(alias = "VK_NV_private_data_base_handle")]
@@ -5162,7 +5162,7 @@ pub enum Extension {
     /// Intended for Direct3D emulation.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_BufferDeviceAddress`](Extension::KHR_BufferDeviceAddress)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_VALVE_buffer_device_address_allocation_alignment")]
@@ -5173,7 +5173,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - (Version 1.1 with appropriate features AND Extension [`EXT_DescriptorIndexing`](Extension::EXT_DescriptorIndexing) AND Extension [`KHR_BufferDeviceAddress`](Extension::KHR_BufferDeviceAddress)) OR Version 1.2 with appropriate features
     /// - Extension [`KHR_DeferredHostOperations`](Extension::KHR_DeferredHostOperations)
     #[doc(alias = "VK_KHR_acceleration_structure")]
@@ -5184,7 +5184,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Spirv14`](Extension::KHR_Spirv14) OR Version 1.2 with appropriate features
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
     #[doc(alias = "VK_KHR_ray_tracing_pipeline")]
@@ -5195,7 +5195,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires all of the following:
+    /// This extension requires all of the following:
     /// - Extension [`KHR_Spirv14`](Extension::KHR_Spirv14) OR Version 1.2 with appropriate features
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
     #[doc(alias = "VK_KHR_ray_query")]
@@ -5206,7 +5206,7 @@ pub enum Extension {
     /// Device level.
     ///
     /// # Requirements
-    /// This extensions requires at least one of the following:
+    /// This extension requires at least one of the following:
     /// - Extension [`KHR_Spirv14`](Extension::KHR_Spirv14)
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_EXT_mesh_shader")]
