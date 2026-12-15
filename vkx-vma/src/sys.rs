@@ -83,4 +83,11 @@ type PoolCreateFlags = PoolCreateFlagBits;
 type VirtualAllocationCreateFlags = VirtualAllocationCreateFlagBits;
 type VirtualBlockCreateFlags = VirtualBlockCreateFlagBits;
 
+unsafe impl Send for Allocator {}
+unsafe impl Send for Allocation {}
+unsafe impl Send for DefragmentationContext {}
+unsafe impl Send for Pool {}
+unsafe impl Send for VirtualAllocation {}
+unsafe impl Send for VirtualBlock {}
+
 include!(concat!(env!("OUT_DIR"), "/bindings.rs"));
