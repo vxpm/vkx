@@ -29,14 +29,34 @@ pub(crate) fn vtable_get<const N: usize>(table: &VTable<N>, index: usize) -> cra
     func
 }
 
-pub(crate) struct Global {
-    pub _lib: Library,
+/// Function pointers of the special global commands obtained from the loader.
+#[derive(Clone, Copy)]
+pub struct LoaderCommands {
     pub get_instance_proc_addr: crate::FnGetInstanceProcAddr,
     pub get_device_proc_addr: crate::FnGetDeviceProcAddr,
-    pub commands: GlobalVTable,
+}
+
+pub(crate) struct Global {
+    pub _lib: Library,
+    pub loader: LoaderCommands,
+    pub vtable: GlobalVTable,
 }
 
 pub(crate) static GLOBAL: OnceLock<Global> = OnceLock::new();
+
+/// Gets the function pointers of the special loader acquired global commands in the library's
+/// global vtable.
+pub fn get_loader_cmd_ptrs() -> LoaderCommands {
+    let global = GLOBAL.get().expect("vkx setup should have been run");
+    global.loader
+}
+
+/// Gets the function pointer of a global command in the library's global vtable.
+pub fn get_global_cmd_ptr(command: crate::GlobalCommand) -> Option<crate::FnVoidFunction> {
+    let global = GLOBAL.get().expect("vkx setup should have been run");
+    let fn_ptr = vtable_get(&global.vtable, command as usize);
+    (!std::ptr::fn_addr_eq(fn_ptr, invalid_cmd_handler as crate::FnVoidFunction)).then_some(fn_ptr)
+}
 
 /// Setups the loader. This needs to be called before calling anything else in `vkx`, but only once.
 ///
@@ -70,13 +90,16 @@ pub unsafe fn setup() -> Result<(), libloading::Error> {
         global_commands.push(command.unwrap_or(invalid_cmd_handler));
     }
 
-    let global_commands = global_commands.try_into().unwrap();
+    let loader = LoaderCommands {
+        get_instance_proc_addr,
+        get_device_proc_addr,
+    };
+    let vtable = global_commands.try_into().unwrap();
     GLOBAL
         .set(Global {
             _lib: lib,
-            get_instance_proc_addr,
-            get_device_proc_addr,
-            commands: global_commands,
+            loader,
+            vtable,
         })
         .ok()
         .expect("setup should only be called once");
@@ -113,6 +136,14 @@ impl Instance {
         unsafe { self.vtable.as_ref_unchecked() }
     }
 
+    /// Gets the function pointer of an instance-level command in this instance's vtable.
+    #[inline(always)]
+    pub fn get_cmd_ptr(&self, command: crate::InstanceCommand) -> Option<crate::FnVoidFunction> {
+        let fn_ptr = vtable_get(self.vtable(), command as usize);
+        (!std::ptr::fn_addr_eq(fn_ptr, invalid_cmd_handler as crate::FnVoidFunction))
+            .then_some(fn_ptr)
+    }
+
     /// Creates a new [`Instance`]. This is a wrapper around [`create_instance`](crate::create_instance).
     ///
     /// # Safety
@@ -127,6 +158,7 @@ impl Instance {
         let get_instance_proc_addr = GLOBAL
             .get()
             .expect("vkx setup should have been run")
+            .loader
             .get_instance_proc_addr;
 
         let mut instance_commands = Vec::with_capacity(crate::InstanceCommand::VARIANTS.len());
@@ -223,6 +255,7 @@ impl PhysicalDevice {
         let get_device_proc_addr = GLOBAL
             .get()
             .expect("vkx setup should have been run")
+            .loader
             .get_device_proc_addr;
 
         let mut device_commands = Vec::with_capacity(crate::DeviceCommand::VARIANTS.len());
@@ -267,6 +300,14 @@ impl Device {
     pub(crate) fn vtable(&self) -> &DeviceVTable {
         // SAFETY: user contract - parent instance must be alive
         unsafe { self.vtable.as_ref_unchecked() }
+    }
+
+    /// Gets the function pointer of a device-level command in this device's vtable.
+    #[inline(always)]
+    pub fn get_cmd_ptr(&self, command: crate::DeviceCommand) -> Option<crate::FnVoidFunction> {
+        let fn_ptr = vtable_get(self.vtable(), command as usize);
+        (!std::ptr::fn_addr_eq(fn_ptr, invalid_cmd_handler as crate::FnVoidFunction))
+            .then_some(fn_ptr)
     }
 
     /// Gets a [`Queue`] - a wrapper around [`Self::raw_get_device_queue`].

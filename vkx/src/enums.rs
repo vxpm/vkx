@@ -6446,8 +6446,9 @@ impl Extension {
     }
 }
 
+/// Enumeration of all global commands.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub(crate) enum GlobalCommand {
+pub enum GlobalCommand {
     vkCreateInstance,
     vkEnumerateInstanceExtensionProperties,
     vkEnumerateInstanceLayerProperties,
@@ -6462,6 +6463,7 @@ impl GlobalCommand {
         Self::vkEnumerateInstanceVersion,
         Self::vkGetExternalComputeQueueDataNV,
     ];
+    /// The name of this command as a C string.
     pub fn name(self) -> &'static std::ffi::CStr {
         match self {
             Self::vkCreateInstance => c"vkCreateInstance",
@@ -6475,8 +6477,9 @@ impl GlobalCommand {
     }
 }
 
+/// Enumeration of all instance-level dispatchable commands.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub(crate) enum InstanceCommand {
+pub enum InstanceCommand {
     vkDestroyInstance,
     vkEnumeratePhysicalDevices,
     vkGetPhysicalDeviceFeatures,
@@ -6719,6 +6722,7 @@ impl InstanceCommand {
         Self::vkCreateUbmSurfaceSEC,
         Self::vkGetPhysicalDeviceUbmPresentationSupportSEC,
     ];
+    /// The name of this command as a C string.
     pub fn name(self) -> &'static std::ffi::CStr {
         match self {
             Self::vkDestroyInstance => c"vkDestroyInstance",
@@ -6960,8 +6964,9 @@ impl InstanceCommand {
     }
 }
 
+/// Enumeration of all device-level dispatchable commands.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub(crate) enum DeviceCommand {
+pub enum DeviceCommand {
     vkGetDeviceProcAddr,
     vkDestroyDevice,
     vkGetDeviceQueue,
@@ -8402,6 +8407,7 @@ impl DeviceCommand {
         Self::vkCmdDrawMeshTasksIndirectEXT,
         Self::vkCmdDrawMeshTasksIndirectCountEXT,
     ];
+    /// The name of this command as a C string.
     pub fn name(self) -> &'static std::ffi::CStr {
         match self {
             Self::vkGetDeviceProcAddr => c"vkGetDeviceProcAddr",

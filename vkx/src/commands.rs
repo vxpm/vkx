@@ -41,13 +41,10 @@ pub unsafe fn create_instance(
     p_allocator: Option<*const AllocationCallbacks>,
     p_instance: *mut InstanceHandle,
 ) -> Result<(), ErrorCode> {
-    let commands = GLOBAL
-        .get()
-        .expect("vkx setup should have been run")
-        .commands;
+    let global = GLOBAL.get().expect("vkx setup should have been run");
     let command = unsafe {
         std::mem::transmute::<FnVoidFunction, FnCreateInstance>(vtable_get(
-            &commands,
+            &global.vtable,
             GlobalCommand::vkCreateInstance as usize,
         ))
     };
@@ -462,13 +459,10 @@ pub unsafe fn enumerate_instance_extension_properties(
     p_property_count: *mut u32,
     p_properties: Option<*mut ExtensionProperties>,
 ) -> Result<SuccessCode, ErrorCode> {
-    let commands = GLOBAL
-        .get()
-        .expect("vkx setup should have been run")
-        .commands;
+    let global = GLOBAL.get().expect("vkx setup should have been run");
     let command = unsafe {
         std::mem::transmute::<FnVoidFunction, FnEnumerateInstanceExtensionProperties>(vtable_get(
-            &commands,
+            &global.vtable,
             GlobalCommand::vkEnumerateInstanceExtensionProperties as usize,
         ))
     };
@@ -552,13 +546,10 @@ pub unsafe fn enumerate_instance_layer_properties(
     p_property_count: *mut u32,
     p_properties: Option<*mut LayerProperties>,
 ) -> Result<SuccessCode, ErrorCode> {
-    let commands = GLOBAL
-        .get()
-        .expect("vkx setup should have been run")
-        .commands;
+    let global = GLOBAL.get().expect("vkx setup should have been run");
     let command = unsafe {
         std::mem::transmute::<FnVoidFunction, FnEnumerateInstanceLayerProperties>(vtable_get(
-            &commands,
+            &global.vtable,
             GlobalCommand::vkEnumerateInstanceLayerProperties as usize,
         ))
     };
@@ -5266,13 +5257,10 @@ pub type FnEnumerateInstanceVersion = unsafe extern "C" fn(*mut u32) -> ResultCo
 #[doc(alias = "vkEnumerateInstanceVersion")]
 #[inline(always)]
 pub unsafe fn enumerate_instance_version(p_api_version: *mut u32) -> Result<(), ErrorCode> {
-    let commands = GLOBAL
-        .get()
-        .expect("vkx setup should have been run")
-        .commands;
+    let global = GLOBAL.get().expect("vkx setup should have been run");
     let command = unsafe {
         std::mem::transmute::<FnVoidFunction, FnEnumerateInstanceVersion>(vtable_get(
-            &commands,
+            &global.vtable,
             GlobalCommand::vkEnumerateInstanceVersion as usize,
         ))
     };
@@ -32285,13 +32273,10 @@ pub unsafe fn get_external_compute_queue_data_nv(
     params: *mut ExternalComputeQueueDataParamsNV,
     p_data: *mut c_void,
 ) {
-    let commands = GLOBAL
-        .get()
-        .expect("vkx setup should have been run")
-        .commands;
+    let global = GLOBAL.get().expect("vkx setup should have been run");
     let command = unsafe {
         std::mem::transmute::<FnVoidFunction, FnGetExternalComputeQueueDataNV>(vtable_get(
-            &commands,
+            &global.vtable,
             GlobalCommand::vkGetExternalComputeQueueDataNV as usize,
         ))
     };

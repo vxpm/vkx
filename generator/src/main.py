@@ -1054,10 +1054,10 @@ class Context:
             out.writeln(f"{signature} {{")
             out.indent()
             out.writeln(
-                'let commands = GLOBAL.get().expect("vkx setup should have been run").commands;'
+                'let global = GLOBAL.get().expect("vkx setup should have been run");'
             )
             out.writeln(
-                f"let command = unsafe {{ std::mem::transmute::<FnVoidFunction, {command_fn_type_name}>(vtable_get(&commands, GlobalCommand::{x.name} as usize)) }};"
+                f"let command = unsafe {{ std::mem::transmute::<FnVoidFunction, {command_fn_type_name}>(vtable_get(&global.vtable, GlobalCommand::{x.name} as usize)) }};"
             )
             out.writeln(f"unsafe {{ (command)({', '.join(params_use)}) }}")
 
@@ -1269,11 +1269,12 @@ class Context:
 
         return out.content
 
-    def generate_commands_enum(self, name: str, commands: list[str]) -> str:
+    def generate_commands_enum(self, name: str, desc: str, commands: list[str]) -> str:
         out = CodeWriter()
 
+        out.writeln(f"/// {desc}")
         out.writeln("#[derive(Debug, Clone, Copy, PartialEq, Eq)]")
-        out.writeln(f"pub(crate) enum {name} {{")
+        out.writeln(f"pub enum {name} {{")
         out.indent()
 
         for cmd in commands:
@@ -1287,6 +1288,7 @@ class Context:
         out.writeln(
             f"pub const VARIANTS: &[Self; {len(commands)}] = &[{', '.join(f'Self::{cmd}' for cmd in commands)}];"
         )
+        out.writeln("/// The name of this command as a C string.")
         out.writeln("pub fn name(self) -> &'static std::ffi::CStr {")
         out.indent()
         out.writeln("match self {")
@@ -1370,13 +1372,17 @@ class Context:
         success_enum, error_enum, split_impl = self.generate_success_and_error_enums()
         extensions_enum = self.generate_extension_enum()
         global_commands_enum = self.generate_commands_enum(
-            "GlobalCommand", self.global_commands
+            "GlobalCommand", "Enumeration of all global commands.", self.global_commands
         )
         instance_commands_enum = self.generate_commands_enum(
-            "InstanceCommand", self.instance_commands
+            "InstanceCommand",
+            "Enumeration of all instance-level dispatchable commands.",
+            self.instance_commands,
         )
         device_commands_enum = self.generate_commands_enum(
-            "DeviceCommand", self.device_commands
+            "DeviceCommand",
+            "Enumeration of all device-level dispatchable commands.",
+            self.device_commands,
         )
         return "\n".join(  # noqa: FLY002
             [
