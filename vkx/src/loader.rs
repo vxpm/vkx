@@ -121,6 +121,8 @@ pub struct Instance {
     pub(crate) vtable: *const InstanceVTable,
 }
 
+unsafe impl Send for Instance {}
+
 impl Instance {
     /// Returns the raw [`InstanceHandle`](crate::InstanceHandle) backing this [`Instance`]. Unlike
     /// other methods, this is _always_ safe to call - even if the underlying object has been
@@ -223,6 +225,8 @@ pub struct PhysicalDevice {
     pub(crate) vtable: *const InstanceVTable,
 }
 
+unsafe impl Send for PhysicalDevice {}
+
 impl PhysicalDevice {
     /// Returns the raw [`PhysicalDeviceHandle`](crate::PhysicalDeviceHandle) backing this
     /// [`PhysicalDevice`]. Unlike other methods, this is _always_ safe to call - even if the
@@ -287,6 +291,8 @@ pub struct Device {
     pub(crate) handle: crate::DeviceHandle,
     pub(crate) vtable: *const DeviceVTable,
 }
+
+unsafe impl Send for Device {}
 
 impl Device {
     /// Returns the raw [`DeviceHandle`](crate::DeviceHandle) backing this [`Device`]. Unlike other
@@ -384,6 +390,8 @@ pub struct Queue {
     pub(crate) vtable: *const DeviceVTable,
 }
 
+unsafe impl Send for Queue {}
+
 impl Queue {
     /// Returns the raw [`QueueHandle`](crate::QueueHandle) backing this [`Queue`]. Unlike other
     /// methods, this is _always_ safe to call - even if the underlying object has been destroyed.
@@ -410,6 +418,8 @@ pub struct CommandBuffer {
     pub(crate) handle: crate::CommandBufferHandle,
     pub(crate) vtable: *const DeviceVTable,
 }
+
+unsafe impl Send for CommandBuffer {}
 
 impl CommandBuffer {
     /// Returns the raw [`CommandBufferHandle`](crate::CommandBufferHandle) backing this
