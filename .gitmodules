@@ -1,0 +1,3 @@
+[submodule "vkx-vma/VulkanMemoryAllocator"]
+	path = vkx-vma/VulkanMemoryAllocator
+	url = https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator

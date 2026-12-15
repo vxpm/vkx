@@ -10,4 +10,4 @@ wheels/
 .venv
 
 # Rust
-vkx/target
+target/
