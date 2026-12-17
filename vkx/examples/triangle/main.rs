@@ -361,7 +361,7 @@ impl App {
                         surface: window.surface,
                         min_image_count: window.surface_caps.min_image_count,
                         image_format: vkx::Format::B8G8R8A8_SRGB,
-                        image_color_space: vkx::ColorSpaceKHR::COLOR_SPACE_SRGB_NONLINEAR_KHR,
+                        image_color_space: vkx::ColorSpaceKHR::SRGB_NONLINEAR_KHR,
                         image_extent: vkx::Extent2D {
                             width: window_size.width,
                             height: window_size.height,
@@ -371,7 +371,7 @@ impl App {
                         image_sharing_mode: vkx::SharingMode::EXCLUSIVE,
                         pre_transform: window.surface_caps.current_transform,
                         composite_alpha: vkx::CompositeAlphaFlagKHR::OPAQUE_KHR.into(),
-                        present_mode: vkx::PresentModeKHR::PRESENT_MODE_MAILBOX_KHR,
+                        present_mode: vkx::PresentModeKHR::MAILBOX_KHR,
                         old_swapchain: self
                             .swapchain
                             .as_ref()
