@@ -212,10 +212,11 @@ fn bindgen(input: &Path, output: &Path) {
         .derive_partialeq(true)
         .generate_cstr(true)
         .impl_debug(true)
+        .merge_extern_blocks(true)
+        .parse_callbacks(Box::new(ParseCallbacks::new()))
         .prepend_enum_name(false)
         .translate_enum_integer_types(true)
         .use_core()
-        .parse_callbacks(Box::new(ParseCallbacks::new()))
         .generate()
         .expect("Unable to generate bindings");
 
