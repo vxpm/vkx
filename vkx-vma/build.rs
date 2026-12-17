@@ -106,7 +106,7 @@ impl bindgen::callbacks::ParseCallbacks for ParseCallbacks {
         );
 
         if is_handle {
-            vec!["Default".into()]
+            vec!["Clone".into(), "Default".into()]
         } else {
             vec![]
         }
@@ -198,6 +198,12 @@ fn bindgen(input: &Path, output: &Path) {
         .new_type_alias("Pool")
         .new_type_alias("VirtualAllocation")
         .new_type_alias("VirtualBlock")
+        .no_copy("VmaAllocation")
+        .no_copy("VmaAllocator")
+        .no_copy("VmaDefragmentationContext")
+        .no_copy("VmaPool")
+        .no_copy("VmaVirtualAllocation")
+        .no_copy("VmaVirtualBlock")
         .no_partialeq("VmaDeviceMemoryCallbacks")
         .array_pointers_in_arguments(true)
         .derive_default(true)
