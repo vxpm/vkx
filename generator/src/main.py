@@ -657,7 +657,7 @@ class Context:
         out = CodeWriter()
 
         enum_name = names.enum(x.name)
-        variant_prefix = names.enum_variant_prefix(x.name)
+        variant_prefix = self.remove_vendor_tag(names.enum_variant_prefix(x.name))
         repr_type = "i32" if x.bitWidth == 32 else "i64"
 
         # special case result

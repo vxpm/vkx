@@ -26263,7 +26263,7 @@ pub enum PresentModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PRESENT_MODE_IMMEDIATE_KHR")]
-    PRESENT_MODE_IMMEDIATE_KHR = 0,
+    IMMEDIATE_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
@@ -26271,7 +26271,7 @@ pub enum PresentModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PRESENT_MODE_MAILBOX_KHR")]
-    PRESENT_MODE_MAILBOX_KHR = 1,
+    MAILBOX_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
@@ -26279,7 +26279,7 @@ pub enum PresentModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PRESENT_MODE_FIFO_KHR")]
-    PRESENT_MODE_FIFO_KHR = 2,
+    FIFO_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
@@ -26287,7 +26287,7 @@ pub enum PresentModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PRESENT_MODE_FIFO_RELAXED_KHR")]
-    PRESENT_MODE_FIFO_RELAXED_KHR = 3,
+    FIFO_RELAXED_KHR = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_SharedPresentableImage`](Extension::KHR_SharedPresentableImage)
@@ -26295,7 +26295,7 @@ pub enum PresentModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PRESENT_MODE_SHARED_DEMAND_REFRESH_KHR")]
-    PRESENT_MODE_SHARED_DEMAND_REFRESH_KHR = 1000111000,
+    SHARED_DEMAND_REFRESH_KHR = 1000111000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_SharedPresentableImage`](Extension::KHR_SharedPresentableImage)
@@ -26303,7 +26303,7 @@ pub enum PresentModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PRESENT_MODE_SHARED_CONTINUOUS_REFRESH_KHR")]
-    PRESENT_MODE_SHARED_CONTINUOUS_REFRESH_KHR = 1000111001,
+    SHARED_CONTINUOUS_REFRESH_KHR = 1000111001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PresentModeFifoLatestReady`](Extension::KHR_PresentModeFifoLatestReady)
@@ -26312,13 +26312,13 @@ pub enum PresentModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PRESENT_MODE_FIFO_LATEST_READY_KHR")]
-    PRESENT_MODE_FIFO_LATEST_READY_KHR = 1000361000,
+    FIFO_LATEST_READY_KHR = 1000361000,
 }
 impl PresentModeKHR {
     /// [`VK_PRESENT_MODE_FIFO_LATEST_READY_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_PRESENT_MODE_FIFO_LATEST_READY_EXT.html)
     ///
     #[doc(alias = "VK_PRESENT_MODE_FIFO_LATEST_READY_EXT")]
-    pub const PRESENT_MODE_FIFO_LATEST_READY_EXT: Self = Self::PRESENT_MODE_FIFO_LATEST_READY_KHR;
+    pub const FIFO_LATEST_READY_EXT: Self = Self::FIFO_LATEST_READY_KHR;
 }
 
 /// [`VkColorSpaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkColorSpaceKHR.html)
@@ -26342,7 +26342,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR")]
-    COLOR_SPACE_SRGB_NONLINEAR_KHR = 0,
+    SRGB_NONLINEAR_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26350,7 +26350,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_DISPLAY_P3_NONLINEAR_EXT")]
-    COLOR_SPACE_DISPLAY_P3_NONLINEAR_EXT = 1000104001,
+    DISPLAY_P3_NONLINEAR_EXT = 1000104001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26358,7 +26358,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_EXTENDED_SRGB_LINEAR_EXT")]
-    COLOR_SPACE_EXTENDED_SRGB_LINEAR_EXT = 1000104002,
+    EXTENDED_SRGB_LINEAR_EXT = 1000104002,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26366,7 +26366,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_DISPLAY_P3_LINEAR_EXT")]
-    COLOR_SPACE_DISPLAY_P3_LINEAR_EXT = 1000104003,
+    DISPLAY_P3_LINEAR_EXT = 1000104003,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26374,7 +26374,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_DCI_P3_NONLINEAR_EXT")]
-    COLOR_SPACE_DCI_P3_NONLINEAR_EXT = 1000104004,
+    DCI_P3_NONLINEAR_EXT = 1000104004,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26382,7 +26382,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_BT709_LINEAR_EXT")]
-    COLOR_SPACE_BT709_LINEAR_EXT = 1000104005,
+    BT709_LINEAR_EXT = 1000104005,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26390,7 +26390,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_BT709_NONLINEAR_EXT")]
-    COLOR_SPACE_BT709_NONLINEAR_EXT = 1000104006,
+    BT709_NONLINEAR_EXT = 1000104006,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26398,7 +26398,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_BT2020_LINEAR_EXT")]
-    COLOR_SPACE_BT2020_LINEAR_EXT = 1000104007,
+    BT2020_LINEAR_EXT = 1000104007,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26406,7 +26406,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_HDR10_ST2084_EXT")]
-    COLOR_SPACE_HDR10_ST2084_EXT = 1000104008,
+    HDR10_ST2084_EXT = 1000104008,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26414,7 +26414,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_DOLBYVISION_EXT")]
-    COLOR_SPACE_DOLBYVISION_EXT = 1000104009,
+    DOLBYVISION_EXT = 1000104009,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26422,7 +26422,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_HDR10_HLG_EXT")]
-    COLOR_SPACE_HDR10_HLG_EXT = 1000104010,
+    HDR10_HLG_EXT = 1000104010,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26430,7 +26430,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_ADOBERGB_LINEAR_EXT")]
-    COLOR_SPACE_ADOBERGB_LINEAR_EXT = 1000104011,
+    ADOBERGB_LINEAR_EXT = 1000104011,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26438,7 +26438,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_ADOBERGB_NONLINEAR_EXT")]
-    COLOR_SPACE_ADOBERGB_NONLINEAR_EXT = 1000104012,
+    ADOBERGB_NONLINEAR_EXT = 1000104012,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26446,7 +26446,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_PASS_THROUGH_EXT")]
-    COLOR_SPACE_PASS_THROUGH_EXT = 1000104013,
+    PASS_THROUGH_EXT = 1000104013,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SwapchainColorspace`](Extension::EXT_SwapchainColorspace)
@@ -26454,7 +26454,7 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_EXTENDED_SRGB_NONLINEAR_EXT")]
-    COLOR_SPACE_EXTENDED_SRGB_NONLINEAR_EXT = 1000104014,
+    EXTENDED_SRGB_NONLINEAR_EXT = 1000104014,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_DisplayNativeHdr`](Extension::AMD_DisplayNativeHdr)
@@ -26462,17 +26462,17 @@ pub enum ColorSpaceKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COLOR_SPACE_DISPLAY_NATIVE_AMD")]
-    COLOR_SPACE_DISPLAY_NATIVE_AMD = 1000213000,
+    DISPLAY_NATIVE_AMD = 1000213000,
 }
 impl ColorSpaceKHR {
     /// [`VK_COLORSPACE_SRGB_NONLINEAR_KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COLORSPACE_SRGB_NONLINEAR_KHR.html)
     ///
     #[doc(alias = "VK_COLORSPACE_SRGB_NONLINEAR_KHR")]
-    pub const COLORSPACE_SRGB_NONLINEAR_KHR: Self = Self::COLOR_SPACE_SRGB_NONLINEAR_KHR;
+    pub const COLORSPACE_SRGB_NONLINEAR_KHR: Self = Self::SRGB_NONLINEAR_KHR;
     /// [`VK_COLOR_SPACE_DCI_P3_LINEAR_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COLOR_SPACE_DCI_P3_LINEAR_EXT.html)
     ///
     #[doc(alias = "VK_COLOR_SPACE_DCI_P3_LINEAR_EXT")]
-    pub const COLOR_SPACE_DCI_P3_LINEAR_EXT: Self = Self::COLOR_SPACE_DISPLAY_P3_LINEAR_EXT;
+    pub const DCI_P3_LINEAR_EXT: Self = Self::DISPLAY_P3_LINEAR_EXT;
 }
 
 /// [`VkQueryResultStatusKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryResultStatusKHR.html)
@@ -26498,7 +26498,7 @@ pub enum QueryResultStatusKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_QUERY_RESULT_STATUS_ERROR_KHR")]
-    QUERY_RESULT_STATUS_ERROR_KHR = -1,
+    ERROR_KHR = -1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
@@ -26506,7 +26506,7 @@ pub enum QueryResultStatusKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_QUERY_RESULT_STATUS_NOT_READY_KHR")]
-    QUERY_RESULT_STATUS_NOT_READY_KHR = 0,
+    NOT_READY_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
@@ -26514,7 +26514,7 @@ pub enum QueryResultStatusKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_QUERY_RESULT_STATUS_COMPLETE_KHR")]
-    QUERY_RESULT_STATUS_COMPLETE_KHR = 1,
+    COMPLETE_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
@@ -26522,7 +26522,7 @@ pub enum QueryResultStatusKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_QUERY_RESULT_STATUS_INSUFFICIENT_BITSTREAM_BUFFER_RANGE_KHR")]
-    QUERY_RESULT_STATUS_INSUFFICIENT_BITSTREAM_BUFFER_RANGE_KHR = -1000299000,
+    INSUFFICIENT_BITSTREAM_BUFFER_RANGE_KHR = -1000299000,
 }
 
 /// [`VkPerformanceCounterUnitKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterUnitKHR.html)
@@ -26548,7 +26548,7 @@ pub enum PerformanceCounterUnitKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_GENERIC_KHR")]
-    PERFORMANCE_COUNTER_UNIT_GENERIC_KHR = 0,
+    GENERIC_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26556,7 +26556,7 @@ pub enum PerformanceCounterUnitKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_PERCENTAGE_KHR")]
-    PERFORMANCE_COUNTER_UNIT_PERCENTAGE_KHR = 1,
+    PERCENTAGE_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26564,7 +26564,7 @@ pub enum PerformanceCounterUnitKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_NANOSECONDS_KHR")]
-    PERFORMANCE_COUNTER_UNIT_NANOSECONDS_KHR = 2,
+    NANOSECONDS_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26572,7 +26572,7 @@ pub enum PerformanceCounterUnitKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_BYTES_KHR")]
-    PERFORMANCE_COUNTER_UNIT_BYTES_KHR = 3,
+    BYTES_KHR = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26580,7 +26580,7 @@ pub enum PerformanceCounterUnitKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_BYTES_PER_SECOND_KHR")]
-    PERFORMANCE_COUNTER_UNIT_BYTES_PER_SECOND_KHR = 4,
+    BYTES_PER_SECOND_KHR = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26588,7 +26588,7 @@ pub enum PerformanceCounterUnitKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_KELVIN_KHR")]
-    PERFORMANCE_COUNTER_UNIT_KELVIN_KHR = 5,
+    KELVIN_KHR = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26596,7 +26596,7 @@ pub enum PerformanceCounterUnitKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_WATTS_KHR")]
-    PERFORMANCE_COUNTER_UNIT_WATTS_KHR = 6,
+    WATTS_KHR = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26604,7 +26604,7 @@ pub enum PerformanceCounterUnitKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_VOLTS_KHR")]
-    PERFORMANCE_COUNTER_UNIT_VOLTS_KHR = 7,
+    VOLTS_KHR = 7,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26612,7 +26612,7 @@ pub enum PerformanceCounterUnitKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_AMPS_KHR")]
-    PERFORMANCE_COUNTER_UNIT_AMPS_KHR = 8,
+    AMPS_KHR = 8,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26620,7 +26620,7 @@ pub enum PerformanceCounterUnitKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_HERTZ_KHR")]
-    PERFORMANCE_COUNTER_UNIT_HERTZ_KHR = 9,
+    HERTZ_KHR = 9,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26628,7 +26628,7 @@ pub enum PerformanceCounterUnitKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_CYCLES_KHR")]
-    PERFORMANCE_COUNTER_UNIT_CYCLES_KHR = 10,
+    CYCLES_KHR = 10,
 }
 
 /// [`VkPerformanceCounterScopeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterScopeKHR.html)
@@ -26654,7 +26654,7 @@ pub enum PerformanceCounterScopeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_SCOPE_COMMAND_BUFFER_KHR")]
-    PERFORMANCE_COUNTER_SCOPE_COMMAND_BUFFER_KHR = 0,
+    COMMAND_BUFFER_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26662,7 +26662,7 @@ pub enum PerformanceCounterScopeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_SCOPE_RENDER_PASS_KHR")]
-    PERFORMANCE_COUNTER_SCOPE_RENDER_PASS_KHR = 1,
+    RENDER_PASS_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26670,22 +26670,21 @@ pub enum PerformanceCounterScopeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_SCOPE_COMMAND_KHR")]
-    PERFORMANCE_COUNTER_SCOPE_COMMAND_KHR = 2,
+    COMMAND_KHR = 2,
 }
 impl PerformanceCounterScopeKHR {
     /// [`VK_QUERY_SCOPE_COMMAND_BUFFER_KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_QUERY_SCOPE_COMMAND_BUFFER_KHR.html)
     ///
     #[doc(alias = "VK_QUERY_SCOPE_COMMAND_BUFFER_KHR")]
-    pub const QUERY_SCOPE_COMMAND_BUFFER_KHR: Self =
-        Self::PERFORMANCE_COUNTER_SCOPE_COMMAND_BUFFER_KHR;
+    pub const QUERY_SCOPE_COMMAND_BUFFER_KHR: Self = Self::COMMAND_BUFFER_KHR;
     /// [`VK_QUERY_SCOPE_RENDER_PASS_KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_QUERY_SCOPE_RENDER_PASS_KHR.html)
     ///
     #[doc(alias = "VK_QUERY_SCOPE_RENDER_PASS_KHR")]
-    pub const QUERY_SCOPE_RENDER_PASS_KHR: Self = Self::PERFORMANCE_COUNTER_SCOPE_RENDER_PASS_KHR;
+    pub const QUERY_SCOPE_RENDER_PASS_KHR: Self = Self::RENDER_PASS_KHR;
     /// [`VK_QUERY_SCOPE_COMMAND_KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_QUERY_SCOPE_COMMAND_KHR.html)
     ///
     #[doc(alias = "VK_QUERY_SCOPE_COMMAND_KHR")]
-    pub const QUERY_SCOPE_COMMAND_KHR: Self = Self::PERFORMANCE_COUNTER_SCOPE_COMMAND_KHR;
+    pub const QUERY_SCOPE_COMMAND_KHR: Self = Self::COMMAND_KHR;
 }
 
 /// [`VkPerformanceCounterStorageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterStorageKHR.html)
@@ -26711,7 +26710,7 @@ pub enum PerformanceCounterStorageKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_STORAGE_INT32_KHR")]
-    PERFORMANCE_COUNTER_STORAGE_INT32_KHR = 0,
+    INT32_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26719,7 +26718,7 @@ pub enum PerformanceCounterStorageKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_STORAGE_INT64_KHR")]
-    PERFORMANCE_COUNTER_STORAGE_INT64_KHR = 1,
+    INT64_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26727,7 +26726,7 @@ pub enum PerformanceCounterStorageKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_STORAGE_UINT32_KHR")]
-    PERFORMANCE_COUNTER_STORAGE_UINT32_KHR = 2,
+    UINT32_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26735,7 +26734,7 @@ pub enum PerformanceCounterStorageKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_STORAGE_UINT64_KHR")]
-    PERFORMANCE_COUNTER_STORAGE_UINT64_KHR = 3,
+    UINT64_KHR = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26743,7 +26742,7 @@ pub enum PerformanceCounterStorageKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_STORAGE_FLOAT32_KHR")]
-    PERFORMANCE_COUNTER_STORAGE_FLOAT32_KHR = 4,
+    FLOAT32_KHR = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
@@ -26751,7 +26750,7 @@ pub enum PerformanceCounterStorageKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_STORAGE_FLOAT64_KHR")]
-    PERFORMANCE_COUNTER_STORAGE_FLOAT64_KHR = 5,
+    FLOAT64_KHR = 5,
 }
 
 /// [`VkFragmentShadingRateCombinerOpKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFragmentShadingRateCombinerOpKHR.html)
@@ -26775,7 +26774,7 @@ pub enum FragmentShadingRateCombinerOpKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_COMBINER_OP_KEEP_KHR")]
-    FRAGMENT_SHADING_RATE_COMBINER_OP_KEEP_KHR = 0,
+    KEEP_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_FragmentShadingRate`](Extension::KHR_FragmentShadingRate)
@@ -26783,7 +26782,7 @@ pub enum FragmentShadingRateCombinerOpKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_COMBINER_OP_REPLACE_KHR")]
-    FRAGMENT_SHADING_RATE_COMBINER_OP_REPLACE_KHR = 1,
+    REPLACE_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_FragmentShadingRate`](Extension::KHR_FragmentShadingRate)
@@ -26791,7 +26790,7 @@ pub enum FragmentShadingRateCombinerOpKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_COMBINER_OP_MIN_KHR")]
-    FRAGMENT_SHADING_RATE_COMBINER_OP_MIN_KHR = 2,
+    MIN_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_FragmentShadingRate`](Extension::KHR_FragmentShadingRate)
@@ -26799,7 +26798,7 @@ pub enum FragmentShadingRateCombinerOpKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_COMBINER_OP_MAX_KHR")]
-    FRAGMENT_SHADING_RATE_COMBINER_OP_MAX_KHR = 3,
+    MAX_KHR = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_FragmentShadingRate`](Extension::KHR_FragmentShadingRate)
@@ -26807,7 +26806,7 @@ pub enum FragmentShadingRateCombinerOpKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_COMBINER_OP_MUL_KHR")]
-    FRAGMENT_SHADING_RATE_COMBINER_OP_MUL_KHR = 4,
+    MUL_KHR = 4,
 }
 
 /// [`VkPipelineExecutableStatisticFormatKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutableStatisticFormatKHR.html)
@@ -26833,7 +26832,7 @@ pub enum PipelineExecutableStatisticFormatKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PIPELINE_EXECUTABLE_STATISTIC_FORMAT_BOOL32_KHR")]
-    PIPELINE_EXECUTABLE_STATISTIC_FORMAT_BOOL32_KHR = 0,
+    BOOL32_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PipelineExecutableProperties`](Extension::KHR_PipelineExecutableProperties)
@@ -26841,7 +26840,7 @@ pub enum PipelineExecutableStatisticFormatKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PIPELINE_EXECUTABLE_STATISTIC_FORMAT_INT64_KHR")]
-    PIPELINE_EXECUTABLE_STATISTIC_FORMAT_INT64_KHR = 1,
+    INT64_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PipelineExecutableProperties`](Extension::KHR_PipelineExecutableProperties)
@@ -26849,7 +26848,7 @@ pub enum PipelineExecutableStatisticFormatKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PIPELINE_EXECUTABLE_STATISTIC_FORMAT_UINT64_KHR")]
-    PIPELINE_EXECUTABLE_STATISTIC_FORMAT_UINT64_KHR = 2,
+    UINT64_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PipelineExecutableProperties`](Extension::KHR_PipelineExecutableProperties)
@@ -26857,7 +26856,7 @@ pub enum PipelineExecutableStatisticFormatKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PIPELINE_EXECUTABLE_STATISTIC_FORMAT_FLOAT64_KHR")]
-    PIPELINE_EXECUTABLE_STATISTIC_FORMAT_FLOAT64_KHR = 3,
+    FLOAT64_KHR = 3,
 }
 
 /// [`VkVideoEncodeTuningModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeTuningModeKHR.html)
@@ -26881,7 +26880,7 @@ pub enum VideoEncodeTuningModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIDEO_ENCODE_TUNING_MODE_DEFAULT_KHR")]
-    VIDEO_ENCODE_TUNING_MODE_DEFAULT_KHR = 0,
+    DEFAULT_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
@@ -26889,7 +26888,7 @@ pub enum VideoEncodeTuningModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIDEO_ENCODE_TUNING_MODE_HIGH_QUALITY_KHR")]
-    VIDEO_ENCODE_TUNING_MODE_HIGH_QUALITY_KHR = 1,
+    HIGH_QUALITY_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
@@ -26897,7 +26896,7 @@ pub enum VideoEncodeTuningModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIDEO_ENCODE_TUNING_MODE_LOW_LATENCY_KHR")]
-    VIDEO_ENCODE_TUNING_MODE_LOW_LATENCY_KHR = 2,
+    LOW_LATENCY_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
@@ -26905,7 +26904,7 @@ pub enum VideoEncodeTuningModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIDEO_ENCODE_TUNING_MODE_ULTRA_LOW_LATENCY_KHR")]
-    VIDEO_ENCODE_TUNING_MODE_ULTRA_LOW_LATENCY_KHR = 3,
+    ULTRA_LOW_LATENCY_KHR = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
@@ -26913,7 +26912,7 @@ pub enum VideoEncodeTuningModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIDEO_ENCODE_TUNING_MODE_LOSSLESS_KHR")]
-    VIDEO_ENCODE_TUNING_MODE_LOSSLESS_KHR = 4,
+    LOSSLESS_KHR = 4,
 }
 
 /// [`VkAccelerationStructureTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTypeKHR.html)
@@ -26941,7 +26940,7 @@ pub enum AccelerationStructureTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_TOP_LEVEL_KHR")]
-    ACCELERATION_STRUCTURE_TYPE_TOP_LEVEL_KHR = 0,
+    TOP_LEVEL_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
@@ -26951,7 +26950,7 @@ pub enum AccelerationStructureTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_BOTTOM_LEVEL_KHR")]
-    ACCELERATION_STRUCTURE_TYPE_BOTTOM_LEVEL_KHR = 1,
+    BOTTOM_LEVEL_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
@@ -26959,7 +26958,7 @@ pub enum AccelerationStructureTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_GENERIC_KHR")]
-    ACCELERATION_STRUCTURE_TYPE_GENERIC_KHR = 2,
+    GENERIC_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
@@ -26967,7 +26966,7 @@ pub enum AccelerationStructureTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_OPACITY_MICROMAP_KHR")]
-    ACCELERATION_STRUCTURE_TYPE_OPACITY_MICROMAP_KHR = 1000623000,
+    OPACITY_MICROMAP_KHR = 1000623000,
 }
 /// [`VkAccelerationStructureTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTypeNV.html)
 ///
@@ -26977,13 +26976,11 @@ impl AccelerationStructureTypeKHR {
     /// [`VK_ACCELERATION_STRUCTURE_TYPE_TOP_LEVEL_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_ACCELERATION_STRUCTURE_TYPE_TOP_LEVEL_NV.html)
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_TOP_LEVEL_NV")]
-    pub const ACCELERATION_STRUCTURE_TYPE_TOP_LEVEL_NV: Self =
-        Self::ACCELERATION_STRUCTURE_TYPE_TOP_LEVEL_KHR;
+    pub const TOP_LEVEL_NV: Self = Self::TOP_LEVEL_KHR;
     /// [`VK_ACCELERATION_STRUCTURE_TYPE_BOTTOM_LEVEL_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_ACCELERATION_STRUCTURE_TYPE_BOTTOM_LEVEL_NV.html)
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_BOTTOM_LEVEL_NV")]
-    pub const ACCELERATION_STRUCTURE_TYPE_BOTTOM_LEVEL_NV: Self =
-        Self::ACCELERATION_STRUCTURE_TYPE_BOTTOM_LEVEL_KHR;
+    pub const BOTTOM_LEVEL_NV: Self = Self::BOTTOM_LEVEL_KHR;
 }
 
 /// [`VkComponentTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComponentTypeKHR.html)
@@ -27010,7 +27007,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT16_KHR")]
-    COMPONENT_TYPE_FLOAT16_KHR = 0,
+    FLOAT16_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27019,7 +27016,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT32_KHR")]
-    COMPONENT_TYPE_FLOAT32_KHR = 1,
+    FLOAT32_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27028,7 +27025,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT64_KHR")]
-    COMPONENT_TYPE_FLOAT64_KHR = 2,
+    FLOAT64_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27037,7 +27034,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT8_KHR")]
-    COMPONENT_TYPE_SINT8_KHR = 3,
+    SINT8_KHR = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27046,7 +27043,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT16_KHR")]
-    COMPONENT_TYPE_SINT16_KHR = 4,
+    SINT16_KHR = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27055,7 +27052,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT32_KHR")]
-    COMPONENT_TYPE_SINT32_KHR = 5,
+    SINT32_KHR = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27064,7 +27061,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT64_KHR")]
-    COMPONENT_TYPE_SINT64_KHR = 6,
+    SINT64_KHR = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27073,7 +27070,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT8_KHR")]
-    COMPONENT_TYPE_UINT8_KHR = 7,
+    UINT8_KHR = 7,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27082,7 +27079,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT16_KHR")]
-    COMPONENT_TYPE_UINT16_KHR = 8,
+    UINT16_KHR = 8,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27091,7 +27088,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT32_KHR")]
-    COMPONENT_TYPE_UINT32_KHR = 9,
+    UINT32_KHR = 9,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27100,7 +27097,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT64_KHR")]
-    COMPONENT_TYPE_UINT64_KHR = 10,
+    UINT64_KHR = 10,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_ShaderBfloat16`](Extension::KHR_ShaderBfloat16)
@@ -27108,7 +27105,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_BFLOAT16_KHR")]
-    COMPONENT_TYPE_BFLOAT16_KHR = 1000141000,
+    BFLOAT16_KHR = 1000141000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
@@ -27116,7 +27113,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT8_PACKED_NV")]
-    COMPONENT_TYPE_SINT8_PACKED_NV = 1000491000,
+    SINT8_PACKED_NV = 1000491000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
@@ -27124,7 +27121,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT8_PACKED_NV")]
-    COMPONENT_TYPE_UINT8_PACKED_NV = 1000491001,
+    UINT8_PACKED_NV = 1000491001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
@@ -27133,7 +27130,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT8_E4M3_EXT")]
-    COMPONENT_TYPE_FLOAT8_E4M3_EXT = 1000491002,
+    FLOAT8_E4M3_EXT = 1000491002,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
@@ -27142,7 +27139,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT8_E5M2_EXT")]
-    COMPONENT_TYPE_FLOAT8_E5M2_EXT = 1000491003,
+    FLOAT8_E5M2_EXT = 1000491003,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ShaderOcpMicroscalingTypes`](Extension::EXT_ShaderOcpMicroscalingTypes)
@@ -27150,7 +27147,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT6_E2M3_EXT")]
-    COMPONENT_TYPE_FLOAT6_E2M3_EXT = 1000672000,
+    FLOAT6_E2M3_EXT = 1000672000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ShaderOcpMicroscalingTypes`](Extension::EXT_ShaderOcpMicroscalingTypes)
@@ -27158,7 +27155,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT6_E3M2_EXT")]
-    COMPONENT_TYPE_FLOAT6_E3M2_EXT = 1000672001,
+    FLOAT6_E3M2_EXT = 1000672001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ShaderOcpMicroscalingTypes`](Extension::EXT_ShaderOcpMicroscalingTypes)
@@ -27166,7 +27163,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT4_E2M1_EXT")]
-    COMPONENT_TYPE_FLOAT4_E2M1_EXT = 1000672002,
+    FLOAT4_E2M1_EXT = 1000672002,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ShaderOcpMicroscalingTypes`](Extension::EXT_ShaderOcpMicroscalingTypes)
@@ -27174,7 +27171,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT8_UNSIGNED_E8M0_EXT")]
-    COMPONENT_TYPE_FLOAT8_UNSIGNED_E8M0_EXT = 1000672003,
+    FLOAT8_UNSIGNED_E8M0_EXT = 1000672003,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ShaderOcpMicroscalingTypes`](Extension::EXT_ShaderOcpMicroscalingTypes)
@@ -27182,7 +27179,7 @@ pub enum ComponentTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_MXINT8_EXT")]
-    COMPONENT_TYPE_MXINT8_EXT = 1000672004,
+    MXINT8_EXT = 1000672004,
 }
 /// [`VkComponentTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComponentTypeNV.html)
 ///
@@ -27192,55 +27189,55 @@ impl ComponentTypeKHR {
     /// [`VK_COMPONENT_TYPE_FLOAT16_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_FLOAT16_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT16_NV")]
-    pub const COMPONENT_TYPE_FLOAT16_NV: Self = Self::COMPONENT_TYPE_FLOAT16_KHR;
+    pub const FLOAT16_NV: Self = Self::FLOAT16_KHR;
     /// [`VK_COMPONENT_TYPE_FLOAT32_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_FLOAT32_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT32_NV")]
-    pub const COMPONENT_TYPE_FLOAT32_NV: Self = Self::COMPONENT_TYPE_FLOAT32_KHR;
+    pub const FLOAT32_NV: Self = Self::FLOAT32_KHR;
     /// [`VK_COMPONENT_TYPE_FLOAT64_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_FLOAT64_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT64_NV")]
-    pub const COMPONENT_TYPE_FLOAT64_NV: Self = Self::COMPONENT_TYPE_FLOAT64_KHR;
+    pub const FLOAT64_NV: Self = Self::FLOAT64_KHR;
     /// [`VK_COMPONENT_TYPE_SINT8_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_SINT8_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT8_NV")]
-    pub const COMPONENT_TYPE_SINT8_NV: Self = Self::COMPONENT_TYPE_SINT8_KHR;
+    pub const SINT8_NV: Self = Self::SINT8_KHR;
     /// [`VK_COMPONENT_TYPE_SINT16_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_SINT16_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT16_NV")]
-    pub const COMPONENT_TYPE_SINT16_NV: Self = Self::COMPONENT_TYPE_SINT16_KHR;
+    pub const SINT16_NV: Self = Self::SINT16_KHR;
     /// [`VK_COMPONENT_TYPE_SINT32_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_SINT32_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT32_NV")]
-    pub const COMPONENT_TYPE_SINT32_NV: Self = Self::COMPONENT_TYPE_SINT32_KHR;
+    pub const SINT32_NV: Self = Self::SINT32_KHR;
     /// [`VK_COMPONENT_TYPE_SINT64_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_SINT64_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT64_NV")]
-    pub const COMPONENT_TYPE_SINT64_NV: Self = Self::COMPONENT_TYPE_SINT64_KHR;
+    pub const SINT64_NV: Self = Self::SINT64_KHR;
     /// [`VK_COMPONENT_TYPE_UINT8_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_UINT8_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT8_NV")]
-    pub const COMPONENT_TYPE_UINT8_NV: Self = Self::COMPONENT_TYPE_UINT8_KHR;
+    pub const UINT8_NV: Self = Self::UINT8_KHR;
     /// [`VK_COMPONENT_TYPE_UINT16_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_UINT16_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT16_NV")]
-    pub const COMPONENT_TYPE_UINT16_NV: Self = Self::COMPONENT_TYPE_UINT16_KHR;
+    pub const UINT16_NV: Self = Self::UINT16_KHR;
     /// [`VK_COMPONENT_TYPE_UINT32_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_UINT32_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT32_NV")]
-    pub const COMPONENT_TYPE_UINT32_NV: Self = Self::COMPONENT_TYPE_UINT32_KHR;
+    pub const UINT32_NV: Self = Self::UINT32_KHR;
     /// [`VK_COMPONENT_TYPE_UINT64_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_UINT64_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT64_NV")]
-    pub const COMPONENT_TYPE_UINT64_NV: Self = Self::COMPONENT_TYPE_UINT64_KHR;
+    pub const UINT64_NV: Self = Self::UINT64_KHR;
     /// [`VK_COMPONENT_TYPE_FLOAT_E4M3_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_FLOAT_E4M3_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT_E4M3_NV")]
-    pub const COMPONENT_TYPE_FLOAT_E4M3_NV: Self = Self::COMPONENT_TYPE_FLOAT8_E4M3_EXT;
+    pub const FLOAT_E4M3_NV: Self = Self::FLOAT8_E4M3_EXT;
     /// [`VK_COMPONENT_TYPE_FLOAT_E5M2_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COMPONENT_TYPE_FLOAT_E5M2_NV.html)
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT_E5M2_NV")]
-    pub const COMPONENT_TYPE_FLOAT_E5M2_NV: Self = Self::COMPONENT_TYPE_FLOAT8_E5M2_EXT;
+    pub const FLOAT_E5M2_NV: Self = Self::FLOAT8_E5M2_EXT;
 }
 
 /// [`VkScopeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScopeKHR.html)
@@ -27265,7 +27262,7 @@ pub enum ScopeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SCOPE_DEVICE_KHR")]
-    SCOPE_DEVICE_KHR = 1,
+    DEVICE_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27273,7 +27270,7 @@ pub enum ScopeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SCOPE_WORKGROUP_KHR")]
-    SCOPE_WORKGROUP_KHR = 2,
+    WORKGROUP_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27281,7 +27278,7 @@ pub enum ScopeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SCOPE_SUBGROUP_KHR")]
-    SCOPE_SUBGROUP_KHR = 3,
+    SUBGROUP_KHR = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
@@ -27289,7 +27286,7 @@ pub enum ScopeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SCOPE_QUEUE_FAMILY_KHR")]
-    SCOPE_QUEUE_FAMILY_KHR = 5,
+    QUEUE_FAMILY_KHR = 5,
 }
 /// [`VkScopeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScopeNV.html)
 ///
@@ -27299,19 +27296,19 @@ impl ScopeKHR {
     /// [`VK_SCOPE_DEVICE_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_SCOPE_DEVICE_NV.html)
     ///
     #[doc(alias = "VK_SCOPE_DEVICE_NV")]
-    pub const SCOPE_DEVICE_NV: Self = Self::SCOPE_DEVICE_KHR;
+    pub const DEVICE_NV: Self = Self::DEVICE_KHR;
     /// [`VK_SCOPE_WORKGROUP_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_SCOPE_WORKGROUP_NV.html)
     ///
     #[doc(alias = "VK_SCOPE_WORKGROUP_NV")]
-    pub const SCOPE_WORKGROUP_NV: Self = Self::SCOPE_WORKGROUP_KHR;
+    pub const WORKGROUP_NV: Self = Self::WORKGROUP_KHR;
     /// [`VK_SCOPE_SUBGROUP_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_SCOPE_SUBGROUP_NV.html)
     ///
     #[doc(alias = "VK_SCOPE_SUBGROUP_NV")]
-    pub const SCOPE_SUBGROUP_NV: Self = Self::SCOPE_SUBGROUP_KHR;
+    pub const SUBGROUP_NV: Self = Self::SUBGROUP_KHR;
     /// [`VK_SCOPE_QUEUE_FAMILY_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_SCOPE_QUEUE_FAMILY_NV.html)
     ///
     #[doc(alias = "VK_SCOPE_QUEUE_FAMILY_NV")]
-    pub const SCOPE_QUEUE_FAMILY_NV: Self = Self::SCOPE_QUEUE_FAMILY_KHR;
+    pub const QUEUE_FAMILY_NV: Self = Self::QUEUE_FAMILY_KHR;
 }
 
 /// [`VkVideoEncodeAV1PredictionModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1PredictionModeKHR.html)
@@ -27425,7 +27422,7 @@ pub enum TimeDomainKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TIME_DOMAIN_DEVICE_KHR")]
-    TIME_DOMAIN_DEVICE_KHR = 0,
+    DEVICE_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_CalibratedTimestamps`](Extension::EXT_CalibratedTimestamps)
@@ -27434,7 +27431,7 @@ pub enum TimeDomainKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TIME_DOMAIN_CLOCK_MONOTONIC_KHR")]
-    TIME_DOMAIN_CLOCK_MONOTONIC_KHR = 1,
+    CLOCK_MONOTONIC_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_CalibratedTimestamps`](Extension::EXT_CalibratedTimestamps)
@@ -27443,7 +27440,7 @@ pub enum TimeDomainKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TIME_DOMAIN_CLOCK_MONOTONIC_RAW_KHR")]
-    TIME_DOMAIN_CLOCK_MONOTONIC_RAW_KHR = 2,
+    CLOCK_MONOTONIC_RAW_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_CalibratedTimestamps`](Extension::EXT_CalibratedTimestamps)
@@ -27452,7 +27449,7 @@ pub enum TimeDomainKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TIME_DOMAIN_QUERY_PERFORMANCE_COUNTER_KHR")]
-    TIME_DOMAIN_QUERY_PERFORMANCE_COUNTER_KHR = 3,
+    QUERY_PERFORMANCE_COUNTER_KHR = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_PresentTiming`](Extension::EXT_PresentTiming)
@@ -27460,7 +27457,7 @@ pub enum TimeDomainKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TIME_DOMAIN_PRESENT_STAGE_LOCAL_EXT")]
-    TIME_DOMAIN_PRESENT_STAGE_LOCAL_EXT = 1000208000,
+    PRESENT_STAGE_LOCAL_EXT = 1000208000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_PresentTiming`](Extension::EXT_PresentTiming)
@@ -27468,7 +27465,7 @@ pub enum TimeDomainKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TIME_DOMAIN_SWAPCHAIN_LOCAL_EXT")]
-    TIME_DOMAIN_SWAPCHAIN_LOCAL_EXT = 1000208001,
+    SWAPCHAIN_LOCAL_EXT = 1000208001,
 }
 /// [`VkTimeDomainEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTimeDomainEXT.html)
 ///
@@ -27478,20 +27475,19 @@ impl TimeDomainKHR {
     /// [`VK_TIME_DOMAIN_DEVICE_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_TIME_DOMAIN_DEVICE_EXT.html)
     ///
     #[doc(alias = "VK_TIME_DOMAIN_DEVICE_EXT")]
-    pub const TIME_DOMAIN_DEVICE_EXT: Self = Self::TIME_DOMAIN_DEVICE_KHR;
+    pub const DEVICE_EXT: Self = Self::DEVICE_KHR;
     /// [`VK_TIME_DOMAIN_CLOCK_MONOTONIC_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_TIME_DOMAIN_CLOCK_MONOTONIC_EXT.html)
     ///
     #[doc(alias = "VK_TIME_DOMAIN_CLOCK_MONOTONIC_EXT")]
-    pub const TIME_DOMAIN_CLOCK_MONOTONIC_EXT: Self = Self::TIME_DOMAIN_CLOCK_MONOTONIC_KHR;
+    pub const CLOCK_MONOTONIC_EXT: Self = Self::CLOCK_MONOTONIC_KHR;
     /// [`VK_TIME_DOMAIN_CLOCK_MONOTONIC_RAW_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_TIME_DOMAIN_CLOCK_MONOTONIC_RAW_EXT.html)
     ///
     #[doc(alias = "VK_TIME_DOMAIN_CLOCK_MONOTONIC_RAW_EXT")]
-    pub const TIME_DOMAIN_CLOCK_MONOTONIC_RAW_EXT: Self = Self::TIME_DOMAIN_CLOCK_MONOTONIC_RAW_KHR;
+    pub const CLOCK_MONOTONIC_RAW_EXT: Self = Self::CLOCK_MONOTONIC_RAW_KHR;
     /// [`VK_TIME_DOMAIN_QUERY_PERFORMANCE_COUNTER_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_TIME_DOMAIN_QUERY_PERFORMANCE_COUNTER_EXT.html)
     ///
     #[doc(alias = "VK_TIME_DOMAIN_QUERY_PERFORMANCE_COUNTER_EXT")]
-    pub const TIME_DOMAIN_QUERY_PERFORMANCE_COUNTER_EXT: Self =
-        Self::TIME_DOMAIN_QUERY_PERFORMANCE_COUNTER_KHR;
+    pub const QUERY_PERFORMANCE_COUNTER_EXT: Self = Self::QUERY_PERFORMANCE_COUNTER_KHR;
 }
 
 /// [`VkPhysicalDeviceLayeredApiKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLayeredApiKHR.html)
@@ -27517,7 +27513,7 @@ pub enum PhysicalDeviceLayeredApiKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_LAYERED_API_VULKAN_KHR")]
-    PHYSICAL_DEVICE_LAYERED_API_VULKAN_KHR = 0,
+    VULKAN_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_Maintenance7`](Extension::KHR_Maintenance7)
@@ -27525,7 +27521,7 @@ pub enum PhysicalDeviceLayeredApiKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_LAYERED_API_D3D12_KHR")]
-    PHYSICAL_DEVICE_LAYERED_API_D3D12_KHR = 1,
+    D3D12_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_Maintenance7`](Extension::KHR_Maintenance7)
@@ -27533,7 +27529,7 @@ pub enum PhysicalDeviceLayeredApiKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_LAYERED_API_METAL_KHR")]
-    PHYSICAL_DEVICE_LAYERED_API_METAL_KHR = 2,
+    METAL_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_Maintenance7`](Extension::KHR_Maintenance7)
@@ -27541,7 +27537,7 @@ pub enum PhysicalDeviceLayeredApiKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_LAYERED_API_OPENGL_KHR")]
-    PHYSICAL_DEVICE_LAYERED_API_OPENGL_KHR = 3,
+    OPENGL_KHR = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_Maintenance7`](Extension::KHR_Maintenance7)
@@ -27549,7 +27545,7 @@ pub enum PhysicalDeviceLayeredApiKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_LAYERED_API_OPENGLES_KHR")]
-    PHYSICAL_DEVICE_LAYERED_API_OPENGLES_KHR = 4,
+    OPENGLES_KHR = 4,
 }
 
 /// [`VkDeviceFaultAddressTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultAddressTypeKHR.html)
@@ -27577,7 +27573,7 @@ pub enum DeviceFaultAddressTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_NONE_KHR")]
-    DEVICE_FAULT_ADDRESS_TYPE_NONE_KHR = 0,
+    NONE_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
@@ -27586,7 +27582,7 @@ pub enum DeviceFaultAddressTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_READ_INVALID_KHR")]
-    DEVICE_FAULT_ADDRESS_TYPE_READ_INVALID_KHR = 1,
+    READ_INVALID_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
@@ -27595,7 +27591,7 @@ pub enum DeviceFaultAddressTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_WRITE_INVALID_KHR")]
-    DEVICE_FAULT_ADDRESS_TYPE_WRITE_INVALID_KHR = 2,
+    WRITE_INVALID_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
@@ -27604,7 +27600,7 @@ pub enum DeviceFaultAddressTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_EXECUTE_INVALID_KHR")]
-    DEVICE_FAULT_ADDRESS_TYPE_EXECUTE_INVALID_KHR = 3,
+    EXECUTE_INVALID_KHR = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
@@ -27613,7 +27609,7 @@ pub enum DeviceFaultAddressTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_UNKNOWN_KHR")]
-    DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_UNKNOWN_KHR = 4,
+    INSTRUCTION_POINTER_UNKNOWN_KHR = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
@@ -27622,7 +27618,7 @@ pub enum DeviceFaultAddressTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_INVALID_KHR")]
-    DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_INVALID_KHR = 5,
+    INSTRUCTION_POINTER_INVALID_KHR = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
@@ -27631,7 +27627,7 @@ pub enum DeviceFaultAddressTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_FAULT_KHR")]
-    DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_FAULT_KHR = 6,
+    INSTRUCTION_POINTER_FAULT_KHR = 6,
 }
 /// [`VkDeviceFaultAddressTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultAddressTypeEXT.html)
 ///
@@ -27641,37 +27637,31 @@ impl DeviceFaultAddressTypeKHR {
     /// [`VK_DEVICE_FAULT_ADDRESS_TYPE_NONE_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_DEVICE_FAULT_ADDRESS_TYPE_NONE_EXT.html)
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_NONE_EXT")]
-    pub const DEVICE_FAULT_ADDRESS_TYPE_NONE_EXT: Self = Self::DEVICE_FAULT_ADDRESS_TYPE_NONE_KHR;
+    pub const NONE_EXT: Self = Self::NONE_KHR;
     /// [`VK_DEVICE_FAULT_ADDRESS_TYPE_READ_INVALID_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_DEVICE_FAULT_ADDRESS_TYPE_READ_INVALID_EXT.html)
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_READ_INVALID_EXT")]
-    pub const DEVICE_FAULT_ADDRESS_TYPE_READ_INVALID_EXT: Self =
-        Self::DEVICE_FAULT_ADDRESS_TYPE_READ_INVALID_KHR;
+    pub const READ_INVALID_EXT: Self = Self::READ_INVALID_KHR;
     /// [`VK_DEVICE_FAULT_ADDRESS_TYPE_WRITE_INVALID_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_DEVICE_FAULT_ADDRESS_TYPE_WRITE_INVALID_EXT.html)
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_WRITE_INVALID_EXT")]
-    pub const DEVICE_FAULT_ADDRESS_TYPE_WRITE_INVALID_EXT: Self =
-        Self::DEVICE_FAULT_ADDRESS_TYPE_WRITE_INVALID_KHR;
+    pub const WRITE_INVALID_EXT: Self = Self::WRITE_INVALID_KHR;
     /// [`VK_DEVICE_FAULT_ADDRESS_TYPE_EXECUTE_INVALID_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_DEVICE_FAULT_ADDRESS_TYPE_EXECUTE_INVALID_EXT.html)
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_EXECUTE_INVALID_EXT")]
-    pub const DEVICE_FAULT_ADDRESS_TYPE_EXECUTE_INVALID_EXT: Self =
-        Self::DEVICE_FAULT_ADDRESS_TYPE_EXECUTE_INVALID_KHR;
+    pub const EXECUTE_INVALID_EXT: Self = Self::EXECUTE_INVALID_KHR;
     /// [`VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_UNKNOWN_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_UNKNOWN_EXT.html)
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_UNKNOWN_EXT")]
-    pub const DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_UNKNOWN_EXT: Self =
-        Self::DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_UNKNOWN_KHR;
+    pub const INSTRUCTION_POINTER_UNKNOWN_EXT: Self = Self::INSTRUCTION_POINTER_UNKNOWN_KHR;
     /// [`VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_INVALID_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_INVALID_EXT.html)
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_INVALID_EXT")]
-    pub const DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_INVALID_EXT: Self =
-        Self::DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_INVALID_KHR;
+    pub const INSTRUCTION_POINTER_INVALID_EXT: Self = Self::INSTRUCTION_POINTER_INVALID_KHR;
     /// [`VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_FAULT_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_FAULT_EXT.html)
     ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_FAULT_EXT")]
-    pub const DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_FAULT_EXT: Self =
-        Self::DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_FAULT_KHR;
+    pub const INSTRUCTION_POINTER_FAULT_EXT: Self = Self::INSTRUCTION_POINTER_FAULT_KHR;
 }
 
 /// [`VkDeviceFaultVendorBinaryHeaderVersionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorBinaryHeaderVersionKHR.html)
@@ -27696,7 +27686,7 @@ pub enum DeviceFaultVendorBinaryHeaderVersionKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_FAULT_VENDOR_BINARY_HEADER_VERSION_ONE_KHR")]
-    DEVICE_FAULT_VENDOR_BINARY_HEADER_VERSION_ONE_KHR = 1,
+    ONE_KHR = 1,
 }
 /// [`VkDeviceFaultVendorBinaryHeaderVersionEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorBinaryHeaderVersionEXT.html)
 ///
@@ -27706,8 +27696,7 @@ impl DeviceFaultVendorBinaryHeaderVersionKHR {
     /// [`VK_DEVICE_FAULT_VENDOR_BINARY_HEADER_VERSION_ONE_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_DEVICE_FAULT_VENDOR_BINARY_HEADER_VERSION_ONE_EXT.html)
     ///
     #[doc(alias = "VK_DEVICE_FAULT_VENDOR_BINARY_HEADER_VERSION_ONE_EXT")]
-    pub const DEVICE_FAULT_VENDOR_BINARY_HEADER_VERSION_ONE_EXT: Self =
-        Self::DEVICE_FAULT_VENDOR_BINARY_HEADER_VERSION_ONE_KHR;
+    pub const ONE_EXT: Self = Self::ONE_KHR;
 }
 
 /// [`VkDefaultVertexAttributeValueKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDefaultVertexAttributeValueKHR.html)
@@ -27733,7 +27722,7 @@ pub enum DefaultVertexAttributeValueKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEFAULT_VERTEX_ATTRIBUTE_VALUE_ZERO_ZERO_ZERO_ZERO_KHR")]
-    DEFAULT_VERTEX_ATTRIBUTE_VALUE_ZERO_ZERO_ZERO_ZERO_KHR = 0,
+    ZERO_ZERO_ZERO_ZERO_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_Maintenance9`](Extension::KHR_Maintenance9)
@@ -27741,7 +27730,7 @@ pub enum DefaultVertexAttributeValueKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEFAULT_VERTEX_ATTRIBUTE_VALUE_ZERO_ZERO_ZERO_ONE_KHR")]
-    DEFAULT_VERTEX_ATTRIBUTE_VALUE_ZERO_ZERO_ZERO_ONE_KHR = 1,
+    ZERO_ZERO_ZERO_ONE_KHR = 1,
 }
 
 /// [`VkOpacityMicromapFormatKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapFormatKHR.html)
@@ -27767,7 +27756,7 @@ pub enum OpacityMicromapFormatKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_FORMAT_2_STATE_KHR")]
-    OPACITY_MICROMAP_FORMAT_2_STATE_KHR = 1,
+    _2_STATE_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
@@ -27776,7 +27765,7 @@ pub enum OpacityMicromapFormatKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_FORMAT_4_STATE_KHR")]
-    OPACITY_MICROMAP_FORMAT_4_STATE_KHR = 2,
+    _4_STATE_KHR = 2,
 }
 /// [`VkOpacityMicromapFormatEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapFormatEXT.html)
 ///
@@ -27786,11 +27775,11 @@ impl OpacityMicromapFormatKHR {
     /// [`VK_OPACITY_MICROMAP_FORMAT_2_STATE_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_OPACITY_MICROMAP_FORMAT_2_STATE_EXT.html)
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_FORMAT_2_STATE_EXT")]
-    pub const OPACITY_MICROMAP_FORMAT_2_STATE_EXT: Self = Self::OPACITY_MICROMAP_FORMAT_2_STATE_KHR;
+    pub const _2_STATE_EXT: Self = Self::_2_STATE_KHR;
     /// [`VK_OPACITY_MICROMAP_FORMAT_4_STATE_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_OPACITY_MICROMAP_FORMAT_4_STATE_EXT.html)
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_FORMAT_4_STATE_EXT")]
-    pub const OPACITY_MICROMAP_FORMAT_4_STATE_EXT: Self = Self::OPACITY_MICROMAP_FORMAT_4_STATE_KHR;
+    pub const _4_STATE_EXT: Self = Self::_4_STATE_KHR;
 }
 
 /// [`VkOpacityMicromapSpecialIndexKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapSpecialIndexKHR.html)
@@ -27818,7 +27807,7 @@ pub enum OpacityMicromapSpecialIndexKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_TRANSPARENT_KHR")]
-    OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_TRANSPARENT_KHR = -1,
+    FULLY_TRANSPARENT_KHR = -1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
@@ -27827,7 +27816,7 @@ pub enum OpacityMicromapSpecialIndexKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_OPAQUE_KHR")]
-    OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_OPAQUE_KHR = -2,
+    FULLY_OPAQUE_KHR = -2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
@@ -27836,7 +27825,7 @@ pub enum OpacityMicromapSpecialIndexKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_TRANSPARENT_KHR")]
-    OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_TRANSPARENT_KHR = -3,
+    FULLY_UNKNOWN_TRANSPARENT_KHR = -3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
@@ -27845,7 +27834,7 @@ pub enum OpacityMicromapSpecialIndexKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_OPAQUE_KHR")]
-    OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_OPAQUE_KHR = -4,
+    FULLY_UNKNOWN_OPAQUE_KHR = -4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
@@ -27853,7 +27842,7 @@ pub enum OpacityMicromapSpecialIndexKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_CLUSTER_GEOMETRY_DISABLE_OPACITY_MICROMAP_NV")]
-    OPACITY_MICROMAP_SPECIAL_INDEX_CLUSTER_GEOMETRY_DISABLE_OPACITY_MICROMAP_NV = -5,
+    CLUSTER_GEOMETRY_DISABLE_OPACITY_MICROMAP_NV = -5,
 }
 /// [`VkOpacityMicromapSpecialIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapSpecialIndexEXT.html)
 ///
@@ -27863,23 +27852,19 @@ impl OpacityMicromapSpecialIndexKHR {
     /// [`VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_TRANSPARENT_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_TRANSPARENT_EXT.html)
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_TRANSPARENT_EXT")]
-    pub const OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_TRANSPARENT_EXT: Self =
-        Self::OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_TRANSPARENT_KHR;
+    pub const FULLY_TRANSPARENT_EXT: Self = Self::FULLY_TRANSPARENT_KHR;
     /// [`VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_OPAQUE_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_OPAQUE_EXT.html)
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_OPAQUE_EXT")]
-    pub const OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_OPAQUE_EXT: Self =
-        Self::OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_OPAQUE_KHR;
+    pub const FULLY_OPAQUE_EXT: Self = Self::FULLY_OPAQUE_KHR;
     /// [`VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_TRANSPARENT_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_TRANSPARENT_EXT.html)
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_TRANSPARENT_EXT")]
-    pub const OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_TRANSPARENT_EXT: Self =
-        Self::OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_TRANSPARENT_KHR;
+    pub const FULLY_UNKNOWN_TRANSPARENT_EXT: Self = Self::FULLY_UNKNOWN_TRANSPARENT_KHR;
     /// [`VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_OPAQUE_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_OPAQUE_EXT.html)
     ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_OPAQUE_EXT")]
-    pub const OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_OPAQUE_EXT: Self =
-        Self::OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_OPAQUE_KHR;
+    pub const FULLY_UNKNOWN_OPAQUE_EXT: Self = Self::FULLY_UNKNOWN_OPAQUE_KHR;
 }
 
 /// [`VkAccelerationStructureSerializedBlockTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureSerializedBlockTypeKHR.html)
@@ -27905,7 +27890,7 @@ pub enum AccelerationStructureSerializedBlockTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_SERIALIZED_BLOCK_TYPE_OPACITY_MICROMAP_KHR")]
-    ACCELERATION_STRUCTURE_SERIALIZED_BLOCK_TYPE_OPACITY_MICROMAP_KHR = 0,
+    OPACITY_MICROMAP_KHR = 0,
 }
 
 /// [`VkDebugReportObjectTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugReportObjectTypeEXT.html)
@@ -27933,7 +27918,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_UNKNOWN_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_UNKNOWN_EXT = 0,
+    UNKNOWN_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -27943,7 +27928,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_INSTANCE_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_INSTANCE_EXT = 1,
+    INSTANCE_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -27953,7 +27938,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_PHYSICAL_DEVICE_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_PHYSICAL_DEVICE_EXT = 2,
+    PHYSICAL_DEVICE_EXT = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -27963,7 +27948,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DEVICE_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_DEVICE_EXT = 3,
+    DEVICE_EXT = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -27973,7 +27958,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_QUEUE_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_QUEUE_EXT = 4,
+    QUEUE_EXT = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -27983,7 +27968,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_SEMAPHORE_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_SEMAPHORE_EXT = 5,
+    SEMAPHORE_EXT = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -27993,7 +27978,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_COMMAND_BUFFER_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_COMMAND_BUFFER_EXT = 6,
+    COMMAND_BUFFER_EXT = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28003,7 +27988,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_FENCE_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_FENCE_EXT = 7,
+    FENCE_EXT = 7,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28013,7 +27998,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DEVICE_MEMORY_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_DEVICE_MEMORY_EXT = 8,
+    DEVICE_MEMORY_EXT = 8,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28023,7 +28008,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_BUFFER_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_BUFFER_EXT = 9,
+    BUFFER_EXT = 9,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28033,7 +28018,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_IMAGE_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_IMAGE_EXT = 10,
+    IMAGE_EXT = 10,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28043,7 +28028,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_EVENT_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_EVENT_EXT = 11,
+    EVENT_EXT = 11,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28053,7 +28038,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_QUERY_POOL_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_QUERY_POOL_EXT = 12,
+    QUERY_POOL_EXT = 12,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28063,7 +28048,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_BUFFER_VIEW_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_BUFFER_VIEW_EXT = 13,
+    BUFFER_VIEW_EXT = 13,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28073,7 +28058,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_IMAGE_VIEW_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_IMAGE_VIEW_EXT = 14,
+    IMAGE_VIEW_EXT = 14,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28083,7 +28068,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_SHADER_MODULE_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_SHADER_MODULE_EXT = 15,
+    SHADER_MODULE_EXT = 15,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28093,7 +28078,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_PIPELINE_CACHE_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_PIPELINE_CACHE_EXT = 16,
+    PIPELINE_CACHE_EXT = 16,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28103,7 +28088,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_PIPELINE_LAYOUT_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_PIPELINE_LAYOUT_EXT = 17,
+    PIPELINE_LAYOUT_EXT = 17,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28113,7 +28098,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_RENDER_PASS_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_RENDER_PASS_EXT = 18,
+    RENDER_PASS_EXT = 18,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28123,7 +28108,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_PIPELINE_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_PIPELINE_EXT = 19,
+    PIPELINE_EXT = 19,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28133,7 +28118,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_SET_LAYOUT_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_SET_LAYOUT_EXT = 20,
+    DESCRIPTOR_SET_LAYOUT_EXT = 20,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28143,7 +28128,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_SAMPLER_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_SAMPLER_EXT = 21,
+    SAMPLER_EXT = 21,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28153,7 +28138,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_POOL_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_POOL_EXT = 22,
+    DESCRIPTOR_POOL_EXT = 22,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28163,7 +28148,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_SET_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_SET_EXT = 23,
+    DESCRIPTOR_SET_EXT = 23,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28173,7 +28158,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_FRAMEBUFFER_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_FRAMEBUFFER_EXT = 24,
+    FRAMEBUFFER_EXT = 24,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28183,7 +28168,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_COMMAND_POOL_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_COMMAND_POOL_EXT = 25,
+    COMMAND_POOL_EXT = 25,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28193,7 +28178,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_SURFACE_KHR_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_SURFACE_KHR_EXT = 26,
+    SURFACE_KHR_EXT = 26,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28203,7 +28188,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_SWAPCHAIN_KHR_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_SWAPCHAIN_KHR_EXT = 27,
+    SWAPCHAIN_KHR_EXT = 27,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28213,7 +28198,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DEBUG_REPORT_CALLBACK_EXT_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_DEBUG_REPORT_CALLBACK_EXT_EXT = 28,
+    DEBUG_REPORT_CALLBACK_EXT_EXT = 28,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28223,7 +28208,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DISPLAY_KHR_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_DISPLAY_KHR_EXT = 29,
+    DISPLAY_KHR_EXT = 29,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28233,7 +28218,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DISPLAY_MODE_KHR_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_DISPLAY_MODE_KHR_EXT = 30,
+    DISPLAY_MODE_KHR_EXT = 30,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
@@ -28243,7 +28228,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_VALIDATION_CACHE_EXT_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_VALIDATION_CACHE_EXT_EXT = 33,
+    VALIDATION_CACHE_EXT_EXT = 33,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Version 1.1 with appropriate features
@@ -28254,7 +28239,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_SAMPLER_YCBCR_CONVERSION_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_SAMPLER_YCBCR_CONVERSION_EXT = 1000156000,
+    SAMPLER_YCBCR_CONVERSION_EXT = 1000156000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Version 1.1 with appropriate features
@@ -28265,7 +28250,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_UPDATE_TEMPLATE_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_UPDATE_TEMPLATE_EXT = 1000085000,
+    DESCRIPTOR_UPDATE_TEMPLATE_EXT = 1000085000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NVX_BinaryImport`](Extension::NVX_BinaryImport)
@@ -28273,7 +28258,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_CU_MODULE_NVX_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_CU_MODULE_NVX_EXT = 1000029000,
+    CU_MODULE_NVX_EXT = 1000029000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NVX_BinaryImport`](Extension::NVX_BinaryImport)
@@ -28281,7 +28266,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_CU_FUNCTION_NVX_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_CU_FUNCTION_NVX_EXT = 1000029001,
+    CU_FUNCTION_NVX_EXT = 1000029001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
@@ -28289,7 +28274,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_ACCELERATION_STRUCTURE_KHR_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_ACCELERATION_STRUCTURE_KHR_EXT = 1000150000,
+    ACCELERATION_STRUCTURE_KHR_EXT = 1000150000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
@@ -28298,7 +28283,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_ACCELERATION_STRUCTURE_NV_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_ACCELERATION_STRUCTURE_NV_EXT = 1000165000,
+    ACCELERATION_STRUCTURE_NV_EXT = 1000165000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -28306,7 +28291,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_CUDA_MODULE_NV_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_CUDA_MODULE_NV_EXT = 1000307000,
+    CUDA_MODULE_NV_EXT = 1000307000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -28314,7 +28299,7 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_CUDA_FUNCTION_NV_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_CUDA_FUNCTION_NV_EXT = 1000307001,
+    CUDA_FUNCTION_NV_EXT = 1000307001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`FUCHSIA_BufferCollection`](Extension::FUCHSIA_BufferCollection)
@@ -28322,29 +28307,25 @@ pub enum DebugReportObjectTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_BUFFER_COLLECTION_FUCHSIA_EXT")]
-    DEBUG_REPORT_OBJECT_TYPE_BUFFER_COLLECTION_FUCHSIA_EXT = 1000366000,
+    BUFFER_COLLECTION_FUCHSIA_EXT = 1000366000,
 }
 impl DebugReportObjectTypeEXT {
     /// [`VK_DEBUG_REPORT_OBJECT_TYPE_DEBUG_REPORT_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_DEBUG_REPORT_OBJECT_TYPE_DEBUG_REPORT_EXT.html)
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DEBUG_REPORT_EXT")]
-    pub const DEBUG_REPORT_OBJECT_TYPE_DEBUG_REPORT_EXT: Self =
-        Self::DEBUG_REPORT_OBJECT_TYPE_DEBUG_REPORT_CALLBACK_EXT_EXT;
+    pub const DEBUG_REPORT_EXT: Self = Self::DEBUG_REPORT_CALLBACK_EXT_EXT;
     /// [`VK_DEBUG_REPORT_OBJECT_TYPE_VALIDATION_CACHE_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_DEBUG_REPORT_OBJECT_TYPE_VALIDATION_CACHE_EXT.html)
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_VALIDATION_CACHE_EXT")]
-    pub const DEBUG_REPORT_OBJECT_TYPE_VALIDATION_CACHE_EXT: Self =
-        Self::DEBUG_REPORT_OBJECT_TYPE_VALIDATION_CACHE_EXT_EXT;
+    pub const VALIDATION_CACHE_EXT: Self = Self::VALIDATION_CACHE_EXT_EXT;
     /// [`VK_DEBUG_REPORT_OBJECT_TYPE_SAMPLER_YCBCR_CONVERSION_KHR_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_DEBUG_REPORT_OBJECT_TYPE_SAMPLER_YCBCR_CONVERSION_KHR_EXT.html)
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_SAMPLER_YCBCR_CONVERSION_KHR_EXT")]
-    pub const DEBUG_REPORT_OBJECT_TYPE_SAMPLER_YCBCR_CONVERSION_KHR_EXT: Self =
-        Self::DEBUG_REPORT_OBJECT_TYPE_SAMPLER_YCBCR_CONVERSION_EXT;
+    pub const SAMPLER_YCBCR_CONVERSION_KHR_EXT: Self = Self::SAMPLER_YCBCR_CONVERSION_EXT;
     /// [`VK_DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_UPDATE_TEMPLATE_KHR_EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_UPDATE_TEMPLATE_KHR_EXT.html)
     ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_UPDATE_TEMPLATE_KHR_EXT")]
-    pub const DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_UPDATE_TEMPLATE_KHR_EXT: Self =
-        Self::DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_UPDATE_TEMPLATE_EXT;
+    pub const DESCRIPTOR_UPDATE_TEMPLATE_KHR_EXT: Self = Self::DESCRIPTOR_UPDATE_TEMPLATE_EXT;
 }
 
 /// [`VkRasterizationOrderAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRasterizationOrderAMD.html)
@@ -28368,7 +28349,7 @@ pub enum RasterizationOrderAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_RASTERIZATION_ORDER_STRICT_AMD")]
-    RASTERIZATION_ORDER_STRICT_AMD = 0,
+    STRICT_AMD = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_RasterizationOrder`](Extension::AMD_RasterizationOrder)
@@ -28376,7 +28357,7 @@ pub enum RasterizationOrderAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_RASTERIZATION_ORDER_RELAXED_AMD")]
-    RASTERIZATION_ORDER_RELAXED_AMD = 1,
+    RELAXED_AMD = 1,
 }
 
 /// [`VkShaderInfoTypeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInfoTypeAMD.html)
@@ -28400,7 +28381,7 @@ pub enum ShaderInfoTypeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADER_INFO_TYPE_STATISTICS_AMD")]
-    SHADER_INFO_TYPE_STATISTICS_AMD = 0,
+    STATISTICS_AMD = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_ShaderInfo`](Extension::AMD_ShaderInfo)
@@ -28408,7 +28389,7 @@ pub enum ShaderInfoTypeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADER_INFO_TYPE_BINARY_AMD")]
-    SHADER_INFO_TYPE_BINARY_AMD = 1,
+    BINARY_AMD = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_ShaderInfo`](Extension::AMD_ShaderInfo)
@@ -28416,7 +28397,7 @@ pub enum ShaderInfoTypeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADER_INFO_TYPE_DISASSEMBLY_AMD")]
-    SHADER_INFO_TYPE_DISASSEMBLY_AMD = 2,
+    DISASSEMBLY_AMD = 2,
 }
 
 /// [`VkValidationCheckEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationCheckEXT.html)
@@ -28442,7 +28423,7 @@ pub enum ValidationCheckEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_CHECK_ALL_EXT")]
-    VALIDATION_CHECK_ALL_EXT = 0,
+    ALL_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ValidationFlags`](Extension::EXT_ValidationFlags)
@@ -28451,7 +28432,7 @@ pub enum ValidationCheckEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_CHECK_SHADERS_EXT")]
-    VALIDATION_CHECK_SHADERS_EXT = 1,
+    SHADERS_EXT = 1,
 }
 
 /// [`VkDisplayPowerStateEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPowerStateEXT.html)
@@ -28475,7 +28456,7 @@ pub enum DisplayPowerStateEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISPLAY_POWER_STATE_OFF_EXT")]
-    DISPLAY_POWER_STATE_OFF_EXT = 0,
+    OFF_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DisplayControl`](Extension::EXT_DisplayControl)
@@ -28483,7 +28464,7 @@ pub enum DisplayPowerStateEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISPLAY_POWER_STATE_SUSPEND_EXT")]
-    DISPLAY_POWER_STATE_SUSPEND_EXT = 1,
+    SUSPEND_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DisplayControl`](Extension::EXT_DisplayControl)
@@ -28491,7 +28472,7 @@ pub enum DisplayPowerStateEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISPLAY_POWER_STATE_ON_EXT")]
-    DISPLAY_POWER_STATE_ON_EXT = 2,
+    ON_EXT = 2,
 }
 
 /// [`VkDeviceEventTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceEventTypeEXT.html)
@@ -28515,7 +28496,7 @@ pub enum DeviceEventTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_EVENT_TYPE_DISPLAY_HOTPLUG_EXT")]
-    DEVICE_EVENT_TYPE_DISPLAY_HOTPLUG_EXT = 0,
+    DISPLAY_HOTPLUG_EXT = 0,
 }
 
 /// [`VkDisplayEventTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayEventTypeEXT.html)
@@ -28539,7 +28520,7 @@ pub enum DisplayEventTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISPLAY_EVENT_TYPE_FIRST_PIXEL_OUT_EXT")]
-    DISPLAY_EVENT_TYPE_FIRST_PIXEL_OUT_EXT = 0,
+    FIRST_PIXEL_OUT_EXT = 0,
 }
 
 /// [`VkViewportCoordinateSwizzleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViewportCoordinateSwizzleNV.html)
@@ -28563,7 +28544,7 @@ pub enum ViewportCoordinateSwizzleNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_POSITIVE_X_NV")]
-    VIEWPORT_COORDINATE_SWIZZLE_POSITIVE_X_NV = 0,
+    POSITIVE_X_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
@@ -28571,7 +28552,7 @@ pub enum ViewportCoordinateSwizzleNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_NEGATIVE_X_NV")]
-    VIEWPORT_COORDINATE_SWIZZLE_NEGATIVE_X_NV = 1,
+    NEGATIVE_X_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
@@ -28579,7 +28560,7 @@ pub enum ViewportCoordinateSwizzleNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_POSITIVE_Y_NV")]
-    VIEWPORT_COORDINATE_SWIZZLE_POSITIVE_Y_NV = 2,
+    POSITIVE_Y_NV = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
@@ -28587,7 +28568,7 @@ pub enum ViewportCoordinateSwizzleNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_NEGATIVE_Y_NV")]
-    VIEWPORT_COORDINATE_SWIZZLE_NEGATIVE_Y_NV = 3,
+    NEGATIVE_Y_NV = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
@@ -28595,7 +28576,7 @@ pub enum ViewportCoordinateSwizzleNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_POSITIVE_Z_NV")]
-    VIEWPORT_COORDINATE_SWIZZLE_POSITIVE_Z_NV = 4,
+    POSITIVE_Z_NV = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
@@ -28603,7 +28584,7 @@ pub enum ViewportCoordinateSwizzleNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_NEGATIVE_Z_NV")]
-    VIEWPORT_COORDINATE_SWIZZLE_NEGATIVE_Z_NV = 5,
+    NEGATIVE_Z_NV = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
@@ -28611,7 +28592,7 @@ pub enum ViewportCoordinateSwizzleNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_POSITIVE_W_NV")]
-    VIEWPORT_COORDINATE_SWIZZLE_POSITIVE_W_NV = 6,
+    POSITIVE_W_NV = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
@@ -28619,7 +28600,7 @@ pub enum ViewportCoordinateSwizzleNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_NEGATIVE_W_NV")]
-    VIEWPORT_COORDINATE_SWIZZLE_NEGATIVE_W_NV = 7,
+    NEGATIVE_W_NV = 7,
 }
 
 /// [`VkDiscardRectangleModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDiscardRectangleModeEXT.html)
@@ -28643,7 +28624,7 @@ pub enum DiscardRectangleModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISCARD_RECTANGLE_MODE_INCLUSIVE_EXT")]
-    DISCARD_RECTANGLE_MODE_INCLUSIVE_EXT = 0,
+    INCLUSIVE_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DiscardRectangles`](Extension::EXT_DiscardRectangles)
@@ -28651,7 +28632,7 @@ pub enum DiscardRectangleModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISCARD_RECTANGLE_MODE_EXCLUSIVE_EXT")]
-    DISCARD_RECTANGLE_MODE_EXCLUSIVE_EXT = 1,
+    EXCLUSIVE_EXT = 1,
 }
 
 /// [`VkConservativeRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConservativeRasterizationModeEXT.html)
@@ -28675,7 +28656,7 @@ pub enum ConservativeRasterizationModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CONSERVATIVE_RASTERIZATION_MODE_DISABLED_EXT")]
-    CONSERVATIVE_RASTERIZATION_MODE_DISABLED_EXT = 0,
+    DISABLED_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ConservativeRasterization`](Extension::EXT_ConservativeRasterization)
@@ -28683,7 +28664,7 @@ pub enum ConservativeRasterizationModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CONSERVATIVE_RASTERIZATION_MODE_OVERESTIMATE_EXT")]
-    CONSERVATIVE_RASTERIZATION_MODE_OVERESTIMATE_EXT = 1,
+    OVERESTIMATE_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ConservativeRasterization`](Extension::EXT_ConservativeRasterization)
@@ -28691,7 +28672,7 @@ pub enum ConservativeRasterizationModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CONSERVATIVE_RASTERIZATION_MODE_UNDERESTIMATE_EXT")]
-    CONSERVATIVE_RASTERIZATION_MODE_UNDERESTIMATE_EXT = 2,
+    UNDERESTIMATE_EXT = 2,
 }
 
 /// [`VkGpaPerfBlockAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaPerfBlockAMD.html)
@@ -28715,7 +28696,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CPF_AMD")]
-    GPA_PERF_BLOCK_CPF_AMD = 0,
+    CPF_AMD = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28723,7 +28704,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_IA_AMD")]
-    GPA_PERF_BLOCK_IA_AMD = 1,
+    IA_AMD = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28731,7 +28712,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_VGT_AMD")]
-    GPA_PERF_BLOCK_VGT_AMD = 2,
+    VGT_AMD = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28739,7 +28720,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_PA_AMD")]
-    GPA_PERF_BLOCK_PA_AMD = 3,
+    PA_AMD = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28747,7 +28728,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_SC_AMD")]
-    GPA_PERF_BLOCK_SC_AMD = 4,
+    SC_AMD = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28755,7 +28736,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_SPI_AMD")]
-    GPA_PERF_BLOCK_SPI_AMD = 5,
+    SPI_AMD = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28763,7 +28744,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_SQ_AMD")]
-    GPA_PERF_BLOCK_SQ_AMD = 6,
+    SQ_AMD = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28771,7 +28752,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_SX_AMD")]
-    GPA_PERF_BLOCK_SX_AMD = 7,
+    SX_AMD = 7,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28779,7 +28760,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_TA_AMD")]
-    GPA_PERF_BLOCK_TA_AMD = 8,
+    TA_AMD = 8,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28787,7 +28768,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_TD_AMD")]
-    GPA_PERF_BLOCK_TD_AMD = 9,
+    TD_AMD = 9,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28795,7 +28776,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_TCP_AMD")]
-    GPA_PERF_BLOCK_TCP_AMD = 10,
+    TCP_AMD = 10,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28803,7 +28784,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_TCC_AMD")]
-    GPA_PERF_BLOCK_TCC_AMD = 11,
+    TCC_AMD = 11,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28811,7 +28792,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_TCA_AMD")]
-    GPA_PERF_BLOCK_TCA_AMD = 12,
+    TCA_AMD = 12,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28819,7 +28800,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_DB_AMD")]
-    GPA_PERF_BLOCK_DB_AMD = 13,
+    DB_AMD = 13,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28827,7 +28808,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CB_AMD")]
-    GPA_PERF_BLOCK_CB_AMD = 14,
+    CB_AMD = 14,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28835,7 +28816,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GDS_AMD")]
-    GPA_PERF_BLOCK_GDS_AMD = 15,
+    GDS_AMD = 15,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28843,7 +28824,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_SRBM_AMD")]
-    GPA_PERF_BLOCK_SRBM_AMD = 16,
+    SRBM_AMD = 16,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28851,7 +28832,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GRBM_AMD")]
-    GPA_PERF_BLOCK_GRBM_AMD = 17,
+    GRBM_AMD = 17,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28859,7 +28840,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GRBM_SE_AMD")]
-    GPA_PERF_BLOCK_GRBM_SE_AMD = 18,
+    GRBM_SE_AMD = 18,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28867,7 +28848,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_RLC_AMD")]
-    GPA_PERF_BLOCK_RLC_AMD = 19,
+    RLC_AMD = 19,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28875,7 +28856,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_DMA_AMD")]
-    GPA_PERF_BLOCK_DMA_AMD = 20,
+    DMA_AMD = 20,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28883,7 +28864,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_MC_AMD")]
-    GPA_PERF_BLOCK_MC_AMD = 21,
+    MC_AMD = 21,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28891,7 +28872,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CPG_AMD")]
-    GPA_PERF_BLOCK_CPG_AMD = 22,
+    CPG_AMD = 22,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28899,7 +28880,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CPC_AMD")]
-    GPA_PERF_BLOCK_CPC_AMD = 23,
+    CPC_AMD = 23,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28907,7 +28888,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_WD_AMD")]
-    GPA_PERF_BLOCK_WD_AMD = 24,
+    WD_AMD = 24,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28915,7 +28896,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_TCS_AMD")]
-    GPA_PERF_BLOCK_TCS_AMD = 25,
+    TCS_AMD = 25,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28923,7 +28904,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_ATC_AMD")]
-    GPA_PERF_BLOCK_ATC_AMD = 26,
+    ATC_AMD = 26,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28931,7 +28912,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_ATC_L2_AMD")]
-    GPA_PERF_BLOCK_ATC_L2_AMD = 27,
+    ATC_L2_AMD = 27,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28939,7 +28920,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_MC_VM_L2_AMD")]
-    GPA_PERF_BLOCK_MC_VM_L2_AMD = 28,
+    MC_VM_L2_AMD = 28,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28947,7 +28928,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_EA_AMD")]
-    GPA_PERF_BLOCK_EA_AMD = 29,
+    EA_AMD = 29,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28955,7 +28936,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_RPB_AMD")]
-    GPA_PERF_BLOCK_RPB_AMD = 30,
+    RPB_AMD = 30,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28963,7 +28944,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_RMI_AMD")]
-    GPA_PERF_BLOCK_RMI_AMD = 31,
+    RMI_AMD = 31,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28971,7 +28952,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_UMCCH_AMD")]
-    GPA_PERF_BLOCK_UMCCH_AMD = 32,
+    UMCCH_AMD = 32,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28979,7 +28960,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GE_AMD")]
-    GPA_PERF_BLOCK_GE_AMD = 33,
+    GE_AMD = 33,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28987,7 +28968,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL1A_AMD")]
-    GPA_PERF_BLOCK_GL1A_AMD = 34,
+    GL1A_AMD = 34,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -28995,7 +28976,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL1C_AMD")]
-    GPA_PERF_BLOCK_GL1C_AMD = 35,
+    GL1C_AMD = 35,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29003,7 +28984,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL1CG_AMD")]
-    GPA_PERF_BLOCK_GL1CG_AMD = 36,
+    GL1CG_AMD = 36,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29011,7 +28992,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL2A_AMD")]
-    GPA_PERF_BLOCK_GL2A_AMD = 37,
+    GL2A_AMD = 37,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29019,7 +29000,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL2C_AMD")]
-    GPA_PERF_BLOCK_GL2C_AMD = 38,
+    GL2C_AMD = 38,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29027,7 +29008,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CHA_AMD")]
-    GPA_PERF_BLOCK_CHA_AMD = 39,
+    CHA_AMD = 39,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29035,7 +29016,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CHC_AMD")]
-    GPA_PERF_BLOCK_CHC_AMD = 40,
+    CHC_AMD = 40,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29043,7 +29024,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CHCG_AMD")]
-    GPA_PERF_BLOCK_CHCG_AMD = 41,
+    CHCG_AMD = 41,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29051,7 +29032,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GUS_AMD")]
-    GPA_PERF_BLOCK_GUS_AMD = 42,
+    GUS_AMD = 42,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29059,7 +29040,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GCR_AMD")]
-    GPA_PERF_BLOCK_GCR_AMD = 43,
+    GCR_AMD = 43,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29067,7 +29048,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_PH_AMD")]
-    GPA_PERF_BLOCK_PH_AMD = 44,
+    PH_AMD = 44,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29075,7 +29056,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_UTCL1_AMD")]
-    GPA_PERF_BLOCK_UTCL1_AMD = 45,
+    UTCL1_AMD = 45,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29083,7 +29064,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GE_DIST_AMD")]
-    GPA_PERF_BLOCK_GE_DIST_AMD = 46,
+    GE_DIST_AMD = 46,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29091,7 +29072,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GE_SE_AMD")]
-    GPA_PERF_BLOCK_GE_SE_AMD = 47,
+    GE_SE_AMD = 47,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29099,7 +29080,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_DF_MALL_AMD")]
-    GPA_PERF_BLOCK_DF_MALL_AMD = 48,
+    DF_MALL_AMD = 48,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29107,7 +29088,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_SQ_WGP_AMD")]
-    GPA_PERF_BLOCK_SQ_WGP_AMD = 49,
+    SQ_WGP_AMD = 49,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29115,7 +29096,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_PC_AMD")]
-    GPA_PERF_BLOCK_PC_AMD = 50,
+    PC_AMD = 50,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29123,7 +29104,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL1XA_AMD")]
-    GPA_PERF_BLOCK_GL1XA_AMD = 51,
+    GL1XA_AMD = 51,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29131,7 +29112,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL1XC_AMD")]
-    GPA_PERF_BLOCK_GL1XC_AMD = 52,
+    GL1XC_AMD = 52,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29139,7 +29120,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_WGS_AMD")]
-    GPA_PERF_BLOCK_WGS_AMD = 53,
+    WGS_AMD = 53,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29147,7 +29128,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_EACPWD_AMD")]
-    GPA_PERF_BLOCK_EACPWD_AMD = 54,
+    EACPWD_AMD = 54,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29155,7 +29136,7 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_EASE_AMD")]
-    GPA_PERF_BLOCK_EASE_AMD = 55,
+    EASE_AMD = 55,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29163,17 +29144,17 @@ pub enum GpaPerfBlockAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_RLCUSER_AMD")]
-    GPA_PERF_BLOCK_RLCUSER_AMD = 56,
+    RLCUSER_AMD = 56,
 }
 impl GpaPerfBlockAMD {
     /// [`VK_GPA_PERF_BLOCK_GE1_AMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_GPA_PERF_BLOCK_GE1_AMD.html)
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GE1_AMD")]
-    pub const GPA_PERF_BLOCK_GE1_AMD: Self = Self::GPA_PERF_BLOCK_GE_AMD;
+    pub const GE1_AMD: Self = Self::GE_AMD;
     /// [`VK_GPA_PERF_BLOCK_RLCLOCAL_AMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_GPA_PERF_BLOCK_RLCLOCAL_AMD.html)
     ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_RLCLOCAL_AMD")]
-    pub const GPA_PERF_BLOCK_RLCLOCAL_AMD: Self = Self::GPA_PERF_BLOCK_RLCUSER_AMD;
+    pub const RLCLOCAL_AMD: Self = Self::RLCUSER_AMD;
 }
 
 /// [`VkGpaSampleTypeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaSampleTypeAMD.html)
@@ -29197,7 +29178,7 @@ pub enum GpaSampleTypeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_SAMPLE_TYPE_CUMULATIVE_AMD")]
-    GPA_SAMPLE_TYPE_CUMULATIVE_AMD = 0,
+    CUMULATIVE_AMD = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29205,7 +29186,7 @@ pub enum GpaSampleTypeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_SAMPLE_TYPE_TRACE_AMD")]
-    GPA_SAMPLE_TYPE_TRACE_AMD = 1,
+    TRACE_AMD = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29213,7 +29194,7 @@ pub enum GpaSampleTypeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_SAMPLE_TYPE_TIMING_AMD")]
-    GPA_SAMPLE_TYPE_TIMING_AMD = 2,
+    TIMING_AMD = 2,
 }
 
 /// [`VkGpaDeviceClockModeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaDeviceClockModeAMD.html)
@@ -29237,7 +29218,7 @@ pub enum GpaDeviceClockModeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_DEVICE_CLOCK_MODE_DEFAULT_AMD")]
-    GPA_DEVICE_CLOCK_MODE_DEFAULT_AMD = 0,
+    DEFAULT_AMD = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29245,7 +29226,7 @@ pub enum GpaDeviceClockModeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_DEVICE_CLOCK_MODE_QUERY_AMD")]
-    GPA_DEVICE_CLOCK_MODE_QUERY_AMD = 1,
+    QUERY_AMD = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29253,7 +29234,7 @@ pub enum GpaDeviceClockModeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_DEVICE_CLOCK_MODE_PROFILING_AMD")]
-    GPA_DEVICE_CLOCK_MODE_PROFILING_AMD = 2,
+    PROFILING_AMD = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29261,7 +29242,7 @@ pub enum GpaDeviceClockModeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_DEVICE_CLOCK_MODE_MIN_MEMORY_AMD")]
-    GPA_DEVICE_CLOCK_MODE_MIN_MEMORY_AMD = 3,
+    MIN_MEMORY_AMD = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29269,7 +29250,7 @@ pub enum GpaDeviceClockModeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_DEVICE_CLOCK_MODE_MIN_ENGINE_AMD")]
-    GPA_DEVICE_CLOCK_MODE_MIN_ENGINE_AMD = 4,
+    MIN_ENGINE_AMD = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
@@ -29277,7 +29258,7 @@ pub enum GpaDeviceClockModeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GPA_DEVICE_CLOCK_MODE_PEAK_AMD")]
-    GPA_DEVICE_CLOCK_MODE_PEAK_AMD = 5,
+    PEAK_AMD = 5,
 }
 
 /// [`VkDescriptorMappingSourceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceEXT.html)
@@ -29301,7 +29282,7 @@ pub enum DescriptorMappingSourceEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_CONSTANT_OFFSET_EXT")]
-    DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_CONSTANT_OFFSET_EXT = 0,
+    HEAP_WITH_CONSTANT_OFFSET_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -29309,7 +29290,7 @@ pub enum DescriptorMappingSourceEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_PUSH_INDEX_EXT")]
-    DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_PUSH_INDEX_EXT = 1,
+    HEAP_WITH_PUSH_INDEX_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -29317,7 +29298,7 @@ pub enum DescriptorMappingSourceEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_INDIRECT_INDEX_EXT")]
-    DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_INDIRECT_INDEX_EXT = 2,
+    HEAP_WITH_INDIRECT_INDEX_EXT = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -29325,7 +29306,7 @@ pub enum DescriptorMappingSourceEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_INDIRECT_INDEX_ARRAY_EXT")]
-    DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_INDIRECT_INDEX_ARRAY_EXT = 3,
+    HEAP_WITH_INDIRECT_INDEX_ARRAY_EXT = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -29333,7 +29314,7 @@ pub enum DescriptorMappingSourceEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_RESOURCE_HEAP_DATA_EXT")]
-    DESCRIPTOR_MAPPING_SOURCE_RESOURCE_HEAP_DATA_EXT = 4,
+    RESOURCE_HEAP_DATA_EXT = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -29341,7 +29322,7 @@ pub enum DescriptorMappingSourceEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_PUSH_DATA_EXT")]
-    DESCRIPTOR_MAPPING_SOURCE_PUSH_DATA_EXT = 5,
+    PUSH_DATA_EXT = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -29349,7 +29330,7 @@ pub enum DescriptorMappingSourceEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_PUSH_ADDRESS_EXT")]
-    DESCRIPTOR_MAPPING_SOURCE_PUSH_ADDRESS_EXT = 6,
+    PUSH_ADDRESS_EXT = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -29357,7 +29338,7 @@ pub enum DescriptorMappingSourceEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_INDIRECT_ADDRESS_EXT")]
-    DESCRIPTOR_MAPPING_SOURCE_INDIRECT_ADDRESS_EXT = 7,
+    INDIRECT_ADDRESS_EXT = 7,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -29365,7 +29346,7 @@ pub enum DescriptorMappingSourceEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_SHADER_RECORD_INDEX_EXT")]
-    DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_SHADER_RECORD_INDEX_EXT = 8,
+    HEAP_WITH_SHADER_RECORD_INDEX_EXT = 8,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -29373,7 +29354,7 @@ pub enum DescriptorMappingSourceEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_SHADER_RECORD_DATA_EXT")]
-    DESCRIPTOR_MAPPING_SOURCE_SHADER_RECORD_DATA_EXT = 9,
+    SHADER_RECORD_DATA_EXT = 9,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -29381,7 +29362,7 @@ pub enum DescriptorMappingSourceEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_SHADER_RECORD_ADDRESS_EXT")]
-    DESCRIPTOR_MAPPING_SOURCE_SHADER_RECORD_ADDRESS_EXT = 10,
+    SHADER_RECORD_ADDRESS_EXT = 10,
 }
 
 /// [`VkBlendOverlapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlendOverlapEXT.html)
@@ -29405,7 +29386,7 @@ pub enum BlendOverlapEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_BLEND_OVERLAP_UNCORRELATED_EXT")]
-    BLEND_OVERLAP_UNCORRELATED_EXT = 0,
+    UNCORRELATED_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_BlendOperationAdvanced`](Extension::EXT_BlendOperationAdvanced)
@@ -29413,7 +29394,7 @@ pub enum BlendOverlapEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_BLEND_OVERLAP_DISJOINT_EXT")]
-    BLEND_OVERLAP_DISJOINT_EXT = 1,
+    DISJOINT_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_BlendOperationAdvanced`](Extension::EXT_BlendOperationAdvanced)
@@ -29421,7 +29402,7 @@ pub enum BlendOverlapEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_BLEND_OVERLAP_CONJOINT_EXT")]
-    BLEND_OVERLAP_CONJOINT_EXT = 2,
+    CONJOINT_EXT = 2,
 }
 
 /// [`VkCoverageModulationModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoverageModulationModeNV.html)
@@ -29445,7 +29426,7 @@ pub enum CoverageModulationModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COVERAGE_MODULATION_MODE_NONE_NV")]
-    COVERAGE_MODULATION_MODE_NONE_NV = 0,
+    NONE_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FramebufferMixedSamples`](Extension::NV_FramebufferMixedSamples)
@@ -29453,7 +29434,7 @@ pub enum CoverageModulationModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COVERAGE_MODULATION_MODE_RGB_NV")]
-    COVERAGE_MODULATION_MODE_RGB_NV = 1,
+    RGB_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FramebufferMixedSamples`](Extension::NV_FramebufferMixedSamples)
@@ -29461,7 +29442,7 @@ pub enum CoverageModulationModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COVERAGE_MODULATION_MODE_ALPHA_NV")]
-    COVERAGE_MODULATION_MODE_ALPHA_NV = 2,
+    ALPHA_NV = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FramebufferMixedSamples`](Extension::NV_FramebufferMixedSamples)
@@ -29469,7 +29450,7 @@ pub enum CoverageModulationModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COVERAGE_MODULATION_MODE_RGBA_NV")]
-    COVERAGE_MODULATION_MODE_RGBA_NV = 3,
+    RGBA_NV = 3,
 }
 
 /// [`VkValidationCacheHeaderVersionEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationCacheHeaderVersionEXT.html)
@@ -29495,7 +29476,7 @@ pub enum ValidationCacheHeaderVersionEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_CACHE_HEADER_VERSION_ONE_EXT")]
-    VALIDATION_CACHE_HEADER_VERSION_ONE_EXT = 1,
+    ONE_EXT = 1,
 }
 
 /// [`VkShadingRatePaletteEntryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShadingRatePaletteEntryNV.html)
@@ -29519,7 +29500,7 @@ pub enum ShadingRatePaletteEntryNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_NO_INVOCATIONS_NV")]
-    SHADING_RATE_PALETTE_ENTRY_NO_INVOCATIONS_NV = 0,
+    NO_INVOCATIONS_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29527,7 +29508,7 @@ pub enum ShadingRatePaletteEntryNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_16_INVOCATIONS_PER_PIXEL_NV")]
-    SHADING_RATE_PALETTE_ENTRY_16_INVOCATIONS_PER_PIXEL_NV = 1,
+    _16_INVOCATIONS_PER_PIXEL_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29535,7 +29516,7 @@ pub enum ShadingRatePaletteEntryNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_8_INVOCATIONS_PER_PIXEL_NV")]
-    SHADING_RATE_PALETTE_ENTRY_8_INVOCATIONS_PER_PIXEL_NV = 2,
+    _8_INVOCATIONS_PER_PIXEL_NV = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29543,7 +29524,7 @@ pub enum ShadingRatePaletteEntryNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_4_INVOCATIONS_PER_PIXEL_NV")]
-    SHADING_RATE_PALETTE_ENTRY_4_INVOCATIONS_PER_PIXEL_NV = 3,
+    _4_INVOCATIONS_PER_PIXEL_NV = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29551,7 +29532,7 @@ pub enum ShadingRatePaletteEntryNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_2_INVOCATIONS_PER_PIXEL_NV")]
-    SHADING_RATE_PALETTE_ENTRY_2_INVOCATIONS_PER_PIXEL_NV = 4,
+    _2_INVOCATIONS_PER_PIXEL_NV = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29559,7 +29540,7 @@ pub enum ShadingRatePaletteEntryNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_PIXEL_NV")]
-    SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_PIXEL_NV = 5,
+    _1_INVOCATION_PER_PIXEL_NV = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29567,7 +29548,7 @@ pub enum ShadingRatePaletteEntryNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_2X1_PIXELS_NV")]
-    SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_2X1_PIXELS_NV = 6,
+    _1_INVOCATION_PER_2X1_PIXELS_NV = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29575,7 +29556,7 @@ pub enum ShadingRatePaletteEntryNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_1X2_PIXELS_NV")]
-    SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_1X2_PIXELS_NV = 7,
+    _1_INVOCATION_PER_1X2_PIXELS_NV = 7,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29583,7 +29564,7 @@ pub enum ShadingRatePaletteEntryNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_2X2_PIXELS_NV")]
-    SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_2X2_PIXELS_NV = 8,
+    _1_INVOCATION_PER_2X2_PIXELS_NV = 8,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29591,7 +29572,7 @@ pub enum ShadingRatePaletteEntryNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_4X2_PIXELS_NV")]
-    SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_4X2_PIXELS_NV = 9,
+    _1_INVOCATION_PER_4X2_PIXELS_NV = 9,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29599,7 +29580,7 @@ pub enum ShadingRatePaletteEntryNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_2X4_PIXELS_NV")]
-    SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_2X4_PIXELS_NV = 10,
+    _1_INVOCATION_PER_2X4_PIXELS_NV = 10,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29607,7 +29588,7 @@ pub enum ShadingRatePaletteEntryNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_4X4_PIXELS_NV")]
-    SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_4X4_PIXELS_NV = 11,
+    _1_INVOCATION_PER_4X4_PIXELS_NV = 11,
 }
 
 /// [`VkCoarseSampleOrderTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoarseSampleOrderTypeNV.html)
@@ -29631,7 +29612,7 @@ pub enum CoarseSampleOrderTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COARSE_SAMPLE_ORDER_TYPE_DEFAULT_NV")]
-    COARSE_SAMPLE_ORDER_TYPE_DEFAULT_NV = 0,
+    DEFAULT_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29639,7 +29620,7 @@ pub enum CoarseSampleOrderTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COARSE_SAMPLE_ORDER_TYPE_CUSTOM_NV")]
-    COARSE_SAMPLE_ORDER_TYPE_CUSTOM_NV = 1,
+    CUSTOM_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29647,7 +29628,7 @@ pub enum CoarseSampleOrderTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COARSE_SAMPLE_ORDER_TYPE_PIXEL_MAJOR_NV")]
-    COARSE_SAMPLE_ORDER_TYPE_PIXEL_MAJOR_NV = 2,
+    PIXEL_MAJOR_NV = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
@@ -29655,7 +29636,7 @@ pub enum CoarseSampleOrderTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COARSE_SAMPLE_ORDER_TYPE_SAMPLE_MAJOR_NV")]
-    COARSE_SAMPLE_ORDER_TYPE_SAMPLE_MAJOR_NV = 3,
+    SAMPLE_MAJOR_NV = 3,
 }
 
 /// [`VkRayTracingShaderGroupTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingShaderGroupTypeKHR.html)
@@ -29681,7 +29662,7 @@ pub enum RayTracingShaderGroupTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_RAY_TRACING_SHADER_GROUP_TYPE_GENERAL_KHR")]
-    RAY_TRACING_SHADER_GROUP_TYPE_GENERAL_KHR = 0,
+    GENERAL_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
@@ -29690,7 +29671,7 @@ pub enum RayTracingShaderGroupTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_RAY_TRACING_SHADER_GROUP_TYPE_TRIANGLES_HIT_GROUP_KHR")]
-    RAY_TRACING_SHADER_GROUP_TYPE_TRIANGLES_HIT_GROUP_KHR = 1,
+    TRIANGLES_HIT_GROUP_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
@@ -29699,7 +29680,7 @@ pub enum RayTracingShaderGroupTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_RAY_TRACING_SHADER_GROUP_TYPE_PROCEDURAL_HIT_GROUP_KHR")]
-    RAY_TRACING_SHADER_GROUP_TYPE_PROCEDURAL_HIT_GROUP_KHR = 2,
+    PROCEDURAL_HIT_GROUP_KHR = 2,
 }
 /// [`VkRayTracingShaderGroupTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingShaderGroupTypeNV.html)
 ///
@@ -29709,18 +29690,15 @@ impl RayTracingShaderGroupTypeKHR {
     /// [`VK_RAY_TRACING_SHADER_GROUP_TYPE_GENERAL_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_RAY_TRACING_SHADER_GROUP_TYPE_GENERAL_NV.html)
     ///
     #[doc(alias = "VK_RAY_TRACING_SHADER_GROUP_TYPE_GENERAL_NV")]
-    pub const RAY_TRACING_SHADER_GROUP_TYPE_GENERAL_NV: Self =
-        Self::RAY_TRACING_SHADER_GROUP_TYPE_GENERAL_KHR;
+    pub const GENERAL_NV: Self = Self::GENERAL_KHR;
     /// [`VK_RAY_TRACING_SHADER_GROUP_TYPE_TRIANGLES_HIT_GROUP_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_RAY_TRACING_SHADER_GROUP_TYPE_TRIANGLES_HIT_GROUP_NV.html)
     ///
     #[doc(alias = "VK_RAY_TRACING_SHADER_GROUP_TYPE_TRIANGLES_HIT_GROUP_NV")]
-    pub const RAY_TRACING_SHADER_GROUP_TYPE_TRIANGLES_HIT_GROUP_NV: Self =
-        Self::RAY_TRACING_SHADER_GROUP_TYPE_TRIANGLES_HIT_GROUP_KHR;
+    pub const TRIANGLES_HIT_GROUP_NV: Self = Self::TRIANGLES_HIT_GROUP_KHR;
     /// [`VK_RAY_TRACING_SHADER_GROUP_TYPE_PROCEDURAL_HIT_GROUP_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_RAY_TRACING_SHADER_GROUP_TYPE_PROCEDURAL_HIT_GROUP_NV.html)
     ///
     #[doc(alias = "VK_RAY_TRACING_SHADER_GROUP_TYPE_PROCEDURAL_HIT_GROUP_NV")]
-    pub const RAY_TRACING_SHADER_GROUP_TYPE_PROCEDURAL_HIT_GROUP_NV: Self =
-        Self::RAY_TRACING_SHADER_GROUP_TYPE_PROCEDURAL_HIT_GROUP_KHR;
+    pub const PROCEDURAL_HIT_GROUP_NV: Self = Self::PROCEDURAL_HIT_GROUP_KHR;
 }
 
 /// [`VkGeometryTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryTypeKHR.html)
@@ -29748,7 +29726,7 @@ pub enum GeometryTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GEOMETRY_TYPE_TRIANGLES_KHR")]
-    GEOMETRY_TYPE_TRIANGLES_KHR = 0,
+    TRIANGLES_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
@@ -29758,7 +29736,7 @@ pub enum GeometryTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GEOMETRY_TYPE_AABBS_KHR")]
-    GEOMETRY_TYPE_AABBS_KHR = 1,
+    AABBS_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
@@ -29766,7 +29744,7 @@ pub enum GeometryTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GEOMETRY_TYPE_INSTANCES_KHR")]
-    GEOMETRY_TYPE_INSTANCES_KHR = 2,
+    INSTANCES_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracingLinearSweptSpheres`](Extension::NV_RayTracingLinearSweptSpheres)
@@ -29774,7 +29752,7 @@ pub enum GeometryTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GEOMETRY_TYPE_SPHERES_NV")]
-    GEOMETRY_TYPE_SPHERES_NV = 1000429004,
+    SPHERES_NV = 1000429004,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracingLinearSweptSpheres`](Extension::NV_RayTracingLinearSweptSpheres)
@@ -29782,7 +29760,7 @@ pub enum GeometryTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GEOMETRY_TYPE_LINEAR_SWEPT_SPHERES_NV")]
-    GEOMETRY_TYPE_LINEAR_SWEPT_SPHERES_NV = 1000429005,
+    LINEAR_SWEPT_SPHERES_NV = 1000429005,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_DenseGeometryFormat`](Extension::AMDX_DenseGeometryFormat)
@@ -29790,7 +29768,7 @@ pub enum GeometryTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GEOMETRY_TYPE_DENSE_GEOMETRY_FORMAT_TRIANGLES_AMDX")]
-    GEOMETRY_TYPE_DENSE_GEOMETRY_FORMAT_TRIANGLES_AMDX = 1000478000,
+    DENSE_GEOMETRY_FORMAT_TRIANGLES_AMDX = 1000478000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
@@ -29798,7 +29776,7 @@ pub enum GeometryTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_GEOMETRY_TYPE_MICROMAP_KHR")]
-    GEOMETRY_TYPE_MICROMAP_KHR = 1000623000,
+    MICROMAP_KHR = 1000623000,
 }
 /// [`VkGeometryTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryTypeNV.html)
 ///
@@ -29808,11 +29786,11 @@ impl GeometryTypeKHR {
     /// [`VK_GEOMETRY_TYPE_TRIANGLES_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_GEOMETRY_TYPE_TRIANGLES_NV.html)
     ///
     #[doc(alias = "VK_GEOMETRY_TYPE_TRIANGLES_NV")]
-    pub const GEOMETRY_TYPE_TRIANGLES_NV: Self = Self::GEOMETRY_TYPE_TRIANGLES_KHR;
+    pub const TRIANGLES_NV: Self = Self::TRIANGLES_KHR;
     /// [`VK_GEOMETRY_TYPE_AABBS_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_GEOMETRY_TYPE_AABBS_NV.html)
     ///
     #[doc(alias = "VK_GEOMETRY_TYPE_AABBS_NV")]
-    pub const GEOMETRY_TYPE_AABBS_NV: Self = Self::GEOMETRY_TYPE_AABBS_KHR;
+    pub const AABBS_NV: Self = Self::AABBS_KHR;
 }
 
 /// [`VkCopyAccelerationStructureModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyAccelerationStructureModeKHR.html)
@@ -29840,7 +29818,7 @@ pub enum CopyAccelerationStructureModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COPY_ACCELERATION_STRUCTURE_MODE_CLONE_KHR")]
-    COPY_ACCELERATION_STRUCTURE_MODE_CLONE_KHR = 0,
+    CLONE_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
@@ -29850,7 +29828,7 @@ pub enum CopyAccelerationStructureModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COPY_ACCELERATION_STRUCTURE_MODE_COMPACT_KHR")]
-    COPY_ACCELERATION_STRUCTURE_MODE_COMPACT_KHR = 1,
+    COMPACT_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
@@ -29858,7 +29836,7 @@ pub enum CopyAccelerationStructureModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COPY_ACCELERATION_STRUCTURE_MODE_SERIALIZE_KHR")]
-    COPY_ACCELERATION_STRUCTURE_MODE_SERIALIZE_KHR = 2,
+    SERIALIZE_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
@@ -29866,7 +29844,7 @@ pub enum CopyAccelerationStructureModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COPY_ACCELERATION_STRUCTURE_MODE_DESERIALIZE_KHR")]
-    COPY_ACCELERATION_STRUCTURE_MODE_DESERIALIZE_KHR = 3,
+    DESERIALIZE_KHR = 3,
 }
 /// [`VkCopyAccelerationStructureModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyAccelerationStructureModeNV.html)
 ///
@@ -29876,13 +29854,11 @@ impl CopyAccelerationStructureModeKHR {
     /// [`VK_COPY_ACCELERATION_STRUCTURE_MODE_CLONE_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COPY_ACCELERATION_STRUCTURE_MODE_CLONE_NV.html)
     ///
     #[doc(alias = "VK_COPY_ACCELERATION_STRUCTURE_MODE_CLONE_NV")]
-    pub const COPY_ACCELERATION_STRUCTURE_MODE_CLONE_NV: Self =
-        Self::COPY_ACCELERATION_STRUCTURE_MODE_CLONE_KHR;
+    pub const CLONE_NV: Self = Self::CLONE_KHR;
     /// [`VK_COPY_ACCELERATION_STRUCTURE_MODE_COMPACT_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_COPY_ACCELERATION_STRUCTURE_MODE_COMPACT_NV.html)
     ///
     #[doc(alias = "VK_COPY_ACCELERATION_STRUCTURE_MODE_COMPACT_NV")]
-    pub const COPY_ACCELERATION_STRUCTURE_MODE_COMPACT_NV: Self =
-        Self::COPY_ACCELERATION_STRUCTURE_MODE_COMPACT_KHR;
+    pub const COMPACT_NV: Self = Self::COMPACT_KHR;
 }
 
 /// [`VkAccelerationStructureMemoryRequirementsTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMemoryRequirementsTypeNV.html)
@@ -29908,7 +29884,7 @@ pub enum AccelerationStructureMemoryRequirementsTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_MEMORY_REQUIREMENTS_TYPE_OBJECT_NV")]
-    ACCELERATION_STRUCTURE_MEMORY_REQUIREMENTS_TYPE_OBJECT_NV = 0,
+    OBJECT_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
@@ -29917,7 +29893,7 @@ pub enum AccelerationStructureMemoryRequirementsTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_MEMORY_REQUIREMENTS_TYPE_BUILD_SCRATCH_NV")]
-    ACCELERATION_STRUCTURE_MEMORY_REQUIREMENTS_TYPE_BUILD_SCRATCH_NV = 1,
+    BUILD_SCRATCH_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
@@ -29926,7 +29902,7 @@ pub enum AccelerationStructureMemoryRequirementsTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_MEMORY_REQUIREMENTS_TYPE_UPDATE_SCRATCH_NV")]
-    ACCELERATION_STRUCTURE_MEMORY_REQUIREMENTS_TYPE_UPDATE_SCRATCH_NV = 2,
+    UPDATE_SCRATCH_NV = 2,
 }
 
 /// [`VkMemoryOverallocationBehaviorAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryOverallocationBehaviorAMD.html)
@@ -29950,7 +29926,7 @@ pub enum MemoryOverallocationBehaviorAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_MEMORY_OVERALLOCATION_BEHAVIOR_DEFAULT_AMD")]
-    MEMORY_OVERALLOCATION_BEHAVIOR_DEFAULT_AMD = 0,
+    DEFAULT_AMD = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_MemoryOverallocationBehavior`](Extension::AMD_MemoryOverallocationBehavior)
@@ -29958,7 +29934,7 @@ pub enum MemoryOverallocationBehaviorAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_MEMORY_OVERALLOCATION_BEHAVIOR_ALLOWED_AMD")]
-    MEMORY_OVERALLOCATION_BEHAVIOR_ALLOWED_AMD = 1,
+    ALLOWED_AMD = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_MemoryOverallocationBehavior`](Extension::AMD_MemoryOverallocationBehavior)
@@ -29966,7 +29942,7 @@ pub enum MemoryOverallocationBehaviorAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_MEMORY_OVERALLOCATION_BEHAVIOR_DISALLOWED_AMD")]
-    MEMORY_OVERALLOCATION_BEHAVIOR_DISALLOWED_AMD = 2,
+    DISALLOWED_AMD = 2,
 }
 
 /// [`VkPerformanceConfigurationTypeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceConfigurationTypeINTEL.html)
@@ -29992,7 +29968,7 @@ pub enum PerformanceConfigurationTypeINTEL {
     #[doc(
         alias = "VK_PERFORMANCE_CONFIGURATION_TYPE_COMMAND_QUEUE_METRICS_DISCOVERY_ACTIVATED_INTEL"
     )]
-    PERFORMANCE_CONFIGURATION_TYPE_COMMAND_QUEUE_METRICS_DISCOVERY_ACTIVATED_INTEL = 0,
+    COMMAND_QUEUE_METRICS_DISCOVERY_ACTIVATED_INTEL = 0,
 }
 
 /// [`VkQueryPoolSamplingModeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolSamplingModeINTEL.html)
@@ -30016,7 +29992,7 @@ pub enum QueryPoolSamplingModeINTEL {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_QUERY_POOL_SAMPLING_MODE_MANUAL_INTEL")]
-    QUERY_POOL_SAMPLING_MODE_MANUAL_INTEL = 0,
+    MANUAL_INTEL = 0,
 }
 
 /// [`VkPerformanceOverrideTypeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceOverrideTypeINTEL.html)
@@ -30040,7 +30016,7 @@ pub enum PerformanceOverrideTypeINTEL {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_OVERRIDE_TYPE_NULL_HARDWARE_INTEL")]
-    PERFORMANCE_OVERRIDE_TYPE_NULL_HARDWARE_INTEL = 0,
+    NULL_HARDWARE_INTEL = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
@@ -30048,7 +30024,7 @@ pub enum PerformanceOverrideTypeINTEL {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_OVERRIDE_TYPE_FLUSH_GPU_CACHES_INTEL")]
-    PERFORMANCE_OVERRIDE_TYPE_FLUSH_GPU_CACHES_INTEL = 1,
+    FLUSH_GPU_CACHES_INTEL = 1,
 }
 
 /// [`VkPerformanceParameterTypeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceParameterTypeINTEL.html)
@@ -30072,7 +30048,7 @@ pub enum PerformanceParameterTypeINTEL {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_PARAMETER_TYPE_HW_COUNTERS_SUPPORTED_INTEL")]
-    PERFORMANCE_PARAMETER_TYPE_HW_COUNTERS_SUPPORTED_INTEL = 0,
+    HW_COUNTERS_SUPPORTED_INTEL = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
@@ -30080,7 +30056,7 @@ pub enum PerformanceParameterTypeINTEL {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_PARAMETER_TYPE_STREAM_MARKER_VALID_BITS_INTEL")]
-    PERFORMANCE_PARAMETER_TYPE_STREAM_MARKER_VALID_BITS_INTEL = 1,
+    STREAM_MARKER_VALID_BITS_INTEL = 1,
 }
 
 /// [`VkPerformanceValueTypeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceValueTypeINTEL.html)
@@ -30106,7 +30082,7 @@ pub enum PerformanceValueTypeINTEL {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_VALUE_TYPE_UINT32_INTEL")]
-    PERFORMANCE_VALUE_TYPE_UINT32_INTEL = 0,
+    UINT32_INTEL = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
@@ -30114,7 +30090,7 @@ pub enum PerformanceValueTypeINTEL {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_VALUE_TYPE_UINT64_INTEL")]
-    PERFORMANCE_VALUE_TYPE_UINT64_INTEL = 1,
+    UINT64_INTEL = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
@@ -30122,7 +30098,7 @@ pub enum PerformanceValueTypeINTEL {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_VALUE_TYPE_FLOAT_INTEL")]
-    PERFORMANCE_VALUE_TYPE_FLOAT_INTEL = 2,
+    FLOAT_INTEL = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
@@ -30130,7 +30106,7 @@ pub enum PerformanceValueTypeINTEL {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_VALUE_TYPE_BOOL_INTEL")]
-    PERFORMANCE_VALUE_TYPE_BOOL_INTEL = 3,
+    BOOL_INTEL = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
@@ -30138,7 +30114,7 @@ pub enum PerformanceValueTypeINTEL {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERFORMANCE_VALUE_TYPE_STRING_INTEL")]
-    PERFORMANCE_VALUE_TYPE_STRING_INTEL = 4,
+    STRING_INTEL = 4,
 }
 
 /// [`VkValidationFeatureEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationFeatureEnableEXT.html)
@@ -30164,7 +30140,7 @@ pub enum ValidationFeatureEnableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_ENABLE_GPU_ASSISTED_EXT")]
-    VALIDATION_FEATURE_ENABLE_GPU_ASSISTED_EXT = 0,
+    GPU_ASSISTED_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
@@ -30173,7 +30149,7 @@ pub enum ValidationFeatureEnableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_ENABLE_GPU_ASSISTED_RESERVE_BINDING_SLOT_EXT")]
-    VALIDATION_FEATURE_ENABLE_GPU_ASSISTED_RESERVE_BINDING_SLOT_EXT = 1,
+    GPU_ASSISTED_RESERVE_BINDING_SLOT_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
@@ -30182,7 +30158,7 @@ pub enum ValidationFeatureEnableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_ENABLE_BEST_PRACTICES_EXT")]
-    VALIDATION_FEATURE_ENABLE_BEST_PRACTICES_EXT = 2,
+    BEST_PRACTICES_EXT = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
@@ -30191,7 +30167,7 @@ pub enum ValidationFeatureEnableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_ENABLE_DEBUG_PRINTF_EXT")]
-    VALIDATION_FEATURE_ENABLE_DEBUG_PRINTF_EXT = 3,
+    DEBUG_PRINTF_EXT = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
@@ -30200,7 +30176,7 @@ pub enum ValidationFeatureEnableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_ENABLE_SYNCHRONIZATION_VALIDATION_EXT")]
-    VALIDATION_FEATURE_ENABLE_SYNCHRONIZATION_VALIDATION_EXT = 4,
+    SYNCHRONIZATION_VALIDATION_EXT = 4,
 }
 
 /// [`VkValidationFeatureDisableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationFeatureDisableEXT.html)
@@ -30226,7 +30202,7 @@ pub enum ValidationFeatureDisableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_ALL_EXT")]
-    VALIDATION_FEATURE_DISABLE_ALL_EXT = 0,
+    ALL_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
@@ -30235,7 +30211,7 @@ pub enum ValidationFeatureDisableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_SHADERS_EXT")]
-    VALIDATION_FEATURE_DISABLE_SHADERS_EXT = 1,
+    SHADERS_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
@@ -30244,7 +30220,7 @@ pub enum ValidationFeatureDisableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_THREAD_SAFETY_EXT")]
-    VALIDATION_FEATURE_DISABLE_THREAD_SAFETY_EXT = 2,
+    THREAD_SAFETY_EXT = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
@@ -30253,7 +30229,7 @@ pub enum ValidationFeatureDisableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_API_PARAMETERS_EXT")]
-    VALIDATION_FEATURE_DISABLE_API_PARAMETERS_EXT = 3,
+    API_PARAMETERS_EXT = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
@@ -30262,7 +30238,7 @@ pub enum ValidationFeatureDisableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_OBJECT_LIFETIMES_EXT")]
-    VALIDATION_FEATURE_DISABLE_OBJECT_LIFETIMES_EXT = 4,
+    OBJECT_LIFETIMES_EXT = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
@@ -30271,7 +30247,7 @@ pub enum ValidationFeatureDisableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_CORE_CHECKS_EXT")]
-    VALIDATION_FEATURE_DISABLE_CORE_CHECKS_EXT = 5,
+    CORE_CHECKS_EXT = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
@@ -30280,7 +30256,7 @@ pub enum ValidationFeatureDisableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_UNIQUE_HANDLES_EXT")]
-    VALIDATION_FEATURE_DISABLE_UNIQUE_HANDLES_EXT = 6,
+    UNIQUE_HANDLES_EXT = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
@@ -30289,7 +30265,7 @@ pub enum ValidationFeatureDisableEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_SHADER_VALIDATION_CACHE_EXT")]
-    VALIDATION_FEATURE_DISABLE_SHADER_VALIDATION_CACHE_EXT = 7,
+    SHADER_VALIDATION_CACHE_EXT = 7,
 }
 
 /// [`VkCoverageReductionModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoverageReductionModeNV.html)
@@ -30313,7 +30289,7 @@ pub enum CoverageReductionModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COVERAGE_REDUCTION_MODE_MERGE_NV")]
-    COVERAGE_REDUCTION_MODE_MERGE_NV = 0,
+    MERGE_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CoverageReductionMode`](Extension::NV_CoverageReductionMode)
@@ -30321,7 +30297,7 @@ pub enum CoverageReductionModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COVERAGE_REDUCTION_MODE_TRUNCATE_NV")]
-    COVERAGE_REDUCTION_MODE_TRUNCATE_NV = 1,
+    TRUNCATE_NV = 1,
 }
 
 /// [`VkProvokingVertexModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkProvokingVertexModeEXT.html)
@@ -30345,7 +30321,7 @@ pub enum ProvokingVertexModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PROVOKING_VERTEX_MODE_FIRST_VERTEX_EXT")]
-    PROVOKING_VERTEX_MODE_FIRST_VERTEX_EXT = 0,
+    FIRST_VERTEX_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ProvokingVertex`](Extension::EXT_ProvokingVertex)
@@ -30353,7 +30329,7 @@ pub enum ProvokingVertexModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PROVOKING_VERTEX_MODE_LAST_VERTEX_EXT")]
-    PROVOKING_VERTEX_MODE_LAST_VERTEX_EXT = 1,
+    LAST_VERTEX_EXT = 1,
 }
 
 /// [`VkFullScreenExclusiveEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFullScreenExclusiveEXT.html)
@@ -30377,7 +30353,7 @@ pub enum FullScreenExclusiveEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FULL_SCREEN_EXCLUSIVE_DEFAULT_EXT")]
-    FULL_SCREEN_EXCLUSIVE_DEFAULT_EXT = 0,
+    DEFAULT_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_FullScreenExclusive`](Extension::EXT_FullScreenExclusive)
@@ -30385,7 +30361,7 @@ pub enum FullScreenExclusiveEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FULL_SCREEN_EXCLUSIVE_ALLOWED_EXT")]
-    FULL_SCREEN_EXCLUSIVE_ALLOWED_EXT = 1,
+    ALLOWED_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_FullScreenExclusive`](Extension::EXT_FullScreenExclusive)
@@ -30393,7 +30369,7 @@ pub enum FullScreenExclusiveEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FULL_SCREEN_EXCLUSIVE_DISALLOWED_EXT")]
-    FULL_SCREEN_EXCLUSIVE_DISALLOWED_EXT = 2,
+    DISALLOWED_EXT = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_FullScreenExclusive`](Extension::EXT_FullScreenExclusive)
@@ -30401,7 +30377,7 @@ pub enum FullScreenExclusiveEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FULL_SCREEN_EXCLUSIVE_APPLICATION_CONTROLLED_EXT")]
-    FULL_SCREEN_EXCLUSIVE_APPLICATION_CONTROLLED_EXT = 3,
+    APPLICATION_CONTROLLED_EXT = 3,
 }
 
 /// [`VkIndirectCommandsTokenTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsTokenTypeNV.html)
@@ -30425,7 +30401,7 @@ pub enum IndirectCommandsTokenTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_SHADER_GROUP_NV")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_SHADER_GROUP_NV = 0,
+    SHADER_GROUP_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
@@ -30433,7 +30409,7 @@ pub enum IndirectCommandsTokenTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_STATE_FLAGS_NV")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_STATE_FLAGS_NV = 1,
+    STATE_FLAGS_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
@@ -30441,7 +30417,7 @@ pub enum IndirectCommandsTokenTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_INDEX_BUFFER_NV")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_INDEX_BUFFER_NV = 2,
+    INDEX_BUFFER_NV = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
@@ -30449,7 +30425,7 @@ pub enum IndirectCommandsTokenTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_VERTEX_BUFFER_NV")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_VERTEX_BUFFER_NV = 3,
+    VERTEX_BUFFER_NV = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
@@ -30457,7 +30433,7 @@ pub enum IndirectCommandsTokenTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_PUSH_CONSTANT_NV")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_PUSH_CONSTANT_NV = 4,
+    PUSH_CONSTANT_NV = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
@@ -30465,7 +30441,7 @@ pub enum IndirectCommandsTokenTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_INDEXED_NV")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_INDEXED_NV = 5,
+    DRAW_INDEXED_NV = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
@@ -30473,7 +30449,7 @@ pub enum IndirectCommandsTokenTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_NV")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_NV = 6,
+    DRAW_NV = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
@@ -30481,7 +30457,7 @@ pub enum IndirectCommandsTokenTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_TASKS_NV")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_TASKS_NV = 7,
+    DRAW_TASKS_NV = 7,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -30489,7 +30465,7 @@ pub enum IndirectCommandsTokenTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_PUSH_DATA_NV")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_PUSH_DATA_NV = 1000135000,
+    PUSH_DATA_NV = 1000135000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_MeshShader`](Extension::EXT_MeshShader)
@@ -30497,7 +30473,7 @@ pub enum IndirectCommandsTokenTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_MESH_TASKS_NV")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_MESH_TASKS_NV = 1000328000,
+    DRAW_MESH_TASKS_NV = 1000328000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DeviceGeneratedCommandsCompute`](Extension::NV_DeviceGeneratedCommandsCompute)
@@ -30505,7 +30481,7 @@ pub enum IndirectCommandsTokenTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_PIPELINE_NV")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_PIPELINE_NV = 1000428003,
+    PIPELINE_NV = 1000428003,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DeviceGeneratedCommandsCompute`](Extension::NV_DeviceGeneratedCommandsCompute)
@@ -30513,7 +30489,7 @@ pub enum IndirectCommandsTokenTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DISPATCH_NV")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DISPATCH_NV = 1000428004,
+    DISPATCH_NV = 1000428004,
 }
 
 /// [`VkDepthBiasRepresentationEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDepthBiasRepresentationEXT.html)
@@ -30537,7 +30513,7 @@ pub enum DepthBiasRepresentationEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEPTH_BIAS_REPRESENTATION_LEAST_REPRESENTABLE_VALUE_FORMAT_EXT")]
-    DEPTH_BIAS_REPRESENTATION_LEAST_REPRESENTABLE_VALUE_FORMAT_EXT = 0,
+    LEAST_REPRESENTABLE_VALUE_FORMAT_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DepthBiasControl`](Extension::EXT_DepthBiasControl)
@@ -30545,7 +30521,7 @@ pub enum DepthBiasRepresentationEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEPTH_BIAS_REPRESENTATION_LEAST_REPRESENTABLE_VALUE_FORCE_UNORM_EXT")]
-    DEPTH_BIAS_REPRESENTATION_LEAST_REPRESENTABLE_VALUE_FORCE_UNORM_EXT = 1,
+    LEAST_REPRESENTABLE_VALUE_FORCE_UNORM_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DepthBiasControl`](Extension::EXT_DepthBiasControl)
@@ -30553,7 +30529,7 @@ pub enum DepthBiasRepresentationEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEPTH_BIAS_REPRESENTATION_FLOAT_EXT")]
-    DEPTH_BIAS_REPRESENTATION_FLOAT_EXT = 2,
+    FLOAT_EXT = 2,
 }
 
 /// [`VkDeviceMemoryReportEventTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryReportEventTypeEXT.html)
@@ -30579,7 +30555,7 @@ pub enum DeviceMemoryReportEventTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_MEMORY_REPORT_EVENT_TYPE_ALLOCATE_EXT")]
-    DEVICE_MEMORY_REPORT_EVENT_TYPE_ALLOCATE_EXT = 0,
+    ALLOCATE_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceMemoryReport`](Extension::EXT_DeviceMemoryReport)
@@ -30587,7 +30563,7 @@ pub enum DeviceMemoryReportEventTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_MEMORY_REPORT_EVENT_TYPE_FREE_EXT")]
-    DEVICE_MEMORY_REPORT_EVENT_TYPE_FREE_EXT = 1,
+    FREE_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceMemoryReport`](Extension::EXT_DeviceMemoryReport)
@@ -30595,7 +30571,7 @@ pub enum DeviceMemoryReportEventTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_MEMORY_REPORT_EVENT_TYPE_IMPORT_EXT")]
-    DEVICE_MEMORY_REPORT_EVENT_TYPE_IMPORT_EXT = 2,
+    IMPORT_EXT = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceMemoryReport`](Extension::EXT_DeviceMemoryReport)
@@ -30603,7 +30579,7 @@ pub enum DeviceMemoryReportEventTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_MEMORY_REPORT_EVENT_TYPE_UNIMPORT_EXT")]
-    DEVICE_MEMORY_REPORT_EVENT_TYPE_UNIMPORT_EXT = 3,
+    UNIMPORT_EXT = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceMemoryReport`](Extension::EXT_DeviceMemoryReport)
@@ -30611,7 +30587,7 @@ pub enum DeviceMemoryReportEventTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_MEMORY_REPORT_EVENT_TYPE_ALLOCATION_FAILED_EXT")]
-    DEVICE_MEMORY_REPORT_EVENT_TYPE_ALLOCATION_FAILED_EXT = 4,
+    ALLOCATION_FAILED_EXT = 4,
 }
 
 /// [`VkPerfHintTypeQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerfHintTypeQCOM.html)
@@ -30635,7 +30611,7 @@ pub enum PerfHintTypeQCOM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERF_HINT_TYPE_DEFAULT_QCOM")]
-    PERF_HINT_TYPE_DEFAULT_QCOM = 0,
+    DEFAULT_QCOM = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`QCOM_QueuePerfHint`](Extension::QCOM_QueuePerfHint)
@@ -30643,7 +30619,7 @@ pub enum PerfHintTypeQCOM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERF_HINT_TYPE_FREQUENCY_MIN_QCOM")]
-    PERF_HINT_TYPE_FREQUENCY_MIN_QCOM = 1,
+    FREQUENCY_MIN_QCOM = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`QCOM_QueuePerfHint`](Extension::QCOM_QueuePerfHint)
@@ -30651,7 +30627,7 @@ pub enum PerfHintTypeQCOM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERF_HINT_TYPE_FREQUENCY_MAX_QCOM")]
-    PERF_HINT_TYPE_FREQUENCY_MAX_QCOM = 2,
+    FREQUENCY_MAX_QCOM = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`QCOM_QueuePerfHint`](Extension::QCOM_QueuePerfHint)
@@ -30659,7 +30635,7 @@ pub enum PerfHintTypeQCOM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PERF_HINT_TYPE_FREQUENCY_SCALED_QCOM")]
-    PERF_HINT_TYPE_FREQUENCY_SCALED_QCOM = 3,
+    FREQUENCY_SCALED_QCOM = 3,
 }
 
 /// [`VkFragmentShadingRateTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFragmentShadingRateTypeNV.html)
@@ -30683,7 +30659,7 @@ pub enum FragmentShadingRateTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_TYPE_FRAGMENT_SIZE_NV")]
-    FRAGMENT_SHADING_RATE_TYPE_FRAGMENT_SIZE_NV = 0,
+    FRAGMENT_SIZE_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
@@ -30691,7 +30667,7 @@ pub enum FragmentShadingRateTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_TYPE_ENUMS_NV")]
-    FRAGMENT_SHADING_RATE_TYPE_ENUMS_NV = 1,
+    ENUMS_NV = 1,
 }
 
 /// [`VkFragmentShadingRateNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFragmentShadingRateNV.html)
@@ -30715,7 +30691,7 @@ pub enum FragmentShadingRateNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_PIXEL_NV")]
-    FRAGMENT_SHADING_RATE_1_INVOCATION_PER_PIXEL_NV = 0,
+    _1_INVOCATION_PER_PIXEL_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
@@ -30723,7 +30699,7 @@ pub enum FragmentShadingRateNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_1X2_PIXELS_NV")]
-    FRAGMENT_SHADING_RATE_1_INVOCATION_PER_1X2_PIXELS_NV = 1,
+    _1_INVOCATION_PER_1X2_PIXELS_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
@@ -30731,7 +30707,7 @@ pub enum FragmentShadingRateNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_2X1_PIXELS_NV")]
-    FRAGMENT_SHADING_RATE_1_INVOCATION_PER_2X1_PIXELS_NV = 4,
+    _1_INVOCATION_PER_2X1_PIXELS_NV = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
@@ -30739,7 +30715,7 @@ pub enum FragmentShadingRateNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_2X2_PIXELS_NV")]
-    FRAGMENT_SHADING_RATE_1_INVOCATION_PER_2X2_PIXELS_NV = 5,
+    _1_INVOCATION_PER_2X2_PIXELS_NV = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
@@ -30747,7 +30723,7 @@ pub enum FragmentShadingRateNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_2X4_PIXELS_NV")]
-    FRAGMENT_SHADING_RATE_1_INVOCATION_PER_2X4_PIXELS_NV = 6,
+    _1_INVOCATION_PER_2X4_PIXELS_NV = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
@@ -30755,7 +30731,7 @@ pub enum FragmentShadingRateNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_4X2_PIXELS_NV")]
-    FRAGMENT_SHADING_RATE_1_INVOCATION_PER_4X2_PIXELS_NV = 9,
+    _1_INVOCATION_PER_4X2_PIXELS_NV = 9,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
@@ -30763,7 +30739,7 @@ pub enum FragmentShadingRateNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_4X4_PIXELS_NV")]
-    FRAGMENT_SHADING_RATE_1_INVOCATION_PER_4X4_PIXELS_NV = 10,
+    _1_INVOCATION_PER_4X4_PIXELS_NV = 10,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
@@ -30771,7 +30747,7 @@ pub enum FragmentShadingRateNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_2_INVOCATIONS_PER_PIXEL_NV")]
-    FRAGMENT_SHADING_RATE_2_INVOCATIONS_PER_PIXEL_NV = 11,
+    _2_INVOCATIONS_PER_PIXEL_NV = 11,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
@@ -30779,7 +30755,7 @@ pub enum FragmentShadingRateNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_4_INVOCATIONS_PER_PIXEL_NV")]
-    FRAGMENT_SHADING_RATE_4_INVOCATIONS_PER_PIXEL_NV = 12,
+    _4_INVOCATIONS_PER_PIXEL_NV = 12,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
@@ -30787,7 +30763,7 @@ pub enum FragmentShadingRateNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_8_INVOCATIONS_PER_PIXEL_NV")]
-    FRAGMENT_SHADING_RATE_8_INVOCATIONS_PER_PIXEL_NV = 13,
+    _8_INVOCATIONS_PER_PIXEL_NV = 13,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
@@ -30795,7 +30771,7 @@ pub enum FragmentShadingRateNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_16_INVOCATIONS_PER_PIXEL_NV")]
-    FRAGMENT_SHADING_RATE_16_INVOCATIONS_PER_PIXEL_NV = 14,
+    _16_INVOCATIONS_PER_PIXEL_NV = 14,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
@@ -30803,7 +30779,7 @@ pub enum FragmentShadingRateNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_NO_INVOCATIONS_NV")]
-    FRAGMENT_SHADING_RATE_NO_INVOCATIONS_NV = 15,
+    NO_INVOCATIONS_NV = 15,
 }
 
 /// [`VkAccelerationStructureMotionInstanceTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInstanceTypeNV.html)
@@ -30827,7 +30803,7 @@ pub enum AccelerationStructureMotionInstanceTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_MOTION_INSTANCE_TYPE_STATIC_NV")]
-    ACCELERATION_STRUCTURE_MOTION_INSTANCE_TYPE_STATIC_NV = 0,
+    STATIC_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracingMotionBlur`](Extension::NV_RayTracingMotionBlur)
@@ -30835,7 +30811,7 @@ pub enum AccelerationStructureMotionInstanceTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_MOTION_INSTANCE_TYPE_MATRIX_MOTION_NV")]
-    ACCELERATION_STRUCTURE_MOTION_INSTANCE_TYPE_MATRIX_MOTION_NV = 1,
+    MATRIX_MOTION_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracingMotionBlur`](Extension::NV_RayTracingMotionBlur)
@@ -30843,7 +30819,7 @@ pub enum AccelerationStructureMotionInstanceTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_MOTION_INSTANCE_TYPE_SRT_MOTION_NV")]
-    ACCELERATION_STRUCTURE_MOTION_INSTANCE_TYPE_SRT_MOTION_NV = 2,
+    SRT_MOTION_NV = 2,
 }
 
 /// [`VkDeviceAddressBindingTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceAddressBindingTypeEXT.html)
@@ -30867,7 +30843,7 @@ pub enum DeviceAddressBindingTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_ADDRESS_BINDING_TYPE_BIND_EXT")]
-    DEVICE_ADDRESS_BINDING_TYPE_BIND_EXT = 0,
+    BIND_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceAddressBindingReport`](Extension::EXT_DeviceAddressBindingReport)
@@ -30875,7 +30851,7 @@ pub enum DeviceAddressBindingTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEVICE_ADDRESS_BINDING_TYPE_UNBIND_EXT")]
-    DEVICE_ADDRESS_BINDING_TYPE_UNBIND_EXT = 1,
+    UNBIND_EXT = 1,
 }
 
 /// [`VkMicromapTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapTypeEXT.html)
@@ -30901,7 +30877,7 @@ pub enum MicromapTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_MICROMAP_TYPE_OPACITY_MICROMAP_EXT")]
-    MICROMAP_TYPE_OPACITY_MICROMAP_EXT = 0,
+    OPACITY_MICROMAP_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -30910,7 +30886,7 @@ pub enum MicromapTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_MICROMAP_TYPE_DISPLACEMENT_MICROMAP_NV")]
-    MICROMAP_TYPE_DISPLACEMENT_MICROMAP_NV = 1000397000,
+    DISPLACEMENT_MICROMAP_NV = 1000397000,
 }
 
 /// [`VkBuildMicromapModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildMicromapModeEXT.html)
@@ -30936,7 +30912,7 @@ pub enum BuildMicromapModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_BUILD_MICROMAP_MODE_BUILD_EXT")]
-    BUILD_MICROMAP_MODE_BUILD_EXT = 0,
+    BUILD_EXT = 0,
 }
 
 /// [`VkCopyMicromapModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMicromapModeEXT.html)
@@ -30962,7 +30938,7 @@ pub enum CopyMicromapModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COPY_MICROMAP_MODE_CLONE_EXT")]
-    COPY_MICROMAP_MODE_CLONE_EXT = 0,
+    CLONE_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
@@ -30971,7 +30947,7 @@ pub enum CopyMicromapModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COPY_MICROMAP_MODE_SERIALIZE_EXT")]
-    COPY_MICROMAP_MODE_SERIALIZE_EXT = 1,
+    SERIALIZE_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
@@ -30980,7 +30956,7 @@ pub enum CopyMicromapModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COPY_MICROMAP_MODE_DESERIALIZE_EXT")]
-    COPY_MICROMAP_MODE_DESERIALIZE_EXT = 2,
+    DESERIALIZE_EXT = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
@@ -30989,7 +30965,7 @@ pub enum CopyMicromapModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COPY_MICROMAP_MODE_COMPACT_EXT")]
-    COPY_MICROMAP_MODE_COMPACT_EXT = 3,
+    COMPACT_EXT = 3,
 }
 
 /// [`VkAccelerationStructureCompatibilityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCompatibilityKHR.html)
@@ -31013,7 +30989,7 @@ pub enum AccelerationStructureCompatibilityKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_COMPATIBILITY_COMPATIBLE_KHR")]
-    ACCELERATION_STRUCTURE_COMPATIBILITY_COMPATIBLE_KHR = 0,
+    COMPATIBLE_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
@@ -31021,7 +30997,7 @@ pub enum AccelerationStructureCompatibilityKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_COMPATIBILITY_INCOMPATIBLE_KHR")]
-    ACCELERATION_STRUCTURE_COMPATIBILITY_INCOMPATIBLE_KHR = 1,
+    INCOMPATIBLE_KHR = 1,
 }
 
 /// [`VkAccelerationStructureBuildTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureBuildTypeKHR.html)
@@ -31045,7 +31021,7 @@ pub enum AccelerationStructureBuildTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_BUILD_TYPE_HOST_KHR")]
-    ACCELERATION_STRUCTURE_BUILD_TYPE_HOST_KHR = 0,
+    HOST_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
@@ -31053,7 +31029,7 @@ pub enum AccelerationStructureBuildTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_BUILD_TYPE_DEVICE_KHR")]
-    ACCELERATION_STRUCTURE_BUILD_TYPE_DEVICE_KHR = 1,
+    DEVICE_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
@@ -31061,7 +31037,7 @@ pub enum AccelerationStructureBuildTypeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_BUILD_TYPE_HOST_OR_DEVICE_KHR")]
-    ACCELERATION_STRUCTURE_BUILD_TYPE_HOST_OR_DEVICE_KHR = 2,
+    HOST_OR_DEVICE_KHR = 2,
 }
 
 /// [`VkDisplacementMicromapFormatNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplacementMicromapFormatNV.html)
@@ -31089,7 +31065,7 @@ pub enum DisplacementMicromapFormatNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISPLACEMENT_MICROMAP_FORMAT_64_TRIANGLES_64_BYTES_NV")]
-    DISPLACEMENT_MICROMAP_FORMAT_64_TRIANGLES_64_BYTES_NV = 1,
+    _64_TRIANGLES_64_BYTES_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -31098,7 +31074,7 @@ pub enum DisplacementMicromapFormatNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISPLACEMENT_MICROMAP_FORMAT_256_TRIANGLES_128_BYTES_NV")]
-    DISPLACEMENT_MICROMAP_FORMAT_256_TRIANGLES_128_BYTES_NV = 2,
+    _256_TRIANGLES_128_BYTES_NV = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -31107,7 +31083,7 @@ pub enum DisplacementMicromapFormatNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISPLACEMENT_MICROMAP_FORMAT_1024_TRIANGLES_128_BYTES_NV")]
-    DISPLACEMENT_MICROMAP_FORMAT_1024_TRIANGLES_128_BYTES_NV = 3,
+    _1024_TRIANGLES_128_BYTES_NV = 3,
 }
 
 /// [`VkRayTracingLssIndexingModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingLssIndexingModeNV.html)
@@ -31131,7 +31107,7 @@ pub enum RayTracingLssIndexingModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_RAY_TRACING_LSS_INDEXING_MODE_LIST_NV")]
-    RAY_TRACING_LSS_INDEXING_MODE_LIST_NV = 0,
+    LIST_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracingLinearSweptSpheres`](Extension::NV_RayTracingLinearSweptSpheres)
@@ -31139,7 +31115,7 @@ pub enum RayTracingLssIndexingModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_RAY_TRACING_LSS_INDEXING_MODE_SUCCESSIVE_NV")]
-    RAY_TRACING_LSS_INDEXING_MODE_SUCCESSIVE_NV = 1,
+    SUCCESSIVE_NV = 1,
 }
 
 /// [`VkRayTracingLssPrimitiveEndCapsModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingLssPrimitiveEndCapsModeNV.html)
@@ -31163,7 +31139,7 @@ pub enum RayTracingLssPrimitiveEndCapsModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_RAY_TRACING_LSS_PRIMITIVE_END_CAPS_MODE_NONE_NV")]
-    RAY_TRACING_LSS_PRIMITIVE_END_CAPS_MODE_NONE_NV = 0,
+    NONE_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracingLinearSweptSpheres`](Extension::NV_RayTracingLinearSweptSpheres)
@@ -31171,7 +31147,7 @@ pub enum RayTracingLssPrimitiveEndCapsModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_RAY_TRACING_LSS_PRIMITIVE_END_CAPS_MODE_CHAINED_NV")]
-    RAY_TRACING_LSS_PRIMITIVE_END_CAPS_MODE_CHAINED_NV = 1,
+    CHAINED_NV = 1,
 }
 
 /// [`VkSubpassMergeStatusEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassMergeStatusEXT.html)
@@ -31197,7 +31173,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_MERGED_EXT")]
-    SUBPASS_MERGE_STATUS_MERGED_EXT = 0,
+    MERGED_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31205,7 +31181,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_DISALLOWED_EXT")]
-    SUBPASS_MERGE_STATUS_DISALLOWED_EXT = 1,
+    DISALLOWED_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31213,7 +31189,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_SIDE_EFFECTS_EXT")]
-    SUBPASS_MERGE_STATUS_NOT_MERGED_SIDE_EFFECTS_EXT = 2,
+    NOT_MERGED_SIDE_EFFECTS_EXT = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31221,7 +31197,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_SAMPLES_MISMATCH_EXT")]
-    SUBPASS_MERGE_STATUS_NOT_MERGED_SAMPLES_MISMATCH_EXT = 3,
+    NOT_MERGED_SAMPLES_MISMATCH_EXT = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31229,7 +31205,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_VIEWS_MISMATCH_EXT")]
-    SUBPASS_MERGE_STATUS_NOT_MERGED_VIEWS_MISMATCH_EXT = 4,
+    NOT_MERGED_VIEWS_MISMATCH_EXT = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31237,7 +31213,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_ALIASING_EXT")]
-    SUBPASS_MERGE_STATUS_NOT_MERGED_ALIASING_EXT = 5,
+    NOT_MERGED_ALIASING_EXT = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31245,7 +31221,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_DEPENDENCIES_EXT")]
-    SUBPASS_MERGE_STATUS_NOT_MERGED_DEPENDENCIES_EXT = 6,
+    NOT_MERGED_DEPENDENCIES_EXT = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31253,7 +31229,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_INCOMPATIBLE_INPUT_ATTACHMENT_EXT")]
-    SUBPASS_MERGE_STATUS_NOT_MERGED_INCOMPATIBLE_INPUT_ATTACHMENT_EXT = 7,
+    NOT_MERGED_INCOMPATIBLE_INPUT_ATTACHMENT_EXT = 7,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31261,7 +31237,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_TOO_MANY_ATTACHMENTS_EXT")]
-    SUBPASS_MERGE_STATUS_NOT_MERGED_TOO_MANY_ATTACHMENTS_EXT = 8,
+    NOT_MERGED_TOO_MANY_ATTACHMENTS_EXT = 8,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31269,7 +31245,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_INSUFFICIENT_STORAGE_EXT")]
-    SUBPASS_MERGE_STATUS_NOT_MERGED_INSUFFICIENT_STORAGE_EXT = 9,
+    NOT_MERGED_INSUFFICIENT_STORAGE_EXT = 9,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31277,7 +31253,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_DEPTH_STENCIL_COUNT_EXT")]
-    SUBPASS_MERGE_STATUS_NOT_MERGED_DEPTH_STENCIL_COUNT_EXT = 10,
+    NOT_MERGED_DEPTH_STENCIL_COUNT_EXT = 10,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31285,7 +31261,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_RESOLVE_ATTACHMENT_REUSE_EXT")]
-    SUBPASS_MERGE_STATUS_NOT_MERGED_RESOLVE_ATTACHMENT_REUSE_EXT = 11,
+    NOT_MERGED_RESOLVE_ATTACHMENT_REUSE_EXT = 11,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31293,7 +31269,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_SINGLE_SUBPASS_EXT")]
-    SUBPASS_MERGE_STATUS_NOT_MERGED_SINGLE_SUBPASS_EXT = 12,
+    NOT_MERGED_SINGLE_SUBPASS_EXT = 12,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
@@ -31301,7 +31277,7 @@ pub enum SubpassMergeStatusEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_UNSPECIFIED_EXT")]
-    SUBPASS_MERGE_STATUS_NOT_MERGED_UNSPECIFIED_EXT = 13,
+    NOT_MERGED_UNSPECIFIED_EXT = 13,
 }
 
 /// [`VkDirectDriverLoadingModeLUNARG`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectDriverLoadingModeLUNARG.html)
@@ -31325,7 +31301,7 @@ pub enum DirectDriverLoadingModeLUNARG {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DIRECT_DRIVER_LOADING_MODE_EXCLUSIVE_LUNARG")]
-    DIRECT_DRIVER_LOADING_MODE_EXCLUSIVE_LUNARG = 0,
+    EXCLUSIVE_LUNARG = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`LUNARG_DirectDriverLoading`](Extension::LUNARG_DirectDriverLoading)
@@ -31333,7 +31309,7 @@ pub enum DirectDriverLoadingModeLUNARG {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DIRECT_DRIVER_LOADING_MODE_INCLUSIVE_LUNARG")]
-    DIRECT_DRIVER_LOADING_MODE_INCLUSIVE_LUNARG = 1,
+    INCLUSIVE_LUNARG = 1,
 }
 
 /// [`VkTensorTilingARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorTilingARM.html)
@@ -31357,7 +31333,7 @@ pub enum TensorTilingARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TENSOR_TILING_OPTIMAL_ARM")]
-    TENSOR_TILING_OPTIMAL_ARM = 0,
+    OPTIMAL_ARM = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_Tensors`](Extension::ARM_Tensors)
@@ -31365,7 +31341,7 @@ pub enum TensorTilingARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TENSOR_TILING_LINEAR_ARM")]
-    TENSOR_TILING_LINEAR_ARM = 1,
+    LINEAR_ARM = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_TensorControls`](Extension::ARM_TensorControls)
@@ -31373,7 +31349,7 @@ pub enum TensorTilingARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TENSOR_TILING_BRICK_16_WIDE_ARM")]
-    TENSOR_TILING_BRICK_16_WIDE_ARM = 1000565000,
+    BRICK_16_WIDE_ARM = 1000565000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_TensorControls`](Extension::ARM_TensorControls)
@@ -31381,7 +31357,7 @@ pub enum TensorTilingARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TENSOR_TILING_BRICK_8_WIDE_ARM")]
-    TENSOR_TILING_BRICK_8_WIDE_ARM = 1000565001,
+    BRICK_8_WIDE_ARM = 1000565001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_TensorControls`](Extension::ARM_TensorControls)
@@ -31389,7 +31365,7 @@ pub enum TensorTilingARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TENSOR_TILING_BRICK_4_WIDE_ARM")]
-    TENSOR_TILING_BRICK_4_WIDE_ARM = 1000565002,
+    BRICK_4_WIDE_ARM = 1000565002,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_TensorControls`](Extension::ARM_TensorControls)
@@ -31397,7 +31373,7 @@ pub enum TensorTilingARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TENSOR_TILING_BLOCK_U_INTERLEAVED_ARM")]
-    TENSOR_TILING_BLOCK_U_INTERLEAVED_ARM = 1000565003,
+    BLOCK_U_INTERLEAVED_ARM = 1000565003,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_TensorControls`](Extension::ARM_TensorControls)
@@ -31405,7 +31381,7 @@ pub enum TensorTilingARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_TENSOR_TILING_BLOCK_U_INTERLEAVED_64K_ARM")]
-    TENSOR_TILING_BLOCK_U_INTERLEAVED_64K_ARM = 1000565004,
+    BLOCK_U_INTERLEAVED_64K_ARM = 1000565004,
 }
 
 /// [`VkOpticalFlowPerformanceLevelNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowPerformanceLevelNV.html)
@@ -31429,7 +31405,7 @@ pub enum OpticalFlowPerformanceLevelNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_PERFORMANCE_LEVEL_UNKNOWN_NV")]
-    OPTICAL_FLOW_PERFORMANCE_LEVEL_UNKNOWN_NV = 0,
+    UNKNOWN_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
@@ -31437,7 +31413,7 @@ pub enum OpticalFlowPerformanceLevelNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_PERFORMANCE_LEVEL_SLOW_NV")]
-    OPTICAL_FLOW_PERFORMANCE_LEVEL_SLOW_NV = 1,
+    SLOW_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
@@ -31445,7 +31421,7 @@ pub enum OpticalFlowPerformanceLevelNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_PERFORMANCE_LEVEL_MEDIUM_NV")]
-    OPTICAL_FLOW_PERFORMANCE_LEVEL_MEDIUM_NV = 2,
+    MEDIUM_NV = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
@@ -31453,7 +31429,7 @@ pub enum OpticalFlowPerformanceLevelNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_PERFORMANCE_LEVEL_FAST_NV")]
-    OPTICAL_FLOW_PERFORMANCE_LEVEL_FAST_NV = 3,
+    FAST_NV = 3,
 }
 
 /// [`VkOpticalFlowSessionBindingPointNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowSessionBindingPointNV.html)
@@ -31477,7 +31453,7 @@ pub enum OpticalFlowSessionBindingPointNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_UNKNOWN_NV")]
-    OPTICAL_FLOW_SESSION_BINDING_POINT_UNKNOWN_NV = 0,
+    UNKNOWN_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
@@ -31485,7 +31461,7 @@ pub enum OpticalFlowSessionBindingPointNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_INPUT_NV")]
-    OPTICAL_FLOW_SESSION_BINDING_POINT_INPUT_NV = 1,
+    INPUT_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
@@ -31493,7 +31469,7 @@ pub enum OpticalFlowSessionBindingPointNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_REFERENCE_NV")]
-    OPTICAL_FLOW_SESSION_BINDING_POINT_REFERENCE_NV = 2,
+    REFERENCE_NV = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
@@ -31501,7 +31477,7 @@ pub enum OpticalFlowSessionBindingPointNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_HINT_NV")]
-    OPTICAL_FLOW_SESSION_BINDING_POINT_HINT_NV = 3,
+    HINT_NV = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
@@ -31509,7 +31485,7 @@ pub enum OpticalFlowSessionBindingPointNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_FLOW_VECTOR_NV")]
-    OPTICAL_FLOW_SESSION_BINDING_POINT_FLOW_VECTOR_NV = 4,
+    FLOW_VECTOR_NV = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
@@ -31517,7 +31493,7 @@ pub enum OpticalFlowSessionBindingPointNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_BACKWARD_FLOW_VECTOR_NV")]
-    OPTICAL_FLOW_SESSION_BINDING_POINT_BACKWARD_FLOW_VECTOR_NV = 5,
+    BACKWARD_FLOW_VECTOR_NV = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
@@ -31525,7 +31501,7 @@ pub enum OpticalFlowSessionBindingPointNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_COST_NV")]
-    OPTICAL_FLOW_SESSION_BINDING_POINT_COST_NV = 6,
+    COST_NV = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
@@ -31533,7 +31509,7 @@ pub enum OpticalFlowSessionBindingPointNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_BACKWARD_COST_NV")]
-    OPTICAL_FLOW_SESSION_BINDING_POINT_BACKWARD_COST_NV = 7,
+    BACKWARD_COST_NV = 7,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
@@ -31541,7 +31517,7 @@ pub enum OpticalFlowSessionBindingPointNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_GLOBAL_FLOW_NV")]
-    OPTICAL_FLOW_SESSION_BINDING_POINT_GLOBAL_FLOW_NV = 8,
+    GLOBAL_FLOW_NV = 8,
 }
 
 /// [`VkAntiLagModeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAntiLagModeAMD.html)
@@ -31565,7 +31541,7 @@ pub enum AntiLagModeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ANTI_LAG_MODE_DRIVER_CONTROL_AMD")]
-    ANTI_LAG_MODE_DRIVER_CONTROL_AMD = 0,
+    DRIVER_CONTROL_AMD = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_AntiLag`](Extension::AMD_AntiLag)
@@ -31573,7 +31549,7 @@ pub enum AntiLagModeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ANTI_LAG_MODE_ON_AMD")]
-    ANTI_LAG_MODE_ON_AMD = 1,
+    ON_AMD = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_AntiLag`](Extension::AMD_AntiLag)
@@ -31581,7 +31557,7 @@ pub enum AntiLagModeAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ANTI_LAG_MODE_OFF_AMD")]
-    ANTI_LAG_MODE_OFF_AMD = 2,
+    OFF_AMD = 2,
 }
 
 /// [`VkAntiLagStageAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAntiLagStageAMD.html)
@@ -31605,7 +31581,7 @@ pub enum AntiLagStageAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ANTI_LAG_STAGE_INPUT_AMD")]
-    ANTI_LAG_STAGE_INPUT_AMD = 0,
+    INPUT_AMD = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMD_AntiLag`](Extension::AMD_AntiLag)
@@ -31613,7 +31589,7 @@ pub enum AntiLagStageAMD {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_ANTI_LAG_STAGE_PRESENT_AMD")]
-    ANTI_LAG_STAGE_PRESENT_AMD = 1,
+    PRESENT_AMD = 1,
 }
 
 /// [`VkCompressedTriangleFormatAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCompressedTriangleFormatAMDX.html)
@@ -31637,7 +31613,7 @@ pub enum CompressedTriangleFormatAMDX {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COMPRESSED_TRIANGLE_FORMAT_DGF1_AMDX")]
-    COMPRESSED_TRIANGLE_FORMAT_DGF1_AMDX = 0,
+    DGF1_AMDX = 0,
 }
 
 /// [`VkShaderCodeTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderCodeTypeEXT.html)
@@ -31661,7 +31637,7 @@ pub enum ShaderCodeTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADER_CODE_TYPE_BINARY_EXT")]
-    SHADER_CODE_TYPE_BINARY_EXT = 0,
+    BINARY_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ShaderObject`](Extension::EXT_ShaderObject)
@@ -31669,7 +31645,7 @@ pub enum ShaderCodeTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADER_CODE_TYPE_SPIRV_EXT")]
-    SHADER_CODE_TYPE_SPIRV_EXT = 1,
+    SPIRV_EXT = 1,
 }
 
 /// [`VkDepthClampModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDepthClampModeEXT.html)
@@ -31693,7 +31669,7 @@ pub enum DepthClampModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEPTH_CLAMP_MODE_VIEWPORT_RANGE_EXT")]
-    DEPTH_CLAMP_MODE_VIEWPORT_RANGE_EXT = 0,
+    VIEWPORT_RANGE_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DepthClampControl`](Extension::EXT_DepthClampControl)
@@ -31701,7 +31677,7 @@ pub enum DepthClampModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DEPTH_CLAMP_MODE_USER_DEFINED_RANGE_EXT")]
-    DEPTH_CLAMP_MODE_USER_DEFINED_RANGE_EXT = 1,
+    USER_DEFINED_RANGE_EXT = 1,
 }
 
 /// [`VkRayTracingInvocationReorderModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingInvocationReorderModeEXT.html)
@@ -31729,7 +31705,7 @@ pub enum RayTracingInvocationReorderModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_RAY_TRACING_INVOCATION_REORDER_MODE_NONE_EXT")]
-    RAY_TRACING_INVOCATION_REORDER_MODE_NONE_EXT = 0,
+    NONE_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_RayTracingInvocationReorder`](Extension::NV_RayTracingInvocationReorder)
@@ -31738,7 +31714,7 @@ pub enum RayTracingInvocationReorderModeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_RAY_TRACING_INVOCATION_REORDER_MODE_REORDER_EXT")]
-    RAY_TRACING_INVOCATION_REORDER_MODE_REORDER_EXT = 1,
+    REORDER_EXT = 1,
 }
 /// [`VkRayTracingInvocationReorderModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingInvocationReorderModeNV.html)
 ///
@@ -31748,13 +31724,11 @@ impl RayTracingInvocationReorderModeEXT {
     /// [`VK_RAY_TRACING_INVOCATION_REORDER_MODE_NONE_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_RAY_TRACING_INVOCATION_REORDER_MODE_NONE_NV.html)
     ///
     #[doc(alias = "VK_RAY_TRACING_INVOCATION_REORDER_MODE_NONE_NV")]
-    pub const RAY_TRACING_INVOCATION_REORDER_MODE_NONE_NV: Self =
-        Self::RAY_TRACING_INVOCATION_REORDER_MODE_NONE_EXT;
+    pub const NONE_NV: Self = Self::NONE_EXT;
     /// [`VK_RAY_TRACING_INVOCATION_REORDER_MODE_REORDER_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_RAY_TRACING_INVOCATION_REORDER_MODE_REORDER_NV.html)
     ///
     #[doc(alias = "VK_RAY_TRACING_INVOCATION_REORDER_MODE_REORDER_NV")]
-    pub const RAY_TRACING_INVOCATION_REORDER_MODE_REORDER_NV: Self =
-        Self::RAY_TRACING_INVOCATION_REORDER_MODE_REORDER_EXT;
+    pub const REORDER_NV: Self = Self::REORDER_EXT;
 }
 
 /// [`VkCooperativeVectorMatrixLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorMatrixLayoutNV.html)
@@ -31778,7 +31752,7 @@ pub enum CooperativeVectorMatrixLayoutNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_ROW_MAJOR_NV")]
-    COOPERATIVE_VECTOR_MATRIX_LAYOUT_ROW_MAJOR_NV = 0,
+    ROW_MAJOR_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
@@ -31786,7 +31760,7 @@ pub enum CooperativeVectorMatrixLayoutNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_COLUMN_MAJOR_NV")]
-    COOPERATIVE_VECTOR_MATRIX_LAYOUT_COLUMN_MAJOR_NV = 1,
+    COLUMN_MAJOR_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
@@ -31794,7 +31768,7 @@ pub enum CooperativeVectorMatrixLayoutNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_INFERENCING_OPTIMAL_NV")]
-    COOPERATIVE_VECTOR_MATRIX_LAYOUT_INFERENCING_OPTIMAL_NV = 2,
+    INFERENCING_OPTIMAL_NV = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
@@ -31802,7 +31776,7 @@ pub enum CooperativeVectorMatrixLayoutNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_TRAINING_OPTIMAL_NV")]
-    COOPERATIVE_VECTOR_MATRIX_LAYOUT_TRAINING_OPTIMAL_NV = 3,
+    TRAINING_OPTIMAL_NV = 3,
 }
 
 /// [`VkLayerSettingTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayerSettingTypeEXT.html)
@@ -31826,7 +31800,7 @@ pub enum LayerSettingTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_BOOL32_EXT")]
-    LAYER_SETTING_TYPE_BOOL32_EXT = 0,
+    BOOL32_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
@@ -31834,7 +31808,7 @@ pub enum LayerSettingTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_INT32_EXT")]
-    LAYER_SETTING_TYPE_INT32_EXT = 1,
+    INT32_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
@@ -31842,7 +31816,7 @@ pub enum LayerSettingTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_INT64_EXT")]
-    LAYER_SETTING_TYPE_INT64_EXT = 2,
+    INT64_EXT = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
@@ -31850,7 +31824,7 @@ pub enum LayerSettingTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_UINT32_EXT")]
-    LAYER_SETTING_TYPE_UINT32_EXT = 3,
+    UINT32_EXT = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
@@ -31858,7 +31832,7 @@ pub enum LayerSettingTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_UINT64_EXT")]
-    LAYER_SETTING_TYPE_UINT64_EXT = 4,
+    UINT64_EXT = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
@@ -31866,7 +31840,7 @@ pub enum LayerSettingTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_FLOAT32_EXT")]
-    LAYER_SETTING_TYPE_FLOAT32_EXT = 5,
+    FLOAT32_EXT = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
@@ -31874,7 +31848,7 @@ pub enum LayerSettingTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_FLOAT64_EXT")]
-    LAYER_SETTING_TYPE_FLOAT64_EXT = 6,
+    FLOAT64_EXT = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
@@ -31882,7 +31856,7 @@ pub enum LayerSettingTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_STRING_EXT")]
-    LAYER_SETTING_TYPE_STRING_EXT = 7,
+    STRING_EXT = 7,
 }
 
 /// [`VkLatencyMarkerNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencyMarkerNV.html)
@@ -31906,7 +31880,7 @@ pub enum LatencyMarkerNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LATENCY_MARKER_SIMULATION_START_NV")]
-    LATENCY_MARKER_SIMULATION_START_NV = 0,
+    SIMULATION_START_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
@@ -31914,7 +31888,7 @@ pub enum LatencyMarkerNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LATENCY_MARKER_SIMULATION_END_NV")]
-    LATENCY_MARKER_SIMULATION_END_NV = 1,
+    SIMULATION_END_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
@@ -31922,7 +31896,7 @@ pub enum LatencyMarkerNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LATENCY_MARKER_RENDERSUBMIT_START_NV")]
-    LATENCY_MARKER_RENDERSUBMIT_START_NV = 2,
+    RENDERSUBMIT_START_NV = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
@@ -31930,7 +31904,7 @@ pub enum LatencyMarkerNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LATENCY_MARKER_RENDERSUBMIT_END_NV")]
-    LATENCY_MARKER_RENDERSUBMIT_END_NV = 3,
+    RENDERSUBMIT_END_NV = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
@@ -31938,7 +31912,7 @@ pub enum LatencyMarkerNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LATENCY_MARKER_PRESENT_START_NV")]
-    LATENCY_MARKER_PRESENT_START_NV = 4,
+    PRESENT_START_NV = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
@@ -31946,7 +31920,7 @@ pub enum LatencyMarkerNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LATENCY_MARKER_PRESENT_END_NV")]
-    LATENCY_MARKER_PRESENT_END_NV = 5,
+    PRESENT_END_NV = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
@@ -31954,7 +31928,7 @@ pub enum LatencyMarkerNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LATENCY_MARKER_INPUT_SAMPLE_NV")]
-    LATENCY_MARKER_INPUT_SAMPLE_NV = 6,
+    INPUT_SAMPLE_NV = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
@@ -31962,7 +31936,7 @@ pub enum LatencyMarkerNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LATENCY_MARKER_TRIGGER_FLASH_NV")]
-    LATENCY_MARKER_TRIGGER_FLASH_NV = 7,
+    TRIGGER_FLASH_NV = 7,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
@@ -31970,7 +31944,7 @@ pub enum LatencyMarkerNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LATENCY_MARKER_OUT_OF_BAND_RENDERSUBMIT_START_NV")]
-    LATENCY_MARKER_OUT_OF_BAND_RENDERSUBMIT_START_NV = 8,
+    OUT_OF_BAND_RENDERSUBMIT_START_NV = 8,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
@@ -31978,7 +31952,7 @@ pub enum LatencyMarkerNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LATENCY_MARKER_OUT_OF_BAND_RENDERSUBMIT_END_NV")]
-    LATENCY_MARKER_OUT_OF_BAND_RENDERSUBMIT_END_NV = 9,
+    OUT_OF_BAND_RENDERSUBMIT_END_NV = 9,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
@@ -31986,7 +31960,7 @@ pub enum LatencyMarkerNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LATENCY_MARKER_OUT_OF_BAND_PRESENT_START_NV")]
-    LATENCY_MARKER_OUT_OF_BAND_PRESENT_START_NV = 10,
+    OUT_OF_BAND_PRESENT_START_NV = 10,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
@@ -31994,7 +31968,7 @@ pub enum LatencyMarkerNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LATENCY_MARKER_OUT_OF_BAND_PRESENT_END_NV")]
-    LATENCY_MARKER_OUT_OF_BAND_PRESENT_END_NV = 11,
+    OUT_OF_BAND_PRESENT_END_NV = 11,
 }
 
 /// [`VkOutOfBandQueueTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOutOfBandQueueTypeNV.html)
@@ -32018,7 +31992,7 @@ pub enum OutOfBandQueueTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OUT_OF_BAND_QUEUE_TYPE_RENDER_NV")]
-    OUT_OF_BAND_QUEUE_TYPE_RENDER_NV = 0,
+    RENDER_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
@@ -32026,7 +32000,7 @@ pub enum OutOfBandQueueTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_OUT_OF_BAND_QUEUE_TYPE_PRESENT_NV")]
-    OUT_OF_BAND_QUEUE_TYPE_PRESENT_NV = 1,
+    PRESENT_NV = 1,
 }
 
 /// [`VkDataGraphPipelineSessionBindPointARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionBindPointARM.html)
@@ -32050,7 +32024,7 @@ pub enum DataGraphPipelineSessionBindPointARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_SESSION_BIND_POINT_TRANSIENT_ARM")]
-    DATA_GRAPH_PIPELINE_SESSION_BIND_POINT_TRANSIENT_ARM = 0,
+    TRANSIENT_ARM = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
@@ -32058,7 +32032,7 @@ pub enum DataGraphPipelineSessionBindPointARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_SESSION_BIND_POINT_OPTICAL_FLOW_CACHE_ARM")]
-    DATA_GRAPH_PIPELINE_SESSION_BIND_POINT_OPTICAL_FLOW_CACHE_ARM = 1000631001,
+    OPTICAL_FLOW_CACHE_ARM = 1000631001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphNeuralAcceleratorStatistics`](Extension::ARM_DataGraphNeuralAcceleratorStatistics)
@@ -32066,7 +32040,7 @@ pub enum DataGraphPipelineSessionBindPointARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_SESSION_BIND_POINT_NEURAL_ACCELERATOR_STATISTICS_ARM")]
-    DATA_GRAPH_PIPELINE_SESSION_BIND_POINT_NEURAL_ACCELERATOR_STATISTICS_ARM = 1000676000,
+    NEURAL_ACCELERATOR_STATISTICS_ARM = 1000676000,
 }
 
 /// [`VkDataGraphPipelineSessionBindPointTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionBindPointTypeARM.html)
@@ -32092,7 +32066,7 @@ pub enum DataGraphPipelineSessionBindPointTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_SESSION_BIND_POINT_TYPE_MEMORY_ARM")]
-    DATA_GRAPH_PIPELINE_SESSION_BIND_POINT_TYPE_MEMORY_ARM = 0,
+    MEMORY_ARM = 0,
 }
 
 /// [`VkDataGraphPipelinePropertyARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelinePropertyARM.html)
@@ -32116,7 +32090,7 @@ pub enum DataGraphPipelinePropertyARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_PROPERTY_CREATION_LOG_ARM")]
-    DATA_GRAPH_PIPELINE_PROPERTY_CREATION_LOG_ARM = 0,
+    CREATION_LOG_ARM = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraph`](Extension::ARM_DataGraph)
@@ -32124,7 +32098,7 @@ pub enum DataGraphPipelinePropertyARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_PROPERTY_IDENTIFIER_ARM")]
-    DATA_GRAPH_PIPELINE_PROPERTY_IDENTIFIER_ARM = 1,
+    IDENTIFIER_ARM = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphNeuralAcceleratorStatistics`](Extension::ARM_DataGraphNeuralAcceleratorStatistics)
@@ -32132,7 +32106,7 @@ pub enum DataGraphPipelinePropertyARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_PROPERTY_NEURAL_ACCELERATOR_DEBUG_DATABASE_ARM")]
-    DATA_GRAPH_PIPELINE_PROPERTY_NEURAL_ACCELERATOR_DEBUG_DATABASE_ARM = 1000676000,
+    NEURAL_ACCELERATOR_DEBUG_DATABASE_ARM = 1000676000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphNeuralAcceleratorStatistics`](Extension::ARM_DataGraphNeuralAcceleratorStatistics)
@@ -32140,7 +32114,7 @@ pub enum DataGraphPipelinePropertyARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_PROPERTY_NEURAL_ACCELERATOR_STATISTICS_INFO_ARM")]
-    DATA_GRAPH_PIPELINE_PROPERTY_NEURAL_ACCELERATOR_STATISTICS_INFO_ARM = 1000676001,
+    NEURAL_ACCELERATOR_STATISTICS_INFO_ARM = 1000676001,
 }
 
 /// [`VkPhysicalDeviceDataGraphProcessingEngineTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphProcessingEngineTypeARM.html)
@@ -32164,7 +32138,7 @@ pub enum PhysicalDeviceDataGraphProcessingEngineTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_DATA_GRAPH_PROCESSING_ENGINE_TYPE_DEFAULT_ARM")]
-    PHYSICAL_DEVICE_DATA_GRAPH_PROCESSING_ENGINE_TYPE_DEFAULT_ARM = 0,
+    DEFAULT_ARM = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`QCOM_DataGraphModel`](Extension::QCOM_DataGraphModel)
@@ -32172,7 +32146,7 @@ pub enum PhysicalDeviceDataGraphProcessingEngineTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_DATA_GRAPH_PROCESSING_ENGINE_TYPE_NEURAL_QCOM")]
-    PHYSICAL_DEVICE_DATA_GRAPH_PROCESSING_ENGINE_TYPE_NEURAL_QCOM = 1000629000,
+    NEURAL_QCOM = 1000629000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`QCOM_DataGraphModel`](Extension::QCOM_DataGraphModel)
@@ -32180,7 +32154,7 @@ pub enum PhysicalDeviceDataGraphProcessingEngineTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_DATA_GRAPH_PROCESSING_ENGINE_TYPE_COMPUTE_QCOM")]
-    PHYSICAL_DEVICE_DATA_GRAPH_PROCESSING_ENGINE_TYPE_COMPUTE_QCOM = 1000629001,
+    COMPUTE_QCOM = 1000629001,
 }
 
 /// [`VkPhysicalDeviceDataGraphOperationTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphOperationTypeARM.html)
@@ -32206,7 +32180,7 @@ pub enum PhysicalDeviceDataGraphOperationTypeARM {
     #[doc(
         alias = "VK_PHYSICAL_DEVICE_DATA_GRAPH_OPERATION_TYPE_SPIRV_EXTENDED_INSTRUCTION_SET_ARM"
     )]
-    PHYSICAL_DEVICE_DATA_GRAPH_OPERATION_TYPE_SPIRV_EXTENDED_INSTRUCTION_SET_ARM = 0,
+    SPIRV_EXTENDED_INSTRUCTION_SET_ARM = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`QCOM_DataGraphModel`](Extension::QCOM_DataGraphModel)
@@ -32214,7 +32188,7 @@ pub enum PhysicalDeviceDataGraphOperationTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_DATA_GRAPH_OPERATION_TYPE_NEURAL_MODEL_QCOM")]
-    PHYSICAL_DEVICE_DATA_GRAPH_OPERATION_TYPE_NEURAL_MODEL_QCOM = 1000629000,
+    NEURAL_MODEL_QCOM = 1000629000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`QCOM_DataGraphModel`](Extension::QCOM_DataGraphModel)
@@ -32222,7 +32196,7 @@ pub enum PhysicalDeviceDataGraphOperationTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_DATA_GRAPH_OPERATION_TYPE_BUILTIN_MODEL_QCOM")]
-    PHYSICAL_DEVICE_DATA_GRAPH_OPERATION_TYPE_BUILTIN_MODEL_QCOM = 1000629001,
+    BUILTIN_MODEL_QCOM = 1000629001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
@@ -32230,7 +32204,7 @@ pub enum PhysicalDeviceDataGraphOperationTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_DATA_GRAPH_OPERATION_TYPE_OPTICAL_FLOW_ARM")]
-    PHYSICAL_DEVICE_DATA_GRAPH_OPERATION_TYPE_OPTICAL_FLOW_ARM = 1000631000,
+    OPTICAL_FLOW_ARM = 1000631000,
 }
 
 /// [`VkDataGraphTOSALevelARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphTOSALevelARM.html)
@@ -32256,7 +32230,7 @@ pub enum DataGraphTOSALevelARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_TOSA_LEVEL_NONE_ARM")]
-    DATA_GRAPH_TOSA_LEVEL_NONE_ARM = 0,
+    NONE_ARM = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphInstructionSetTosa`](Extension::ARM_DataGraphInstructionSetTosa)
@@ -32264,7 +32238,7 @@ pub enum DataGraphTOSALevelARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_TOSA_LEVEL_8K_ARM")]
-    DATA_GRAPH_TOSA_LEVEL_8K_ARM = 1,
+    _8K_ARM = 1,
 }
 
 /// [`VkBlockMatchWindowCompareModeQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlockMatchWindowCompareModeQCOM.html)
@@ -32288,7 +32262,7 @@ pub enum BlockMatchWindowCompareModeQCOM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_BLOCK_MATCH_WINDOW_COMPARE_MODE_MIN_QCOM")]
-    BLOCK_MATCH_WINDOW_COMPARE_MODE_MIN_QCOM = 0,
+    MIN_QCOM = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`QCOM_ImageProcessing2`](Extension::QCOM_ImageProcessing2)
@@ -32296,7 +32270,7 @@ pub enum BlockMatchWindowCompareModeQCOM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_BLOCK_MATCH_WINDOW_COMPARE_MODE_MAX_QCOM")]
-    BLOCK_MATCH_WINDOW_COMPARE_MODE_MAX_QCOM = 1,
+    MAX_QCOM = 1,
 }
 
 /// [`VkCubicFilterWeightsQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCubicFilterWeightsQCOM.html)
@@ -32320,7 +32294,7 @@ pub enum CubicFilterWeightsQCOM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CUBIC_FILTER_WEIGHTS_CATMULL_ROM_QCOM")]
-    CUBIC_FILTER_WEIGHTS_CATMULL_ROM_QCOM = 0,
+    CATMULL_ROM_QCOM = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`QCOM_FilterCubicWeights`](Extension::QCOM_FilterCubicWeights)
@@ -32328,7 +32302,7 @@ pub enum CubicFilterWeightsQCOM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CUBIC_FILTER_WEIGHTS_ZERO_TANGENT_CARDINAL_QCOM")]
-    CUBIC_FILTER_WEIGHTS_ZERO_TANGENT_CARDINAL_QCOM = 1,
+    ZERO_TANGENT_CARDINAL_QCOM = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`QCOM_FilterCubicWeights`](Extension::QCOM_FilterCubicWeights)
@@ -32336,7 +32310,7 @@ pub enum CubicFilterWeightsQCOM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CUBIC_FILTER_WEIGHTS_B_SPLINE_QCOM")]
-    CUBIC_FILTER_WEIGHTS_B_SPLINE_QCOM = 2,
+    B_SPLINE_QCOM = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`QCOM_FilterCubicWeights`](Extension::QCOM_FilterCubicWeights)
@@ -32344,7 +32318,7 @@ pub enum CubicFilterWeightsQCOM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CUBIC_FILTER_WEIGHTS_MITCHELL_NETRAVALI_QCOM")]
-    CUBIC_FILTER_WEIGHTS_MITCHELL_NETRAVALI_QCOM = 3,
+    MITCHELL_NETRAVALI_QCOM = 3,
 }
 
 /// [`VkLayeredDriverUnderlyingApiMSFT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayeredDriverUnderlyingApiMSFT.html)
@@ -32370,7 +32344,7 @@ pub enum LayeredDriverUnderlyingApiMSFT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LAYERED_DRIVER_UNDERLYING_API_NONE_MSFT")]
-    LAYERED_DRIVER_UNDERLYING_API_NONE_MSFT = 0,
+    NONE_MSFT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`MSFT_LayeredDriver`](Extension::MSFT_LayeredDriver)
@@ -32378,7 +32352,7 @@ pub enum LayeredDriverUnderlyingApiMSFT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_LAYERED_DRIVER_UNDERLYING_API_D3D12_MSFT")]
-    LAYERED_DRIVER_UNDERLYING_API_D3D12_MSFT = 1,
+    D3D12_MSFT = 1,
 }
 
 /// [`VkDisplaySurfaceStereoTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplaySurfaceStereoTypeNV.html)
@@ -32402,7 +32376,7 @@ pub enum DisplaySurfaceStereoTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISPLAY_SURFACE_STEREO_TYPE_NONE_NV")]
-    DISPLAY_SURFACE_STEREO_TYPE_NONE_NV = 0,
+    NONE_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplayStereo`](Extension::NV_DisplayStereo)
@@ -32410,7 +32384,7 @@ pub enum DisplaySurfaceStereoTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISPLAY_SURFACE_STEREO_TYPE_ONBOARD_DIN_NV")]
-    DISPLAY_SURFACE_STEREO_TYPE_ONBOARD_DIN_NV = 1,
+    ONBOARD_DIN_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplayStereo`](Extension::NV_DisplayStereo)
@@ -32418,7 +32392,7 @@ pub enum DisplaySurfaceStereoTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISPLAY_SURFACE_STEREO_TYPE_HDMI_3D_NV")]
-    DISPLAY_SURFACE_STEREO_TYPE_HDMI_3D_NV = 2,
+    HDMI_3D_NV = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplayStereo`](Extension::NV_DisplayStereo)
@@ -32426,7 +32400,7 @@ pub enum DisplaySurfaceStereoTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DISPLAY_SURFACE_STEREO_TYPE_INBAND_DISPLAYPORT_NV")]
-    DISPLAY_SURFACE_STEREO_TYPE_INBAND_DISPLAYPORT_NV = 3,
+    INBAND_DISPLAYPORT_NV = 3,
 }
 
 /// [`VkClusterAccelerationStructureTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureTypeNV.html)
@@ -32450,7 +32424,7 @@ pub enum ClusterAccelerationStructureTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_TYPE_CLUSTERS_BOTTOM_LEVEL_NV")]
-    CLUSTER_ACCELERATION_STRUCTURE_TYPE_CLUSTERS_BOTTOM_LEVEL_NV = 0,
+    CLUSTERS_BOTTOM_LEVEL_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
@@ -32458,7 +32432,7 @@ pub enum ClusterAccelerationStructureTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_TYPE_TRIANGLE_CLUSTER_NV")]
-    CLUSTER_ACCELERATION_STRUCTURE_TYPE_TRIANGLE_CLUSTER_NV = 1,
+    TRIANGLE_CLUSTER_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
@@ -32466,7 +32440,7 @@ pub enum ClusterAccelerationStructureTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_TYPE_TRIANGLE_CLUSTER_TEMPLATE_NV")]
-    CLUSTER_ACCELERATION_STRUCTURE_TYPE_TRIANGLE_CLUSTER_TEMPLATE_NV = 2,
+    TRIANGLE_CLUSTER_TEMPLATE_NV = 2,
 }
 
 /// [`VkClusterAccelerationStructureOpTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureOpTypeNV.html)
@@ -32490,7 +32464,7 @@ pub enum ClusterAccelerationStructureOpTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_MOVE_OBJECTS_NV")]
-    CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_MOVE_OBJECTS_NV = 0,
+    MOVE_OBJECTS_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
@@ -32498,7 +32472,7 @@ pub enum ClusterAccelerationStructureOpTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_BUILD_CLUSTERS_BOTTOM_LEVEL_NV")]
-    CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_BUILD_CLUSTERS_BOTTOM_LEVEL_NV = 1,
+    BUILD_CLUSTERS_BOTTOM_LEVEL_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
@@ -32506,7 +32480,7 @@ pub enum ClusterAccelerationStructureOpTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_BUILD_TRIANGLE_CLUSTER_NV")]
-    CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_BUILD_TRIANGLE_CLUSTER_NV = 2,
+    BUILD_TRIANGLE_CLUSTER_NV = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
@@ -32514,7 +32488,7 @@ pub enum ClusterAccelerationStructureOpTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_BUILD_TRIANGLE_CLUSTER_TEMPLATE_NV")]
-    CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_BUILD_TRIANGLE_CLUSTER_TEMPLATE_NV = 3,
+    BUILD_TRIANGLE_CLUSTER_TEMPLATE_NV = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
@@ -32522,7 +32496,7 @@ pub enum ClusterAccelerationStructureOpTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_INSTANTIATE_TRIANGLE_CLUSTER_NV")]
-    CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_INSTANTIATE_TRIANGLE_CLUSTER_NV = 4,
+    INSTANTIATE_TRIANGLE_CLUSTER_NV = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
@@ -32530,7 +32504,7 @@ pub enum ClusterAccelerationStructureOpTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_GET_CLUSTER_TEMPLATE_INDICES_NV")]
-    CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_GET_CLUSTER_TEMPLATE_INDICES_NV = 5,
+    GET_CLUSTER_TEMPLATE_INDICES_NV = 5,
 }
 
 /// [`VkClusterAccelerationStructureOpModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureOpModeNV.html)
@@ -32554,7 +32528,7 @@ pub enum ClusterAccelerationStructureOpModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_MODE_IMPLICIT_DESTINATIONS_NV")]
-    CLUSTER_ACCELERATION_STRUCTURE_OP_MODE_IMPLICIT_DESTINATIONS_NV = 0,
+    IMPLICIT_DESTINATIONS_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
@@ -32562,7 +32536,7 @@ pub enum ClusterAccelerationStructureOpModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_MODE_EXPLICIT_DESTINATIONS_NV")]
-    CLUSTER_ACCELERATION_STRUCTURE_OP_MODE_EXPLICIT_DESTINATIONS_NV = 1,
+    EXPLICIT_DESTINATIONS_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
@@ -32570,7 +32544,7 @@ pub enum ClusterAccelerationStructureOpModeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_MODE_COMPUTE_SIZES_NV")]
-    CLUSTER_ACCELERATION_STRUCTURE_OP_MODE_COMPUTE_SIZES_NV = 2,
+    COMPUTE_SIZES_NV = 2,
 }
 
 /// [`VkPartitionedAccelerationStructureOpTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureOpTypeNV.html)
@@ -32594,7 +32568,7 @@ pub enum PartitionedAccelerationStructureOpTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PARTITIONED_ACCELERATION_STRUCTURE_OP_TYPE_WRITE_INSTANCE_NV")]
-    PARTITIONED_ACCELERATION_STRUCTURE_OP_TYPE_WRITE_INSTANCE_NV = 0,
+    WRITE_INSTANCE_NV = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_PartitionedAccelerationStructure`](Extension::NV_PartitionedAccelerationStructure)
@@ -32602,7 +32576,7 @@ pub enum PartitionedAccelerationStructureOpTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PARTITIONED_ACCELERATION_STRUCTURE_OP_TYPE_UPDATE_INSTANCE_NV")]
-    PARTITIONED_ACCELERATION_STRUCTURE_OP_TYPE_UPDATE_INSTANCE_NV = 1,
+    UPDATE_INSTANCE_NV = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_PartitionedAccelerationStructure`](Extension::NV_PartitionedAccelerationStructure)
@@ -32610,7 +32584,7 @@ pub enum PartitionedAccelerationStructureOpTypeNV {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_PARTITIONED_ACCELERATION_STRUCTURE_OP_TYPE_WRITE_PARTITION_TRANSLATION_NV")]
-    PARTITIONED_ACCELERATION_STRUCTURE_OP_TYPE_WRITE_PARTITION_TRANSLATION_NV = 2,
+    WRITE_PARTITION_TRANSLATION_NV = 2,
 }
 
 /// [`VkIndirectExecutionSetInfoTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetInfoTypeEXT.html)
@@ -32634,7 +32608,7 @@ pub enum IndirectExecutionSetInfoTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_EXECUTION_SET_INFO_TYPE_PIPELINES_EXT")]
-    INDIRECT_EXECUTION_SET_INFO_TYPE_PIPELINES_EXT = 0,
+    PIPELINES_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
@@ -32642,7 +32616,7 @@ pub enum IndirectExecutionSetInfoTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_EXECUTION_SET_INFO_TYPE_SHADER_OBJECTS_EXT")]
-    INDIRECT_EXECUTION_SET_INFO_TYPE_SHADER_OBJECTS_EXT = 1,
+    SHADER_OBJECTS_EXT = 1,
 }
 
 /// [`VkIndirectCommandsTokenTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsTokenTypeEXT.html)
@@ -32666,7 +32640,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_EXECUTION_SET_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_EXECUTION_SET_EXT = 0,
+    EXECUTION_SET_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
@@ -32674,7 +32648,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_PUSH_CONSTANT_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_PUSH_CONSTANT_EXT = 1,
+    PUSH_CONSTANT_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
@@ -32682,7 +32656,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_SEQUENCE_INDEX_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_SEQUENCE_INDEX_EXT = 2,
+    SEQUENCE_INDEX_EXT = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
@@ -32690,7 +32664,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_INDEX_BUFFER_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_INDEX_BUFFER_EXT = 3,
+    INDEX_BUFFER_EXT = 3,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
@@ -32698,7 +32672,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_VERTEX_BUFFER_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_VERTEX_BUFFER_EXT = 4,
+    VERTEX_BUFFER_EXT = 4,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
@@ -32706,7 +32680,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_INDEXED_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_INDEXED_EXT = 5,
+    DRAW_INDEXED_EXT = 5,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
@@ -32714,7 +32688,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_EXT = 6,
+    DRAW_EXT = 6,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
@@ -32722,7 +32696,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_INDEXED_COUNT_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_INDEXED_COUNT_EXT = 7,
+    DRAW_INDEXED_COUNT_EXT = 7,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
@@ -32730,7 +32704,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_COUNT_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_COUNT_EXT = 8,
+    DRAW_COUNT_EXT = 8,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
@@ -32738,7 +32712,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DISPATCH_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DISPATCH_EXT = 9,
+    DISPATCH_EXT = 9,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -32746,7 +32720,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_PUSH_DATA_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_PUSH_DATA_EXT = 1000135000,
+    PUSH_DATA_EXT = 1000135000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
@@ -32754,7 +32728,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_PUSH_DATA_SEQUENCE_INDEX_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_PUSH_DATA_SEQUENCE_INDEX_EXT = 1000135001,
+    PUSH_DATA_SEQUENCE_INDEX_EXT = 1000135001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_MeshShader`](Extension::NV_MeshShader)
@@ -32762,7 +32736,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_MESH_TASKS_NV_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_MESH_TASKS_NV_EXT = 1000202002,
+    DRAW_MESH_TASKS_NV_EXT = 1000202002,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_MeshShader`](Extension::NV_MeshShader)
@@ -32770,7 +32744,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_MESH_TASKS_COUNT_NV_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_MESH_TASKS_COUNT_NV_EXT = 1000202003,
+    DRAW_MESH_TASKS_COUNT_NV_EXT = 1000202003,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_MeshShader`](Extension::EXT_MeshShader)
@@ -32778,7 +32752,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_MESH_TASKS_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_MESH_TASKS_EXT = 1000328000,
+    DRAW_MESH_TASKS_EXT = 1000328000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_MeshShader`](Extension::EXT_MeshShader)
@@ -32786,7 +32760,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_MESH_TASKS_COUNT_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_MESH_TASKS_COUNT_EXT = 1000328001,
+    DRAW_MESH_TASKS_COUNT_EXT = 1000328001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_RayTracingMaintenance1`](Extension::KHR_RayTracingMaintenance1)
@@ -32794,7 +32768,7 @@ pub enum IndirectCommandsTokenTypeEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_TRACE_RAYS2_EXT")]
-    INDIRECT_COMMANDS_TOKEN_TYPE_TRACE_RAYS2_EXT = 1000386004,
+    TRACE_RAYS2_EXT = 1000386004,
 }
 
 /// [`VkDataGraphModelCacheTypeQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphModelCacheTypeQCOM.html)
@@ -32818,7 +32792,7 @@ pub enum DataGraphModelCacheTypeQCOM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_MODEL_CACHE_TYPE_GENERIC_BINARY_QCOM")]
-    DATA_GRAPH_MODEL_CACHE_TYPE_GENERIC_BINARY_QCOM = 0,
+    GENERIC_BINARY_QCOM = 0,
 }
 
 /// [`VkDataGraphOpticalFlowPerformanceLevelARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowPerformanceLevelARM.html)
@@ -32842,7 +32816,7 @@ pub enum DataGraphOpticalFlowPerformanceLevelARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_PERFORMANCE_LEVEL_UNKNOWN_ARM")]
-    DATA_GRAPH_OPTICAL_FLOW_PERFORMANCE_LEVEL_UNKNOWN_ARM = 0,
+    UNKNOWN_ARM = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
@@ -32850,7 +32824,7 @@ pub enum DataGraphOpticalFlowPerformanceLevelARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_PERFORMANCE_LEVEL_SLOW_ARM")]
-    DATA_GRAPH_OPTICAL_FLOW_PERFORMANCE_LEVEL_SLOW_ARM = 1,
+    SLOW_ARM = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
@@ -32858,7 +32832,7 @@ pub enum DataGraphOpticalFlowPerformanceLevelARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_PERFORMANCE_LEVEL_MEDIUM_ARM")]
-    DATA_GRAPH_OPTICAL_FLOW_PERFORMANCE_LEVEL_MEDIUM_ARM = 2,
+    MEDIUM_ARM = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
@@ -32866,7 +32840,7 @@ pub enum DataGraphOpticalFlowPerformanceLevelARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_PERFORMANCE_LEVEL_FAST_ARM")]
-    DATA_GRAPH_OPTICAL_FLOW_PERFORMANCE_LEVEL_FAST_ARM = 3,
+    FAST_ARM = 3,
 }
 
 /// [`VkDataGraphPipelineNodeTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineNodeTypeARM.html)
@@ -32890,7 +32864,7 @@ pub enum DataGraphPipelineNodeTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_NODE_TYPE_OPTICAL_FLOW_ARM")]
-    DATA_GRAPH_PIPELINE_NODE_TYPE_OPTICAL_FLOW_ARM = 1000631000,
+    OPTICAL_FLOW_ARM = 1000631000,
 }
 
 /// [`VkDataGraphPipelineNodeConnectionTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineNodeConnectionTypeARM.html)
@@ -32914,7 +32888,7 @@ pub enum DataGraphPipelineNodeConnectionTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_INPUT_ARM")]
-    DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_INPUT_ARM = 1000631000,
+    OPTICAL_FLOW_INPUT_ARM = 1000631000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
@@ -32922,7 +32896,7 @@ pub enum DataGraphPipelineNodeConnectionTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_REFERENCE_ARM")]
-    DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_REFERENCE_ARM = 1000631001,
+    OPTICAL_FLOW_REFERENCE_ARM = 1000631001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
@@ -32930,7 +32904,7 @@ pub enum DataGraphPipelineNodeConnectionTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_HINT_ARM")]
-    DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_HINT_ARM = 1000631002,
+    OPTICAL_FLOW_HINT_ARM = 1000631002,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
@@ -32938,7 +32912,7 @@ pub enum DataGraphPipelineNodeConnectionTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_FLOW_VECTOR_ARM")]
-    DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_FLOW_VECTOR_ARM = 1000631003,
+    OPTICAL_FLOW_FLOW_VECTOR_ARM = 1000631003,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
@@ -32946,7 +32920,7 @@ pub enum DataGraphPipelineNodeConnectionTypeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_COST_ARM")]
-    DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_COST_ARM = 1000631004,
+    OPTICAL_FLOW_COST_ARM = 1000631004,
 }
 
 /// [`VkThrottleHintTypeSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkThrottleHintTypeSEC.html)
@@ -32970,7 +32944,7 @@ pub enum ThrottleHintTypeSEC {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_THROTTLE_HINT_TYPE_DEFAULT_SEC")]
-    THROTTLE_HINT_TYPE_DEFAULT_SEC = 0,
+    DEFAULT_SEC = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`SEC_ThrottleHint`](Extension::SEC_ThrottleHint)
@@ -32978,7 +32952,7 @@ pub enum ThrottleHintTypeSEC {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_THROTTLE_HINT_TYPE_LOW_SEC")]
-    THROTTLE_HINT_TYPE_LOW_SEC = 1,
+    LOW_SEC = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`SEC_ThrottleHint`](Extension::SEC_ThrottleHint)
@@ -32986,7 +32960,7 @@ pub enum ThrottleHintTypeSEC {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_THROTTLE_HINT_TYPE_HIGH_SEC")]
-    THROTTLE_HINT_TYPE_HIGH_SEC = 2,
+    HIGH_SEC = 2,
 }
 
 /// [`VkNeuralAcceleratorStatisticsModeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkNeuralAcceleratorStatisticsModeARM.html)
@@ -33010,7 +32984,7 @@ pub enum NeuralAcceleratorStatisticsModeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_NEURAL_ACCELERATOR_STATISTICS_MODE_DISABLED_ARM")]
-    NEURAL_ACCELERATOR_STATISTICS_MODE_DISABLED_ARM = 0,
+    DISABLED_ARM = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphNeuralAcceleratorStatistics`](Extension::ARM_DataGraphNeuralAcceleratorStatistics)
@@ -33018,7 +32992,7 @@ pub enum NeuralAcceleratorStatisticsModeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_NEURAL_ACCELERATOR_STATISTICS_MODE_STATISTICS0_ARM")]
-    NEURAL_ACCELERATOR_STATISTICS_MODE_STATISTICS0_ARM = 1,
+    STATISTICS0_ARM = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`ARM_DataGraphNeuralAcceleratorStatistics`](Extension::ARM_DataGraphNeuralAcceleratorStatistics)
@@ -33026,7 +33000,7 @@ pub enum NeuralAcceleratorStatisticsModeARM {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_NEURAL_ACCELERATOR_STATISTICS_MODE_STATISTICS1_ARM")]
-    NEURAL_ACCELERATOR_STATISTICS_MODE_STATISTICS1_ARM = 2,
+    STATISTICS1_ARM = 2,
 }
 
 /// [`VkImageTilingControlEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageTilingControlEXT.html)
@@ -33050,7 +33024,7 @@ pub enum ImageTilingControlEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_IMAGE_TILING_CONTROL_DEFAULT_EXT")]
-    IMAGE_TILING_CONTROL_DEFAULT_EXT = 0,
+    DEFAULT_EXT = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ImageTilingControl`](Extension::EXT_ImageTilingControl)
@@ -33058,7 +33032,7 @@ pub enum ImageTilingControlEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_IMAGE_TILING_CONTROL_MIN_SIZE_EXT")]
-    IMAGE_TILING_CONTROL_MIN_SIZE_EXT = 1,
+    MIN_SIZE_EXT = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ImageTilingControl`](Extension::EXT_ImageTilingControl)
@@ -33066,7 +33040,7 @@ pub enum ImageTilingControlEXT {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_IMAGE_TILING_CONTROL_MAX_PERFORMANCE_EXT")]
-    IMAGE_TILING_CONTROL_MAX_PERFORMANCE_EXT = 2,
+    MAX_PERFORMANCE_EXT = 2,
 }
 
 /// [`VkBuildAccelerationStructureModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildAccelerationStructureModeKHR.html)
@@ -33090,7 +33064,7 @@ pub enum BuildAccelerationStructureModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_MODE_BUILD_KHR")]
-    BUILD_ACCELERATION_STRUCTURE_MODE_BUILD_KHR = 0,
+    BUILD_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
@@ -33098,7 +33072,7 @@ pub enum BuildAccelerationStructureModeKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_MODE_UPDATE_KHR")]
-    BUILD_ACCELERATION_STRUCTURE_MODE_UPDATE_KHR = 1,
+    UPDATE_KHR = 1,
 }
 
 /// [`VkShaderGroupShaderKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderGroupShaderKHR.html)
@@ -33122,7 +33096,7 @@ pub enum ShaderGroupShaderKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADER_GROUP_SHADER_GENERAL_KHR")]
-    SHADER_GROUP_SHADER_GENERAL_KHR = 0,
+    GENERAL_KHR = 0,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
@@ -33130,7 +33104,7 @@ pub enum ShaderGroupShaderKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADER_GROUP_SHADER_CLOSEST_HIT_KHR")]
-    SHADER_GROUP_SHADER_CLOSEST_HIT_KHR = 1,
+    CLOSEST_HIT_KHR = 1,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
@@ -33138,7 +33112,7 @@ pub enum ShaderGroupShaderKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADER_GROUP_SHADER_ANY_HIT_KHR")]
-    SHADER_GROUP_SHADER_ANY_HIT_KHR = 2,
+    ANY_HIT_KHR = 2,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
@@ -33146,7 +33120,7 @@ pub enum ShaderGroupShaderKHR {
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_SHADER_GROUP_SHADER_INTERSECTION_KHR")]
-    SHADER_GROUP_SHADER_INTERSECTION_KHR = 3,
+    INTERSECTION_KHR = 3,
 }
 
 /// [`StdVideoH264ChromaFormatIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
