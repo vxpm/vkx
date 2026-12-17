@@ -44,7 +44,7 @@ impl VulkanFunctions {
             ),
             vk_allocate_memory: get_device!(vkAllocateMemory),
             vk_free_memory: get_device!(vkFreeMemory),
-            vk_map_memory: get_device!(vkAllocateMemory),
+            vk_map_memory: get_device!(vkMapMemory),
             vk_unmap_memory: get_device!(vkUnmapMemory),
             vk_flush_mapped_memory_ranges: get_device!(vkFlushMappedMemoryRanges),
             vk_invalidate_mapped_memory_ranges: get_device!(vkInvalidateMappedMemoryRanges),
