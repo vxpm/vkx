@@ -710,7 +710,6 @@ class Context:
 
             for variant, alias in variant_aliases:
                 alias_name = names.enum_variant(variant_prefix, alias)
-                self.vulkan_doc_header(out, alias)
                 out.writeln(f'#[doc(alias = "{alias}")]')
                 out.writeln(f"pub const {alias_name}: Self = Self::{variant};")
 
