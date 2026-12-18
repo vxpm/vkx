@@ -1524,6 +1524,7 @@ dependencies = [
  "shaderc",
  "thiserror 2.0.21",
  "winit",
+ "x11-dl",
  "zerocopy",
 ]
 

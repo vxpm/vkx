@@ -4,6 +4,15 @@ use raw_window_handle::{HasDisplayHandle, HasWindowHandle, RawDisplayHandle, Raw
 
 use crate::Extension;
 
+#[cfg(all(unix, not(any(target_os = "macos", target_os = "ios"))))]
+fn get_xlib() -> Option<&'static x11_dl::xlib::Xlib> {
+    use std::sync::OnceLock;
+
+    static XLIB: OnceLock<Option<x11_dl::xlib::Xlib>> = OnceLock::new();
+    XLIB.get_or_init(|| x11_dl::xlib::Xlib::open().ok())
+        .as_ref()
+}
+
 /// Window error.
 #[derive(Debug, Clone, thiserror::Error)]
 pub enum Error {
@@ -15,6 +24,8 @@ pub enum Error {
     NotSupported,
     #[error("handle was in an invalid state")]
     InvalidHandle,
+    #[error("failed to load xlib dynamic library")]
+    FailedToLoadXlib,
 }
 
 /// Get the required instance extensions for creating a surface using `display`.
@@ -155,22 +166,32 @@ pub unsafe fn queue_family_supports_presentation(
         },
 
         RawDisplayHandle::Xlib(display) => unsafe {
+            let dpy = display.display.ok_or(Error::InvalidHandle)?.as_ptr();
+
+            // NOTE: this is a bit hacky but i'm not very interested in x11 support right now, this
+            // is mostly intended for renderdoc support (which doesnt support wayland. why)
+            let visual_id = cfg_select! {
+                all(unix, not(any(target_os = "macos", target_os = "ios"))) => {{
+                    let xlib = get_xlib().ok_or(Error::FailedToLoadXlib)?;
+
+                    let visual = (xlib.XDefaultVisual)(dpy.cast(), display.screen);
+                    let visual_id = (xlib.XVisualIDFromVisual)(visual);
+
+                    visual_id
+                }}
+                _ => 0,
+            };
+
             device
-                .get_xlib_presentation_support_khr(
-                    family_idx,
-                    display.display.ok_or(Error::InvalidHandle)?.as_ptr(),
-                    0,
-                )
+                .get_xlib_presentation_support_khr(family_idx, dpy, visual_id as u32)
                 .into()
         },
 
         RawDisplayHandle::Xcb(display) => unsafe {
+            // TODO: this should support querying the default visual like xlib does
+            let connection = display.connection.ok_or(Error::InvalidHandle)?.as_ptr();
             device
-                .get_xcb_presentation_support_khr(
-                    family_idx,
-                    display.connection.ok_or(Error::InvalidHandle)?.as_ptr(),
-                    0,
-                )
+                .get_xcb_presentation_support_khr(family_idx, connection, 0)
                 .into()
         },
 
