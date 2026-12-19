@@ -33,6 +33,7 @@
 //!     ..Default::default()
 //! };
 //!
+//! // note: you should check for validation layer support
 //! let instance_layers = &[c"VK_LAYER_KHRONOS_validation".as_ptr()];
 //! let instance = vkx::Instance::create(
 //!     &vkx::InstanceCreateInfo {
@@ -76,15 +77,26 @@
 //! whatsoever about what it might do. In practice, however, it's just going to be a valid vulkan
 //! implementation, and the safety precautions are now on you.
 //!
-//! In general, you're responsible for guaranteeing pointers and structure-chain lifetimes are
-//! valid. You also need to ensure dispatchable handles outlive their parents, otherwise they might
-//! cause a use-after-free (the vtable is deallocated by the instance/device on drop).
+//! In general, you're responsible for guaranteeing your usage of the Vulkan API is [valid] and not
+//! undefined behaviour. You also need to ensure pointers and structure-chain lifetimes are correct,
+//! and that dispatchable handles outlive their parents.
+//!
+//! Whenever safety is `vkx` specific, a safety doc comment will explicitly tell you.
+//!
+//! It's recommended to use the validation layer (`VK_LAYER_KHRONOS_validation`) during development,
+//! and don't forget to use the Vulkan Configurator utility from the SDK too.
 //!
 //! # Windowing
 //! `vkx` has support for [`raw_window_handle`] through the `window` module. Enable the `window`
 //! feature flag to use it (it is enabled by default).
 //!
+//! # Memory Allocation
+//! Consider using the [Vulkan Memory Allocator (VMA)] to handle memory allocation. The crate
+//! `vkx-vma` contains auto-generated bindings to it using `vkx`.
+//!
 //! [`vulkan-object`]: https://github.com/KhronosGroup/vulkan-object
+//! [valid]: https://docs.vulkan.org/guide/latest/validation_overview.html#_valid_usage_vu
+//! [Vulkan Memory Allocator (VMA)]: https://gpuopen-librariesandsdks.github.io/VulkanMemoryAllocator/html/index.html
 
 #![feature(doc_cfg)]
 
