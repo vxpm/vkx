@@ -108,7 +108,9 @@ impl bindgen::callbacks::ParseCallbacks for ParseCallbacks {
         if is_handle {
             vec!["Clone".into(), "Default".into()]
         } else {
-            vec![]
+            // ensure debug is derived, needed because bindgen wrongly decides some items cannot
+            // derive it
+            vec!["Debug".into()]
         }
     }
 
@@ -206,12 +208,12 @@ fn bindgen(input: &Path, output: &Path) {
         .no_copy("VmaVirtualBlock")
         .no_partialeq("VmaDeviceMemoryCallbacks")
         .array_pointers_in_arguments(true)
+        .derive_debug(true)
         .derive_default(true)
         .derive_eq(true)
         .derive_hash(true)
         .derive_partialeq(true)
         .generate_cstr(true)
-        .impl_debug(true)
         .merge_extern_blocks(true)
         .parse_callbacks(Box::new(ParseCallbacks::new()))
         .prepend_enum_name(false)
