@@ -493,6 +493,10 @@ class Context:
         out.deindent()
         out.writeln("}")
 
+        # send & sync impl
+        out.writeln(f"unsafe impl Send for {type_name} {{}}")
+        out.writeln(f"unsafe impl Sync for {type_name} {{}}")
+
         # debug impl
         if x.union:
             out.writeln(f"impl std::fmt::Debug for {type_name} {{")

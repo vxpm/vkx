@@ -23,6 +23,8 @@ pub struct Extent2D {
     pub width: u32,
     pub height: u32,
 }
+unsafe impl Send for Extent2D {}
+unsafe impl Sync for Extent2D {}
 impl Default for Extent2D {
     #[inline(always)]
     fn default() -> Self {
@@ -43,6 +45,8 @@ pub struct Extent3D {
     pub height: u32,
     pub depth: u32,
 }
+unsafe impl Send for Extent3D {}
+unsafe impl Sync for Extent3D {}
 impl Default for Extent3D {
     #[inline(always)]
     fn default() -> Self {
@@ -63,6 +67,8 @@ pub struct Offset2D {
     pub x: i32,
     pub y: i32,
 }
+unsafe impl Send for Offset2D {}
+unsafe impl Sync for Offset2D {}
 impl Default for Offset2D {
     #[inline(always)]
     fn default() -> Self {
@@ -83,6 +89,8 @@ pub struct Offset3D {
     pub y: i32,
     pub z: i32,
 }
+unsafe impl Send for Offset3D {}
+unsafe impl Sync for Offset3D {}
 impl Default for Offset3D {
     #[inline(always)]
     fn default() -> Self {
@@ -103,6 +111,8 @@ pub struct Rect2D {
     pub offset: Offset2D,
     pub extent: Extent2D,
 }
+unsafe impl Send for Rect2D {}
+unsafe impl Sync for Rect2D {}
 impl Default for Rect2D {
     #[inline(always)]
     fn default() -> Self {
@@ -123,6 +133,8 @@ pub struct BaseInStructure {
     /// Optional
     pub p_next: *const BaseInStructure,
 }
+unsafe impl Send for BaseInStructure {}
+unsafe impl Sync for BaseInStructure {}
 impl Default for BaseInStructure {
     #[inline(always)]
     fn default() -> Self {
@@ -143,6 +155,8 @@ pub struct BaseOutStructure {
     /// Optional
     pub p_next: *mut BaseOutStructure,
 }
+unsafe impl Send for BaseOutStructure {}
+unsafe impl Sync for BaseOutStructure {}
 impl Default for BaseOutStructure {
     #[inline(always)]
     fn default() -> Self {
@@ -169,6 +183,8 @@ pub struct AllocationCallbacks {
     /// Optional
     pub pfn_internal_free: Option<FnInternalFreeNotification>,
 }
+unsafe impl Send for AllocationCallbacks {}
+unsafe impl Sync for AllocationCallbacks {}
 impl Default for AllocationCallbacks {
     #[inline(always)]
     fn default() -> Self {
@@ -202,6 +218,8 @@ pub struct ApplicationInfo {
     pub engine_version: u32,
     pub api_version: u32,
 }
+unsafe impl Send for ApplicationInfo {}
+unsafe impl Sync for ApplicationInfo {}
 impl Default for ApplicationInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -235,6 +253,8 @@ pub struct FormatProperties {
     /// Optional
     pub buffer_features: FormatFeatureFlags,
 }
+unsafe impl Send for FormatProperties {}
+unsafe impl Sync for FormatProperties {}
 impl Default for FormatProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -261,6 +281,8 @@ pub struct ImageFormatProperties {
     pub sample_counts: SampleCountFlags,
     pub max_resource_size: DeviceSize,
 }
+unsafe impl Send for ImageFormatProperties {}
+unsafe impl Sync for ImageFormatProperties {}
 impl Default for ImageFormatProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -304,6 +326,8 @@ pub struct InstanceCreateInfo {
     /// Null terminated
     pub pp_enabled_extension_names: *const *const c_char,
 }
+unsafe impl Send for InstanceCreateInfo {}
+unsafe impl Sync for InstanceCreateInfo {}
 impl Default for InstanceCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -335,6 +359,8 @@ pub struct MemoryHeap {
     /// Optional
     pub flags: MemoryHeapFlags,
 }
+unsafe impl Send for MemoryHeap {}
+unsafe impl Sync for MemoryHeap {}
 impl Default for MemoryHeap {
     #[inline(always)]
     fn default() -> Self {
@@ -357,6 +383,8 @@ pub struct MemoryType {
     pub property_flags: MemoryPropertyFlags,
     pub heap_index: u32,
 }
+unsafe impl Send for MemoryType {}
+unsafe impl Sync for MemoryType {}
 impl Default for MemoryType {
     #[inline(always)]
     fn default() -> Self {
@@ -429,6 +457,8 @@ pub struct PhysicalDeviceFeatures {
     pub variable_multisample_rate: Bool32,
     pub inherited_queries: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFeatures {}
+unsafe impl Sync for PhysicalDeviceFeatures {}
 impl Default for PhysicalDeviceFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -616,6 +646,8 @@ pub struct PhysicalDeviceLimits {
     pub optimal_buffer_copy_row_pitch_alignment: DeviceSize,
     pub non_coherent_atom_size: DeviceSize,
 }
+unsafe impl Send for PhysicalDeviceLimits {}
+unsafe impl Sync for PhysicalDeviceLimits {}
 impl Default for PhysicalDeviceLimits {
     #[inline(always)]
     fn default() -> Self {
@@ -743,6 +775,8 @@ pub struct PhysicalDeviceMemoryProperties {
     pub memory_heap_count: u32,
     pub memory_heaps: [MemoryHeap; VK_MAX_MEMORY_HEAPS as usize],
 }
+unsafe impl Send for PhysicalDeviceMemoryProperties {}
+unsafe impl Sync for PhysicalDeviceMemoryProperties {}
 impl Default for PhysicalDeviceMemoryProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -769,6 +803,8 @@ pub struct PhysicalDeviceSparseProperties {
     pub residency_aligned_mip_size: Bool32,
     pub residency_non_resident_strict: Bool32,
 }
+unsafe impl Send for PhysicalDeviceSparseProperties {}
+unsafe impl Sync for PhysicalDeviceSparseProperties {}
 impl Default for PhysicalDeviceSparseProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -801,6 +837,8 @@ pub struct PhysicalDeviceProperties {
     pub limits: PhysicalDeviceLimits,
     pub sparse_properties: PhysicalDeviceSparseProperties,
 }
+unsafe impl Send for PhysicalDeviceProperties {}
+unsafe impl Sync for PhysicalDeviceProperties {}
 impl Default for PhysicalDeviceProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -832,6 +870,8 @@ pub struct QueueFamilyProperties {
     pub timestamp_valid_bits: u32,
     pub min_image_transfer_granularity: Extent3D,
 }
+unsafe impl Send for QueueFamilyProperties {}
+unsafe impl Sync for QueueFamilyProperties {}
 impl Default for QueueFamilyProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -862,6 +902,8 @@ pub struct DeviceQueueCreateInfo {
     pub queue_count: u32,
     pub p_queue_priorities: *const f32,
 }
+unsafe impl Send for DeviceQueueCreateInfo {}
+unsafe impl Sync for DeviceQueueCreateInfo {}
 impl Default for DeviceQueueCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1191,6 +1233,8 @@ pub struct DeviceCreateInfo {
     /// Optional
     pub p_enabled_features: *const PhysicalDeviceFeatures,
 }
+unsafe impl Send for DeviceCreateInfo {}
+unsafe impl Sync for DeviceCreateInfo {}
 impl Default for DeviceCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1224,6 +1268,8 @@ pub struct ExtensionProperties {
     pub extension_name: [c_char; VK_MAX_EXTENSION_NAME_SIZE as usize],
     pub spec_version: u32,
 }
+unsafe impl Send for ExtensionProperties {}
+unsafe impl Sync for ExtensionProperties {}
 impl Default for ExtensionProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -1249,6 +1295,8 @@ pub struct LayerProperties {
     /// Null terminated
     pub description: [c_char; VK_MAX_DESCRIPTION_SIZE as usize],
 }
+unsafe impl Send for LayerProperties {}
+unsafe impl Sync for LayerProperties {}
 impl Default for LayerProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -1294,6 +1342,8 @@ pub struct SubmitInfo {
     pub signal_semaphore_count: u32,
     pub p_signal_semaphores: *const Semaphore,
 }
+unsafe impl Send for SubmitInfo {}
+unsafe impl Sync for SubmitInfo {}
 impl Default for SubmitInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1327,6 +1377,8 @@ pub struct MappedMemoryRange {
     pub offset: DeviceSize,
     pub size: DeviceSize,
 }
+unsafe impl Send for MappedMemoryRange {}
+unsafe impl Sync for MappedMemoryRange {}
 impl Default for MappedMemoryRange {
     #[inline(always)]
     fn default() -> Self {
@@ -1379,6 +1431,8 @@ pub struct MemoryAllocateInfo {
     pub allocation_size: DeviceSize,
     pub memory_type_index: u32,
 }
+unsafe impl Send for MemoryAllocateInfo {}
+unsafe impl Sync for MemoryAllocateInfo {}
 impl Default for MemoryAllocateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1406,6 +1460,8 @@ pub struct MemoryRequirements {
     pub alignment: DeviceSize,
     pub memory_type_bits: u32,
 }
+unsafe impl Send for MemoryRequirements {}
+unsafe impl Sync for MemoryRequirements {}
 impl Default for MemoryRequirements {
     #[inline(always)]
     fn default() -> Self {
@@ -1427,6 +1483,8 @@ pub struct ImageSubresource {
     pub mip_level: u32,
     pub array_layer: u32,
 }
+unsafe impl Send for ImageSubresource {}
+unsafe impl Sync for ImageSubresource {}
 impl Default for ImageSubresource {
     #[inline(always)]
     fn default() -> Self {
@@ -1452,6 +1510,8 @@ pub struct SparseImageFormatProperties {
     /// Optional
     pub flags: SparseImageFormatFlags,
 }
+unsafe impl Send for SparseImageFormatProperties {}
+unsafe impl Sync for SparseImageFormatProperties {}
 impl Default for SparseImageFormatProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -1478,6 +1538,8 @@ pub struct SparseImageMemoryBind {
     /// Optional
     pub flags: SparseMemoryBindFlags,
 }
+unsafe impl Send for SparseImageMemoryBind {}
+unsafe impl Sync for SparseImageMemoryBind {}
 impl Default for SparseImageMemoryBind {
     #[inline(always)]
     fn default() -> Self {
@@ -1502,6 +1564,8 @@ pub struct SparseImageMemoryBindInfo {
     pub bind_count: u32,
     pub p_binds: *const SparseImageMemoryBind,
 }
+unsafe impl Send for SparseImageMemoryBindInfo {}
+unsafe impl Sync for SparseImageMemoryBindInfo {}
 impl Default for SparseImageMemoryBindInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1527,6 +1591,8 @@ pub struct SparseImageMemoryRequirements {
     pub image_mip_tail_offset: DeviceSize,
     pub image_mip_tail_stride: DeviceSize,
 }
+unsafe impl Send for SparseImageMemoryRequirements {}
+unsafe impl Sync for SparseImageMemoryRequirements {}
 impl Default for SparseImageMemoryRequirements {
     #[inline(always)]
     fn default() -> Self {
@@ -1554,6 +1620,8 @@ pub struct SparseMemoryBind {
     /// Optional
     pub flags: SparseMemoryBindFlags,
 }
+unsafe impl Send for SparseMemoryBind {}
+unsafe impl Sync for SparseMemoryBind {}
 impl Default for SparseMemoryBind {
     #[inline(always)]
     fn default() -> Self {
@@ -1577,6 +1645,8 @@ pub struct SparseBufferMemoryBindInfo {
     pub bind_count: u32,
     pub p_binds: *const SparseMemoryBind,
 }
+unsafe impl Send for SparseBufferMemoryBindInfo {}
+unsafe impl Sync for SparseBufferMemoryBindInfo {}
 impl Default for SparseBufferMemoryBindInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1598,6 +1668,8 @@ pub struct SparseImageOpaqueMemoryBindInfo {
     pub bind_count: u32,
     pub p_binds: *const SparseMemoryBind,
 }
+unsafe impl Send for SparseImageOpaqueMemoryBindInfo {}
+unsafe impl Sync for SparseImageOpaqueMemoryBindInfo {}
 impl Default for SparseImageOpaqueMemoryBindInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1639,6 +1711,8 @@ pub struct BindSparseInfo {
     pub signal_semaphore_count: u32,
     pub p_signal_semaphores: *const Semaphore,
 }
+unsafe impl Send for BindSparseInfo {}
+unsafe impl Sync for BindSparseInfo {}
 impl Default for BindSparseInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1677,6 +1751,8 @@ pub struct FenceCreateInfo {
     /// Optional
     pub flags: FenceCreateFlags,
 }
+unsafe impl Send for FenceCreateInfo {}
+unsafe impl Sync for FenceCreateInfo {}
 impl Default for FenceCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1710,6 +1786,8 @@ pub struct SemaphoreCreateInfo {
     /// Optional
     pub flags: SemaphoreCreateFlags,
 }
+unsafe impl Send for SemaphoreCreateInfo {}
+unsafe impl Sync for SemaphoreCreateInfo {}
 impl Default for SemaphoreCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1755,6 +1833,8 @@ pub struct QueryPoolCreateInfo {
     /// Optional
     pub pipeline_statistics: QueryPipelineStatisticFlags,
 }
+unsafe impl Send for QueryPoolCreateInfo {}
+unsafe impl Sync for QueryPoolCreateInfo {}
 impl Default for QueryPoolCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1800,6 +1880,8 @@ pub struct BufferCreateInfo {
     pub queue_family_index_count: u32,
     pub p_queue_family_indices: *const u32,
 }
+unsafe impl Send for BufferCreateInfo {}
+unsafe impl Sync for BufferCreateInfo {}
 impl Default for BufferCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1871,6 +1953,8 @@ pub struct ImageCreateInfo {
     pub p_queue_family_indices: *const u32,
     pub initial_layout: ImageLayout,
 }
+unsafe impl Send for ImageCreateInfo {}
+unsafe impl Sync for ImageCreateInfo {}
 impl Default for ImageCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -1909,6 +1993,8 @@ pub struct SubresourceLayout {
     pub array_pitch: DeviceSize,
     pub depth_pitch: DeviceSize,
 }
+unsafe impl Send for SubresourceLayout {}
+unsafe impl Sync for SubresourceLayout {}
 impl Default for SubresourceLayout {
     #[inline(always)]
     fn default() -> Self {
@@ -1933,6 +2019,8 @@ pub struct ComponentMapping {
     pub b: ComponentSwizzle,
     pub a: ComponentSwizzle,
 }
+unsafe impl Send for ComponentMapping {}
+unsafe impl Sync for ComponentMapping {}
 impl Default for ComponentMapping {
     #[inline(always)]
     fn default() -> Self {
@@ -1957,6 +2045,8 @@ pub struct ImageSubresourceRange {
     pub base_array_layer: u32,
     pub layer_count: u32,
 }
+unsafe impl Send for ImageSubresourceRange {}
+unsafe impl Sync for ImageSubresourceRange {}
 impl Default for ImageSubresourceRange {
     #[inline(always)]
     fn default() -> Self {
@@ -1997,6 +2087,8 @@ pub struct ImageViewCreateInfo {
     pub components: ComponentMapping,
     pub subresource_range: ImageSubresourceRange,
 }
+unsafe impl Send for ImageViewCreateInfo {}
+unsafe impl Sync for ImageViewCreateInfo {}
 impl Default for ImageViewCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2031,6 +2123,8 @@ pub struct CommandPoolCreateInfo {
     pub flags: CommandPoolCreateFlags,
     pub queue_family_index: u32,
 }
+unsafe impl Send for CommandPoolCreateInfo {}
+unsafe impl Sync for CommandPoolCreateInfo {}
 impl Default for CommandPoolCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2059,6 +2153,8 @@ pub struct CommandBufferAllocateInfo {
     pub level: CommandBufferLevel,
     pub command_buffer_count: u32,
 }
+unsafe impl Send for CommandBufferAllocateInfo {}
+unsafe impl Sync for CommandBufferAllocateInfo {}
 impl Default for CommandBufferAllocateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2110,6 +2206,8 @@ pub struct CommandBufferInheritanceInfo {
     /// Optional
     pub pipeline_statistics: QueryPipelineStatisticFlags,
 }
+unsafe impl Send for CommandBufferInheritanceInfo {}
+unsafe impl Sync for CommandBufferInheritanceInfo {}
 impl Default for CommandBufferInheritanceInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2145,6 +2243,8 @@ pub struct CommandBufferBeginInfo {
     /// Optional
     pub p_inheritance_info: *const CommandBufferInheritanceInfo,
 }
+unsafe impl Send for CommandBufferBeginInfo {}
+unsafe impl Sync for CommandBufferBeginInfo {}
 impl Default for CommandBufferBeginInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2170,6 +2270,8 @@ pub struct BufferCopy {
     pub dst_offset: DeviceSize,
     pub size: DeviceSize,
 }
+unsafe impl Send for BufferCopy {}
+unsafe impl Sync for BufferCopy {}
 impl Default for BufferCopy {
     #[inline(always)]
     fn default() -> Self {
@@ -2192,6 +2294,8 @@ pub struct ImageSubresourceLayers {
     pub base_array_layer: u32,
     pub layer_count: u32,
 }
+unsafe impl Send for ImageSubresourceLayers {}
+unsafe impl Sync for ImageSubresourceLayers {}
 impl Default for ImageSubresourceLayers {
     #[inline(always)]
     fn default() -> Self {
@@ -2217,6 +2321,8 @@ pub struct BufferImageCopy {
     pub image_offset: Offset3D,
     pub image_extent: Extent3D,
 }
+unsafe impl Send for BufferImageCopy {}
+unsafe impl Sync for BufferImageCopy {}
 impl Default for BufferImageCopy {
     #[inline(always)]
     fn default() -> Self {
@@ -2243,6 +2349,8 @@ pub struct ImageCopy {
     pub dst_offset: Offset3D,
     pub extent: Extent3D,
 }
+unsafe impl Send for ImageCopy {}
+unsafe impl Sync for ImageCopy {}
 impl Default for ImageCopy {
     #[inline(always)]
     fn default() -> Self {
@@ -2275,6 +2383,8 @@ pub struct BufferMemoryBarrier {
     pub offset: DeviceSize,
     pub size: DeviceSize,
 }
+unsafe impl Send for BufferMemoryBarrier {}
+unsafe impl Sync for BufferMemoryBarrier {}
 impl Default for BufferMemoryBarrier {
     #[inline(always)]
     fn default() -> Self {
@@ -2316,6 +2426,8 @@ pub struct ImageMemoryBarrier {
     pub image: Image,
     pub subresource_range: ImageSubresourceRange,
 }
+unsafe impl Send for ImageMemoryBarrier {}
+unsafe impl Sync for ImageMemoryBarrier {}
 impl Default for ImageMemoryBarrier {
     #[inline(always)]
     fn default() -> Self {
@@ -2351,6 +2463,8 @@ pub struct MemoryBarrier {
     /// Optional
     pub dst_access_mask: AccessFlags,
 }
+unsafe impl Send for MemoryBarrier {}
+unsafe impl Sync for MemoryBarrier {}
 impl Default for MemoryBarrier {
     #[inline(always)]
     fn default() -> Self {
@@ -2376,6 +2490,8 @@ pub struct DispatchIndirectCommand {
     pub y: u32,
     pub z: u32,
 }
+unsafe impl Send for DispatchIndirectCommand {}
+unsafe impl Sync for DispatchIndirectCommand {}
 impl Default for DispatchIndirectCommand {
     #[inline(always)]
     fn default() -> Self {
@@ -2399,6 +2515,8 @@ pub struct PipelineCacheHeaderVersionOne {
     pub device_id: u32,
     pub pipeline_cache_uuid: [u8; VK_UUID_SIZE as usize],
 }
+unsafe impl Send for PipelineCacheHeaderVersionOne {}
+unsafe impl Sync for PipelineCacheHeaderVersionOne {}
 impl Default for PipelineCacheHeaderVersionOne {
     #[inline(always)]
     fn default() -> Self {
@@ -2427,6 +2545,8 @@ pub struct EventCreateInfo {
     /// Optional
     pub flags: EventCreateFlags,
 }
+unsafe impl Send for EventCreateInfo {}
+unsafe impl Sync for EventCreateInfo {}
 impl Default for EventCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2460,6 +2580,8 @@ pub struct BufferViewCreateInfo {
     pub offset: DeviceSize,
     pub range: DeviceSize,
 }
+unsafe impl Send for BufferViewCreateInfo {}
+unsafe impl Sync for BufferViewCreateInfo {}
 impl Default for BufferViewCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2498,6 +2620,8 @@ pub struct ShaderModuleCreateInfo {
     pub code_size: usize,
     pub p_code: *const u32,
 }
+unsafe impl Send for ShaderModuleCreateInfo {}
+unsafe impl Sync for ShaderModuleCreateInfo {}
 impl Default for ShaderModuleCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2531,6 +2655,8 @@ pub struct PipelineCacheCreateInfo {
     pub initial_data_size: usize,
     pub p_initial_data: *const c_void,
 }
+unsafe impl Send for PipelineCacheCreateInfo {}
+unsafe impl Sync for PipelineCacheCreateInfo {}
 impl Default for PipelineCacheCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2557,6 +2683,8 @@ pub struct SpecializationMapEntry {
     pub offset: u32,
     pub size: usize,
 }
+unsafe impl Send for SpecializationMapEntry {}
+unsafe impl Sync for SpecializationMapEntry {}
 impl Default for SpecializationMapEntry {
     #[inline(always)]
     fn default() -> Self {
@@ -2581,6 +2709,8 @@ pub struct SpecializationInfo {
     pub data_size: usize,
     pub p_data: *const c_void,
 }
+unsafe impl Send for SpecializationInfo {}
+unsafe impl Sync for SpecializationInfo {}
 impl Default for SpecializationInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2622,6 +2752,8 @@ pub struct PipelineShaderStageCreateInfo {
     /// Optional
     pub p_specialization_info: *const SpecializationInfo,
 }
+unsafe impl Send for PipelineShaderStageCreateInfo {}
+unsafe impl Sync for PipelineShaderStageCreateInfo {}
 impl Default for PipelineShaderStageCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2667,6 +2799,8 @@ pub struct ComputePipelineCreateInfo {
     pub base_pipeline_handle: Pipeline,
     pub base_pipeline_index: i32,
 }
+unsafe impl Send for ComputePipelineCreateInfo {}
+unsafe impl Sync for ComputePipelineCreateInfo {}
 impl Default for ComputePipelineCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2695,6 +2829,8 @@ pub struct PushConstantRange {
     pub offset: u32,
     pub size: u32,
 }
+unsafe impl Send for PushConstantRange {}
+unsafe impl Sync for PushConstantRange {}
 impl Default for PushConstantRange {
     #[inline(always)]
     fn default() -> Self {
@@ -2732,6 +2868,8 @@ pub struct PipelineLayoutCreateInfo {
     pub push_constant_range_count: u32,
     pub p_push_constant_ranges: *const PushConstantRange,
 }
+unsafe impl Send for PipelineLayoutCreateInfo {}
+unsafe impl Sync for PipelineLayoutCreateInfo {}
 impl Default for PipelineLayoutCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2794,6 +2932,8 @@ pub struct SamplerCreateInfo {
     pub border_color: BorderColor,
     pub unnormalized_coordinates: Bool32,
 }
+unsafe impl Send for SamplerCreateInfo {}
+unsafe impl Sync for SamplerCreateInfo {}
 impl Default for SamplerCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2840,6 +2980,8 @@ pub struct CopyDescriptorSet {
     pub dst_array_element: u32,
     pub descriptor_count: u32,
 }
+unsafe impl Send for CopyDescriptorSet {}
+unsafe impl Sync for CopyDescriptorSet {}
 impl Default for CopyDescriptorSet {
     #[inline(always)]
     fn default() -> Self {
@@ -2871,6 +3013,8 @@ pub struct DescriptorBufferInfo {
     pub offset: DeviceSize,
     pub range: DeviceSize,
 }
+unsafe impl Send for DescriptorBufferInfo {}
+unsafe impl Sync for DescriptorBufferInfo {}
 impl Default for DescriptorBufferInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2892,6 +3036,8 @@ pub struct DescriptorImageInfo {
     pub image_view: ImageView,
     pub image_layout: ImageLayout,
 }
+unsafe impl Send for DescriptorImageInfo {}
+unsafe impl Sync for DescriptorImageInfo {}
 impl Default for DescriptorImageInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2912,6 +3058,8 @@ pub struct DescriptorPoolSize {
     pub type_: DescriptorType,
     pub descriptor_count: u32,
 }
+unsafe impl Send for DescriptorPoolSize {}
+unsafe impl Sync for DescriptorPoolSize {}
 impl Default for DescriptorPoolSize {
     #[inline(always)]
     fn default() -> Self {
@@ -2942,6 +3090,8 @@ pub struct DescriptorPoolCreateInfo {
     pub pool_size_count: u32,
     pub p_pool_sizes: *const DescriptorPoolSize,
 }
+unsafe impl Send for DescriptorPoolCreateInfo {}
+unsafe impl Sync for DescriptorPoolCreateInfo {}
 impl Default for DescriptorPoolCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -2974,6 +3124,8 @@ pub struct DescriptorSetAllocateInfo {
     pub descriptor_set_count: u32,
     pub p_set_layouts: *const DescriptorSetLayout,
 }
+unsafe impl Send for DescriptorSetAllocateInfo {}
+unsafe impl Sync for DescriptorSetAllocateInfo {}
 impl Default for DescriptorSetAllocateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3004,6 +3156,8 @@ pub struct DescriptorSetLayoutBinding {
     /// Optional
     pub p_immutable_samplers: *const Sampler,
 }
+unsafe impl Send for DescriptorSetLayoutBinding {}
+unsafe impl Sync for DescriptorSetLayoutBinding {}
 impl Default for DescriptorSetLayoutBinding {
     #[inline(always)]
     fn default() -> Self {
@@ -3035,6 +3189,8 @@ pub struct DescriptorSetLayoutCreateInfo {
     pub binding_count: u32,
     pub p_bindings: *const DescriptorSetLayoutBinding,
 }
+unsafe impl Send for DescriptorSetLayoutCreateInfo {}
+unsafe impl Sync for DescriptorSetLayoutCreateInfo {}
 impl Default for DescriptorSetLayoutCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3075,6 +3231,8 @@ pub struct WriteDescriptorSet {
     pub p_buffer_info: *const DescriptorBufferInfo,
     pub p_texel_buffer_view: *const BufferView,
 }
+unsafe impl Send for WriteDescriptorSet {}
+unsafe impl Sync for WriteDescriptorSet {}
 impl Default for WriteDescriptorSet {
     #[inline(always)]
     fn default() -> Self {
@@ -3106,6 +3264,8 @@ pub union ClearColorValue {
     pub int_32: [i32; 4 as usize],
     pub uint_32: [u32; 4 as usize],
 }
+unsafe impl Send for ClearColorValue {}
+unsafe impl Sync for ClearColorValue {}
 impl std::fmt::Debug for ClearColorValue {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "ClearColorValue {{ .. }}")
@@ -3131,6 +3291,8 @@ pub struct DrawIndexedIndirectCommand {
     pub vertex_offset: i32,
     pub first_instance: u32,
 }
+unsafe impl Send for DrawIndexedIndirectCommand {}
+unsafe impl Sync for DrawIndexedIndirectCommand {}
 impl Default for DrawIndexedIndirectCommand {
     #[inline(always)]
     fn default() -> Self {
@@ -3155,6 +3317,8 @@ pub struct DrawIndirectCommand {
     pub first_vertex: u32,
     pub first_instance: u32,
 }
+unsafe impl Send for DrawIndirectCommand {}
+unsafe impl Sync for DrawIndirectCommand {}
 impl Default for DrawIndirectCommand {
     #[inline(always)]
     fn default() -> Self {
@@ -3181,6 +3345,8 @@ pub struct StencilOpState {
     pub write_mask: u32,
     pub reference: u32,
 }
+unsafe impl Send for StencilOpState {}
+unsafe impl Sync for StencilOpState {}
 impl Default for StencilOpState {
     #[inline(always)]
     fn default() -> Self {
@@ -3207,6 +3373,8 @@ pub struct VertexInputAttributeDescription {
     pub format: Format,
     pub offset: u32,
 }
+unsafe impl Send for VertexInputAttributeDescription {}
+unsafe impl Sync for VertexInputAttributeDescription {}
 impl Default for VertexInputAttributeDescription {
     #[inline(always)]
     fn default() -> Self {
@@ -3229,6 +3397,8 @@ pub struct VertexInputBindingDescription {
     pub stride: u32,
     pub input_rate: VertexInputRate,
 }
+unsafe impl Send for VertexInputBindingDescription {}
+unsafe impl Sync for VertexInputBindingDescription {}
 impl Default for VertexInputBindingDescription {
     #[inline(always)]
     fn default() -> Self {
@@ -3253,6 +3423,8 @@ pub struct Viewport {
     pub min_depth: f32,
     pub max_depth: f32,
 }
+unsafe impl Send for Viewport {}
+unsafe impl Sync for Viewport {}
 impl Default for Viewport {
     #[inline(always)]
     fn default() -> Self {
@@ -3283,6 +3455,8 @@ pub struct PipelineColorBlendAttachmentState {
     /// Optional
     pub color_write_mask: ColorComponentFlags,
 }
+unsafe impl Send for PipelineColorBlendAttachmentState {}
+unsafe impl Sync for PipelineColorBlendAttachmentState {}
 impl Default for PipelineColorBlendAttachmentState {
     #[inline(always)]
     fn default() -> Self {
@@ -3321,6 +3495,8 @@ pub struct PipelineColorBlendStateCreateInfo {
     pub p_attachments: *const PipelineColorBlendAttachmentState,
     pub blend_constants: [f32; 4 as usize],
 }
+unsafe impl Send for PipelineColorBlendStateCreateInfo {}
+unsafe impl Sync for PipelineColorBlendStateCreateInfo {}
 impl Default for PipelineColorBlendStateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3361,6 +3537,8 @@ pub struct PipelineDepthStencilStateCreateInfo {
     pub min_depth_bounds: f32,
     pub max_depth_bounds: f32,
 }
+unsafe impl Send for PipelineDepthStencilStateCreateInfo {}
+unsafe impl Sync for PipelineDepthStencilStateCreateInfo {}
 impl Default for PipelineDepthStencilStateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3399,6 +3577,8 @@ pub struct PipelineDynamicStateCreateInfo {
     pub dynamic_state_count: u32,
     pub p_dynamic_states: *const DynamicState,
 }
+unsafe impl Send for PipelineDynamicStateCreateInfo {}
+unsafe impl Sync for PipelineDynamicStateCreateInfo {}
 impl Default for PipelineDynamicStateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3429,6 +3609,8 @@ pub struct PipelineInputAssemblyStateCreateInfo {
     pub topology: PrimitiveTopology,
     pub primitive_restart_enable: Bool32,
 }
+unsafe impl Send for PipelineInputAssemblyStateCreateInfo {}
+unsafe impl Sync for PipelineInputAssemblyStateCreateInfo {}
 impl Default for PipelineInputAssemblyStateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3469,6 +3651,8 @@ pub struct PipelineMultisampleStateCreateInfo {
     pub alpha_to_coverage_enable: Bool32,
     pub alpha_to_one_enable: Bool32,
 }
+unsafe impl Send for PipelineMultisampleStateCreateInfo {}
+unsafe impl Sync for PipelineMultisampleStateCreateInfo {}
 impl Default for PipelineMultisampleStateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3520,6 +3704,8 @@ pub struct PipelineRasterizationStateCreateInfo {
     pub depth_bias_slope_factor: f32,
     pub line_width: f32,
 }
+unsafe impl Send for PipelineRasterizationStateCreateInfo {}
+unsafe impl Sync for PipelineRasterizationStateCreateInfo {}
 impl Default for PipelineRasterizationStateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3559,6 +3745,8 @@ pub struct PipelineTessellationStateCreateInfo {
     pub flags: PipelineTessellationStateCreateFlags,
     pub patch_control_points: u32,
 }
+unsafe impl Send for PipelineTessellationStateCreateInfo {}
+unsafe impl Sync for PipelineTessellationStateCreateInfo {}
 impl Default for PipelineTessellationStateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3594,6 +3782,8 @@ pub struct PipelineVertexInputStateCreateInfo {
     pub vertex_attribute_description_count: u32,
     pub p_vertex_attribute_descriptions: *const VertexInputAttributeDescription,
 }
+unsafe impl Send for PipelineVertexInputStateCreateInfo {}
+unsafe impl Sync for PipelineVertexInputStateCreateInfo {}
 impl Default for PipelineVertexInputStateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3640,6 +3830,8 @@ pub struct PipelineViewportStateCreateInfo {
     /// Optional
     pub p_scissors: *const Rect2D,
 }
+unsafe impl Send for PipelineViewportStateCreateInfo {}
+unsafe impl Sync for PipelineViewportStateCreateInfo {}
 impl Default for PipelineViewportStateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3723,6 +3915,8 @@ pub struct GraphicsPipelineCreateInfo {
     pub base_pipeline_handle: Pipeline,
     pub base_pipeline_index: i32,
 }
+unsafe impl Send for GraphicsPipelineCreateInfo {}
+unsafe impl Sync for GraphicsPipelineCreateInfo {}
 impl Default for GraphicsPipelineCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3770,6 +3964,8 @@ pub struct AttachmentDescription {
     pub initial_layout: ImageLayout,
     pub final_layout: ImageLayout,
 }
+unsafe impl Send for AttachmentDescription {}
+unsafe impl Sync for AttachmentDescription {}
 impl Default for AttachmentDescription {
     #[inline(always)]
     fn default() -> Self {
@@ -3796,6 +3992,8 @@ pub struct AttachmentReference {
     pub attachment: u32,
     pub layout: ImageLayout,
 }
+unsafe impl Send for AttachmentReference {}
+unsafe impl Sync for AttachmentReference {}
 impl Default for AttachmentReference {
     #[inline(always)]
     fn default() -> Self {
@@ -3827,6 +4025,8 @@ pub struct FramebufferCreateInfo {
     pub height: u32,
     pub layers: u32,
 }
+unsafe impl Send for FramebufferCreateInfo {}
+unsafe impl Sync for FramebufferCreateInfo {}
 impl Default for FramebufferCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3866,6 +4066,8 @@ pub struct SubpassDependency {
     /// Optional
     pub dependency_flags: DependencyFlags,
 }
+unsafe impl Send for SubpassDependency {}
+unsafe impl Sync for SubpassDependency {}
 impl Default for SubpassDependency {
     #[inline(always)]
     fn default() -> Self {
@@ -3904,6 +4106,8 @@ pub struct SubpassDescription {
     pub preserve_attachment_count: u32,
     pub p_preserve_attachments: *const u32,
 }
+unsafe impl Send for SubpassDescription {}
+unsafe impl Sync for SubpassDescription {}
 impl Default for SubpassDescription {
     #[inline(always)]
     fn default() -> Self {
@@ -3948,6 +4152,8 @@ pub struct RenderPassCreateInfo {
     pub dependency_count: u32,
     pub p_dependencies: *const SubpassDependency,
 }
+unsafe impl Send for RenderPassCreateInfo {}
+unsafe impl Sync for RenderPassCreateInfo {}
 impl Default for RenderPassCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -3977,6 +4183,8 @@ pub struct ClearDepthStencilValue {
     pub depth: f32,
     pub stencil: u32,
 }
+unsafe impl Send for ClearDepthStencilValue {}
+unsafe impl Sync for ClearDepthStencilValue {}
 impl Default for ClearDepthStencilValue {
     #[inline(always)]
     fn default() -> Self {
@@ -3997,6 +4205,8 @@ pub struct ClearRect {
     pub base_array_layer: u32,
     pub layer_count: u32,
 }
+unsafe impl Send for ClearRect {}
+unsafe impl Sync for ClearRect {}
 impl Default for ClearRect {
     #[inline(always)]
     fn default() -> Self {
@@ -4017,6 +4227,8 @@ pub union ClearValue {
     pub color: ClearColorValue,
     pub depth_stencil: ClearDepthStencilValue,
 }
+unsafe impl Send for ClearValue {}
+unsafe impl Sync for ClearValue {}
 impl std::fmt::Debug for ClearValue {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "ClearValue {{ .. }}")
@@ -4040,6 +4252,8 @@ pub struct ClearAttachment {
     pub color_attachment: u32,
     pub clear_value: ClearValue,
 }
+unsafe impl Send for ClearAttachment {}
+unsafe impl Sync for ClearAttachment {}
 impl Default for ClearAttachment {
     #[inline(always)]
     fn default() -> Self {
@@ -4062,6 +4276,8 @@ pub struct ImageBlit {
     pub dst_subresource: ImageSubresourceLayers,
     pub dst_offsets: [Offset3D; 2 as usize],
 }
+unsafe impl Send for ImageBlit {}
+unsafe impl Sync for ImageBlit {}
 impl Default for ImageBlit {
     #[inline(always)]
     fn default() -> Self {
@@ -4086,6 +4302,8 @@ pub struct ImageResolve {
     pub dst_offset: Offset3D,
     pub extent: Extent3D,
 }
+unsafe impl Send for ImageResolve {}
+unsafe impl Sync for ImageResolve {}
 impl Default for ImageResolve {
     #[inline(always)]
     fn default() -> Self {
@@ -4123,6 +4341,8 @@ pub struct RenderPassBeginInfo {
     pub clear_value_count: u32,
     pub p_clear_values: *const ClearValue,
 }
+unsafe impl Send for RenderPassBeginInfo {}
+unsafe impl Sync for RenderPassBeginInfo {}
 impl Default for RenderPassBeginInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -4164,6 +4384,8 @@ pub struct BindBufferMemoryInfo {
     pub memory: DeviceMemory,
     pub memory_offset: DeviceSize,
 }
+unsafe impl Send for BindBufferMemoryInfo {}
+unsafe impl Sync for BindBufferMemoryInfo {}
 impl Default for BindBufferMemoryInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -4209,6 +4431,8 @@ pub struct BindImageMemoryInfo {
     pub memory: DeviceMemory,
     pub memory_offset: DeviceSize,
 }
+unsafe impl Send for BindImageMemoryInfo {}
+unsafe impl Sync for BindImageMemoryInfo {}
 impl Default for BindImageMemoryInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -4252,6 +4476,8 @@ pub struct MemoryDedicatedRequirements {
     pub prefers_dedicated_allocation: Bool32,
     pub requires_dedicated_allocation: Bool32,
 }
+unsafe impl Send for MemoryDedicatedRequirements {}
+unsafe impl Sync for MemoryDedicatedRequirements {}
 impl Default for MemoryDedicatedRequirements {
     #[inline(always)]
     fn default() -> Self {
@@ -4295,6 +4521,8 @@ pub struct MemoryDedicatedAllocateInfo {
     /// Optional
     pub buffer: Buffer,
 }
+unsafe impl Send for MemoryDedicatedAllocateInfo {}
+unsafe impl Sync for MemoryDedicatedAllocateInfo {}
 impl Default for MemoryDedicatedAllocateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -4337,6 +4565,8 @@ pub struct MemoryAllocateFlagsInfo {
     pub flags: MemoryAllocateFlags,
     pub device_mask: u32,
 }
+unsafe impl Send for MemoryAllocateFlagsInfo {}
+unsafe impl Sync for MemoryAllocateFlagsInfo {}
 impl Default for MemoryAllocateFlagsInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -4377,6 +4607,8 @@ pub struct DeviceGroupCommandBufferBeginInfo {
     pub p_next: *const c_void,
     pub device_mask: u32,
 }
+unsafe impl Send for DeviceGroupCommandBufferBeginInfo {}
+unsafe impl Sync for DeviceGroupCommandBufferBeginInfo {}
 impl Default for DeviceGroupCommandBufferBeginInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -4424,6 +4656,8 @@ pub struct DeviceGroupSubmitInfo {
     pub signal_semaphore_count: u32,
     pub p_signal_semaphore_device_indices: *const u32,
 }
+unsafe impl Send for DeviceGroupSubmitInfo {}
+unsafe impl Sync for DeviceGroupSubmitInfo {}
 impl Default for DeviceGroupSubmitInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -4471,6 +4705,8 @@ pub struct DeviceGroupBindSparseInfo {
     pub resource_device_index: u32,
     pub memory_device_index: u32,
 }
+unsafe impl Send for DeviceGroupBindSparseInfo {}
+unsafe impl Sync for DeviceGroupBindSparseInfo {}
 impl Default for DeviceGroupBindSparseInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -4513,6 +4749,8 @@ pub struct BindBufferMemoryDeviceGroupInfo {
     pub device_index_count: u32,
     pub p_device_indices: *const u32,
 }
+unsafe impl Send for BindBufferMemoryDeviceGroupInfo {}
+unsafe impl Sync for BindBufferMemoryDeviceGroupInfo {}
 impl Default for BindBufferMemoryDeviceGroupInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -4558,6 +4796,8 @@ pub struct BindImageMemoryDeviceGroupInfo {
     pub split_instance_bind_region_count: u32,
     pub p_split_instance_bind_regions: *const Rect2D,
 }
+unsafe impl Send for BindImageMemoryDeviceGroupInfo {}
+unsafe impl Sync for BindImageMemoryDeviceGroupInfo {}
 impl Default for BindImageMemoryDeviceGroupInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -4602,6 +4842,8 @@ pub struct PhysicalDeviceGroupProperties {
     pub physical_devices: [PhysicalDeviceHandle; VK_MAX_DEVICE_GROUP_SIZE as usize],
     pub subset_allocation: Bool32,
 }
+unsafe impl Send for PhysicalDeviceGroupProperties {}
+unsafe impl Sync for PhysicalDeviceGroupProperties {}
 impl Default for PhysicalDeviceGroupProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -4644,6 +4886,8 @@ pub struct DeviceGroupDeviceCreateInfo {
     pub physical_device_count: u32,
     pub p_physical_devices: *const PhysicalDeviceHandle,
 }
+unsafe impl Send for DeviceGroupDeviceCreateInfo {}
+unsafe impl Sync for DeviceGroupDeviceCreateInfo {}
 impl Default for DeviceGroupDeviceCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -4682,6 +4926,8 @@ pub struct BufferMemoryRequirementsInfo2 {
     pub p_next: *const c_void,
     pub buffer: Buffer,
 }
+unsafe impl Send for BufferMemoryRequirementsInfo2 {}
+unsafe impl Sync for BufferMemoryRequirementsInfo2 {}
 impl Default for BufferMemoryRequirementsInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -4720,6 +4966,8 @@ pub struct ImageMemoryRequirementsInfo2 {
     pub p_next: *const c_void,
     pub image: Image,
 }
+unsafe impl Send for ImageMemoryRequirementsInfo2 {}
+unsafe impl Sync for ImageMemoryRequirementsInfo2 {}
 impl Default for ImageMemoryRequirementsInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -4756,6 +5004,8 @@ pub struct ImageSparseMemoryRequirementsInfo2 {
     pub p_next: *const c_void,
     pub image: Image,
 }
+unsafe impl Send for ImageSparseMemoryRequirementsInfo2 {}
+unsafe impl Sync for ImageSparseMemoryRequirementsInfo2 {}
 impl Default for ImageSparseMemoryRequirementsInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -4799,6 +5049,8 @@ pub struct MemoryRequirements2 {
     pub p_next: *mut c_void,
     pub memory_requirements: MemoryRequirements,
 }
+unsafe impl Send for MemoryRequirements2 {}
+unsafe impl Sync for MemoryRequirements2 {}
 impl Default for MemoryRequirements2 {
     #[inline(always)]
     fn default() -> Self {
@@ -4837,6 +5089,8 @@ pub struct SparseImageMemoryRequirements2 {
     pub p_next: *mut c_void,
     pub memory_requirements: SparseImageMemoryRequirements,
 }
+unsafe impl Send for SparseImageMemoryRequirements2 {}
+unsafe impl Sync for SparseImageMemoryRequirements2 {}
 impl Default for SparseImageMemoryRequirements2 {
     #[inline(always)]
     fn default() -> Self {
@@ -5153,6 +5407,8 @@ pub struct PhysicalDeviceFeatures2 {
     pub p_next: *mut c_void,
     pub features: PhysicalDeviceFeatures,
 }
+unsafe impl Send for PhysicalDeviceFeatures2 {}
+unsafe impl Sync for PhysicalDeviceFeatures2 {}
 impl Default for PhysicalDeviceFeatures2 {
     #[inline(always)]
     fn default() -> Self {
@@ -5319,6 +5575,8 @@ pub struct PhysicalDeviceProperties2 {
     pub p_next: *mut c_void,
     pub properties: PhysicalDeviceProperties,
 }
+unsafe impl Send for PhysicalDeviceProperties2 {}
+unsafe impl Sync for PhysicalDeviceProperties2 {}
 impl Default for PhysicalDeviceProperties2 {
     #[inline(always)]
     fn default() -> Self {
@@ -5365,6 +5623,8 @@ pub struct FormatProperties2 {
     pub p_next: *mut c_void,
     pub format_properties: FormatProperties,
 }
+unsafe impl Send for FormatProperties2 {}
+unsafe impl Sync for FormatProperties2 {}
 impl Default for FormatProperties2 {
     #[inline(always)]
     fn default() -> Self {
@@ -5413,6 +5673,8 @@ pub struct ImageFormatProperties2 {
     pub p_next: *mut c_void,
     pub image_format_properties: ImageFormatProperties,
 }
+unsafe impl Send for ImageFormatProperties2 {}
+unsafe impl Sync for ImageFormatProperties2 {}
 impl Default for ImageFormatProperties2 {
     #[inline(always)]
     fn default() -> Self {
@@ -5467,6 +5729,8 @@ pub struct PhysicalDeviceImageFormatInfo2 {
     /// Optional
     pub flags: ImageCreateFlags,
 }
+unsafe impl Send for PhysicalDeviceImageFormatInfo2 {}
+unsafe impl Sync for PhysicalDeviceImageFormatInfo2 {}
 impl Default for PhysicalDeviceImageFormatInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -5517,6 +5781,8 @@ pub struct QueueFamilyProperties2 {
     pub p_next: *mut c_void,
     pub queue_family_properties: QueueFamilyProperties,
 }
+unsafe impl Send for QueueFamilyProperties2 {}
+unsafe impl Sync for QueueFamilyProperties2 {}
 impl Default for QueueFamilyProperties2 {
     #[inline(always)]
     fn default() -> Self {
@@ -5557,6 +5823,8 @@ pub struct PhysicalDeviceMemoryProperties2 {
     pub p_next: *mut c_void,
     pub memory_properties: PhysicalDeviceMemoryProperties,
 }
+unsafe impl Send for PhysicalDeviceMemoryProperties2 {}
+unsafe impl Sync for PhysicalDeviceMemoryProperties2 {}
 impl Default for PhysicalDeviceMemoryProperties2 {
     #[inline(always)]
     fn default() -> Self {
@@ -5595,6 +5863,8 @@ pub struct SparseImageFormatProperties2 {
     pub p_next: *mut c_void,
     pub properties: SparseImageFormatProperties,
 }
+unsafe impl Send for SparseImageFormatProperties2 {}
+unsafe impl Sync for SparseImageFormatProperties2 {}
 impl Default for SparseImageFormatProperties2 {
     #[inline(always)]
     fn default() -> Self {
@@ -5637,6 +5907,8 @@ pub struct PhysicalDeviceSparseImageFormatInfo2 {
     pub usage: ImageUsageFlags,
     pub tiling: ImageTiling,
 }
+unsafe impl Send for PhysicalDeviceSparseImageFormatInfo2 {}
+unsafe impl Sync for PhysicalDeviceSparseImageFormatInfo2 {}
 impl Default for PhysicalDeviceSparseImageFormatInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -5679,6 +5951,8 @@ pub struct ImageViewUsageCreateInfo {
     pub p_next: *const c_void,
     pub usage: ImageUsageFlags,
 }
+unsafe impl Send for ImageViewUsageCreateInfo {}
+unsafe impl Sync for ImageViewUsageCreateInfo {}
 impl Default for ImageViewUsageCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -5718,6 +5992,8 @@ pub struct PhysicalDeviceProtectedMemoryFeatures {
     pub p_next: *mut c_void,
     pub protected_memory: Bool32,
 }
+unsafe impl Send for PhysicalDeviceProtectedMemoryFeatures {}
+unsafe impl Sync for PhysicalDeviceProtectedMemoryFeatures {}
 impl Default for PhysicalDeviceProtectedMemoryFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -5755,6 +6031,8 @@ pub struct PhysicalDeviceProtectedMemoryProperties {
     pub p_next: *mut c_void,
     pub protected_no_fault: Bool32,
 }
+unsafe impl Send for PhysicalDeviceProtectedMemoryProperties {}
+unsafe impl Sync for PhysicalDeviceProtectedMemoryProperties {}
 impl Default for PhysicalDeviceProtectedMemoryProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -5791,6 +6069,8 @@ pub struct DeviceQueueInfo2 {
     pub queue_family_index: u32,
     pub queue_index: u32,
 }
+unsafe impl Send for DeviceQueueInfo2 {}
+unsafe impl Sync for DeviceQueueInfo2 {}
 impl Default for DeviceQueueInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -5826,6 +6106,8 @@ pub struct ProtectedSubmitInfo {
     pub p_next: *const c_void,
     pub protected_submit: Bool32,
 }
+unsafe impl Send for ProtectedSubmitInfo {}
+unsafe impl Sync for ProtectedSubmitInfo {}
 impl Default for ProtectedSubmitInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -5861,6 +6143,8 @@ pub struct BindImagePlaneMemoryInfo {
     pub p_next: *const c_void,
     pub plane_aspect: ImageAspectFlag,
 }
+unsafe impl Send for BindImagePlaneMemoryInfo {}
+unsafe impl Sync for BindImagePlaneMemoryInfo {}
 impl Default for BindImagePlaneMemoryInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -5900,6 +6184,8 @@ pub struct ImagePlaneMemoryRequirementsInfo {
     pub p_next: *const c_void,
     pub plane_aspect: ImageAspectFlag,
 }
+unsafe impl Send for ImagePlaneMemoryRequirementsInfo {}
+unsafe impl Sync for ImagePlaneMemoryRequirementsInfo {}
 impl Default for ImagePlaneMemoryRequirementsInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -5939,6 +6225,8 @@ pub struct ExternalMemoryProperties {
     pub export_from_imported_handle_types: ExternalMemoryHandleTypeFlags,
     pub compatible_handle_types: ExternalMemoryHandleTypeFlags,
 }
+unsafe impl Send for ExternalMemoryProperties {}
+unsafe impl Sync for ExternalMemoryProperties {}
 impl Default for ExternalMemoryProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -5975,6 +6263,8 @@ pub struct PhysicalDeviceExternalImageFormatInfo {
     /// Optional
     pub handle_type: ExternalMemoryHandleTypeFlag,
 }
+unsafe impl Send for PhysicalDeviceExternalImageFormatInfo {}
+unsafe impl Sync for PhysicalDeviceExternalImageFormatInfo {}
 impl Default for PhysicalDeviceExternalImageFormatInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -6016,6 +6306,8 @@ pub struct ExternalImageFormatProperties {
     pub p_next: *mut c_void,
     pub external_memory_properties: ExternalMemoryProperties,
 }
+unsafe impl Send for ExternalImageFormatProperties {}
+unsafe impl Sync for ExternalImageFormatProperties {}
 impl Default for ExternalImageFormatProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -6059,6 +6351,8 @@ pub struct PhysicalDeviceExternalBufferInfo {
     pub usage: BufferUsageFlags,
     pub handle_type: ExternalMemoryHandleTypeFlag,
 }
+unsafe impl Send for PhysicalDeviceExternalBufferInfo {}
+unsafe impl Sync for PhysicalDeviceExternalBufferInfo {}
 impl Default for PhysicalDeviceExternalBufferInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -6099,6 +6393,8 @@ pub struct ExternalBufferProperties {
     pub p_next: *mut c_void,
     pub external_memory_properties: ExternalMemoryProperties,
 }
+unsafe impl Send for ExternalBufferProperties {}
+unsafe impl Sync for ExternalBufferProperties {}
 impl Default for ExternalBufferProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -6145,6 +6441,8 @@ pub struct PhysicalDeviceIDProperties {
     pub device_node_mask: u32,
     pub device_luid_valid: Bool32,
 }
+unsafe impl Send for PhysicalDeviceIDProperties {}
+unsafe impl Sync for PhysicalDeviceIDProperties {}
 impl Default for PhysicalDeviceIDProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -6189,6 +6487,8 @@ pub struct ExternalMemoryImageCreateInfo {
     /// Optional
     pub handle_types: ExternalMemoryHandleTypeFlags,
 }
+unsafe impl Send for ExternalMemoryImageCreateInfo {}
+unsafe impl Sync for ExternalMemoryImageCreateInfo {}
 impl Default for ExternalMemoryImageCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -6229,6 +6529,8 @@ pub struct ExternalMemoryBufferCreateInfo {
     /// Optional
     pub handle_types: ExternalMemoryHandleTypeFlags,
 }
+unsafe impl Send for ExternalMemoryBufferCreateInfo {}
+unsafe impl Sync for ExternalMemoryBufferCreateInfo {}
 impl Default for ExternalMemoryBufferCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -6269,6 +6571,8 @@ pub struct ExportMemoryAllocateInfo {
     /// Optional
     pub handle_types: ExternalMemoryHandleTypeFlags,
 }
+unsafe impl Send for ExportMemoryAllocateInfo {}
+unsafe impl Sync for ExportMemoryAllocateInfo {}
 impl Default for ExportMemoryAllocateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -6306,6 +6610,8 @@ pub struct PhysicalDeviceExternalFenceInfo {
     pub p_next: *const c_void,
     pub handle_type: ExternalFenceHandleTypeFlag,
 }
+unsafe impl Send for PhysicalDeviceExternalFenceInfo {}
+unsafe impl Sync for PhysicalDeviceExternalFenceInfo {}
 impl Default for PhysicalDeviceExternalFenceInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -6347,6 +6653,8 @@ pub struct ExternalFenceProperties {
     /// Optional
     pub external_fence_features: ExternalFenceFeatureFlags,
 }
+unsafe impl Send for ExternalFenceProperties {}
+unsafe impl Sync for ExternalFenceProperties {}
 impl Default for ExternalFenceProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -6388,6 +6696,8 @@ pub struct ExportFenceCreateInfo {
     /// Optional
     pub handle_types: ExternalFenceHandleTypeFlags,
 }
+unsafe impl Send for ExportFenceCreateInfo {}
+unsafe impl Sync for ExportFenceCreateInfo {}
 impl Default for ExportFenceCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -6428,6 +6738,8 @@ pub struct ExportSemaphoreCreateInfo {
     /// Optional
     pub handle_types: ExternalSemaphoreHandleTypeFlags,
 }
+unsafe impl Send for ExportSemaphoreCreateInfo {}
+unsafe impl Sync for ExportSemaphoreCreateInfo {}
 impl Default for ExportSemaphoreCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -6467,6 +6779,8 @@ pub struct PhysicalDeviceExternalSemaphoreInfo {
     pub p_next: *const c_void,
     pub handle_type: ExternalSemaphoreHandleTypeFlag,
 }
+unsafe impl Send for PhysicalDeviceExternalSemaphoreInfo {}
+unsafe impl Sync for PhysicalDeviceExternalSemaphoreInfo {}
 impl Default for PhysicalDeviceExternalSemaphoreInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -6508,6 +6822,8 @@ pub struct ExternalSemaphoreProperties {
     /// Optional
     pub external_semaphore_features: ExternalSemaphoreFeatureFlags,
 }
+unsafe impl Send for ExternalSemaphoreProperties {}
+unsafe impl Sync for ExternalSemaphoreProperties {}
 impl Default for ExternalSemaphoreProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -6552,6 +6868,8 @@ pub struct PhysicalDeviceSubgroupProperties {
     pub supported_operations: SubgroupFeatureFlags,
     pub quad_operations_in_all_stages: Bool32,
 }
+unsafe impl Send for PhysicalDeviceSubgroupProperties {}
+unsafe impl Sync for PhysicalDeviceSubgroupProperties {}
 impl Default for PhysicalDeviceSubgroupProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -6594,6 +6912,8 @@ pub struct PhysicalDevice16BitStorageFeatures {
     pub storage_push_constant_16: Bool32,
     pub storage_input_output_16: Bool32,
 }
+unsafe impl Send for PhysicalDevice16BitStorageFeatures {}
+unsafe impl Sync for PhysicalDevice16BitStorageFeatures {}
 impl Default for PhysicalDevice16BitStorageFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -6639,6 +6959,8 @@ pub struct PhysicalDeviceVariablePointersFeatures {
     pub variable_pointers_storage_buffer: Bool32,
     pub variable_pointers: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVariablePointersFeatures {}
+unsafe impl Sync for PhysicalDeviceVariablePointersFeatures {}
 impl Default for PhysicalDeviceVariablePointersFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -6688,6 +7010,8 @@ pub struct DescriptorUpdateTemplateEntry {
     pub offset: usize,
     pub stride: usize,
 }
+unsafe impl Send for DescriptorUpdateTemplateEntry {}
+unsafe impl Sync for DescriptorUpdateTemplateEntry {}
 impl Default for DescriptorUpdateTemplateEntry {
     #[inline(always)]
     fn default() -> Self {
@@ -6732,6 +7056,8 @@ pub struct DescriptorUpdateTemplateCreateInfo {
     pub pipeline_layout: PipelineLayout,
     pub set: u32,
 }
+unsafe impl Send for DescriptorUpdateTemplateCreateInfo {}
+unsafe impl Sync for DescriptorUpdateTemplateCreateInfo {}
 impl Default for DescriptorUpdateTemplateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -6780,6 +7106,8 @@ pub struct PhysicalDeviceMaintenance3Properties {
     pub max_per_set_descriptors: u32,
     pub max_memory_allocation_size: DeviceSize,
 }
+unsafe impl Send for PhysicalDeviceMaintenance3Properties {}
+unsafe impl Sync for PhysicalDeviceMaintenance3Properties {}
 impl Default for PhysicalDeviceMaintenance3Properties {
     #[inline(always)]
     fn default() -> Self {
@@ -6822,6 +7150,8 @@ pub struct DescriptorSetLayoutSupport {
     pub p_next: *mut c_void,
     pub supported: Bool32,
 }
+unsafe impl Send for DescriptorSetLayoutSupport {}
+unsafe impl Sync for DescriptorSetLayoutSupport {}
 impl Default for DescriptorSetLayoutSupport {
     #[inline(always)]
     fn default() -> Self {
@@ -6870,6 +7200,8 @@ pub struct SamplerYcbcrConversionCreateInfo {
     pub chroma_filter: Filter,
     pub force_explicit_reconstruction: Bool32,
 }
+unsafe impl Send for SamplerYcbcrConversionCreateInfo {}
+unsafe impl Sync for SamplerYcbcrConversionCreateInfo {}
 impl Default for SamplerYcbcrConversionCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -6916,6 +7248,8 @@ pub struct SamplerYcbcrConversionInfo {
     pub p_next: *const c_void,
     pub conversion: SamplerYcbcrConversion,
 }
+unsafe impl Send for SamplerYcbcrConversionInfo {}
+unsafe impl Sync for SamplerYcbcrConversionInfo {}
 impl Default for SamplerYcbcrConversionInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -6957,6 +7291,8 @@ pub struct PhysicalDeviceSamplerYcbcrConversionFeatures {
     pub p_next: *mut c_void,
     pub sampler_ycbcr_conversion: Bool32,
 }
+unsafe impl Send for PhysicalDeviceSamplerYcbcrConversionFeatures {}
+unsafe impl Sync for PhysicalDeviceSamplerYcbcrConversionFeatures {}
 impl Default for PhysicalDeviceSamplerYcbcrConversionFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -7001,6 +7337,8 @@ pub struct SamplerYcbcrConversionImageFormatProperties {
     pub p_next: *mut c_void,
     pub combined_image_sampler_descriptor_count: u32,
 }
+unsafe impl Send for SamplerYcbcrConversionImageFormatProperties {}
+unsafe impl Sync for SamplerYcbcrConversionImageFormatProperties {}
 impl Default for SamplerYcbcrConversionImageFormatProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -7046,6 +7384,8 @@ pub struct DeviceGroupRenderPassBeginInfo {
     pub device_render_area_count: u32,
     pub p_device_render_areas: *const Rect2D,
 }
+unsafe impl Send for DeviceGroupRenderPassBeginInfo {}
+unsafe impl Sync for DeviceGroupRenderPassBeginInfo {}
 impl Default for DeviceGroupRenderPassBeginInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -7090,6 +7430,8 @@ pub struct PhysicalDevicePointClippingProperties {
     pub p_next: *mut c_void,
     pub point_clipping_behavior: PointClippingBehavior,
 }
+unsafe impl Send for PhysicalDevicePointClippingProperties {}
+unsafe impl Sync for PhysicalDevicePointClippingProperties {}
 impl Default for PhysicalDevicePointClippingProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -7126,6 +7468,8 @@ pub struct InputAttachmentAspectReference {
     pub input_attachment_index: u32,
     pub aspect_mask: ImageAspectFlags,
 }
+unsafe impl Send for InputAttachmentAspectReference {}
+unsafe impl Sync for InputAttachmentAspectReference {}
 impl Default for InputAttachmentAspectReference {
     #[inline(always)]
     fn default() -> Self {
@@ -7162,6 +7506,8 @@ pub struct RenderPassInputAttachmentAspectCreateInfo {
     pub aspect_reference_count: u32,
     pub p_aspect_references: *const InputAttachmentAspectReference,
 }
+unsafe impl Send for RenderPassInputAttachmentAspectCreateInfo {}
+unsafe impl Sync for RenderPassInputAttachmentAspectCreateInfo {}
 impl Default for RenderPassInputAttachmentAspectCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -7203,6 +7549,8 @@ pub struct PipelineTessellationDomainOriginStateCreateInfo {
     pub p_next: *const c_void,
     pub domain_origin: TessellationDomainOrigin,
 }
+unsafe impl Send for PipelineTessellationDomainOriginStateCreateInfo {}
+unsafe impl Sync for PipelineTessellationDomainOriginStateCreateInfo {}
 impl Default for PipelineTessellationDomainOriginStateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -7255,6 +7603,8 @@ pub struct RenderPassMultiviewCreateInfo {
     pub correlation_mask_count: u32,
     pub p_correlation_masks: *const u32,
 }
+unsafe impl Send for RenderPassMultiviewCreateInfo {}
+unsafe impl Sync for RenderPassMultiviewCreateInfo {}
 impl Default for RenderPassMultiviewCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -7302,6 +7652,8 @@ pub struct PhysicalDeviceMultiviewFeatures {
     pub multiview_geometry_shader: Bool32,
     pub multiview_tessellation_shader: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMultiviewFeatures {}
+unsafe impl Sync for PhysicalDeviceMultiviewFeatures {}
 impl Default for PhysicalDeviceMultiviewFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -7347,6 +7699,8 @@ pub struct PhysicalDeviceMultiviewProperties {
     pub max_multiview_view_count: u32,
     pub max_multiview_instance_index: u32,
 }
+unsafe impl Send for PhysicalDeviceMultiviewProperties {}
+unsafe impl Sync for PhysicalDeviceMultiviewProperties {}
 impl Default for PhysicalDeviceMultiviewProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -7387,6 +7741,8 @@ pub struct PhysicalDeviceShaderDrawParametersFeatures {
     pub p_next: *mut c_void,
     pub shader_draw_parameters: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderDrawParametersFeatures {}
+unsafe impl Sync for PhysicalDeviceShaderDrawParametersFeatures {}
 impl Default for PhysicalDeviceShaderDrawParametersFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -7426,6 +7782,8 @@ pub struct ConformanceVersion {
     pub subminor: u8,
     pub patch: u8,
 }
+unsafe impl Send for ConformanceVersion {}
+unsafe impl Sync for ConformanceVersion {}
 impl Default for ConformanceVersion {
     #[inline(always)]
     fn default() -> Self {
@@ -7469,6 +7827,8 @@ pub struct PhysicalDeviceDriverProperties {
     pub driver_info: [c_char; VK_MAX_DRIVER_INFO_SIZE as usize],
     pub conformance_version: ConformanceVersion,
 }
+unsafe impl Send for PhysicalDeviceDriverProperties {}
+unsafe impl Sync for PhysicalDeviceDriverProperties {}
 impl Default for PhysicalDeviceDriverProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -7522,6 +7882,8 @@ pub struct PhysicalDeviceVulkan11Features {
     pub sampler_ycbcr_conversion: Bool32,
     pub shader_draw_parameters: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVulkan11Features {}
+unsafe impl Sync for PhysicalDeviceVulkan11Features {}
 impl Default for PhysicalDeviceVulkan11Features {
     #[inline(always)]
     fn default() -> Self {
@@ -7584,6 +7946,8 @@ pub struct PhysicalDeviceVulkan11Properties {
     pub max_per_set_descriptors: u32,
     pub max_memory_allocation_size: DeviceSize,
 }
+unsafe impl Send for PhysicalDeviceVulkan11Properties {}
+unsafe impl Sync for PhysicalDeviceVulkan11Properties {}
 impl Default for PhysicalDeviceVulkan11Properties {
     #[inline(always)]
     fn default() -> Self {
@@ -7679,6 +8043,8 @@ pub struct PhysicalDeviceVulkan12Features {
     pub shader_output_layer: Bool32,
     pub subgroup_broadcast_dynamic_id: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVulkan12Features {}
+unsafe impl Sync for PhysicalDeviceVulkan12Features {}
 impl Default for PhysicalDeviceVulkan12Features {
     #[inline(always)]
     fn default() -> Self {
@@ -7816,6 +8182,8 @@ pub struct PhysicalDeviceVulkan12Properties {
     /// Optional
     pub framebuffer_integer_color_sample_counts: SampleCountFlags,
 }
+unsafe impl Send for PhysicalDeviceVulkan12Properties {}
+unsafe impl Sync for PhysicalDeviceVulkan12Properties {}
 impl Default for PhysicalDeviceVulkan12Properties {
     #[inline(always)]
     fn default() -> Self {
@@ -7906,6 +8274,8 @@ pub struct ImageFormatListCreateInfo {
     pub view_format_count: u32,
     pub p_view_formats: *const Format,
 }
+unsafe impl Send for ImageFormatListCreateInfo {}
+unsafe impl Sync for ImageFormatListCreateInfo {}
 impl Default for ImageFormatListCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -7951,6 +8321,8 @@ pub struct PhysicalDeviceVulkanMemoryModelFeatures {
     pub vulkan_memory_model_device_scope: Bool32,
     pub vulkan_memory_model_availability_visibility_chains: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVulkanMemoryModelFeatures {}
+unsafe impl Sync for PhysicalDeviceVulkanMemoryModelFeatures {}
 impl Default for PhysicalDeviceVulkanMemoryModelFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -7995,6 +8367,8 @@ pub struct PhysicalDeviceHostQueryResetFeatures {
     pub p_next: *mut c_void,
     pub host_query_reset: Bool32,
 }
+unsafe impl Send for PhysicalDeviceHostQueryResetFeatures {}
+unsafe impl Sync for PhysicalDeviceHostQueryResetFeatures {}
 impl Default for PhysicalDeviceHostQueryResetFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -8036,6 +8410,8 @@ pub struct PhysicalDeviceTimelineSemaphoreFeatures {
     pub p_next: *mut c_void,
     pub timeline_semaphore: Bool32,
 }
+unsafe impl Send for PhysicalDeviceTimelineSemaphoreFeatures {}
+unsafe impl Sync for PhysicalDeviceTimelineSemaphoreFeatures {}
 impl Default for PhysicalDeviceTimelineSemaphoreFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -8079,6 +8455,8 @@ pub struct PhysicalDeviceTimelineSemaphoreProperties {
     pub p_next: *mut c_void,
     pub max_timeline_semaphore_value_difference: u64,
 }
+unsafe impl Send for PhysicalDeviceTimelineSemaphoreProperties {}
+unsafe impl Sync for PhysicalDeviceTimelineSemaphoreProperties {}
 impl Default for PhysicalDeviceTimelineSemaphoreProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -8121,6 +8499,8 @@ pub struct SemaphoreTypeCreateInfo {
     pub semaphore_type: SemaphoreType,
     pub initial_value: u64,
 }
+unsafe impl Send for SemaphoreTypeCreateInfo {}
+unsafe impl Sync for SemaphoreTypeCreateInfo {}
 impl Default for SemaphoreTypeCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -8170,6 +8550,8 @@ pub struct TimelineSemaphoreSubmitInfo {
     /// Optional
     pub p_signal_semaphore_values: *const u64,
 }
+unsafe impl Send for TimelineSemaphoreSubmitInfo {}
+unsafe impl Sync for TimelineSemaphoreSubmitInfo {}
 impl Default for TimelineSemaphoreSubmitInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -8215,6 +8597,8 @@ pub struct SemaphoreWaitInfo {
     pub p_semaphores: *const Semaphore,
     pub p_values: *const u64,
 }
+unsafe impl Send for SemaphoreWaitInfo {}
+unsafe impl Sync for SemaphoreWaitInfo {}
 impl Default for SemaphoreWaitInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -8255,6 +8639,8 @@ pub struct SemaphoreSignalInfo {
     pub semaphore: Semaphore,
     pub value: u64,
 }
+unsafe impl Send for SemaphoreSignalInfo {}
+unsafe impl Sync for SemaphoreSignalInfo {}
 impl Default for SemaphoreSignalInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -8297,6 +8683,8 @@ pub struct PhysicalDeviceBufferDeviceAddressFeatures {
     pub buffer_device_address_capture_replay: Bool32,
     pub buffer_device_address_multi_device: Bool32,
 }
+unsafe impl Send for PhysicalDeviceBufferDeviceAddressFeatures {}
+unsafe impl Sync for PhysicalDeviceBufferDeviceAddressFeatures {}
 impl Default for PhysicalDeviceBufferDeviceAddressFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -8339,6 +8727,8 @@ pub struct BufferDeviceAddressInfo {
     pub p_next: *const c_void,
     pub buffer: Buffer,
 }
+unsafe impl Send for BufferDeviceAddressInfo {}
+unsafe impl Sync for BufferDeviceAddressInfo {}
 impl Default for BufferDeviceAddressInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -8381,6 +8771,8 @@ pub struct BufferOpaqueCaptureAddressCreateInfo {
     pub p_next: *const c_void,
     pub opaque_capture_address: u64,
 }
+unsafe impl Send for BufferOpaqueCaptureAddressCreateInfo {}
+unsafe impl Sync for BufferOpaqueCaptureAddressCreateInfo {}
 impl Default for BufferOpaqueCaptureAddressCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -8420,6 +8812,8 @@ pub struct MemoryOpaqueCaptureAddressAllocateInfo {
     pub p_next: *const c_void,
     pub opaque_capture_address: u64,
 }
+unsafe impl Send for MemoryOpaqueCaptureAddressAllocateInfo {}
+unsafe impl Sync for MemoryOpaqueCaptureAddressAllocateInfo {}
 impl Default for MemoryOpaqueCaptureAddressAllocateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -8458,6 +8852,8 @@ pub struct DeviceMemoryOpaqueCaptureAddressInfo {
     pub p_next: *const c_void,
     pub memory: DeviceMemory,
 }
+unsafe impl Send for DeviceMemoryOpaqueCaptureAddressInfo {}
+unsafe impl Sync for DeviceMemoryOpaqueCaptureAddressInfo {}
 impl Default for DeviceMemoryOpaqueCaptureAddressInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -8499,6 +8895,8 @@ pub struct PhysicalDevice8BitStorageFeatures {
     pub uniform_and_storage_buffer_8_bit_access: Bool32,
     pub storage_push_constant_8: Bool32,
 }
+unsafe impl Send for PhysicalDevice8BitStorageFeatures {}
+unsafe impl Sync for PhysicalDevice8BitStorageFeatures {}
 impl Default for PhysicalDevice8BitStorageFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -8543,6 +8941,8 @@ pub struct PhysicalDeviceShaderAtomicInt64Features {
     pub shader_buffer_int_64_atomics: Bool32,
     pub shader_shared_int_64_atomics: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderAtomicInt64Features {}
+unsafe impl Sync for PhysicalDeviceShaderAtomicInt64Features {}
 impl Default for PhysicalDeviceShaderAtomicInt64Features {
     #[inline(always)]
     fn default() -> Self {
@@ -8587,6 +8987,8 @@ pub struct PhysicalDeviceShaderFloat16Int8Features {
     pub shader_float_16: Bool32,
     pub shader_int_8: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderFloat16Int8Features {}
+unsafe impl Sync for PhysicalDeviceShaderFloat16Int8Features {}
 impl Default for PhysicalDeviceShaderFloat16Int8Features {
     #[inline(always)]
     fn default() -> Self {
@@ -8651,6 +9053,8 @@ pub struct PhysicalDeviceFloatControlsProperties {
     pub shader_rounding_mode_rtz_float_32: Bool32,
     pub shader_rounding_mode_rtz_float_64: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFloatControlsProperties {}
+unsafe impl Sync for PhysicalDeviceFloatControlsProperties {}
 impl Default for PhysicalDeviceFloatControlsProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -8708,6 +9112,8 @@ pub struct DescriptorSetLayoutBindingFlagsCreateInfo {
     pub binding_count: u32,
     pub p_binding_flags: *const DescriptorBindingFlags,
 }
+unsafe impl Send for DescriptorSetLayoutBindingFlagsCreateInfo {}
+unsafe impl Sync for DescriptorSetLayoutBindingFlagsCreateInfo {}
 impl Default for DescriptorSetLayoutBindingFlagsCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -8769,6 +9175,8 @@ pub struct PhysicalDeviceDescriptorIndexingFeatures {
     pub descriptor_binding_variable_descriptor_count: Bool32,
     pub runtime_descriptor_array: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDescriptorIndexingFeatures {}
+unsafe impl Sync for PhysicalDeviceDescriptorIndexingFeatures {}
 impl Default for PhysicalDeviceDescriptorIndexingFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -8853,6 +9261,8 @@ pub struct PhysicalDeviceDescriptorIndexingProperties {
     pub max_descriptor_set_update_after_bind_storage_images: u32,
     pub max_descriptor_set_update_after_bind_input_attachments: u32,
 }
+unsafe impl Send for PhysicalDeviceDescriptorIndexingProperties {}
+unsafe impl Sync for PhysicalDeviceDescriptorIndexingProperties {}
 impl Default for PhysicalDeviceDescriptorIndexingProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -8917,6 +9327,8 @@ pub struct DescriptorSetVariableDescriptorCountAllocateInfo {
     pub descriptor_set_count: u32,
     pub p_descriptor_counts: *const u32,
 }
+unsafe impl Send for DescriptorSetVariableDescriptorCountAllocateInfo {}
+unsafe impl Sync for DescriptorSetVariableDescriptorCountAllocateInfo {}
 impl Default for DescriptorSetVariableDescriptorCountAllocateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -8964,6 +9376,8 @@ pub struct DescriptorSetVariableDescriptorCountLayoutSupport {
     pub p_next: *mut c_void,
     pub max_variable_descriptor_count: u32,
 }
+unsafe impl Send for DescriptorSetVariableDescriptorCountLayoutSupport {}
+unsafe impl Sync for DescriptorSetVariableDescriptorCountLayoutSupport {}
 impl Default for DescriptorSetVariableDescriptorCountLayoutSupport {
     #[inline(always)]
     fn default() -> Self {
@@ -9009,6 +9423,8 @@ pub struct PhysicalDeviceScalarBlockLayoutFeatures {
     pub p_next: *mut c_void,
     pub scalar_block_layout: Bool32,
 }
+unsafe impl Send for PhysicalDeviceScalarBlockLayoutFeatures {}
+unsafe impl Sync for PhysicalDeviceScalarBlockLayoutFeatures {}
 impl Default for PhysicalDeviceScalarBlockLayoutFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -9050,6 +9466,8 @@ pub struct SamplerReductionModeCreateInfo {
     pub p_next: *const c_void,
     pub reduction_mode: SamplerReductionMode,
 }
+unsafe impl Send for SamplerReductionModeCreateInfo {}
+unsafe impl Sync for SamplerReductionModeCreateInfo {}
 impl Default for SamplerReductionModeCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -9092,6 +9510,8 @@ pub struct PhysicalDeviceSamplerFilterMinmaxProperties {
     pub filter_minmax_single_component_formats: Bool32,
     pub filter_minmax_image_component_mapping: Bool32,
 }
+unsafe impl Send for PhysicalDeviceSamplerFilterMinmaxProperties {}
+unsafe impl Sync for PhysicalDeviceSamplerFilterMinmaxProperties {}
 impl Default for PhysicalDeviceSamplerFilterMinmaxProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -9135,6 +9555,8 @@ pub struct PhysicalDeviceUniformBufferStandardLayoutFeatures {
     pub p_next: *mut c_void,
     pub uniform_buffer_standard_layout: Bool32,
 }
+unsafe impl Send for PhysicalDeviceUniformBufferStandardLayoutFeatures {}
+unsafe impl Sync for PhysicalDeviceUniformBufferStandardLayoutFeatures {}
 impl Default for PhysicalDeviceUniformBufferStandardLayoutFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -9178,6 +9600,8 @@ pub struct PhysicalDeviceShaderSubgroupExtendedTypesFeatures {
     pub p_next: *mut c_void,
     pub shader_subgroup_extended_types: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderSubgroupExtendedTypesFeatures {}
+unsafe impl Sync for PhysicalDeviceShaderSubgroupExtendedTypesFeatures {}
 impl Default for PhysicalDeviceShaderSubgroupExtendedTypesFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -9231,6 +9655,8 @@ pub struct AttachmentDescription2 {
     pub initial_layout: ImageLayout,
     pub final_layout: ImageLayout,
 }
+unsafe impl Send for AttachmentDescription2 {}
+unsafe impl Sync for AttachmentDescription2 {}
 impl Default for AttachmentDescription2 {
     #[inline(always)]
     fn default() -> Self {
@@ -9279,6 +9705,8 @@ pub struct AttachmentReference2 {
     pub layout: ImageLayout,
     pub aspect_mask: ImageAspectFlags,
 }
+unsafe impl Send for AttachmentReference2 {}
+unsafe impl Sync for AttachmentReference2 {}
 impl Default for AttachmentReference2 {
     #[inline(always)]
     fn default() -> Self {
@@ -9339,6 +9767,8 @@ pub struct SubpassDescription2 {
     pub preserve_attachment_count: u32,
     pub p_preserve_attachments: *const u32,
 }
+unsafe impl Send for SubpassDescription2 {}
+unsafe impl Sync for SubpassDescription2 {}
 impl Default for SubpassDescription2 {
     #[inline(always)]
     fn default() -> Self {
@@ -9400,6 +9830,8 @@ pub struct SubpassDependency2 {
     pub dependency_flags: DependencyFlags,
     pub view_offset: i32,
 }
+unsafe impl Send for SubpassDependency2 {}
+unsafe impl Sync for SubpassDependency2 {}
 impl Default for SubpassDependency2 {
     #[inline(always)]
     fn default() -> Self {
@@ -9443,6 +9875,8 @@ pub struct SubpassBeginInfo {
     pub p_next: *const c_void,
     pub contents: SubpassContents,
 }
+unsafe impl Send for SubpassBeginInfo {}
+unsafe impl Sync for SubpassBeginInfo {}
 impl Default for SubpassBeginInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -9480,6 +9914,8 @@ pub struct SubpassEndInfo {
     /// Optional
     pub p_next: *const c_void,
 }
+unsafe impl Send for SubpassEndInfo {}
+unsafe impl Sync for SubpassEndInfo {}
 impl Default for SubpassEndInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -9533,6 +9969,8 @@ pub struct RenderPassCreateInfo2 {
     pub correlated_view_mask_count: u32,
     pub p_correlated_view_masks: *const u32,
 }
+unsafe impl Send for RenderPassCreateInfo2 {}
+unsafe impl Sync for RenderPassCreateInfo2 {}
 impl Default for RenderPassCreateInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -9582,6 +10020,8 @@ pub struct SubpassDescriptionDepthStencilResolve {
     /// Optional
     pub p_depth_stencil_resolve_attachment: *const AttachmentReference2,
 }
+unsafe impl Send for SubpassDescriptionDepthStencilResolve {}
+unsafe impl Sync for SubpassDescriptionDepthStencilResolve {}
 impl Default for SubpassDescriptionDepthStencilResolve {
     #[inline(always)]
     fn default() -> Self {
@@ -9630,6 +10070,8 @@ pub struct PhysicalDeviceDepthStencilResolveProperties {
     pub independent_resolve_none: Bool32,
     pub independent_resolve: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDepthStencilResolveProperties {}
+unsafe impl Sync for PhysicalDeviceDepthStencilResolveProperties {}
 impl Default for PhysicalDeviceDepthStencilResolveProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -9675,6 +10117,8 @@ pub struct ImageStencilUsageCreateInfo {
     pub p_next: *const c_void,
     pub stencil_usage: ImageUsageFlags,
 }
+unsafe impl Send for ImageStencilUsageCreateInfo {}
+unsafe impl Sync for ImageStencilUsageCreateInfo {}
 impl Default for ImageStencilUsageCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -9716,6 +10160,8 @@ pub struct PhysicalDeviceImagelessFramebufferFeatures {
     pub p_next: *mut c_void,
     pub imageless_framebuffer: Bool32,
 }
+unsafe impl Send for PhysicalDeviceImagelessFramebufferFeatures {}
+unsafe impl Sync for PhysicalDeviceImagelessFramebufferFeatures {}
 impl Default for PhysicalDeviceImagelessFramebufferFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -9766,6 +10212,8 @@ pub struct FramebufferAttachmentImageInfo {
     pub view_format_count: u32,
     pub p_view_formats: *const Format,
 }
+unsafe impl Send for FramebufferAttachmentImageInfo {}
+unsafe impl Sync for FramebufferAttachmentImageInfo {}
 impl Default for FramebufferAttachmentImageInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -9812,6 +10260,8 @@ pub struct RenderPassAttachmentBeginInfo {
     pub attachment_count: u32,
     pub p_attachments: *const ImageView,
 }
+unsafe impl Send for RenderPassAttachmentBeginInfo {}
+unsafe impl Sync for RenderPassAttachmentBeginInfo {}
 impl Default for RenderPassAttachmentBeginInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -9854,6 +10304,8 @@ pub struct FramebufferAttachmentsCreateInfo {
     pub attachment_image_info_count: u32,
     pub p_attachment_image_infos: *const FramebufferAttachmentImageInfo,
 }
+unsafe impl Send for FramebufferAttachmentsCreateInfo {}
+unsafe impl Sync for FramebufferAttachmentsCreateInfo {}
 impl Default for FramebufferAttachmentsCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -9895,6 +10347,8 @@ pub struct PhysicalDeviceSeparateDepthStencilLayoutsFeatures {
     pub p_next: *mut c_void,
     pub separate_depth_stencil_layouts: Bool32,
 }
+unsafe impl Send for PhysicalDeviceSeparateDepthStencilLayoutsFeatures {}
+unsafe impl Sync for PhysicalDeviceSeparateDepthStencilLayoutsFeatures {}
 impl Default for PhysicalDeviceSeparateDepthStencilLayoutsFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -9937,6 +10391,8 @@ pub struct AttachmentReferenceStencilLayout {
     pub p_next: *mut c_void,
     pub stencil_layout: ImageLayout,
 }
+unsafe impl Send for AttachmentReferenceStencilLayout {}
+unsafe impl Sync for AttachmentReferenceStencilLayout {}
 impl Default for AttachmentReferenceStencilLayout {
     #[inline(always)]
     fn default() -> Self {
@@ -9977,6 +10433,8 @@ pub struct AttachmentDescriptionStencilLayout {
     pub stencil_initial_layout: ImageLayout,
     pub stencil_final_layout: ImageLayout,
 }
+unsafe impl Send for AttachmentDescriptionStencilLayout {}
+unsafe impl Sync for AttachmentDescriptionStencilLayout {}
 impl Default for AttachmentDescriptionStencilLayout {
     #[inline(always)]
     fn default() -> Self {
@@ -10031,6 +10489,8 @@ pub struct PhysicalDeviceVulkan13Features {
     pub shader_integer_dot_product: Bool32,
     pub maintenance_4: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVulkan13Features {}
+unsafe impl Sync for PhysicalDeviceVulkan13Features {}
 impl Default for PhysicalDeviceVulkan13Features {
     #[inline(always)]
     fn default() -> Self {
@@ -10127,6 +10587,8 @@ pub struct PhysicalDeviceVulkan13Properties {
     pub uniform_texel_buffer_offset_single_texel_alignment: Bool32,
     pub max_buffer_size: DeviceSize,
 }
+unsafe impl Send for PhysicalDeviceVulkan13Properties {}
+unsafe impl Sync for PhysicalDeviceVulkan13Properties {}
 impl Default for PhysicalDeviceVulkan13Properties {
     #[inline(always)]
     fn default() -> Self {
@@ -10214,6 +10676,8 @@ pub struct PhysicalDeviceToolProperties {
     /// Null terminated
     pub layer: [c_char; VK_MAX_EXTENSION_NAME_SIZE as usize],
 }
+unsafe impl Send for PhysicalDeviceToolProperties {}
+unsafe impl Sync for PhysicalDeviceToolProperties {}
 impl Default for PhysicalDeviceToolProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -10257,6 +10721,8 @@ pub struct PhysicalDevicePrivateDataFeatures {
     pub p_next: *mut c_void,
     pub private_data: Bool32,
 }
+unsafe impl Send for PhysicalDevicePrivateDataFeatures {}
+unsafe impl Sync for PhysicalDevicePrivateDataFeatures {}
 impl Default for PhysicalDevicePrivateDataFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -10297,6 +10763,8 @@ pub struct DevicePrivateDataCreateInfo {
     pub p_next: *const c_void,
     pub private_data_slot_request_count: u32,
 }
+unsafe impl Send for DevicePrivateDataCreateInfo {}
+unsafe impl Sync for DevicePrivateDataCreateInfo {}
 impl Default for DevicePrivateDataCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -10336,6 +10804,8 @@ pub struct PrivateDataSlotCreateInfo {
     /// Optional
     pub flags: PrivateDataSlotCreateFlags,
 }
+unsafe impl Send for PrivateDataSlotCreateInfo {}
+unsafe impl Sync for PrivateDataSlotCreateInfo {}
 impl Default for PrivateDataSlotCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -10381,6 +10851,8 @@ pub struct MemoryBarrier2 {
     /// Optional
     pub dst_access_mask: AccessFlags2,
 }
+unsafe impl Send for MemoryBarrier2 {}
+unsafe impl Sync for MemoryBarrier2 {}
 impl Default for MemoryBarrier2 {
     #[inline(always)]
     fn default() -> Self {
@@ -10436,6 +10908,8 @@ pub struct BufferMemoryBarrier2 {
     pub offset: DeviceSize,
     pub size: DeviceSize,
 }
+unsafe impl Send for BufferMemoryBarrier2 {}
+unsafe impl Sync for BufferMemoryBarrier2 {}
 impl Default for BufferMemoryBarrier2 {
     #[inline(always)]
     fn default() -> Self {
@@ -10497,6 +10971,8 @@ pub struct ImageMemoryBarrier2 {
     pub image: Image,
     pub subresource_range: ImageSubresourceRange,
 }
+unsafe impl Send for ImageMemoryBarrier2 {}
+unsafe impl Sync for ImageMemoryBarrier2 {}
 impl Default for ImageMemoryBarrier2 {
     #[inline(always)]
     fn default() -> Self {
@@ -10556,6 +11032,8 @@ pub struct DependencyInfo {
     pub image_memory_barrier_count: u32,
     pub p_image_memory_barriers: *const ImageMemoryBarrier2,
 }
+unsafe impl Send for DependencyInfo {}
+unsafe impl Sync for DependencyInfo {}
 impl Default for DependencyInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -10602,6 +11080,8 @@ pub struct SemaphoreSubmitInfo {
     pub stage_mask: PipelineStageFlags2,
     pub device_index: u32,
 }
+unsafe impl Send for SemaphoreSubmitInfo {}
+unsafe impl Sync for SemaphoreSubmitInfo {}
 impl Default for SemaphoreSubmitInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -10644,6 +11124,8 @@ pub struct CommandBufferSubmitInfo {
     pub command_buffer: CommandBufferHandle,
     pub device_mask: u32,
 }
+unsafe impl Send for CommandBufferSubmitInfo {}
+unsafe impl Sync for CommandBufferSubmitInfo {}
 impl Default for CommandBufferSubmitInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -10698,6 +11180,8 @@ pub struct SubmitInfo2 {
     pub signal_semaphore_info_count: u32,
     pub p_signal_semaphore_infos: *const SemaphoreSubmitInfo,
 }
+unsafe impl Send for SubmitInfo2 {}
+unsafe impl Sync for SubmitInfo2 {}
 impl Default for SubmitInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -10743,6 +11227,8 @@ pub struct PhysicalDeviceSynchronization2Features {
     pub p_next: *mut c_void,
     pub synchronization_2: Bool32,
 }
+unsafe impl Send for PhysicalDeviceSynchronization2Features {}
+unsafe impl Sync for PhysicalDeviceSynchronization2Features {}
 impl Default for PhysicalDeviceSynchronization2Features {
     #[inline(always)]
     fn default() -> Self {
@@ -10783,6 +11269,8 @@ pub struct BufferCopy2 {
     pub dst_offset: DeviceSize,
     pub size: DeviceSize,
 }
+unsafe impl Send for BufferCopy2 {}
+unsafe impl Sync for BufferCopy2 {}
 impl Default for BufferCopy2 {
     #[inline(always)]
     fn default() -> Self {
@@ -10824,6 +11312,8 @@ pub struct CopyBufferInfo2 {
     pub region_count: u32,
     pub p_regions: *const BufferCopy2,
 }
+unsafe impl Send for CopyBufferInfo2 {}
+unsafe impl Sync for CopyBufferInfo2 {}
 impl Default for CopyBufferInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -10867,6 +11357,8 @@ pub struct ImageCopy2 {
     pub dst_offset: Offset3D,
     pub extent: Extent3D,
 }
+unsafe impl Send for ImageCopy2 {}
+unsafe impl Sync for ImageCopy2 {}
 impl Default for ImageCopy2 {
     #[inline(always)]
     fn default() -> Self {
@@ -10912,6 +11404,8 @@ pub struct CopyImageInfo2 {
     pub region_count: u32,
     pub p_regions: *const ImageCopy2,
 }
+unsafe impl Send for CopyImageInfo2 {}
+unsafe impl Sync for CopyImageInfo2 {}
 impl Default for CopyImageInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -10960,6 +11454,8 @@ pub struct BufferImageCopy2 {
     pub image_offset: Offset3D,
     pub image_extent: Extent3D,
 }
+unsafe impl Send for BufferImageCopy2 {}
+unsafe impl Sync for BufferImageCopy2 {}
 impl Default for BufferImageCopy2 {
     #[inline(always)]
     fn default() -> Self {
@@ -11005,6 +11501,8 @@ pub struct CopyBufferToImageInfo2 {
     pub region_count: u32,
     pub p_regions: *const BufferImageCopy2,
 }
+unsafe impl Send for CopyBufferToImageInfo2 {}
+unsafe impl Sync for CopyBufferToImageInfo2 {}
 impl Default for CopyBufferToImageInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -11049,6 +11547,8 @@ pub struct CopyImageToBufferInfo2 {
     pub region_count: u32,
     pub p_regions: *const BufferImageCopy2,
 }
+unsafe impl Send for CopyImageToBufferInfo2 {}
+unsafe impl Sync for CopyImageToBufferInfo2 {}
 impl Default for CopyImageToBufferInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -11092,6 +11592,8 @@ pub struct PhysicalDeviceTextureCompressionASTCHDRFeatures {
     pub p_next: *mut c_void,
     pub texture_compression_astc_hdr: Bool32,
 }
+unsafe impl Send for PhysicalDeviceTextureCompressionASTCHDRFeatures {}
+unsafe impl Sync for PhysicalDeviceTextureCompressionASTCHDRFeatures {}
 impl Default for PhysicalDeviceTextureCompressionASTCHDRFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -11141,6 +11643,8 @@ pub struct FormatProperties3 {
     /// Optional
     pub buffer_features: FormatFeatureFlags2,
 }
+unsafe impl Send for FormatProperties3 {}
+unsafe impl Sync for FormatProperties3 {}
 impl Default for FormatProperties3 {
     #[inline(always)]
     fn default() -> Self {
@@ -11183,6 +11687,8 @@ pub struct PhysicalDeviceMaintenance4Features {
     pub p_next: *mut c_void,
     pub maintenance_4: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMaintenance4Features {}
+unsafe impl Sync for PhysicalDeviceMaintenance4Features {}
 impl Default for PhysicalDeviceMaintenance4Features {
     #[inline(always)]
     fn default() -> Self {
@@ -11225,6 +11731,8 @@ pub struct PhysicalDeviceMaintenance4Properties {
     pub p_next: *mut c_void,
     pub max_buffer_size: DeviceSize,
 }
+unsafe impl Send for PhysicalDeviceMaintenance4Properties {}
+unsafe impl Sync for PhysicalDeviceMaintenance4Properties {}
 impl Default for PhysicalDeviceMaintenance4Properties {
     #[inline(always)]
     fn default() -> Self {
@@ -11262,6 +11770,8 @@ pub struct DeviceBufferMemoryRequirements {
     pub p_next: *const c_void,
     pub p_create_info: *const BufferCreateInfo,
 }
+unsafe impl Send for DeviceBufferMemoryRequirements {}
+unsafe impl Sync for DeviceBufferMemoryRequirements {}
 impl Default for DeviceBufferMemoryRequirements {
     #[inline(always)]
     fn default() -> Self {
@@ -11300,6 +11810,8 @@ pub struct DeviceImageMemoryRequirements {
     /// Optional
     pub plane_aspect: ImageAspectFlag,
 }
+unsafe impl Send for DeviceImageMemoryRequirements {}
+unsafe impl Sync for DeviceImageMemoryRequirements {}
 impl Default for DeviceImageMemoryRequirements {
     #[inline(always)]
     fn default() -> Self {
@@ -11337,6 +11849,8 @@ pub struct PipelineCreationFeedback {
     pub flags: PipelineCreationFeedbackFlags,
     pub duration: u64,
 }
+unsafe impl Send for PipelineCreationFeedback {}
+unsafe impl Sync for PipelineCreationFeedback {}
 impl Default for PipelineCreationFeedback {
     #[inline(always)]
     fn default() -> Self {
@@ -11379,6 +11893,8 @@ pub struct PipelineCreationFeedbackCreateInfo {
     pub pipeline_stage_creation_feedback_count: u32,
     pub p_pipeline_stage_creation_feedbacks: *mut PipelineCreationFeedback,
 }
+unsafe impl Send for PipelineCreationFeedbackCreateInfo {}
+unsafe impl Sync for PipelineCreationFeedbackCreateInfo {}
 impl Default for PipelineCreationFeedbackCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -11428,6 +11944,8 @@ pub struct PhysicalDeviceShaderTerminateInvocationFeatures {
     pub p_next: *mut c_void,
     pub shader_terminate_invocation: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderTerminateInvocationFeatures {}
+unsafe impl Sync for PhysicalDeviceShaderTerminateInvocationFeatures {}
 impl Default for PhysicalDeviceShaderTerminateInvocationFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -11471,6 +11989,8 @@ pub struct PhysicalDeviceShaderDemoteToHelperInvocationFeatures {
     pub p_next: *mut c_void,
     pub shader_demote_to_helper_invocation: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderDemoteToHelperInvocationFeatures {}
+unsafe impl Sync for PhysicalDeviceShaderDemoteToHelperInvocationFeatures {}
 impl Default for PhysicalDeviceShaderDemoteToHelperInvocationFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -11517,6 +12037,8 @@ pub struct PhysicalDevicePipelineCreationCacheControlFeatures {
     pub p_next: *mut c_void,
     pub pipeline_creation_cache_control: Bool32,
 }
+unsafe impl Send for PhysicalDevicePipelineCreationCacheControlFeatures {}
+unsafe impl Sync for PhysicalDevicePipelineCreationCacheControlFeatures {}
 impl Default for PhysicalDevicePipelineCreationCacheControlFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -11563,6 +12085,8 @@ pub struct PhysicalDeviceZeroInitializeWorkgroupMemoryFeatures {
     pub p_next: *mut c_void,
     pub shader_zero_initialize_workgroup_memory: Bool32,
 }
+unsafe impl Send for PhysicalDeviceZeroInitializeWorkgroupMemoryFeatures {}
+unsafe impl Sync for PhysicalDeviceZeroInitializeWorkgroupMemoryFeatures {}
 impl Default for PhysicalDeviceZeroInitializeWorkgroupMemoryFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -11609,6 +12133,8 @@ pub struct PhysicalDeviceImageRobustnessFeatures {
     pub p_next: *mut c_void,
     pub robust_image_access: Bool32,
 }
+unsafe impl Send for PhysicalDeviceImageRobustnessFeatures {}
+unsafe impl Sync for PhysicalDeviceImageRobustnessFeatures {}
 impl Default for PhysicalDeviceImageRobustnessFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -11651,6 +12177,8 @@ pub struct PhysicalDeviceSubgroupSizeControlFeatures {
     pub subgroup_size_control: Bool32,
     pub compute_full_subgroups: Bool32,
 }
+unsafe impl Send for PhysicalDeviceSubgroupSizeControlFeatures {}
+unsafe impl Sync for PhysicalDeviceSubgroupSizeControlFeatures {}
 impl Default for PhysicalDeviceSubgroupSizeControlFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -11698,6 +12226,8 @@ pub struct PhysicalDeviceSubgroupSizeControlProperties {
     pub max_compute_workgroup_subgroups: u32,
     pub required_subgroup_size_stages: ShaderStageFlags,
 }
+unsafe impl Send for PhysicalDeviceSubgroupSizeControlProperties {}
+unsafe impl Sync for PhysicalDeviceSubgroupSizeControlProperties {}
 impl Default for PhysicalDeviceSubgroupSizeControlProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -11744,6 +12274,8 @@ pub struct PipelineShaderStageRequiredSubgroupSizeCreateInfo {
     pub p_next: *const c_void,
     pub required_subgroup_size: u32,
 }
+unsafe impl Send for PipelineShaderStageRequiredSubgroupSizeCreateInfo {}
+unsafe impl Sync for PipelineShaderStageRequiredSubgroupSizeCreateInfo {}
 impl Default for PipelineShaderStageRequiredSubgroupSizeCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -11796,6 +12328,8 @@ pub struct PhysicalDeviceInlineUniformBlockFeatures {
     pub inline_uniform_block: Bool32,
     pub descriptor_binding_inline_uniform_block_update_after_bind: Bool32,
 }
+unsafe impl Send for PhysicalDeviceInlineUniformBlockFeatures {}
+unsafe impl Sync for PhysicalDeviceInlineUniformBlockFeatures {}
 impl Default for PhysicalDeviceInlineUniformBlockFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -11844,6 +12378,8 @@ pub struct PhysicalDeviceInlineUniformBlockProperties {
     pub max_descriptor_set_inline_uniform_blocks: u32,
     pub max_descriptor_set_update_after_bind_inline_uniform_blocks: u32,
 }
+unsafe impl Send for PhysicalDeviceInlineUniformBlockProperties {}
+unsafe impl Sync for PhysicalDeviceInlineUniformBlockProperties {}
 impl Default for PhysicalDeviceInlineUniformBlockProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -11889,6 +12425,8 @@ pub struct WriteDescriptorSetInlineUniformBlock {
     pub data_size: u32,
     pub p_data: *const c_void,
 }
+unsafe impl Send for WriteDescriptorSetInlineUniformBlock {}
+unsafe impl Sync for WriteDescriptorSetInlineUniformBlock {}
 impl Default for WriteDescriptorSetInlineUniformBlock {
     #[inline(always)]
     fn default() -> Self {
@@ -11929,6 +12467,8 @@ pub struct DescriptorPoolInlineUniformBlockCreateInfo {
     pub p_next: *const c_void,
     pub max_inline_uniform_block_bindings: u32,
 }
+unsafe impl Send for DescriptorPoolInlineUniformBlockCreateInfo {}
+unsafe impl Sync for DescriptorPoolInlineUniformBlockCreateInfo {}
 impl Default for DescriptorPoolInlineUniformBlockCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -11970,6 +12510,8 @@ pub struct PhysicalDeviceShaderIntegerDotProductFeatures {
     pub p_next: *mut c_void,
     pub shader_integer_dot_product: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderIntegerDotProductFeatures {}
+unsafe impl Sync for PhysicalDeviceShaderIntegerDotProductFeatures {}
 impl Default for PhysicalDeviceShaderIntegerDotProductFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -12044,6 +12586,8 @@ pub struct PhysicalDeviceShaderIntegerDotProductProperties {
     pub integer_dot_product_accumulating_saturating_64_bit_signed_accelerated: Bool32,
     pub integer_dot_product_accumulating_saturating_64_bit_mixed_signedness_accelerated: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderIntegerDotProductProperties {}
+unsafe impl Sync for PhysicalDeviceShaderIntegerDotProductProperties {}
 impl Default for PhysicalDeviceShaderIntegerDotProductProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -12119,6 +12663,8 @@ pub struct PhysicalDeviceTexelBufferAlignmentProperties {
     pub uniform_texel_buffer_offset_alignment_bytes: DeviceSize,
     pub uniform_texel_buffer_offset_single_texel_alignment: Bool32,
 }
+unsafe impl Send for PhysicalDeviceTexelBufferAlignmentProperties {}
+unsafe impl Sync for PhysicalDeviceTexelBufferAlignmentProperties {}
 impl Default for PhysicalDeviceTexelBufferAlignmentProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -12166,6 +12712,8 @@ pub struct ImageBlit2 {
     pub dst_subresource: ImageSubresourceLayers,
     pub dst_offsets: [Offset3D; 2 as usize],
 }
+unsafe impl Send for ImageBlit2 {}
+unsafe impl Sync for ImageBlit2 {}
 impl Default for ImageBlit2 {
     #[inline(always)]
     fn default() -> Self {
@@ -12213,6 +12761,8 @@ pub struct BlitImageInfo2 {
     pub p_regions: *const ImageBlit2,
     pub filter: Filter,
 }
+unsafe impl Send for BlitImageInfo2 {}
+unsafe impl Sync for BlitImageInfo2 {}
 impl Default for BlitImageInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -12259,6 +12809,8 @@ pub struct ImageResolve2 {
     pub dst_offset: Offset3D,
     pub extent: Extent3D,
 }
+unsafe impl Send for ImageResolve2 {}
+unsafe impl Sync for ImageResolve2 {}
 impl Default for ImageResolve2 {
     #[inline(always)]
     fn default() -> Self {
@@ -12306,6 +12858,8 @@ pub struct ResolveImageInfo2 {
     pub region_count: u32,
     pub p_regions: *const ImageResolve2,
 }
+unsafe impl Send for ResolveImageInfo2 {}
+unsafe impl Sync for ResolveImageInfo2 {}
 impl Default for ResolveImageInfo2 {
     #[inline(always)]
     fn default() -> Self {
@@ -12360,6 +12914,8 @@ pub struct RenderingAttachmentInfo {
     pub store_op: AttachmentStoreOp,
     pub clear_value: ClearValue,
 }
+unsafe impl Send for RenderingAttachmentInfo {}
+unsafe impl Sync for RenderingAttachmentInfo {}
 impl Default for RenderingAttachmentInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -12426,6 +12982,8 @@ pub struct RenderingInfo {
     /// Optional
     pub p_stencil_attachment: *const RenderingAttachmentInfo,
 }
+unsafe impl Send for RenderingInfo {}
+unsafe impl Sync for RenderingInfo {}
 impl Default for RenderingInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -12476,6 +13034,8 @@ pub struct PipelineRenderingCreateInfo {
     pub depth_attachment_format: Format,
     pub stencil_attachment_format: Format,
 }
+unsafe impl Send for PipelineRenderingCreateInfo {}
+unsafe impl Sync for PipelineRenderingCreateInfo {}
 impl Default for PipelineRenderingCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -12520,6 +13080,8 @@ pub struct PhysicalDeviceDynamicRenderingFeatures {
     pub p_next: *mut c_void,
     pub dynamic_rendering: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDynamicRenderingFeatures {}
+unsafe impl Sync for PhysicalDeviceDynamicRenderingFeatures {}
 impl Default for PhysicalDeviceDynamicRenderingFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -12569,6 +13131,8 @@ pub struct CommandBufferInheritanceRenderingInfo {
     /// Optional
     pub rasterization_samples: SampleCountFlag,
 }
+unsafe impl Send for CommandBufferInheritanceRenderingInfo {}
+unsafe impl Sync for CommandBufferInheritanceRenderingInfo {}
 impl Default for CommandBufferInheritanceRenderingInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -12634,6 +13198,8 @@ pub struct PhysicalDeviceVulkan14Features {
     pub host_image_copy: Bool32,
     pub push_descriptor: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVulkan14Features {}
+unsafe impl Sync for PhysicalDeviceVulkan14Features {}
 impl Default for PhysicalDeviceVulkan14Features {
     #[inline(always)]
     fn default() -> Self {
@@ -12720,6 +13286,8 @@ pub struct PhysicalDeviceVulkan14Properties {
     pub optimal_tiling_layout_uuid: [u8; VK_UUID_SIZE as usize],
     pub identical_memory_type_requirements: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVulkan14Properties {}
+unsafe impl Sync for PhysicalDeviceVulkan14Properties {}
 impl Default for PhysicalDeviceVulkan14Properties {
     #[inline(always)]
     fn default() -> Self {
@@ -12780,6 +13348,8 @@ pub struct DeviceQueueGlobalPriorityCreateInfo {
     pub p_next: *const c_void,
     pub global_priority: QueueGlobalPriority,
 }
+unsafe impl Send for DeviceQueueGlobalPriorityCreateInfo {}
+unsafe impl Sync for DeviceQueueGlobalPriorityCreateInfo {}
 impl Default for DeviceQueueGlobalPriorityCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -12825,6 +13395,8 @@ pub struct PhysicalDeviceGlobalPriorityQueryFeatures {
     pub p_next: *mut c_void,
     pub global_priority_query: Bool32,
 }
+unsafe impl Send for PhysicalDeviceGlobalPriorityQueryFeatures {}
+unsafe impl Sync for PhysicalDeviceGlobalPriorityQueryFeatures {}
 impl Default for PhysicalDeviceGlobalPriorityQueryFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -12874,6 +13446,8 @@ pub struct QueueFamilyGlobalPriorityProperties {
     pub priority_count: u32,
     pub priorities: [QueueGlobalPriority; VK_MAX_GLOBAL_PRIORITY_SIZE as usize],
 }
+unsafe impl Send for QueueFamilyGlobalPriorityProperties {}
+unsafe impl Sync for QueueFamilyGlobalPriorityProperties {}
 impl Default for QueueFamilyGlobalPriorityProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -12920,6 +13494,8 @@ pub struct PhysicalDeviceIndexTypeUint8Features {
     pub p_next: *mut c_void,
     pub index_type_uint_8: Bool32,
 }
+unsafe impl Send for PhysicalDeviceIndexTypeUint8Features {}
+unsafe impl Sync for PhysicalDeviceIndexTypeUint8Features {}
 impl Default for PhysicalDeviceIndexTypeUint8Features {
     #[inline(always)]
     fn default() -> Self {
@@ -12968,6 +13544,8 @@ pub struct MemoryMapInfo {
     pub offset: DeviceSize,
     pub size: DeviceSize,
 }
+unsafe impl Send for MemoryMapInfo {}
+unsafe impl Sync for MemoryMapInfo {}
 impl Default for MemoryMapInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -13009,6 +13587,8 @@ pub struct MemoryUnmapInfo {
     pub flags: MemoryUnmapFlags,
     pub memory: DeviceMemory,
 }
+unsafe impl Send for MemoryUnmapInfo {}
+unsafe impl Sync for MemoryUnmapInfo {}
 impl Default for MemoryUnmapInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -13049,6 +13629,8 @@ pub struct PhysicalDeviceMaintenance5Features {
     pub p_next: *mut c_void,
     pub maintenance_5: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMaintenance5Features {}
+unsafe impl Sync for PhysicalDeviceMaintenance5Features {}
 impl Default for PhysicalDeviceMaintenance5Features {
     #[inline(always)]
     fn default() -> Self {
@@ -13096,6 +13678,8 @@ pub struct PhysicalDeviceMaintenance5Properties {
     pub non_strict_single_pixel_wide_lines_use_parallelogram: Bool32,
     pub non_strict_wide_lines_use_parallelogram: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMaintenance5Properties {}
+unsafe impl Sync for PhysicalDeviceMaintenance5Properties {}
 impl Default for PhysicalDeviceMaintenance5Properties {
     #[inline(always)]
     fn default() -> Self {
@@ -13145,6 +13729,8 @@ pub struct SubresourceLayout2 {
     pub p_next: *mut c_void,
     pub subresource_layout: SubresourceLayout,
 }
+unsafe impl Send for SubresourceLayout2 {}
+unsafe impl Sync for SubresourceLayout2 {}
 impl Default for SubresourceLayout2 {
     #[inline(always)]
     fn default() -> Self {
@@ -13187,6 +13773,8 @@ pub struct ImageSubresource2 {
     pub p_next: *mut c_void,
     pub image_subresource: ImageSubresource,
 }
+unsafe impl Send for ImageSubresource2 {}
+unsafe impl Sync for ImageSubresource2 {}
 impl Default for ImageSubresource2 {
     #[inline(always)]
     fn default() -> Self {
@@ -13228,6 +13816,8 @@ pub struct DeviceImageSubresourceInfo {
     pub p_create_info: *const ImageCreateInfo,
     pub p_subresource: *const ImageSubresource2,
 }
+unsafe impl Send for DeviceImageSubresourceInfo {}
+unsafe impl Sync for DeviceImageSubresourceInfo {}
 impl Default for DeviceImageSubresourceInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -13271,6 +13861,8 @@ pub struct BufferUsageFlags2CreateInfo {
     pub p_next: *const c_void,
     pub usage: BufferUsageFlags2,
 }
+unsafe impl Send for BufferUsageFlags2CreateInfo {}
+unsafe impl Sync for BufferUsageFlags2CreateInfo {}
 impl Default for BufferUsageFlags2CreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -13314,6 +13906,8 @@ pub struct PhysicalDeviceMaintenance6Features {
     pub p_next: *mut c_void,
     pub maintenance_6: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMaintenance6Features {}
+unsafe impl Sync for PhysicalDeviceMaintenance6Features {}
 impl Default for PhysicalDeviceMaintenance6Features {
     #[inline(always)]
     fn default() -> Self {
@@ -13358,6 +13952,8 @@ pub struct PhysicalDeviceMaintenance6Properties {
     pub max_combined_image_sampler_descriptor_count: u32,
     pub fragment_shading_rate_clamp_combiner_inputs: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMaintenance6Properties {}
+unsafe impl Sync for PhysicalDeviceMaintenance6Properties {}
 impl Default for PhysicalDeviceMaintenance6Properties {
     #[inline(always)]
     fn default() -> Self {
@@ -13400,6 +13996,8 @@ pub struct BindMemoryStatus {
     pub p_next: *const c_void,
     pub p_result: *mut ResultCode,
 }
+unsafe impl Send for BindMemoryStatus {}
+unsafe impl Sync for BindMemoryStatus {}
 impl Default for BindMemoryStatus {
     #[inline(always)]
     fn default() -> Self {
@@ -13441,6 +14039,8 @@ pub struct PhysicalDeviceHostImageCopyFeatures {
     pub p_next: *mut c_void,
     pub host_image_copy: Bool32,
 }
+unsafe impl Send for PhysicalDeviceHostImageCopyFeatures {}
+unsafe impl Sync for PhysicalDeviceHostImageCopyFeatures {}
 impl Default for PhysicalDeviceHostImageCopyFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -13491,6 +14091,8 @@ pub struct PhysicalDeviceHostImageCopyProperties {
     pub optimal_tiling_layout_uuid: [u8; VK_UUID_SIZE as usize],
     pub identical_memory_type_requirements: Bool32,
 }
+unsafe impl Send for PhysicalDeviceHostImageCopyProperties {}
+unsafe impl Sync for PhysicalDeviceHostImageCopyProperties {}
 impl Default for PhysicalDeviceHostImageCopyProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -13538,6 +14140,8 @@ pub struct MemoryToImageCopy {
     pub image_offset: Offset3D,
     pub image_extent: Extent3D,
 }
+unsafe impl Send for MemoryToImageCopy {}
+unsafe impl Sync for MemoryToImageCopy {}
 impl Default for MemoryToImageCopy {
     #[inline(always)]
     fn default() -> Self {
@@ -13584,6 +14188,8 @@ pub struct ImageToMemoryCopy {
     pub image_offset: Offset3D,
     pub image_extent: Extent3D,
 }
+unsafe impl Send for ImageToMemoryCopy {}
+unsafe impl Sync for ImageToMemoryCopy {}
 impl Default for ImageToMemoryCopy {
     #[inline(always)]
     fn default() -> Self {
@@ -13630,6 +14236,8 @@ pub struct CopyMemoryToImageInfo {
     pub region_count: u32,
     pub p_regions: *const MemoryToImageCopy,
 }
+unsafe impl Send for CopyMemoryToImageInfo {}
+unsafe impl Sync for CopyMemoryToImageInfo {}
 impl Default for CopyMemoryToImageInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -13675,6 +14283,8 @@ pub struct CopyImageToMemoryInfo {
     pub region_count: u32,
     pub p_regions: *const ImageToMemoryCopy,
 }
+unsafe impl Send for CopyImageToMemoryInfo {}
+unsafe impl Sync for CopyImageToMemoryInfo {}
 impl Default for CopyImageToMemoryInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -13722,6 +14332,8 @@ pub struct CopyImageToImageInfo {
     pub region_count: u32,
     pub p_regions: *const ImageCopy2,
 }
+unsafe impl Send for CopyImageToImageInfo {}
+unsafe impl Sync for CopyImageToImageInfo {}
 impl Default for CopyImageToImageInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -13767,6 +14379,8 @@ pub struct HostImageLayoutTransitionInfo {
     pub new_layout: ImageLayout,
     pub subresource_range: ImageSubresourceRange,
 }
+unsafe impl Send for HostImageLayoutTransitionInfo {}
+unsafe impl Sync for HostImageLayoutTransitionInfo {}
 impl Default for HostImageLayoutTransitionInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -13810,6 +14424,8 @@ pub struct SubresourceHostMemcpySize {
     pub p_next: *mut c_void,
     pub size: DeviceSize,
 }
+unsafe impl Send for SubresourceHostMemcpySize {}
+unsafe impl Sync for SubresourceHostMemcpySize {}
 impl Default for SubresourceHostMemcpySize {
     #[inline(always)]
     fn default() -> Self {
@@ -13852,6 +14468,8 @@ pub struct HostImageCopyDevicePerformanceQuery {
     pub optimal_device_access: Bool32,
     pub identical_memory_layout: Bool32,
 }
+unsafe impl Send for HostImageCopyDevicePerformanceQuery {}
+unsafe impl Sync for HostImageCopyDevicePerformanceQuery {}
 impl Default for HostImageCopyDevicePerformanceQuery {
     #[inline(always)]
     fn default() -> Self {
@@ -13894,6 +14512,8 @@ pub struct PhysicalDeviceShaderSubgroupRotateFeatures {
     pub shader_subgroup_rotate: Bool32,
     pub shader_subgroup_rotate_clustered: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderSubgroupRotateFeatures {}
+unsafe impl Sync for PhysicalDeviceShaderSubgroupRotateFeatures {}
 impl Default for PhysicalDeviceShaderSubgroupRotateFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -13937,6 +14557,8 @@ pub struct PhysicalDeviceShaderFloatControls2Features {
     pub p_next: *mut c_void,
     pub shader_float_controls_2: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderFloatControls2Features {}
+unsafe impl Sync for PhysicalDeviceShaderFloatControls2Features {}
 impl Default for PhysicalDeviceShaderFloatControls2Features {
     #[inline(always)]
     fn default() -> Self {
@@ -13979,6 +14601,8 @@ pub struct PhysicalDeviceShaderExpectAssumeFeatures {
     pub p_next: *mut c_void,
     pub shader_expect_assume: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderExpectAssumeFeatures {}
+unsafe impl Sync for PhysicalDeviceShaderExpectAssumeFeatures {}
 impl Default for PhysicalDeviceShaderExpectAssumeFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -14025,6 +14649,8 @@ pub struct PipelineCreateFlags2CreateInfo {
     /// Optional
     pub flags: PipelineCreateFlags2,
 }
+unsafe impl Send for PipelineCreateFlags2CreateInfo {}
+unsafe impl Sync for PipelineCreateFlags2CreateInfo {}
 impl Default for PipelineCreateFlags2CreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -14069,6 +14695,8 @@ pub struct PhysicalDevicePushDescriptorProperties {
     pub p_next: *mut c_void,
     pub max_push_descriptors: u32,
 }
+unsafe impl Send for PhysicalDevicePushDescriptorProperties {}
+unsafe impl Sync for PhysicalDevicePushDescriptorProperties {}
 impl Default for PhysicalDevicePushDescriptorProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -14118,6 +14746,8 @@ pub struct BindDescriptorSetsInfo {
     /// Optional
     pub p_dynamic_offsets: *const u32,
 }
+unsafe impl Send for BindDescriptorSetsInfo {}
+unsafe impl Sync for BindDescriptorSetsInfo {}
 impl Default for BindDescriptorSetsInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -14169,6 +14799,8 @@ pub struct PushConstantsInfo {
     pub size: u32,
     pub p_values: *const c_void,
 }
+unsafe impl Send for PushConstantsInfo {}
+unsafe impl Sync for PushConstantsInfo {}
 impl Default for PushConstantsInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -14217,6 +14849,8 @@ pub struct PushDescriptorSetInfo {
     pub descriptor_write_count: u32,
     pub p_descriptor_writes: *const WriteDescriptorSet,
 }
+unsafe impl Send for PushDescriptorSetInfo {}
+unsafe impl Sync for PushDescriptorSetInfo {}
 impl Default for PushDescriptorSetInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -14264,6 +14898,8 @@ pub struct PushDescriptorSetWithTemplateInfo {
     pub set: u32,
     pub p_data: *const c_void,
 }
+unsafe impl Send for PushDescriptorSetWithTemplateInfo {}
+unsafe impl Sync for PushDescriptorSetWithTemplateInfo {}
 impl Default for PushDescriptorSetWithTemplateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -14306,6 +14942,8 @@ pub struct PhysicalDevicePipelineProtectedAccessFeatures {
     pub p_next: *mut c_void,
     pub pipeline_protected_access: Bool32,
 }
+unsafe impl Send for PhysicalDevicePipelineProtectedAccessFeatures {}
+unsafe impl Sync for PhysicalDevicePipelineProtectedAccessFeatures {}
 impl Default for PhysicalDevicePipelineProtectedAccessFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -14349,6 +14987,8 @@ pub struct PhysicalDevicePipelineRobustnessFeatures {
     pub p_next: *mut c_void,
     pub pipeline_robustness: Bool32,
 }
+unsafe impl Send for PhysicalDevicePipelineRobustnessFeatures {}
+unsafe impl Sync for PhysicalDevicePipelineRobustnessFeatures {}
 impl Default for PhysicalDevicePipelineRobustnessFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -14395,6 +15035,8 @@ pub struct PhysicalDevicePipelineRobustnessProperties {
     pub default_robustness_vertex_inputs: PipelineRobustnessBufferBehavior,
     pub default_robustness_images: PipelineRobustnessImageBehavior,
 }
+unsafe impl Send for PhysicalDevicePipelineRobustnessProperties {}
+unsafe impl Sync for PhysicalDevicePipelineRobustnessProperties {}
 impl Default for PhysicalDevicePipelineRobustnessProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -14444,6 +15086,8 @@ pub struct PipelineRobustnessCreateInfo {
     pub vertex_inputs: PipelineRobustnessBufferBehavior,
     pub images: PipelineRobustnessImageBehavior,
 }
+unsafe impl Send for PipelineRobustnessCreateInfo {}
+unsafe impl Sync for PipelineRobustnessCreateInfo {}
 impl Default for PipelineRobustnessCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -14496,6 +15140,8 @@ pub struct PhysicalDeviceLineRasterizationFeatures {
     pub stippled_bresenham_lines: Bool32,
     pub stippled_smooth_lines: Bool32,
 }
+unsafe impl Send for PhysicalDeviceLineRasterizationFeatures {}
+unsafe impl Sync for PhysicalDeviceLineRasterizationFeatures {}
 impl Default for PhysicalDeviceLineRasterizationFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -14549,6 +15195,8 @@ pub struct PhysicalDeviceLineRasterizationProperties {
     pub p_next: *mut c_void,
     pub line_sub_pixel_precision_bits: u32,
 }
+unsafe impl Send for PhysicalDeviceLineRasterizationProperties {}
+unsafe impl Sync for PhysicalDeviceLineRasterizationProperties {}
 impl Default for PhysicalDeviceLineRasterizationProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -14597,6 +15245,8 @@ pub struct PipelineRasterizationLineStateCreateInfo {
     pub line_stipple_factor: u32,
     pub line_stipple_pattern: u16,
 }
+unsafe impl Send for PipelineRasterizationLineStateCreateInfo {}
+unsafe impl Sync for PipelineRasterizationLineStateCreateInfo {}
 impl Default for PipelineRasterizationLineStateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -14650,6 +15300,8 @@ pub struct PhysicalDeviceVertexAttributeDivisorProperties {
     pub max_vertex_attrib_divisor: u32,
     pub supports_non_zero_first_instance: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVertexAttributeDivisorProperties {}
+unsafe impl Sync for PhysicalDeviceVertexAttributeDivisorProperties {}
 impl Default for PhysicalDeviceVertexAttributeDivisorProperties {
     #[inline(always)]
     fn default() -> Self {
@@ -14689,6 +15341,8 @@ pub struct VertexInputBindingDivisorDescription {
     pub binding: u32,
     pub divisor: u32,
 }
+unsafe impl Send for VertexInputBindingDivisorDescription {}
+unsafe impl Sync for VertexInputBindingDivisorDescription {}
 impl Default for VertexInputBindingDivisorDescription {
     #[inline(always)]
     fn default() -> Self {
@@ -14729,6 +15383,8 @@ pub struct PipelineVertexInputDivisorStateCreateInfo {
     pub vertex_binding_divisor_count: u32,
     pub p_vertex_binding_divisors: *const VertexInputBindingDivisorDescription,
 }
+unsafe impl Send for PipelineVertexInputDivisorStateCreateInfo {}
+unsafe impl Sync for PipelineVertexInputDivisorStateCreateInfo {}
 impl Default for PipelineVertexInputDivisorStateCreateInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -14780,6 +15436,8 @@ pub struct PhysicalDeviceVertexAttributeDivisorFeatures {
     pub vertex_attribute_instance_rate_divisor: Bool32,
     pub vertex_attribute_instance_rate_zero_divisor: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVertexAttributeDivisorFeatures {}
+unsafe impl Sync for PhysicalDeviceVertexAttributeDivisorFeatures {}
 impl Default for PhysicalDeviceVertexAttributeDivisorFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -14831,6 +15489,8 @@ pub struct RenderingAreaInfo {
     pub depth_attachment_format: Format,
     pub stencil_attachment_format: Format,
 }
+unsafe impl Send for RenderingAreaInfo {}
+unsafe impl Sync for RenderingAreaInfo {}
 impl Default for RenderingAreaInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -14874,6 +15534,8 @@ pub struct PhysicalDeviceDynamicRenderingLocalReadFeatures {
     pub p_next: *mut c_void,
     pub dynamic_rendering_local_read: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDynamicRenderingLocalReadFeatures {}
+unsafe impl Sync for PhysicalDeviceDynamicRenderingLocalReadFeatures {}
 impl Default for PhysicalDeviceDynamicRenderingLocalReadFeatures {
     #[inline(always)]
     fn default() -> Self {
@@ -14919,6 +15581,8 @@ pub struct RenderingAttachmentLocationInfo {
     pub color_attachment_count: u32,
     pub p_color_attachment_locations: *const u32,
 }
+unsafe impl Send for RenderingAttachmentLocationInfo {}
+unsafe impl Sync for RenderingAttachmentLocationInfo {}
 impl Default for RenderingAttachmentLocationInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -14968,6 +15632,8 @@ pub struct RenderingInputAttachmentIndexInfo {
     /// Optional
     pub p_stencil_input_attachment_index: *const u32,
 }
+unsafe impl Send for RenderingInputAttachmentIndexInfo {}
+unsafe impl Sync for RenderingInputAttachmentIndexInfo {}
 impl Default for RenderingInputAttachmentIndexInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -15020,6 +15686,8 @@ pub struct SurfaceCapabilitiesKHR {
     pub supported_composite_alpha: CompositeAlphaFlagsKHR,
     pub supported_usage_flags: ImageUsageFlags,
 }
+unsafe impl Send for SurfaceCapabilitiesKHR {}
+unsafe impl Sync for SurfaceCapabilitiesKHR {}
 impl Default for SurfaceCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15055,6 +15723,8 @@ pub struct SurfaceFormatKHR {
     pub format: Format,
     pub color_space: ColorSpaceKHR,
 }
+unsafe impl Send for SurfaceFormatKHR {}
+unsafe impl Sync for SurfaceFormatKHR {}
 impl Default for SurfaceFormatKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15113,6 +15783,8 @@ pub struct SwapchainCreateInfoKHR {
     /// Optional
     pub old_swapchain: SwapchainKHR,
 }
+unsafe impl Send for SwapchainCreateInfoKHR {}
+unsafe impl Sync for SwapchainCreateInfoKHR {}
 impl Default for SwapchainCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15180,6 +15852,8 @@ pub struct PresentInfoKHR {
     /// Optional
     pub p_results: *mut ResultCode,
 }
+unsafe impl Send for PresentInfoKHR {}
+unsafe impl Sync for PresentInfoKHR {}
 impl Default for PresentInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15221,6 +15895,8 @@ pub struct ImageSwapchainCreateInfoKHR {
     /// Optional
     pub swapchain: SwapchainKHR,
 }
+unsafe impl Send for ImageSwapchainCreateInfoKHR {}
+unsafe impl Sync for ImageSwapchainCreateInfoKHR {}
 impl Default for ImageSwapchainCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15258,6 +15934,8 @@ pub struct BindImageMemorySwapchainInfoKHR {
     pub swapchain: SwapchainKHR,
     pub image_index: u32,
 }
+unsafe impl Send for BindImageMemorySwapchainInfoKHR {}
+unsafe impl Sync for BindImageMemorySwapchainInfoKHR {}
 impl Default for BindImageMemorySwapchainInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15299,6 +15977,8 @@ pub struct AcquireNextImageInfoKHR {
     pub fence: Fence,
     pub device_mask: u32,
 }
+unsafe impl Send for AcquireNextImageInfoKHR {}
+unsafe impl Sync for AcquireNextImageInfoKHR {}
 impl Default for AcquireNextImageInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15339,6 +16019,8 @@ pub struct DeviceGroupPresentCapabilitiesKHR {
     pub present_mask: [u32; VK_MAX_DEVICE_GROUP_SIZE as usize],
     pub modes: DeviceGroupPresentModeFlagsKHR,
 }
+unsafe impl Send for DeviceGroupPresentCapabilitiesKHR {}
+unsafe impl Sync for DeviceGroupPresentCapabilitiesKHR {}
 impl Default for DeviceGroupPresentCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15378,6 +16060,8 @@ pub struct DeviceGroupPresentInfoKHR {
     pub p_device_masks: *const u32,
     pub mode: DeviceGroupPresentModeFlagKHR,
 }
+unsafe impl Send for DeviceGroupPresentInfoKHR {}
+unsafe impl Sync for DeviceGroupPresentInfoKHR {}
 impl Default for DeviceGroupPresentInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15416,6 +16100,8 @@ pub struct DeviceGroupSwapchainCreateInfoKHR {
     pub p_next: *const c_void,
     pub modes: DeviceGroupPresentModeFlagsKHR,
 }
+unsafe impl Send for DeviceGroupSwapchainCreateInfoKHR {}
+unsafe impl Sync for DeviceGroupSwapchainCreateInfoKHR {}
 impl Default for DeviceGroupSwapchainCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15446,6 +16132,8 @@ pub struct DisplayModeParametersKHR {
     pub visible_region: Extent2D,
     pub refresh_rate: u32,
 }
+unsafe impl Send for DisplayModeParametersKHR {}
+unsafe impl Sync for DisplayModeParametersKHR {}
 impl Default for DisplayModeParametersKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15475,6 +16163,8 @@ pub struct DisplayModeCreateInfoKHR {
     pub flags: DisplayModeCreateFlagsKHR,
     pub parameters: DisplayModeParametersKHR,
 }
+unsafe impl Send for DisplayModeCreateInfoKHR {}
+unsafe impl Sync for DisplayModeCreateInfoKHR {}
 impl Default for DisplayModeCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15507,6 +16197,8 @@ pub struct DisplayModePropertiesKHR {
     pub display_mode: DisplayModeKHR,
     pub parameters: DisplayModeParametersKHR,
 }
+unsafe impl Send for DisplayModePropertiesKHR {}
+unsafe impl Sync for DisplayModePropertiesKHR {}
 impl Default for DisplayModePropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15542,6 +16234,8 @@ pub struct DisplayPlaneCapabilitiesKHR {
     pub min_dst_extent: Extent2D,
     pub max_dst_extent: Extent2D,
 }
+unsafe impl Send for DisplayPlaneCapabilitiesKHR {}
+unsafe impl Sync for DisplayPlaneCapabilitiesKHR {}
 impl Default for DisplayPlaneCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15576,6 +16270,8 @@ pub struct DisplayPlanePropertiesKHR {
     pub current_display: DisplayKHR,
     pub current_stack_index: u32,
 }
+unsafe impl Send for DisplayPlanePropertiesKHR {}
+unsafe impl Sync for DisplayPlanePropertiesKHR {}
 impl Default for DisplayPlanePropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15610,6 +16306,8 @@ pub struct DisplayPropertiesKHR {
     pub plane_reorder_possible: Bool32,
     pub persistent_content: Bool32,
 }
+unsafe impl Send for DisplayPropertiesKHR {}
+unsafe impl Sync for DisplayPropertiesKHR {}
 impl Default for DisplayPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15652,6 +16350,8 @@ pub struct DisplaySurfaceCreateInfoKHR {
     pub alpha_mode: DisplayPlaneAlphaFlagKHR,
     pub image_extent: Extent2D,
 }
+unsafe impl Send for DisplaySurfaceCreateInfoKHR {}
+unsafe impl Sync for DisplaySurfaceCreateInfoKHR {}
 impl Default for DisplaySurfaceCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15694,6 +16394,8 @@ pub struct DisplayPresentInfoKHR {
     pub dst_rect: Rect2D,
     pub persistent: Bool32,
 }
+unsafe impl Send for DisplayPresentInfoKHR {}
+unsafe impl Sync for DisplayPresentInfoKHR {}
 impl Default for DisplayPresentInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15731,6 +16433,8 @@ pub struct XlibSurfaceCreateInfoKHR {
     pub dpy: *mut Display,
     pub window: Window,
 }
+unsafe impl Send for XlibSurfaceCreateInfoKHR {}
+unsafe impl Sync for XlibSurfaceCreateInfoKHR {}
 impl Default for XlibSurfaceCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15767,6 +16471,8 @@ pub struct XcbSurfaceCreateInfoKHR {
     pub connection: *mut xcb_connection_t,
     pub window: xcb_window_t,
 }
+unsafe impl Send for XcbSurfaceCreateInfoKHR {}
+unsafe impl Sync for XcbSurfaceCreateInfoKHR {}
 impl Default for XcbSurfaceCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15803,6 +16509,8 @@ pub struct WaylandSurfaceCreateInfoKHR {
     pub display: *mut wl_display,
     pub surface: *mut wl_surface,
 }
+unsafe impl Send for WaylandSurfaceCreateInfoKHR {}
+unsafe impl Sync for WaylandSurfaceCreateInfoKHR {}
 impl Default for WaylandSurfaceCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15838,6 +16546,8 @@ pub struct AndroidSurfaceCreateInfoKHR {
     pub flags: AndroidSurfaceCreateFlagsKHR,
     pub window: *mut ANativeWindow,
 }
+unsafe impl Send for AndroidSurfaceCreateInfoKHR {}
+unsafe impl Sync for AndroidSurfaceCreateInfoKHR {}
 impl Default for AndroidSurfaceCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15873,6 +16583,8 @@ pub struct Win32SurfaceCreateInfoKHR {
     pub hinstance: HINSTANCE,
     pub hwnd: HWND,
 }
+unsafe impl Send for Win32SurfaceCreateInfoKHR {}
+unsafe impl Sync for Win32SurfaceCreateInfoKHR {}
 impl Default for Win32SurfaceCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15910,6 +16622,8 @@ pub struct QueueFamilyQueryResultStatusPropertiesKHR {
     pub p_next: *mut c_void,
     pub query_result_status_support: Bool32,
 }
+unsafe impl Send for QueueFamilyQueryResultStatusPropertiesKHR {}
+unsafe impl Sync for QueueFamilyQueryResultStatusPropertiesKHR {}
 impl Default for QueueFamilyQueryResultStatusPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15947,6 +16661,8 @@ pub struct QueueFamilyVideoPropertiesKHR {
     pub p_next: *mut c_void,
     pub video_codec_operations: VideoCodecOperationFlagsKHR,
 }
+unsafe impl Send for QueueFamilyVideoPropertiesKHR {}
+unsafe impl Sync for QueueFamilyVideoPropertiesKHR {}
 impl Default for QueueFamilyVideoPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -15996,6 +16712,8 @@ pub struct VideoProfileInfoKHR {
     /// Optional
     pub chroma_bit_depth: VideoComponentBitDepthFlagsKHR,
 }
+unsafe impl Send for VideoProfileInfoKHR {}
+unsafe impl Sync for VideoProfileInfoKHR {}
 impl Default for VideoProfileInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16038,6 +16756,8 @@ pub struct VideoProfileListInfoKHR {
     pub profile_count: u32,
     pub p_profiles: *const VideoProfileInfoKHR,
 }
+unsafe impl Send for VideoProfileListInfoKHR {}
+unsafe impl Sync for VideoProfileListInfoKHR {}
 impl Default for VideoProfileListInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16101,6 +16821,8 @@ pub struct VideoCapabilitiesKHR {
     pub max_active_reference_pictures: u32,
     pub std_header_version: ExtensionProperties,
 }
+unsafe impl Send for VideoCapabilitiesKHR {}
+unsafe impl Sync for VideoCapabilitiesKHR {}
 impl Default for VideoCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16143,6 +16865,8 @@ pub struct PhysicalDeviceVideoFormatInfoKHR {
     pub p_next: *const c_void,
     pub image_usage: ImageUsageFlags,
 }
+unsafe impl Send for PhysicalDeviceVideoFormatInfoKHR {}
+unsafe impl Sync for PhysicalDeviceVideoFormatInfoKHR {}
 impl Default for PhysicalDeviceVideoFormatInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16187,6 +16911,8 @@ pub struct VideoFormatPropertiesKHR {
     pub image_tiling: ImageTiling,
     pub image_usage_flags: ImageUsageFlags,
 }
+unsafe impl Send for VideoFormatPropertiesKHR {}
+unsafe impl Sync for VideoFormatPropertiesKHR {}
 impl Default for VideoFormatPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16226,6 +16952,8 @@ pub struct VideoPictureResourceInfoKHR {
     pub base_array_layer: u32,
     pub image_view_binding: ImageView,
 }
+unsafe impl Send for VideoPictureResourceInfoKHR {}
+unsafe impl Sync for VideoPictureResourceInfoKHR {}
 impl Default for VideoPictureResourceInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16270,6 +16998,8 @@ pub struct VideoReferenceSlotInfoKHR {
     /// Optional
     pub p_picture_resource: *const VideoPictureResourceInfoKHR,
 }
+unsafe impl Send for VideoReferenceSlotInfoKHR {}
+unsafe impl Sync for VideoReferenceSlotInfoKHR {}
 impl Default for VideoReferenceSlotInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16305,6 +17035,8 @@ pub struct VideoSessionMemoryRequirementsKHR {
     pub memory_bind_index: u32,
     pub memory_requirements: MemoryRequirements,
 }
+unsafe impl Send for VideoSessionMemoryRequirementsKHR {}
+unsafe impl Sync for VideoSessionMemoryRequirementsKHR {}
 impl Default for VideoSessionMemoryRequirementsKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16340,6 +17072,8 @@ pub struct BindVideoSessionMemoryInfoKHR {
     pub memory_offset: DeviceSize,
     pub memory_size: DeviceSize,
 }
+unsafe impl Send for BindVideoSessionMemoryInfoKHR {}
+unsafe impl Sync for BindVideoSessionMemoryInfoKHR {}
 impl Default for BindVideoSessionMemoryInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16389,6 +17123,8 @@ pub struct VideoSessionCreateInfoKHR {
     pub max_active_reference_pictures: u32,
     pub p_std_header_version: *const ExtensionProperties,
 }
+unsafe impl Send for VideoSessionCreateInfoKHR {}
+unsafe impl Sync for VideoSessionCreateInfoKHR {}
 impl Default for VideoSessionCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16441,6 +17177,8 @@ pub struct VideoSessionParametersCreateInfoKHR {
     pub video_session_parameters_template: VideoSessionParametersKHR,
     pub video_session: VideoSessionKHR,
 }
+unsafe impl Send for VideoSessionParametersCreateInfoKHR {}
+unsafe impl Sync for VideoSessionParametersCreateInfoKHR {}
 impl Default for VideoSessionParametersCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16479,6 +17217,8 @@ pub struct VideoSessionParametersUpdateInfoKHR {
     pub p_next: *const c_void,
     pub update_sequence_count: u32,
 }
+unsafe impl Send for VideoSessionParametersUpdateInfoKHR {}
+unsafe impl Sync for VideoSessionParametersUpdateInfoKHR {}
 impl Default for VideoSessionParametersUpdateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16525,6 +17265,8 @@ pub struct VideoBeginCodingInfoKHR {
     pub reference_slot_count: u32,
     pub p_reference_slots: *const VideoReferenceSlotInfoKHR,
 }
+unsafe impl Send for VideoBeginCodingInfoKHR {}
+unsafe impl Sync for VideoBeginCodingInfoKHR {}
 impl Default for VideoBeginCodingInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16561,6 +17303,8 @@ pub struct VideoEndCodingInfoKHR {
     /// Optional
     pub flags: VideoEndCodingFlagsKHR,
 }
+unsafe impl Send for VideoEndCodingInfoKHR {}
+unsafe impl Sync for VideoEndCodingInfoKHR {}
 impl Default for VideoEndCodingInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16598,6 +17342,8 @@ pub struct VideoCodingControlInfoKHR {
     pub p_next: *const c_void,
     pub flags: VideoCodingControlFlagsKHR,
 }
+unsafe impl Send for VideoCodingControlInfoKHR {}
+unsafe impl Sync for VideoCodingControlInfoKHR {}
 impl Default for VideoCodingControlInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16633,6 +17379,8 @@ pub struct VideoDecodeCapabilitiesKHR {
     pub p_next: *mut c_void,
     pub flags: VideoDecodeCapabilityFlagsKHR,
 }
+unsafe impl Send for VideoDecodeCapabilitiesKHR {}
+unsafe impl Sync for VideoDecodeCapabilitiesKHR {}
 impl Default for VideoDecodeCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16669,6 +17417,8 @@ pub struct VideoDecodeUsageInfoKHR {
     /// Optional
     pub video_usage_hints: VideoDecodeUsageFlagsKHR,
 }
+unsafe impl Send for VideoDecodeUsageInfoKHR {}
+unsafe impl Sync for VideoDecodeUsageInfoKHR {}
 impl Default for VideoDecodeUsageInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16721,6 +17471,8 @@ pub struct VideoDecodeInfoKHR {
     pub reference_slot_count: u32,
     pub p_reference_slots: *const VideoReferenceSlotInfoKHR,
 }
+unsafe impl Send for VideoDecodeInfoKHR {}
+unsafe impl Sync for VideoDecodeInfoKHR {}
 impl Default for VideoDecodeInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16775,6 +17527,8 @@ pub struct VideoEncodeH264CapabilitiesKHR {
     pub requires_gop_remaining_frames: Bool32,
     pub std_syntax_flags: VideoEncodeH264StdFlagsKHR,
 }
+unsafe impl Send for VideoEncodeH264CapabilitiesKHR {}
+unsafe impl Sync for VideoEncodeH264CapabilitiesKHR {}
 impl Default for VideoEncodeH264CapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16818,6 +17572,8 @@ pub struct VideoEncodeH264QpKHR {
     pub qp_p: i32,
     pub qp_b: i32,
 }
+unsafe impl Send for VideoEncodeH264QpKHR {}
+unsafe impl Sync for VideoEncodeH264QpKHR {}
 impl Default for VideoEncodeH264QpKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16858,6 +17614,8 @@ pub struct VideoEncodeH264QualityLevelPropertiesKHR {
     pub preferred_max_l_1_reference_count: u32,
     pub preferred_std_entropy_coding_mode_flag: Bool32,
 }
+unsafe impl Send for VideoEncodeH264QualityLevelPropertiesKHR {}
+unsafe impl Sync for VideoEncodeH264QualityLevelPropertiesKHR {}
 impl Default for VideoEncodeH264QualityLevelPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16905,6 +17663,8 @@ pub struct VideoEncodeH264SessionCreateInfoKHR {
     pub use_max_level_idc: Bool32,
     pub max_level_idc: H264LevelIdc,
 }
+unsafe impl Send for VideoEncodeH264SessionCreateInfoKHR {}
+unsafe impl Sync for VideoEncodeH264SessionCreateInfoKHR {}
 impl Default for VideoEncodeH264SessionCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16947,6 +17707,8 @@ pub struct VideoEncodeH264SessionParametersAddInfoKHR {
     /// Optional
     pub p_std_pp_ss: *const H264PictureParameterSet,
 }
+unsafe impl Send for VideoEncodeH264SessionParametersAddInfoKHR {}
+unsafe impl Sync for VideoEncodeH264SessionParametersAddInfoKHR {}
 impl Default for VideoEncodeH264SessionParametersAddInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -16991,6 +17753,8 @@ pub struct VideoEncodeH264SessionParametersCreateInfoKHR {
     /// Optional
     pub p_parameters_add_info: *const VideoEncodeH264SessionParametersAddInfoKHR,
 }
+unsafe impl Send for VideoEncodeH264SessionParametersCreateInfoKHR {}
+unsafe impl Sync for VideoEncodeH264SessionParametersCreateInfoKHR {}
 impl Default for VideoEncodeH264SessionParametersCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17034,6 +17798,8 @@ pub struct VideoEncodeH264SessionParametersGetInfoKHR {
     pub std_sps_id: u32,
     pub std_pps_id: u32,
 }
+unsafe impl Send for VideoEncodeH264SessionParametersGetInfoKHR {}
+unsafe impl Sync for VideoEncodeH264SessionParametersGetInfoKHR {}
 impl Default for VideoEncodeH264SessionParametersGetInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17078,6 +17844,8 @@ pub struct VideoEncodeH264SessionParametersFeedbackInfoKHR {
     pub has_std_sps_overrides: Bool32,
     pub has_std_pps_overrides: Bool32,
 }
+unsafe impl Send for VideoEncodeH264SessionParametersFeedbackInfoKHR {}
+unsafe impl Sync for VideoEncodeH264SessionParametersFeedbackInfoKHR {}
 impl Default for VideoEncodeH264SessionParametersFeedbackInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17116,6 +17884,8 @@ pub struct VideoEncodeH264NaluSliceInfoKHR {
     pub constant_qp: i32,
     pub p_std_slice_header: *const EncodeH264SliceHeader,
 }
+unsafe impl Send for VideoEncodeH264NaluSliceInfoKHR {}
+unsafe impl Sync for VideoEncodeH264NaluSliceInfoKHR {}
 impl Default for VideoEncodeH264NaluSliceInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17153,6 +17923,8 @@ pub struct VideoEncodeH264PictureInfoKHR {
     pub p_std_picture_info: *const EncodeH264PictureInfo,
     pub generate_prefix_nalu: Bool32,
 }
+unsafe impl Send for VideoEncodeH264PictureInfoKHR {}
+unsafe impl Sync for VideoEncodeH264PictureInfoKHR {}
 impl Default for VideoEncodeH264PictureInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17190,6 +17962,8 @@ pub struct VideoEncodeH264DpbSlotInfoKHR {
     pub p_next: *const c_void,
     pub p_std_reference_info: *const EncodeH264ReferenceInfo,
 }
+unsafe impl Send for VideoEncodeH264DpbSlotInfoKHR {}
+unsafe impl Sync for VideoEncodeH264DpbSlotInfoKHR {}
 impl Default for VideoEncodeH264DpbSlotInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17225,6 +17999,8 @@ pub struct VideoEncodeH264ProfileInfoKHR {
     pub p_next: *const c_void,
     pub std_profile_idc: H264ProfileIdc,
 }
+unsafe impl Send for VideoEncodeH264ProfileInfoKHR {}
+unsafe impl Sync for VideoEncodeH264ProfileInfoKHR {}
 impl Default for VideoEncodeH264ProfileInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17266,6 +18042,8 @@ pub struct VideoEncodeH264RateControlInfoKHR {
     pub consecutive_b_frame_count: u32,
     pub temporal_layer_count: u32,
 }
+unsafe impl Send for VideoEncodeH264RateControlInfoKHR {}
+unsafe impl Sync for VideoEncodeH264RateControlInfoKHR {}
 impl Default for VideoEncodeH264RateControlInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17302,6 +18080,8 @@ pub struct VideoEncodeH264FrameSizeKHR {
     pub frame_p_size: u32,
     pub frame_b_size: u32,
 }
+unsafe impl Send for VideoEncodeH264FrameSizeKHR {}
+unsafe impl Sync for VideoEncodeH264FrameSizeKHR {}
 impl Default for VideoEncodeH264FrameSizeKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17337,6 +18117,8 @@ pub struct VideoEncodeH264RateControlLayerInfoKHR {
     pub use_max_frame_size: Bool32,
     pub max_frame_size: VideoEncodeH264FrameSizeKHR,
 }
+unsafe impl Send for VideoEncodeH264RateControlLayerInfoKHR {}
+unsafe impl Sync for VideoEncodeH264RateControlLayerInfoKHR {}
 impl Default for VideoEncodeH264RateControlLayerInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17380,6 +18162,8 @@ pub struct VideoEncodeH264GopRemainingFrameInfoKHR {
     pub gop_remaining_p: u32,
     pub gop_remaining_b: u32,
 }
+unsafe impl Send for VideoEncodeH264GopRemainingFrameInfoKHR {}
+unsafe impl Sync for VideoEncodeH264GopRemainingFrameInfoKHR {}
 impl Default for VideoEncodeH264GopRemainingFrameInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17435,6 +18219,8 @@ pub struct VideoEncodeH265CapabilitiesKHR {
     pub requires_gop_remaining_frames: Bool32,
     pub std_syntax_flags: VideoEncodeH265StdFlagsKHR,
 }
+unsafe impl Send for VideoEncodeH265CapabilitiesKHR {}
+unsafe impl Sync for VideoEncodeH265CapabilitiesKHR {}
 impl Default for VideoEncodeH265CapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17485,6 +18271,8 @@ pub struct VideoEncodeH265SessionCreateInfoKHR {
     pub use_max_level_idc: Bool32,
     pub max_level_idc: H265LevelIdc,
 }
+unsafe impl Send for VideoEncodeH265SessionCreateInfoKHR {}
+unsafe impl Sync for VideoEncodeH265SessionCreateInfoKHR {}
 impl Default for VideoEncodeH265SessionCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17517,6 +18305,8 @@ pub struct VideoEncodeH265QpKHR {
     pub qp_p: i32,
     pub qp_b: i32,
 }
+unsafe impl Send for VideoEncodeH265QpKHR {}
+unsafe impl Sync for VideoEncodeH265QpKHR {}
 impl Default for VideoEncodeH265QpKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17556,6 +18346,8 @@ pub struct VideoEncodeH265QualityLevelPropertiesKHR {
     pub preferred_max_l_0_reference_count: u32,
     pub preferred_max_l_1_reference_count: u32,
 }
+unsafe impl Send for VideoEncodeH265QualityLevelPropertiesKHR {}
+unsafe impl Sync for VideoEncodeH265QualityLevelPropertiesKHR {}
 impl Default for VideoEncodeH265QualityLevelPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17612,6 +18404,8 @@ pub struct VideoEncodeH265SessionParametersAddInfoKHR {
     /// Optional
     pub p_std_pp_ss: *const H265PictureParameterSet,
 }
+unsafe impl Send for VideoEncodeH265SessionParametersAddInfoKHR {}
+unsafe impl Sync for VideoEncodeH265SessionParametersAddInfoKHR {}
 impl Default for VideoEncodeH265SessionParametersAddInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17659,6 +18453,8 @@ pub struct VideoEncodeH265SessionParametersCreateInfoKHR {
     /// Optional
     pub p_parameters_add_info: *const VideoEncodeH265SessionParametersAddInfoKHR,
 }
+unsafe impl Send for VideoEncodeH265SessionParametersCreateInfoKHR {}
+unsafe impl Sync for VideoEncodeH265SessionParametersCreateInfoKHR {}
 impl Default for VideoEncodeH265SessionParametersCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17705,6 +18501,8 @@ pub struct VideoEncodeH265SessionParametersGetInfoKHR {
     pub std_sps_id: u32,
     pub std_pps_id: u32,
 }
+unsafe impl Send for VideoEncodeH265SessionParametersGetInfoKHR {}
+unsafe impl Sync for VideoEncodeH265SessionParametersGetInfoKHR {}
 impl Default for VideoEncodeH265SessionParametersGetInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17752,6 +18550,8 @@ pub struct VideoEncodeH265SessionParametersFeedbackInfoKHR {
     pub has_std_sps_overrides: Bool32,
     pub has_std_pps_overrides: Bool32,
 }
+unsafe impl Send for VideoEncodeH265SessionParametersFeedbackInfoKHR {}
+unsafe impl Sync for VideoEncodeH265SessionParametersFeedbackInfoKHR {}
 impl Default for VideoEncodeH265SessionParametersFeedbackInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17791,6 +18591,8 @@ pub struct VideoEncodeH265NaluSliceSegmentInfoKHR {
     pub constant_qp: i32,
     pub p_std_slice_segment_header: *const EncodeH265SliceSegmentHeader,
 }
+unsafe impl Send for VideoEncodeH265NaluSliceSegmentInfoKHR {}
+unsafe impl Sync for VideoEncodeH265NaluSliceSegmentInfoKHR {}
 impl Default for VideoEncodeH265NaluSliceSegmentInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17828,6 +18630,8 @@ pub struct VideoEncodeH265PictureInfoKHR {
     pub p_nalu_slice_segment_entries: *const VideoEncodeH265NaluSliceSegmentInfoKHR,
     pub p_std_picture_info: *const EncodeH265PictureInfo,
 }
+unsafe impl Send for VideoEncodeH265PictureInfoKHR {}
+unsafe impl Sync for VideoEncodeH265PictureInfoKHR {}
 impl Default for VideoEncodeH265PictureInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17864,6 +18668,8 @@ pub struct VideoEncodeH265DpbSlotInfoKHR {
     pub p_next: *const c_void,
     pub p_std_reference_info: *const EncodeH265ReferenceInfo,
 }
+unsafe impl Send for VideoEncodeH265DpbSlotInfoKHR {}
+unsafe impl Sync for VideoEncodeH265DpbSlotInfoKHR {}
 impl Default for VideoEncodeH265DpbSlotInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17899,6 +18705,8 @@ pub struct VideoEncodeH265ProfileInfoKHR {
     pub p_next: *const c_void,
     pub std_profile_idc: H265ProfileIdc,
 }
+unsafe impl Send for VideoEncodeH265ProfileInfoKHR {}
+unsafe impl Sync for VideoEncodeH265ProfileInfoKHR {}
 impl Default for VideoEncodeH265ProfileInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17940,6 +18748,8 @@ pub struct VideoEncodeH265RateControlInfoKHR {
     pub consecutive_b_frame_count: u32,
     pub sub_layer_count: u32,
 }
+unsafe impl Send for VideoEncodeH265RateControlInfoKHR {}
+unsafe impl Sync for VideoEncodeH265RateControlInfoKHR {}
 impl Default for VideoEncodeH265RateControlInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -17976,6 +18786,8 @@ pub struct VideoEncodeH265FrameSizeKHR {
     pub frame_p_size: u32,
     pub frame_b_size: u32,
 }
+unsafe impl Send for VideoEncodeH265FrameSizeKHR {}
+unsafe impl Sync for VideoEncodeH265FrameSizeKHR {}
 impl Default for VideoEncodeH265FrameSizeKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18011,6 +18823,8 @@ pub struct VideoEncodeH265RateControlLayerInfoKHR {
     pub use_max_frame_size: Bool32,
     pub max_frame_size: VideoEncodeH265FrameSizeKHR,
 }
+unsafe impl Send for VideoEncodeH265RateControlLayerInfoKHR {}
+unsafe impl Sync for VideoEncodeH265RateControlLayerInfoKHR {}
 impl Default for VideoEncodeH265RateControlLayerInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18054,6 +18868,8 @@ pub struct VideoEncodeH265GopRemainingFrameInfoKHR {
     pub gop_remaining_p: u32,
     pub gop_remaining_b: u32,
 }
+unsafe impl Send for VideoEncodeH265GopRemainingFrameInfoKHR {}
+unsafe impl Sync for VideoEncodeH265GopRemainingFrameInfoKHR {}
 impl Default for VideoEncodeH265GopRemainingFrameInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18095,6 +18911,8 @@ pub struct VideoDecodeH264ProfileInfoKHR {
     /// Optional
     pub picture_layout: VideoDecodeH264PictureLayoutFlagKHR,
 }
+unsafe impl Send for VideoDecodeH264ProfileInfoKHR {}
+unsafe impl Sync for VideoDecodeH264ProfileInfoKHR {}
 impl Default for VideoDecodeH264ProfileInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18134,6 +18952,8 @@ pub struct VideoDecodeH264CapabilitiesKHR {
     pub max_level_idc: H264LevelIdc,
     pub field_offset_granularity: Offset2D,
 }
+unsafe impl Send for VideoDecodeH264CapabilitiesKHR {}
+unsafe impl Sync for VideoDecodeH264CapabilitiesKHR {}
 impl Default for VideoDecodeH264CapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18174,6 +18994,8 @@ pub struct VideoDecodeH264SessionParametersAddInfoKHR {
     pub std_pps_count: u32,
     pub p_std_pp_ss: *const H264PictureParameterSet,
 }
+unsafe impl Send for VideoDecodeH264SessionParametersAddInfoKHR {}
+unsafe impl Sync for VideoDecodeH264SessionParametersAddInfoKHR {}
 impl Default for VideoDecodeH264SessionParametersAddInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18218,6 +19040,8 @@ pub struct VideoDecodeH264SessionParametersCreateInfoKHR {
     /// Optional
     pub p_parameters_add_info: *const VideoDecodeH264SessionParametersAddInfoKHR,
 }
+unsafe impl Send for VideoDecodeH264SessionParametersCreateInfoKHR {}
+unsafe impl Sync for VideoDecodeH264SessionParametersCreateInfoKHR {}
 impl Default for VideoDecodeH264SessionParametersCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18260,6 +19084,8 @@ pub struct VideoDecodeH264PictureInfoKHR {
     pub slice_count: u32,
     pub p_slice_offsets: *const u32,
 }
+unsafe impl Send for VideoDecodeH264PictureInfoKHR {}
+unsafe impl Sync for VideoDecodeH264PictureInfoKHR {}
 impl Default for VideoDecodeH264PictureInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18296,6 +19122,8 @@ pub struct VideoDecodeH264DpbSlotInfoKHR {
     pub p_next: *const c_void,
     pub p_std_reference_info: *const DecodeH264ReferenceInfo,
 }
+unsafe impl Send for VideoDecodeH264DpbSlotInfoKHR {}
+unsafe impl Sync for VideoDecodeH264DpbSlotInfoKHR {}
 impl Default for VideoDecodeH264DpbSlotInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18335,6 +19163,8 @@ pub struct ImportMemoryWin32HandleInfoKHR {
     /// Optional
     pub name: LPCWSTR,
 }
+unsafe impl Send for ImportMemoryWin32HandleInfoKHR {}
+unsafe impl Sync for ImportMemoryWin32HandleInfoKHR {}
 impl Default for ImportMemoryWin32HandleInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18374,6 +19204,8 @@ pub struct ExportMemoryWin32HandleInfoKHR {
     pub dw_access: DWORD,
     pub name: LPCWSTR,
 }
+unsafe impl Send for ExportMemoryWin32HandleInfoKHR {}
+unsafe impl Sync for ExportMemoryWin32HandleInfoKHR {}
 impl Default for ExportMemoryWin32HandleInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18410,6 +19242,8 @@ pub struct MemoryWin32HandlePropertiesKHR {
     pub p_next: *mut c_void,
     pub memory_type_bits: u32,
 }
+unsafe impl Send for MemoryWin32HandlePropertiesKHR {}
+unsafe impl Sync for MemoryWin32HandlePropertiesKHR {}
 impl Default for MemoryWin32HandlePropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18442,6 +19276,8 @@ pub struct MemoryGetWin32HandleInfoKHR {
     pub memory: DeviceMemory,
     pub handle_type: ExternalMemoryHandleTypeFlag,
 }
+unsafe impl Send for MemoryGetWin32HandleInfoKHR {}
+unsafe impl Sync for MemoryGetWin32HandleInfoKHR {}
 impl Default for MemoryGetWin32HandleInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18478,6 +19314,8 @@ pub struct ImportMemoryFdInfoKHR {
     pub handle_type: ExternalMemoryHandleTypeFlag,
     pub fd: c_int,
 }
+unsafe impl Send for ImportMemoryFdInfoKHR {}
+unsafe impl Sync for ImportMemoryFdInfoKHR {}
 impl Default for ImportMemoryFdInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18513,6 +19351,8 @@ pub struct MemoryFdPropertiesKHR {
     pub p_next: *mut c_void,
     pub memory_type_bits: u32,
 }
+unsafe impl Send for MemoryFdPropertiesKHR {}
+unsafe impl Sync for MemoryFdPropertiesKHR {}
 impl Default for MemoryFdPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18545,6 +19385,8 @@ pub struct MemoryGetFdInfoKHR {
     pub memory: DeviceMemory,
     pub handle_type: ExternalMemoryHandleTypeFlag,
 }
+unsafe impl Send for MemoryGetFdInfoKHR {}
+unsafe impl Sync for MemoryGetFdInfoKHR {}
 impl Default for MemoryGetFdInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18588,6 +19430,8 @@ pub struct Win32KeyedMutexAcquireReleaseInfoKHR {
     pub p_release_syncs: *const DeviceMemory,
     pub p_release_keys: *const u64,
 }
+unsafe impl Send for Win32KeyedMutexAcquireReleaseInfoKHR {}
+unsafe impl Sync for Win32KeyedMutexAcquireReleaseInfoKHR {}
 impl Default for Win32KeyedMutexAcquireReleaseInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18634,6 +19478,8 @@ pub struct ImportSemaphoreWin32HandleInfoKHR {
     /// Optional
     pub name: LPCWSTR,
 }
+unsafe impl Send for ImportSemaphoreWin32HandleInfoKHR {}
+unsafe impl Sync for ImportSemaphoreWin32HandleInfoKHR {}
 impl Default for ImportSemaphoreWin32HandleInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18674,6 +19520,8 @@ pub struct ExportSemaphoreWin32HandleInfoKHR {
     pub dw_access: DWORD,
     pub name: LPCWSTR,
 }
+unsafe impl Send for ExportSemaphoreWin32HandleInfoKHR {}
+unsafe impl Sync for ExportSemaphoreWin32HandleInfoKHR {}
 impl Default for ExportSemaphoreWin32HandleInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18717,6 +19565,8 @@ pub struct D3D12FenceSubmitInfoKHR {
     /// Optional
     pub p_signal_semaphore_values: *const u64,
 }
+unsafe impl Send for D3D12FenceSubmitInfoKHR {}
+unsafe impl Sync for D3D12FenceSubmitInfoKHR {}
 impl Default for D3D12FenceSubmitInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18753,6 +19603,8 @@ pub struct SemaphoreGetWin32HandleInfoKHR {
     pub semaphore: Semaphore,
     pub handle_type: ExternalSemaphoreHandleTypeFlag,
 }
+unsafe impl Send for SemaphoreGetWin32HandleInfoKHR {}
+unsafe impl Sync for SemaphoreGetWin32HandleInfoKHR {}
 impl Default for SemaphoreGetWin32HandleInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18789,6 +19641,8 @@ pub struct ImportSemaphoreFdInfoKHR {
     pub handle_type: ExternalSemaphoreHandleTypeFlag,
     pub fd: c_int,
 }
+unsafe impl Send for ImportSemaphoreFdInfoKHR {}
+unsafe impl Sync for ImportSemaphoreFdInfoKHR {}
 impl Default for ImportSemaphoreFdInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18824,6 +19678,8 @@ pub struct SemaphoreGetFdInfoKHR {
     pub semaphore: Semaphore,
     pub handle_type: ExternalSemaphoreHandleTypeFlag,
 }
+unsafe impl Send for SemaphoreGetFdInfoKHR {}
+unsafe impl Sync for SemaphoreGetFdInfoKHR {}
 impl Default for SemaphoreGetFdInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18855,6 +19711,8 @@ pub struct RectLayerKHR {
     pub extent: Extent2D,
     pub layer: u32,
 }
+unsafe impl Send for RectLayerKHR {}
+unsafe impl Sync for RectLayerKHR {}
 impl Default for RectLayerKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18883,6 +19741,8 @@ pub struct PresentRegionKHR {
     /// Optional
     pub p_rectangles: *const RectLayerKHR,
 }
+unsafe impl Send for PresentRegionKHR {}
+unsafe impl Sync for PresentRegionKHR {}
 impl Default for PresentRegionKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18914,6 +19774,8 @@ pub struct PresentRegionsKHR {
     /// Optional
     pub p_regions: *const PresentRegionKHR,
 }
+unsafe impl Send for PresentRegionsKHR {}
+unsafe impl Sync for PresentRegionsKHR {}
 impl Default for PresentRegionsKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18952,6 +19814,8 @@ pub struct SharedPresentSurfaceCapabilitiesKHR {
     /// Optional
     pub shared_present_supported_usage_flags: ImageUsageFlags,
 }
+unsafe impl Send for SharedPresentSurfaceCapabilitiesKHR {}
+unsafe impl Sync for SharedPresentSurfaceCapabilitiesKHR {}
 impl Default for SharedPresentSurfaceCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -18991,6 +19855,8 @@ pub struct ImportFenceWin32HandleInfoKHR {
     /// Optional
     pub name: LPCWSTR,
 }
+unsafe impl Send for ImportFenceWin32HandleInfoKHR {}
+unsafe impl Sync for ImportFenceWin32HandleInfoKHR {}
 impl Default for ImportFenceWin32HandleInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19031,6 +19897,8 @@ pub struct ExportFenceWin32HandleInfoKHR {
     pub dw_access: DWORD,
     pub name: LPCWSTR,
 }
+unsafe impl Send for ExportFenceWin32HandleInfoKHR {}
+unsafe impl Sync for ExportFenceWin32HandleInfoKHR {}
 impl Default for ExportFenceWin32HandleInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19066,6 +19934,8 @@ pub struct FenceGetWin32HandleInfoKHR {
     pub fence: Fence,
     pub handle_type: ExternalFenceHandleTypeFlag,
 }
+unsafe impl Send for FenceGetWin32HandleInfoKHR {}
+unsafe impl Sync for FenceGetWin32HandleInfoKHR {}
 impl Default for FenceGetWin32HandleInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19102,6 +19972,8 @@ pub struct ImportFenceFdInfoKHR {
     pub handle_type: ExternalFenceHandleTypeFlag,
     pub fd: c_int,
 }
+unsafe impl Send for ImportFenceFdInfoKHR {}
+unsafe impl Sync for ImportFenceFdInfoKHR {}
 impl Default for ImportFenceFdInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19137,6 +20009,8 @@ pub struct FenceGetFdInfoKHR {
     pub fence: Fence,
     pub handle_type: ExternalFenceHandleTypeFlag,
 }
+unsafe impl Send for FenceGetFdInfoKHR {}
+unsafe impl Sync for FenceGetFdInfoKHR {}
 impl Default for FenceGetFdInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19173,6 +20047,8 @@ pub struct PhysicalDevicePerformanceQueryFeaturesKHR {
     pub performance_counter_query_pools: Bool32,
     pub performance_counter_multiple_query_pools: Bool32,
 }
+unsafe impl Send for PhysicalDevicePerformanceQueryFeaturesKHR {}
+unsafe impl Sync for PhysicalDevicePerformanceQueryFeaturesKHR {}
 impl Default for PhysicalDevicePerformanceQueryFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19212,6 +20088,8 @@ pub struct PhysicalDevicePerformanceQueryPropertiesKHR {
     pub p_next: *mut c_void,
     pub allow_command_buffer_query_copies: Bool32,
 }
+unsafe impl Send for PhysicalDevicePerformanceQueryPropertiesKHR {}
+unsafe impl Sync for PhysicalDevicePerformanceQueryPropertiesKHR {}
 impl Default for PhysicalDevicePerformanceQueryPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19250,6 +20128,8 @@ pub struct PerformanceCounterKHR {
     pub storage: PerformanceCounterStorageKHR,
     pub uuid: [u8; VK_UUID_SIZE as usize],
 }
+unsafe impl Send for PerformanceCounterKHR {}
+unsafe impl Sync for PerformanceCounterKHR {}
 impl Default for PerformanceCounterKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19293,6 +20173,8 @@ pub struct PerformanceCounterDescriptionKHR {
     /// Null terminated
     pub description: [c_char; VK_MAX_DESCRIPTION_SIZE as usize],
 }
+unsafe impl Send for PerformanceCounterDescriptionKHR {}
+unsafe impl Sync for PerformanceCounterDescriptionKHR {}
 impl Default for PerformanceCounterDescriptionKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19331,6 +20213,8 @@ pub struct QueryPoolPerformanceCreateInfoKHR {
     pub counter_index_count: u32,
     pub p_counter_indices: *const u32,
 }
+unsafe impl Send for QueryPoolPerformanceCreateInfoKHR {}
+unsafe impl Sync for QueryPoolPerformanceCreateInfoKHR {}
 impl Default for QueryPoolPerformanceCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19367,6 +20251,8 @@ pub union PerformanceCounterResultKHR {
     pub float_32: f32,
     pub float_64: f64,
 }
+unsafe impl Send for PerformanceCounterResultKHR {}
+unsafe impl Sync for PerformanceCounterResultKHR {}
 impl std::fmt::Debug for PerformanceCounterResultKHR {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "PerformanceCounterResultKHR {{ .. }}")
@@ -19399,6 +20285,8 @@ pub struct AcquireProfilingLockInfoKHR {
     pub flags: AcquireProfilingLockFlagsKHR,
     pub timeout: u64,
 }
+unsafe impl Send for AcquireProfilingLockInfoKHR {}
+unsafe impl Sync for AcquireProfilingLockInfoKHR {}
 impl Default for AcquireProfilingLockInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19434,6 +20322,8 @@ pub struct PerformanceQuerySubmitInfoKHR {
     pub p_next: *const c_void,
     pub counter_pass_index: u32,
 }
+unsafe impl Send for PerformanceQuerySubmitInfoKHR {}
+unsafe impl Sync for PerformanceQuerySubmitInfoKHR {}
 impl Default for PerformanceQuerySubmitInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19472,6 +20362,8 @@ pub struct PhysicalDeviceSurfaceInfo2KHR {
     /// Optional
     pub surface: SurfaceKHR,
 }
+unsafe impl Send for PhysicalDeviceSurfaceInfo2KHR {}
+unsafe impl Sync for PhysicalDeviceSurfaceInfo2KHR {}
 impl Default for PhysicalDeviceSurfaceInfo2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19520,6 +20412,8 @@ pub struct SurfaceCapabilities2KHR {
     pub p_next: *mut c_void,
     pub surface_capabilities: SurfaceCapabilitiesKHR,
 }
+unsafe impl Send for SurfaceCapabilities2KHR {}
+unsafe impl Sync for SurfaceCapabilities2KHR {}
 impl Default for SurfaceCapabilities2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19555,6 +20449,8 @@ pub struct SurfaceFormat2KHR {
     pub p_next: *mut c_void,
     pub surface_format: SurfaceFormatKHR,
 }
+unsafe impl Send for SurfaceFormat2KHR {}
+unsafe impl Sync for SurfaceFormat2KHR {}
 impl Default for SurfaceFormat2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19588,6 +20484,8 @@ pub struct DisplayProperties2KHR {
     pub p_next: *mut c_void,
     pub display_properties: DisplayPropertiesKHR,
 }
+unsafe impl Send for DisplayProperties2KHR {}
+unsafe impl Sync for DisplayProperties2KHR {}
 impl Default for DisplayProperties2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19621,6 +20519,8 @@ pub struct DisplayPlaneProperties2KHR {
     pub p_next: *mut c_void,
     pub display_plane_properties: DisplayPlanePropertiesKHR,
 }
+unsafe impl Send for DisplayPlaneProperties2KHR {}
+unsafe impl Sync for DisplayPlaneProperties2KHR {}
 impl Default for DisplayPlaneProperties2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19656,6 +20556,8 @@ pub struct DisplayModeProperties2KHR {
     pub p_next: *mut c_void,
     pub display_mode_properties: DisplayModePropertiesKHR,
 }
+unsafe impl Send for DisplayModeProperties2KHR {}
+unsafe impl Sync for DisplayModeProperties2KHR {}
 impl Default for DisplayModeProperties2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19688,6 +20590,8 @@ pub struct DisplayPlaneInfo2KHR {
     pub mode: DisplayModeKHR,
     pub plane_index: u32,
 }
+unsafe impl Send for DisplayPlaneInfo2KHR {}
+unsafe impl Sync for DisplayPlaneInfo2KHR {}
 impl Default for DisplayPlaneInfo2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19722,6 +20626,8 @@ pub struct DisplayPlaneCapabilities2KHR {
     pub p_next: *mut c_void,
     pub capabilities: DisplayPlaneCapabilitiesKHR,
 }
+unsafe impl Send for DisplayPlaneCapabilities2KHR {}
+unsafe impl Sync for DisplayPlaneCapabilities2KHR {}
 impl Default for DisplayPlaneCapabilities2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19758,6 +20664,8 @@ pub struct PhysicalDeviceShaderBfloat16FeaturesKHR {
     pub shader_b_float_16_dot_product: Bool32,
     pub shader_b_float_16_cooperative_matrix: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderBfloat16FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceShaderBfloat16FeaturesKHR {}
 impl Default for PhysicalDeviceShaderBfloat16FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19811,6 +20719,8 @@ pub struct PhysicalDevicePortabilitySubsetFeaturesKHR {
     pub triangle_fans: Bool32,
     pub vertex_attribute_access_beyond_stride: Bool32,
 }
+unsafe impl Send for PhysicalDevicePortabilitySubsetFeaturesKHR {}
+unsafe impl Sync for PhysicalDevicePortabilitySubsetFeaturesKHR {}
 impl Default for PhysicalDevicePortabilitySubsetFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19863,6 +20773,8 @@ pub struct PhysicalDevicePortabilitySubsetPropertiesKHR {
     pub p_next: *mut c_void,
     pub min_vertex_input_binding_stride_alignment: u32,
 }
+unsafe impl Send for PhysicalDevicePortabilitySubsetPropertiesKHR {}
+unsafe impl Sync for PhysicalDevicePortabilitySubsetPropertiesKHR {}
 impl Default for PhysicalDevicePortabilitySubsetPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19900,6 +20812,8 @@ pub struct PhysicalDeviceShaderClockFeaturesKHR {
     pub shader_subgroup_clock: Bool32,
     pub shader_device_clock: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderClockFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceShaderClockFeaturesKHR {}
 impl Default for PhysicalDeviceShaderClockFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19937,6 +20851,8 @@ pub struct VideoDecodeH265ProfileInfoKHR {
     pub p_next: *const c_void,
     pub std_profile_idc: H265ProfileIdc,
 }
+unsafe impl Send for VideoDecodeH265ProfileInfoKHR {}
+unsafe impl Sync for VideoDecodeH265ProfileInfoKHR {}
 impl Default for VideoDecodeH265ProfileInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -19974,6 +20890,8 @@ pub struct VideoDecodeH265CapabilitiesKHR {
     pub p_next: *mut c_void,
     pub max_level_idc: H265LevelIdc,
 }
+unsafe impl Send for VideoDecodeH265CapabilitiesKHR {}
+unsafe impl Sync for VideoDecodeH265CapabilitiesKHR {}
 impl Default for VideoDecodeH265CapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20016,6 +20934,8 @@ pub struct VideoDecodeH265SessionParametersAddInfoKHR {
     pub std_pps_count: u32,
     pub p_std_pp_ss: *const H265PictureParameterSet,
 }
+unsafe impl Send for VideoDecodeH265SessionParametersAddInfoKHR {}
+unsafe impl Sync for VideoDecodeH265SessionParametersAddInfoKHR {}
 impl Default for VideoDecodeH265SessionParametersAddInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20063,6 +20983,8 @@ pub struct VideoDecodeH265SessionParametersCreateInfoKHR {
     /// Optional
     pub p_parameters_add_info: *const VideoDecodeH265SessionParametersAddInfoKHR,
 }
+unsafe impl Send for VideoDecodeH265SessionParametersCreateInfoKHR {}
+unsafe impl Sync for VideoDecodeH265SessionParametersCreateInfoKHR {}
 impl Default for VideoDecodeH265SessionParametersCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20106,6 +21028,8 @@ pub struct VideoDecodeH265PictureInfoKHR {
     pub slice_segment_count: u32,
     pub p_slice_segment_offsets: *const u32,
 }
+unsafe impl Send for VideoDecodeH265PictureInfoKHR {}
+unsafe impl Sync for VideoDecodeH265PictureInfoKHR {}
 impl Default for VideoDecodeH265PictureInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20142,6 +21066,8 @@ pub struct VideoDecodeH265DpbSlotInfoKHR {
     pub p_next: *const c_void,
     pub p_std_reference_info: *const DecodeH265ReferenceInfo,
 }
+unsafe impl Send for VideoDecodeH265DpbSlotInfoKHR {}
+unsafe impl Sync for VideoDecodeH265DpbSlotInfoKHR {}
 impl Default for VideoDecodeH265DpbSlotInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20178,6 +21104,8 @@ pub struct FragmentShadingRateAttachmentInfoKHR {
     pub p_fragment_shading_rate_attachment: *const AttachmentReference2,
     pub shading_rate_attachment_texel_size: Extent2D,
 }
+unsafe impl Send for FragmentShadingRateAttachmentInfoKHR {}
+unsafe impl Sync for FragmentShadingRateAttachmentInfoKHR {}
 impl Default for FragmentShadingRateAttachmentInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20216,6 +21144,8 @@ pub struct PipelineFragmentShadingRateStateCreateInfoKHR {
     pub fragment_size: Extent2D,
     pub combiner_ops: [FragmentShadingRateCombinerOpKHR; 2 as usize],
 }
+unsafe impl Send for PipelineFragmentShadingRateStateCreateInfoKHR {}
+unsafe impl Sync for PipelineFragmentShadingRateStateCreateInfoKHR {}
 impl Default for PipelineFragmentShadingRateStateCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20255,6 +21185,8 @@ pub struct PhysicalDeviceFragmentShadingRateFeaturesKHR {
     pub primitive_fragment_shading_rate: Bool32,
     pub attachment_fragment_shading_rate: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFragmentShadingRateFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceFragmentShadingRateFeaturesKHR {}
 impl Default for PhysicalDeviceFragmentShadingRateFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20311,6 +21243,8 @@ pub struct PhysicalDeviceFragmentShadingRatePropertiesKHR {
     pub fragment_shading_rate_with_custom_sample_locations: Bool32,
     pub fragment_shading_rate_strict_multiply_combiner: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFragmentShadingRatePropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceFragmentShadingRatePropertiesKHR {}
 impl Default for PhysicalDeviceFragmentShadingRatePropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20363,6 +21297,8 @@ pub struct PhysicalDeviceFragmentShadingRateKHR {
     pub sample_counts: SampleCountFlags,
     pub fragment_size: Extent2D,
 }
+unsafe impl Send for PhysicalDeviceFragmentShadingRateKHR {}
+unsafe impl Sync for PhysicalDeviceFragmentShadingRateKHR {}
 impl Default for PhysicalDeviceFragmentShadingRateKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20400,6 +21336,8 @@ pub struct RenderingFragmentShadingRateAttachmentInfoKHR {
     pub image_layout: ImageLayout,
     pub shading_rate_attachment_texel_size: Extent2D,
 }
+unsafe impl Send for RenderingFragmentShadingRateAttachmentInfoKHR {}
+unsafe impl Sync for RenderingFragmentShadingRateAttachmentInfoKHR {}
 impl Default for RenderingFragmentShadingRateAttachmentInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20438,6 +21376,8 @@ pub struct PhysicalDeviceShaderConstantDataFeaturesKHR {
     pub p_next: *mut c_void,
     pub shader_constant_data: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderConstantDataFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceShaderConstantDataFeaturesKHR {}
 impl Default for PhysicalDeviceShaderConstantDataFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20475,6 +21415,8 @@ pub struct PhysicalDeviceShaderAbortFeaturesKHR {
     pub p_next: *mut c_void,
     pub shader_abort: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderAbortFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceShaderAbortFeaturesKHR {}
 impl Default for PhysicalDeviceShaderAbortFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20515,6 +21457,8 @@ pub struct DeviceFaultShaderAbortMessageInfoKHR {
     /// Optional
     pub p_message_data: *mut c_void,
 }
+unsafe impl Send for DeviceFaultShaderAbortMessageInfoKHR {}
+unsafe impl Sync for DeviceFaultShaderAbortMessageInfoKHR {}
 impl Default for DeviceFaultShaderAbortMessageInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20550,6 +21494,8 @@ pub struct PhysicalDeviceShaderAbortPropertiesKHR {
     pub p_next: *mut c_void,
     pub max_shader_abort_message_size: u64,
 }
+unsafe impl Send for PhysicalDeviceShaderAbortPropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceShaderAbortPropertiesKHR {}
 impl Default for PhysicalDeviceShaderAbortPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20586,6 +21532,8 @@ pub struct PhysicalDeviceShaderQuadControlFeaturesKHR {
     pub p_next: *mut c_void,
     pub shader_quad_control: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderQuadControlFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceShaderQuadControlFeaturesKHR {}
 impl Default for PhysicalDeviceShaderQuadControlFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20624,6 +21572,8 @@ pub struct SurfaceProtectedCapabilitiesKHR {
     pub p_next: *mut c_void,
     pub supports_protected: Bool32,
 }
+unsafe impl Send for SurfaceProtectedCapabilitiesKHR {}
+unsafe impl Sync for SurfaceProtectedCapabilitiesKHR {}
 impl Default for SurfaceProtectedCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20659,6 +21609,8 @@ pub struct PhysicalDevicePresentWaitFeaturesKHR {
     pub p_next: *mut c_void,
     pub present_wait: Bool32,
 }
+unsafe impl Send for PhysicalDevicePresentWaitFeaturesKHR {}
+unsafe impl Sync for PhysicalDevicePresentWaitFeaturesKHR {}
 impl Default for PhysicalDevicePresentWaitFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20695,6 +21647,8 @@ pub struct PhysicalDevicePipelineExecutablePropertiesFeaturesKHR {
     pub p_next: *mut c_void,
     pub pipeline_executable_info: Bool32,
 }
+unsafe impl Send for PhysicalDevicePipelineExecutablePropertiesFeaturesKHR {}
+unsafe impl Sync for PhysicalDevicePipelineExecutablePropertiesFeaturesKHR {}
 impl Default for PhysicalDevicePipelineExecutablePropertiesFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20733,6 +21687,8 @@ pub struct PipelineInfoKHR {
     pub p_next: *const c_void,
     pub pipeline: Pipeline,
 }
+unsafe impl Send for PipelineInfoKHR {}
+unsafe impl Sync for PipelineInfoKHR {}
 impl Default for PipelineInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20775,6 +21731,8 @@ pub struct PipelineExecutablePropertiesKHR {
     pub description: [c_char; VK_MAX_DESCRIPTION_SIZE as usize],
     pub subgroup_size: u32,
 }
+unsafe impl Send for PipelineExecutablePropertiesKHR {}
+unsafe impl Sync for PipelineExecutablePropertiesKHR {}
 impl Default for PipelineExecutablePropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20810,6 +21768,8 @@ pub struct PipelineExecutableInfoKHR {
     pub pipeline: Pipeline,
     pub executable_index: u32,
 }
+unsafe impl Send for PipelineExecutableInfoKHR {}
+unsafe impl Sync for PipelineExecutableInfoKHR {}
 impl Default for PipelineExecutableInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20844,6 +21804,8 @@ pub union PipelineExecutableStatisticValueKHR {
     pub u_64: u64,
     pub f_64: f64,
 }
+unsafe impl Send for PipelineExecutableStatisticValueKHR {}
+unsafe impl Sync for PipelineExecutableStatisticValueKHR {}
 impl std::fmt::Debug for PipelineExecutableStatisticValueKHR {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "PipelineExecutableStatisticValueKHR {{ .. }}")
@@ -20881,6 +21843,8 @@ pub struct PipelineExecutableStatisticKHR {
     pub format: PipelineExecutableStatisticFormatKHR,
     pub value: PipelineExecutableStatisticValueKHR,
 }
+unsafe impl Send for PipelineExecutableStatisticKHR {}
+unsafe impl Sync for PipelineExecutableStatisticKHR {}
 impl Default for PipelineExecutableStatisticKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20924,6 +21888,8 @@ pub struct PipelineExecutableInternalRepresentationKHR {
     /// Optional
     pub p_data: *mut c_void,
 }
+unsafe impl Send for PipelineExecutableInternalRepresentationKHR {}
+unsafe impl Sync for PipelineExecutableInternalRepresentationKHR {}
 impl Default for PipelineExecutableInternalRepresentationKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -20964,6 +21930,8 @@ pub struct PipelineLibraryCreateInfoKHR {
     pub library_count: u32,
     pub p_libraries: *const Pipeline,
 }
+unsafe impl Send for PipelineLibraryCreateInfoKHR {}
+unsafe impl Sync for PipelineLibraryCreateInfoKHR {}
 impl Default for PipelineLibraryCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21001,6 +21969,8 @@ pub struct PresentIdKHR {
     /// Optional
     pub p_present_ids: *const u64,
 }
+unsafe impl Send for PresentIdKHR {}
+unsafe impl Sync for PresentIdKHR {}
 impl Default for PresentIdKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21037,6 +22007,8 @@ pub struct PhysicalDevicePresentIdFeaturesKHR {
     pub p_next: *mut c_void,
     pub present_id: Bool32,
 }
+unsafe impl Send for PhysicalDevicePresentIdFeaturesKHR {}
+unsafe impl Sync for PhysicalDevicePresentIdFeaturesKHR {}
 impl Default for PhysicalDevicePresentIdFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21088,6 +22060,8 @@ pub struct VideoEncodeInfoKHR {
     pub p_reference_slots: *const VideoReferenceSlotInfoKHR,
     pub preceding_externally_encoded_bytes: u32,
 }
+unsafe impl Send for VideoEncodeInfoKHR {}
+unsafe impl Sync for VideoEncodeInfoKHR {}
 impl Default for VideoEncodeInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21137,6 +22111,8 @@ pub struct VideoEncodeCapabilitiesKHR {
     pub encode_input_picture_granularity: Extent2D,
     pub supported_encode_feedback_flags: VideoEncodeFeedbackFlagsKHR,
 }
+unsafe impl Send for VideoEncodeCapabilitiesKHR {}
+unsafe impl Sync for VideoEncodeCapabilitiesKHR {}
 impl Default for VideoEncodeCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21177,6 +22153,8 @@ pub struct QueryPoolVideoEncodeFeedbackCreateInfoKHR {
     pub p_next: *const c_void,
     pub encode_feedback_flags: VideoEncodeFeedbackFlagsKHR,
 }
+unsafe impl Send for QueryPoolVideoEncodeFeedbackCreateInfoKHR {}
+unsafe impl Sync for QueryPoolVideoEncodeFeedbackCreateInfoKHR {}
 impl Default for QueryPoolVideoEncodeFeedbackCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21218,6 +22196,8 @@ pub struct VideoEncodeUsageInfoKHR {
     /// Optional
     pub tuning_mode: VideoEncodeTuningModeKHR,
 }
+unsafe impl Send for VideoEncodeUsageInfoKHR {}
+unsafe impl Sync for VideoEncodeUsageInfoKHR {}
 impl Default for VideoEncodeUsageInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21260,6 +22240,8 @@ pub struct VideoEncodeRateControlLayerInfoKHR {
     pub frame_rate_numerator: u32,
     pub frame_rate_denominator: u32,
 }
+unsafe impl Send for VideoEncodeRateControlLayerInfoKHR {}
+unsafe impl Sync for VideoEncodeRateControlLayerInfoKHR {}
 impl Default for VideoEncodeRateControlLayerInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21305,6 +22287,8 @@ pub struct VideoEncodeRateControlInfoKHR {
     pub virtual_buffer_size_in_ms: u32,
     pub initial_virtual_buffer_size_in_ms: u32,
 }
+unsafe impl Send for VideoEncodeRateControlInfoKHR {}
+unsafe impl Sync for VideoEncodeRateControlInfoKHR {}
 impl Default for VideoEncodeRateControlInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21344,6 +22328,8 @@ pub struct PhysicalDeviceVideoEncodeQualityLevelInfoKHR {
     pub p_video_profile: *const VideoProfileInfoKHR,
     pub quality_level: u32,
 }
+unsafe impl Send for PhysicalDeviceVideoEncodeQualityLevelInfoKHR {}
+unsafe impl Sync for PhysicalDeviceVideoEncodeQualityLevelInfoKHR {}
 impl Default for PhysicalDeviceVideoEncodeQualityLevelInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21384,6 +22370,8 @@ pub struct VideoEncodeQualityLevelPropertiesKHR {
     pub preferred_rate_control_mode: VideoEncodeRateControlModeFlagKHR,
     pub preferred_rate_control_layer_count: u32,
 }
+unsafe impl Send for VideoEncodeQualityLevelPropertiesKHR {}
+unsafe impl Sync for VideoEncodeQualityLevelPropertiesKHR {}
 impl Default for VideoEncodeQualityLevelPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21419,6 +22407,8 @@ pub struct VideoEncodeQualityLevelInfoKHR {
     pub p_next: *const c_void,
     pub quality_level: u32,
 }
+unsafe impl Send for VideoEncodeQualityLevelInfoKHR {}
+unsafe impl Sync for VideoEncodeQualityLevelInfoKHR {}
 impl Default for VideoEncodeQualityLevelInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21455,6 +22445,8 @@ pub struct VideoEncodeSessionParametersGetInfoKHR {
     pub p_next: *const c_void,
     pub video_session_parameters: VideoSessionParametersKHR,
 }
+unsafe impl Send for VideoEncodeSessionParametersGetInfoKHR {}
+unsafe impl Sync for VideoEncodeSessionParametersGetInfoKHR {}
 impl Default for VideoEncodeSessionParametersGetInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21492,6 +22484,8 @@ pub struct VideoEncodeSessionParametersFeedbackInfoKHR {
     pub p_next: *mut c_void,
     pub has_overrides: Bool32,
 }
+unsafe impl Send for VideoEncodeSessionParametersFeedbackInfoKHR {}
+unsafe impl Sync for VideoEncodeSessionParametersFeedbackInfoKHR {}
 impl Default for VideoEncodeSessionParametersFeedbackInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21524,6 +22518,8 @@ pub struct DeviceAddressRangeKHR {
     pub address: DeviceAddress,
     pub size: DeviceSize,
 }
+unsafe impl Send for DeviceAddressRangeKHR {}
+unsafe impl Sync for DeviceAddressRangeKHR {}
 impl Default for DeviceAddressRangeKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21556,6 +22552,8 @@ pub struct StridedDeviceAddressRangeKHR {
     pub size: DeviceSize,
     pub stride: DeviceSize,
 }
+unsafe impl Send for StridedDeviceAddressRangeKHR {}
+unsafe impl Sync for StridedDeviceAddressRangeKHR {}
 impl Default for StridedDeviceAddressRangeKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21589,6 +22587,8 @@ pub struct DeviceMemoryCopyKHR {
     /// Optional
     pub dst_flags: AddressCommandFlagsKHR,
 }
+unsafe impl Send for DeviceMemoryCopyKHR {}
+unsafe impl Sync for DeviceMemoryCopyKHR {}
 impl Default for DeviceMemoryCopyKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21624,6 +22624,8 @@ pub struct CopyDeviceMemoryInfoKHR {
     pub region_count: u32,
     pub p_regions: *const DeviceMemoryCopyKHR,
 }
+unsafe impl Send for CopyDeviceMemoryInfoKHR {}
+unsafe impl Sync for CopyDeviceMemoryInfoKHR {}
 impl Default for CopyDeviceMemoryInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21666,6 +22668,8 @@ pub struct DeviceMemoryImageCopyKHR {
     pub image_offset: Offset3D,
     pub image_extent: Extent3D,
 }
+unsafe impl Send for DeviceMemoryImageCopyKHR {}
+unsafe impl Sync for DeviceMemoryImageCopyKHR {}
 impl Default for DeviceMemoryImageCopyKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21706,6 +22710,8 @@ pub struct CopyDeviceMemoryImageInfoKHR {
     pub region_count: u32,
     pub p_regions: *const DeviceMemoryImageCopyKHR,
 }
+unsafe impl Send for CopyDeviceMemoryImageInfoKHR {}
+unsafe impl Sync for CopyDeviceMemoryImageInfoKHR {}
 impl Default for CopyDeviceMemoryImageInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21751,6 +22757,8 @@ pub struct MemoryRangeBarrierKHR {
     /// Optional
     pub address_flags: AddressCommandFlagsKHR,
 }
+unsafe impl Send for MemoryRangeBarrierKHR {}
+unsafe impl Sync for MemoryRangeBarrierKHR {}
 impl Default for MemoryRangeBarrierKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21795,6 +22803,8 @@ pub struct MemoryRangeBarriersInfoKHR {
     pub memory_range_barrier_count: u32,
     pub p_memory_range_barriers: *const MemoryRangeBarrierKHR,
 }
+unsafe impl Send for MemoryRangeBarriersInfoKHR {}
+unsafe impl Sync for MemoryRangeBarriersInfoKHR {}
 impl Default for MemoryRangeBarriersInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21831,6 +22841,8 @@ pub struct PhysicalDeviceDeviceAddressCommandsFeaturesKHR {
     pub p_next: *mut c_void,
     pub device_address_commands: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDeviceAddressCommandsFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceDeviceAddressCommandsFeaturesKHR {}
 impl Default for PhysicalDeviceDeviceAddressCommandsFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21868,6 +22880,8 @@ pub struct BindIndexBuffer3InfoKHR {
     pub address_flags: AddressCommandFlagsKHR,
     pub index_type: IndexType,
 }
+unsafe impl Send for BindIndexBuffer3InfoKHR {}
+unsafe impl Sync for BindIndexBuffer3InfoKHR {}
 impl Default for BindIndexBuffer3InfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21904,6 +22918,8 @@ pub struct BindVertexBuffer3InfoKHR {
     /// Optional
     pub address_flags: AddressCommandFlagsKHR,
 }
+unsafe impl Send for BindVertexBuffer3InfoKHR {}
+unsafe impl Sync for BindVertexBuffer3InfoKHR {}
 impl Default for BindVertexBuffer3InfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21940,6 +22956,8 @@ pub struct DrawIndirect2InfoKHR {
     pub address_flags: AddressCommandFlagsKHR,
     pub draw_count: u32,
 }
+unsafe impl Send for DrawIndirect2InfoKHR {}
+unsafe impl Sync for DrawIndirect2InfoKHR {}
 impl Default for DrawIndirect2InfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -21979,6 +22997,8 @@ pub struct DrawIndirectCount2InfoKHR {
     pub count_address_flags: AddressCommandFlagsKHR,
     pub max_draw_count: u32,
 }
+unsafe impl Send for DrawIndirectCount2InfoKHR {}
+unsafe impl Sync for DrawIndirectCount2InfoKHR {}
 impl Default for DrawIndirectCount2InfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22016,6 +23036,8 @@ pub struct DispatchIndirect2InfoKHR {
     /// Optional
     pub address_flags: AddressCommandFlagsKHR,
 }
+unsafe impl Send for DispatchIndirect2InfoKHR {}
+unsafe impl Sync for DispatchIndirect2InfoKHR {}
 impl Default for DispatchIndirect2InfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22052,6 +23074,8 @@ pub struct ConditionalRenderingBeginInfo2EXT {
     /// Optional
     pub flags: ConditionalRenderingFlagsEXT,
 }
+unsafe impl Send for ConditionalRenderingBeginInfo2EXT {}
+unsafe impl Sync for ConditionalRenderingBeginInfo2EXT {}
 impl Default for ConditionalRenderingBeginInfo2EXT {
     #[inline(always)]
     fn default() -> Self {
@@ -22087,6 +23111,8 @@ pub struct BindTransformFeedbackBuffer2InfoEXT {
     /// Optional
     pub address_flags: AddressCommandFlagsKHR,
 }
+unsafe impl Send for BindTransformFeedbackBuffer2InfoEXT {}
+unsafe impl Sync for BindTransformFeedbackBuffer2InfoEXT {}
 impl Default for BindTransformFeedbackBuffer2InfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -22123,6 +23149,8 @@ pub struct MemoryMarkerInfoAMD {
     pub dst_flags: AddressCommandFlagsKHR,
     pub marker: u32,
 }
+unsafe impl Send for MemoryMarkerInfoAMD {}
+unsafe impl Sync for MemoryMarkerInfoAMD {}
 impl Default for MemoryMarkerInfoAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -22164,6 +23192,8 @@ pub struct AccelerationStructureCreateInfo2KHR {
     pub address_flags: AddressCommandFlagsKHR,
     pub type_: AccelerationStructureTypeKHR,
 }
+unsafe impl Send for AccelerationStructureCreateInfo2KHR {}
+unsafe impl Sync for AccelerationStructureCreateInfo2KHR {}
 impl Default for AccelerationStructureCreateInfo2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22202,6 +23232,8 @@ pub struct PhysicalDeviceFragmentShaderBarycentricFeaturesKHR {
     pub p_next: *mut c_void,
     pub fragment_shader_barycentric: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFragmentShaderBarycentricFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceFragmentShaderBarycentricFeaturesKHR {}
 impl Default for PhysicalDeviceFragmentShaderBarycentricFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22248,6 +23280,8 @@ pub struct PhysicalDeviceFragmentShaderBarycentricPropertiesKHR {
     pub p_next: *mut c_void,
     pub tri_strip_vertex_order_independent_of_provoking_vertex: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFragmentShaderBarycentricPropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceFragmentShaderBarycentricPropertiesKHR {}
 impl Default for PhysicalDeviceFragmentShaderBarycentricPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22287,6 +23321,8 @@ pub struct PhysicalDeviceShaderSubgroupUniformControlFlowFeaturesKHR {
     pub p_next: *mut c_void,
     pub shader_subgroup_uniform_control_flow: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderSubgroupUniformControlFlowFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceShaderSubgroupUniformControlFlowFeaturesKHR {}
 impl Default for PhysicalDeviceShaderSubgroupUniformControlFlowFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22334,6 +23370,8 @@ pub struct PhysicalDeviceWorkgroupMemoryExplicitLayoutFeaturesKHR {
     pub workgroup_memory_explicit_layout_8_bit_access: Bool32,
     pub workgroup_memory_explicit_layout_16_bit_access: Bool32,
 }
+unsafe impl Send for PhysicalDeviceWorkgroupMemoryExplicitLayoutFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceWorkgroupMemoryExplicitLayoutFeaturesKHR {}
 impl Default for PhysicalDeviceWorkgroupMemoryExplicitLayoutFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22378,6 +23416,8 @@ pub struct PhysicalDeviceRayTracingMaintenance1FeaturesKHR {
     pub ray_tracing_maintenance_1: Bool32,
     pub ray_tracing_pipeline_trace_rays_indirect_2: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRayTracingMaintenance1FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceRayTracingMaintenance1FeaturesKHR {}
 impl Default for PhysicalDeviceRayTracingMaintenance1FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22423,6 +23463,8 @@ pub struct TraceRaysIndirectCommand2KHR {
     pub height: u32,
     pub depth: u32,
 }
+unsafe impl Send for TraceRaysIndirectCommand2KHR {}
+unsafe impl Sync for TraceRaysIndirectCommand2KHR {}
 impl Default for TraceRaysIndirectCommand2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22465,6 +23507,8 @@ pub struct PhysicalDeviceShaderUntypedPointersFeaturesKHR {
     pub p_next: *mut c_void,
     pub shader_untyped_pointers: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderUntypedPointersFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceShaderUntypedPointersFeaturesKHR {}
 impl Default for PhysicalDeviceShaderUntypedPointersFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22502,6 +23546,8 @@ pub struct PhysicalDeviceShaderMaximalReconvergenceFeaturesKHR {
     pub p_next: *mut c_void,
     pub shader_maximal_reconvergence: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderMaximalReconvergenceFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceShaderMaximalReconvergenceFeaturesKHR {}
 impl Default for PhysicalDeviceShaderMaximalReconvergenceFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22541,6 +23587,8 @@ pub struct SurfaceCapabilitiesPresentId2KHR {
     pub p_next: *mut c_void,
     pub present_id_2_supported: Bool32,
 }
+unsafe impl Send for SurfaceCapabilitiesPresentId2KHR {}
+unsafe impl Sync for SurfaceCapabilitiesPresentId2KHR {}
 impl Default for SurfaceCapabilitiesPresentId2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22577,6 +23625,8 @@ pub struct PresentId2KHR {
     /// Optional
     pub p_present_ids: *const u64,
 }
+unsafe impl Send for PresentId2KHR {}
+unsafe impl Sync for PresentId2KHR {}
 impl Default for PresentId2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22613,6 +23663,8 @@ pub struct PhysicalDevicePresentId2FeaturesKHR {
     pub p_next: *mut c_void,
     pub present_id_2: Bool32,
 }
+unsafe impl Send for PhysicalDevicePresentId2FeaturesKHR {}
+unsafe impl Sync for PhysicalDevicePresentId2FeaturesKHR {}
 impl Default for PhysicalDevicePresentId2FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22648,6 +23700,8 @@ pub struct SurfaceCapabilitiesPresentWait2KHR {
     pub p_next: *mut c_void,
     pub present_wait_2_supported: Bool32,
 }
+unsafe impl Send for SurfaceCapabilitiesPresentWait2KHR {}
+unsafe impl Sync for SurfaceCapabilitiesPresentWait2KHR {}
 impl Default for SurfaceCapabilitiesPresentWait2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22683,6 +23737,8 @@ pub struct PhysicalDevicePresentWait2FeaturesKHR {
     pub p_next: *mut c_void,
     pub present_wait_2: Bool32,
 }
+unsafe impl Send for PhysicalDevicePresentWait2FeaturesKHR {}
+unsafe impl Sync for PhysicalDevicePresentWait2FeaturesKHR {}
 impl Default for PhysicalDevicePresentWait2FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22718,6 +23774,8 @@ pub struct PresentWait2InfoKHR {
     pub present_id: u64,
     pub timeout: u64,
 }
+unsafe impl Send for PresentWait2InfoKHR {}
+unsafe impl Sync for PresentWait2InfoKHR {}
 impl Default for PresentWait2InfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22753,6 +23811,8 @@ pub struct PhysicalDeviceRayTracingPositionFetchFeaturesKHR {
     pub p_next: *mut c_void,
     pub ray_tracing_position_fetch: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRayTracingPositionFetchFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceRayTracingPositionFetchFeaturesKHR {}
 impl Default for PhysicalDeviceRayTracingPositionFetchFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22790,6 +23850,8 @@ pub struct PhysicalDevicePipelineBinaryFeaturesKHR {
     pub p_next: *mut c_void,
     pub pipeline_binaries: Bool32,
 }
+unsafe impl Send for PhysicalDevicePipelineBinaryFeaturesKHR {}
+unsafe impl Sync for PhysicalDevicePipelineBinaryFeaturesKHR {}
 impl Default for PhysicalDevicePipelineBinaryFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22832,6 +23894,8 @@ pub struct PhysicalDevicePipelineBinaryPropertiesKHR {
     pub pipeline_binary_precompiled_internal_cache: Bool32,
     pub pipeline_binary_compressed_data: Bool32,
 }
+unsafe impl Send for PhysicalDevicePipelineBinaryPropertiesKHR {}
+unsafe impl Sync for PhysicalDevicePipelineBinaryPropertiesKHR {}
 impl Default for PhysicalDevicePipelineBinaryPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22871,6 +23935,8 @@ pub struct DevicePipelineBinaryInternalCacheControlKHR {
     pub p_next: *const c_void,
     pub disable_internal_cache: Bool32,
 }
+unsafe impl Send for DevicePipelineBinaryInternalCacheControlKHR {}
+unsafe impl Sync for DevicePipelineBinaryInternalCacheControlKHR {}
 impl Default for DevicePipelineBinaryInternalCacheControlKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22905,6 +23971,8 @@ pub struct PipelineBinaryKeyKHR {
     pub key_size: u32,
     pub key: [u8; VK_MAX_PIPELINE_BINARY_KEY_SIZE_KHR as usize],
 }
+unsafe impl Send for PipelineBinaryKeyKHR {}
+unsafe impl Sync for PipelineBinaryKeyKHR {}
 impl Default for PipelineBinaryKeyKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22935,6 +24003,8 @@ pub struct PipelineBinaryDataKHR {
     pub data_size: usize,
     pub p_data: *mut c_void,
 }
+unsafe impl Send for PipelineBinaryDataKHR {}
+unsafe impl Sync for PipelineBinaryDataKHR {}
 impl Default for PipelineBinaryDataKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22961,6 +24031,8 @@ pub struct PipelineBinaryKeysAndDataKHR {
     pub p_pipeline_binary_keys: *const PipelineBinaryKeyKHR,
     pub p_pipeline_binary_data: *const PipelineBinaryDataKHR,
 }
+unsafe impl Send for PipelineBinaryKeysAndDataKHR {}
+unsafe impl Sync for PipelineBinaryKeysAndDataKHR {}
 impl Default for PipelineBinaryKeysAndDataKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -22988,6 +24060,8 @@ pub struct PipelineCreateInfoKHR {
     /// Optional
     pub p_next: *mut c_void,
 }
+unsafe impl Send for PipelineCreateInfoKHR {}
+unsafe impl Sync for PipelineCreateInfoKHR {}
 impl Default for PipelineCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23023,6 +24097,8 @@ pub struct PipelineBinaryCreateInfoKHR {
     /// Optional
     pub p_pipeline_create_info: *const PipelineCreateInfoKHR,
 }
+unsafe impl Send for PipelineBinaryCreateInfoKHR {}
+unsafe impl Sync for PipelineBinaryCreateInfoKHR {}
 impl Default for PipelineBinaryCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23062,6 +24138,8 @@ pub struct PipelineBinaryInfoKHR {
     pub binary_count: u32,
     pub p_pipeline_binaries: *const PipelineBinaryKHR,
 }
+unsafe impl Send for PipelineBinaryInfoKHR {}
+unsafe impl Sync for PipelineBinaryInfoKHR {}
 impl Default for PipelineBinaryInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23097,6 +24175,8 @@ pub struct ReleaseCapturedPipelineDataInfoKHR {
     pub p_next: *mut c_void,
     pub pipeline: Pipeline,
 }
+unsafe impl Send for ReleaseCapturedPipelineDataInfoKHR {}
+unsafe impl Sync for ReleaseCapturedPipelineDataInfoKHR {}
 impl Default for ReleaseCapturedPipelineDataInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23128,6 +24208,8 @@ pub struct PipelineBinaryDataInfoKHR {
     pub p_next: *mut c_void,
     pub pipeline_binary: PipelineBinaryKHR,
 }
+unsafe impl Send for PipelineBinaryDataInfoKHR {}
+unsafe impl Sync for PipelineBinaryDataInfoKHR {}
 impl Default for PipelineBinaryDataInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23161,6 +24243,8 @@ pub struct PipelineBinaryHandlesInfoKHR {
     /// Optional
     pub p_pipeline_binaries: *mut PipelineBinaryKHR,
 }
+unsafe impl Send for PipelineBinaryHandlesInfoKHR {}
+unsafe impl Sync for PipelineBinaryHandlesInfoKHR {}
 impl Default for PipelineBinaryHandlesInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23196,6 +24280,8 @@ pub struct SurfacePresentModeKHR {
     pub p_next: *mut c_void,
     pub present_mode: PresentModeKHR,
 }
+unsafe impl Send for SurfacePresentModeKHR {}
+unsafe impl Sync for SurfacePresentModeKHR {}
 impl Default for SurfacePresentModeKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23244,6 +24330,8 @@ pub struct SurfacePresentScalingCapabilitiesKHR {
     /// Optional
     pub max_scaled_image_extent: Extent2D,
 }
+unsafe impl Send for SurfacePresentScalingCapabilitiesKHR {}
+unsafe impl Sync for SurfacePresentScalingCapabilitiesKHR {}
 impl Default for SurfacePresentScalingCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23290,6 +24378,8 @@ pub struct SurfacePresentModeCompatibilityKHR {
     /// Optional
     pub p_present_modes: *mut PresentModeKHR,
 }
+unsafe impl Send for SurfacePresentModeCompatibilityKHR {}
+unsafe impl Sync for SurfacePresentModeCompatibilityKHR {}
 impl Default for SurfacePresentModeCompatibilityKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23331,6 +24421,8 @@ pub struct PhysicalDeviceSwapchainMaintenance1FeaturesKHR {
     pub p_next: *mut c_void,
     pub swapchain_maintenance_1: Bool32,
 }
+unsafe impl Send for PhysicalDeviceSwapchainMaintenance1FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceSwapchainMaintenance1FeaturesKHR {}
 impl Default for PhysicalDeviceSwapchainMaintenance1FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23374,6 +24466,8 @@ pub struct SwapchainPresentFenceInfoKHR {
     pub swapchain_count: u32,
     pub p_fences: *const Fence,
 }
+unsafe impl Send for SwapchainPresentFenceInfoKHR {}
+unsafe impl Sync for SwapchainPresentFenceInfoKHR {}
 impl Default for SwapchainPresentFenceInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23415,6 +24509,8 @@ pub struct SwapchainPresentModesCreateInfoKHR {
     pub present_mode_count: u32,
     pub p_present_modes: *const PresentModeKHR,
 }
+unsafe impl Send for SwapchainPresentModesCreateInfoKHR {}
+unsafe impl Sync for SwapchainPresentModesCreateInfoKHR {}
 impl Default for SwapchainPresentModesCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23456,6 +24552,8 @@ pub struct SwapchainPresentModeInfoKHR {
     pub swapchain_count: u32,
     pub p_present_modes: *const PresentModeKHR,
 }
+unsafe impl Send for SwapchainPresentModeInfoKHR {}
+unsafe impl Sync for SwapchainPresentModeInfoKHR {}
 impl Default for SwapchainPresentModeInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23501,6 +24599,8 @@ pub struct SwapchainPresentScalingCreateInfoKHR {
     /// Optional
     pub present_gravity_y: PresentGravityFlagsKHR,
 }
+unsafe impl Send for SwapchainPresentScalingCreateInfoKHR {}
+unsafe impl Sync for SwapchainPresentScalingCreateInfoKHR {}
 impl Default for SwapchainPresentScalingCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23542,6 +24642,8 @@ pub struct ReleaseSwapchainImagesInfoKHR {
     pub image_index_count: u32,
     pub p_image_indices: *const u32,
 }
+unsafe impl Send for ReleaseSwapchainImagesInfoKHR {}
+unsafe impl Sync for ReleaseSwapchainImagesInfoKHR {}
 impl Default for ReleaseSwapchainImagesInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23582,6 +24684,8 @@ pub struct PhysicalDeviceInternallySynchronizedQueuesFeaturesKHR {
     pub p_next: *mut c_void,
     pub internally_synchronized_queues: Bool32,
 }
+unsafe impl Send for PhysicalDeviceInternallySynchronizedQueuesFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceInternallySynchronizedQueuesFeaturesKHR {}
 impl Default for PhysicalDeviceInternallySynchronizedQueuesFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23629,6 +24733,8 @@ pub struct CooperativeMatrixPropertiesKHR {
     pub saturating_accumulation: Bool32,
     pub scope: ScopeKHR,
 }
+unsafe impl Send for CooperativeMatrixPropertiesKHR {}
+unsafe impl Sync for CooperativeMatrixPropertiesKHR {}
 impl Default for CooperativeMatrixPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23672,6 +24778,8 @@ pub struct PhysicalDeviceCooperativeMatrixFeaturesKHR {
     pub cooperative_matrix: Bool32,
     pub cooperative_matrix_robust_buffer_access: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCooperativeMatrixFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceCooperativeMatrixFeaturesKHR {}
 impl Default for PhysicalDeviceCooperativeMatrixFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23711,6 +24819,8 @@ pub struct PhysicalDeviceCooperativeMatrixPropertiesKHR {
     pub p_next: *mut c_void,
     pub cooperative_matrix_supported_stages: ShaderStageFlags,
 }
+unsafe impl Send for PhysicalDeviceCooperativeMatrixPropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceCooperativeMatrixPropertiesKHR {}
 impl Default for PhysicalDeviceCooperativeMatrixPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23749,6 +24859,8 @@ pub struct PhysicalDeviceComputeShaderDerivativesFeaturesKHR {
     pub compute_derivative_group_quads: Bool32,
     pub compute_derivative_group_linear: Bool32,
 }
+unsafe impl Send for PhysicalDeviceComputeShaderDerivativesFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceComputeShaderDerivativesFeaturesKHR {}
 impl Default for PhysicalDeviceComputeShaderDerivativesFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23793,6 +24905,8 @@ pub struct PhysicalDeviceComputeShaderDerivativesPropertiesKHR {
     pub p_next: *mut c_void,
     pub mesh_and_task_shader_derivatives: Bool32,
 }
+unsafe impl Send for PhysicalDeviceComputeShaderDerivativesPropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceComputeShaderDerivativesPropertiesKHR {}
 impl Default for PhysicalDeviceComputeShaderDerivativesPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23833,6 +24947,8 @@ pub struct VideoDecodeAV1ProfileInfoKHR {
     pub std_profile: AV1Profile,
     pub film_grain_support: Bool32,
 }
+unsafe impl Send for VideoDecodeAV1ProfileInfoKHR {}
+unsafe impl Sync for VideoDecodeAV1ProfileInfoKHR {}
 impl Default for VideoDecodeAV1ProfileInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23871,6 +24987,8 @@ pub struct VideoDecodeAV1CapabilitiesKHR {
     pub p_next: *mut c_void,
     pub max_level: AV1Level,
 }
+unsafe impl Send for VideoDecodeAV1CapabilitiesKHR {}
+unsafe impl Sync for VideoDecodeAV1CapabilitiesKHR {}
 impl Default for VideoDecodeAV1CapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23905,6 +25023,8 @@ pub struct VideoDecodeAV1SessionParametersCreateInfoKHR {
     pub p_next: *const c_void,
     pub p_std_sequence_header: *const AV1SequenceHeader,
 }
+unsafe impl Send for VideoDecodeAV1SessionParametersCreateInfoKHR {}
+unsafe impl Sync for VideoDecodeAV1SessionParametersCreateInfoKHR {}
 impl Default for VideoDecodeAV1SessionParametersCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23948,6 +25068,8 @@ pub struct VideoDecodeAV1PictureInfoKHR {
     pub p_tile_offsets: *const u32,
     pub p_tile_sizes: *const u32,
 }
+unsafe impl Send for VideoDecodeAV1PictureInfoKHR {}
+unsafe impl Sync for VideoDecodeAV1PictureInfoKHR {}
 impl Default for VideoDecodeAV1PictureInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -23987,6 +25109,8 @@ pub struct VideoDecodeAV1DpbSlotInfoKHR {
     pub p_next: *const c_void,
     pub p_std_reference_info: *const DecodeAV1ReferenceInfo,
 }
+unsafe impl Send for VideoDecodeAV1DpbSlotInfoKHR {}
+unsafe impl Sync for VideoDecodeAV1DpbSlotInfoKHR {}
 impl Default for VideoDecodeAV1DpbSlotInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24022,6 +25146,8 @@ pub struct PhysicalDeviceVideoEncodeAV1FeaturesKHR {
     pub p_next: *mut c_void,
     pub video_encode_av_1: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVideoEncodeAV1FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceVideoEncodeAV1FeaturesKHR {}
 impl Default for PhysicalDeviceVideoEncodeAV1FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24083,6 +25209,8 @@ pub struct VideoEncodeAV1CapabilitiesKHR {
     pub requires_gop_remaining_frames: Bool32,
     pub std_syntax_flags: VideoEncodeAV1StdFlagsKHR,
 }
+unsafe impl Send for VideoEncodeAV1CapabilitiesKHR {}
+unsafe impl Sync for VideoEncodeAV1CapabilitiesKHR {}
 impl Default for VideoEncodeAV1CapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24137,6 +25265,8 @@ pub struct VideoEncodeAV1QIndexKHR {
     pub predictive_q_index: u32,
     pub bipredictive_q_index: u32,
 }
+unsafe impl Send for VideoEncodeAV1QIndexKHR {}
+unsafe impl Sync for VideoEncodeAV1QIndexKHR {}
 impl Default for VideoEncodeAV1QIndexKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24183,6 +25313,8 @@ pub struct VideoEncodeAV1QualityLevelPropertiesKHR {
     pub preferred_max_bidirectional_compound_group_2_reference_count: u32,
     pub preferred_bidirectional_compound_reference_name_mask: u32,
 }
+unsafe impl Send for VideoEncodeAV1QualityLevelPropertiesKHR {}
+unsafe impl Sync for VideoEncodeAV1QualityLevelPropertiesKHR {}
 impl Default for VideoEncodeAV1QualityLevelPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24236,6 +25368,8 @@ pub struct VideoEncodeAV1SessionCreateInfoKHR {
     pub use_max_level: Bool32,
     pub max_level: AV1Level,
 }
+unsafe impl Send for VideoEncodeAV1SessionCreateInfoKHR {}
+unsafe impl Sync for VideoEncodeAV1SessionCreateInfoKHR {}
 impl Default for VideoEncodeAV1SessionCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24277,6 +25411,8 @@ pub struct VideoEncodeAV1SessionParametersCreateInfoKHR {
     /// Optional
     pub p_std_operating_points: *const EncodeAV1OperatingPointInfo,
 }
+unsafe impl Send for VideoEncodeAV1SessionParametersCreateInfoKHR {}
+unsafe impl Sync for VideoEncodeAV1SessionParametersCreateInfoKHR {}
 impl Default for VideoEncodeAV1SessionParametersCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24324,6 +25460,8 @@ pub struct VideoEncodeAV1PictureInfoKHR {
     pub primary_reference_cdf_only: Bool32,
     pub generate_obu_extension_header: Bool32,
 }
+unsafe impl Send for VideoEncodeAV1PictureInfoKHR {}
+unsafe impl Sync for VideoEncodeAV1PictureInfoKHR {}
 impl Default for VideoEncodeAV1PictureInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24364,6 +25502,8 @@ pub struct VideoEncodeAV1DpbSlotInfoKHR {
     pub p_next: *const c_void,
     pub p_std_reference_info: *const EncodeAV1ReferenceInfo,
 }
+unsafe impl Send for VideoEncodeAV1DpbSlotInfoKHR {}
+unsafe impl Sync for VideoEncodeAV1DpbSlotInfoKHR {}
 impl Default for VideoEncodeAV1DpbSlotInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24399,6 +25539,8 @@ pub struct VideoEncodeAV1ProfileInfoKHR {
     pub p_next: *const c_void,
     pub std_profile: AV1Profile,
 }
+unsafe impl Send for VideoEncodeAV1ProfileInfoKHR {}
+unsafe impl Sync for VideoEncodeAV1ProfileInfoKHR {}
 impl Default for VideoEncodeAV1ProfileInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24431,6 +25573,8 @@ pub struct VideoEncodeAV1FrameSizeKHR {
     pub predictive_frame_size: u32,
     pub bipredictive_frame_size: u32,
 }
+unsafe impl Send for VideoEncodeAV1FrameSizeKHR {}
+unsafe impl Sync for VideoEncodeAV1FrameSizeKHR {}
 impl Default for VideoEncodeAV1FrameSizeKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24464,6 +25608,8 @@ pub struct VideoEncodeAV1GopRemainingFrameInfoKHR {
     pub gop_remaining_predictive: u32,
     pub gop_remaining_bipredictive: u32,
 }
+unsafe impl Send for VideoEncodeAV1GopRemainingFrameInfoKHR {}
+unsafe impl Sync for VideoEncodeAV1GopRemainingFrameInfoKHR {}
 impl Default for VideoEncodeAV1GopRemainingFrameInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24508,6 +25654,8 @@ pub struct VideoEncodeAV1RateControlInfoKHR {
     pub consecutive_bipredictive_frame_count: u32,
     pub temporal_layer_count: u32,
 }
+unsafe impl Send for VideoEncodeAV1RateControlInfoKHR {}
+unsafe impl Sync for VideoEncodeAV1RateControlInfoKHR {}
 impl Default for VideoEncodeAV1RateControlInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24552,6 +25700,8 @@ pub struct VideoEncodeAV1RateControlLayerInfoKHR {
     pub use_max_frame_size: Bool32,
     pub max_frame_size: VideoEncodeAV1FrameSizeKHR,
 }
+unsafe impl Send for VideoEncodeAV1RateControlLayerInfoKHR {}
+unsafe impl Sync for VideoEncodeAV1RateControlLayerInfoKHR {}
 impl Default for VideoEncodeAV1RateControlLayerInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24593,6 +25743,8 @@ pub struct PhysicalDeviceVideoDecodeVP9FeaturesKHR {
     pub p_next: *mut c_void,
     pub video_decode_vp_9: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVideoDecodeVP9FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceVideoDecodeVP9FeaturesKHR {}
 impl Default for PhysicalDeviceVideoDecodeVP9FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24630,6 +25782,8 @@ pub struct VideoDecodeVP9ProfileInfoKHR {
     pub p_next: *const c_void,
     pub std_profile: VP9Profile,
 }
+unsafe impl Send for VideoDecodeVP9ProfileInfoKHR {}
+unsafe impl Sync for VideoDecodeVP9ProfileInfoKHR {}
 impl Default for VideoDecodeVP9ProfileInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24667,6 +25821,8 @@ pub struct VideoDecodeVP9CapabilitiesKHR {
     pub p_next: *mut c_void,
     pub max_level: VP9Level,
 }
+unsafe impl Send for VideoDecodeVP9CapabilitiesKHR {}
+unsafe impl Sync for VideoDecodeVP9CapabilitiesKHR {}
 impl Default for VideoDecodeVP9CapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24705,6 +25861,8 @@ pub struct VideoDecodeVP9PictureInfoKHR {
     pub compressed_header_offset: u32,
     pub tiles_offset: u32,
 }
+unsafe impl Send for VideoDecodeVP9PictureInfoKHR {}
+unsafe impl Sync for VideoDecodeVP9PictureInfoKHR {}
 impl Default for VideoDecodeVP9PictureInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24744,6 +25902,8 @@ pub struct PhysicalDeviceVideoMaintenance1FeaturesKHR {
     pub p_next: *mut c_void,
     pub video_maintenance_1: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVideoMaintenance1FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceVideoMaintenance1FeaturesKHR {}
 impl Default for PhysicalDeviceVideoMaintenance1FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24784,6 +25944,8 @@ pub struct VideoInlineQueryInfoKHR {
     pub first_query: u32,
     pub query_count: u32,
 }
+unsafe impl Send for VideoInlineQueryInfoKHR {}
+unsafe impl Sync for VideoInlineQueryInfoKHR {}
 impl Default for VideoInlineQueryInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24823,6 +25985,8 @@ pub struct PhysicalDeviceUnifiedImageLayoutsFeaturesKHR {
     pub unified_image_layouts: Bool32,
     pub unified_image_layouts_video: Bool32,
 }
+unsafe impl Send for PhysicalDeviceUnifiedImageLayoutsFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceUnifiedImageLayoutsFeaturesKHR {}
 impl Default for PhysicalDeviceUnifiedImageLayoutsFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24860,6 +26024,8 @@ pub struct AttachmentFeedbackLoopInfoEXT {
     pub p_next: *const c_void,
     pub feedback_loop_enable: Bool32,
 }
+unsafe impl Send for AttachmentFeedbackLoopInfoEXT {}
+unsafe impl Sync for AttachmentFeedbackLoopInfoEXT {}
 impl Default for AttachmentFeedbackLoopInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -24895,6 +26061,8 @@ pub struct CalibratedTimestampInfoKHR {
     pub p_next: *const c_void,
     pub time_domain: TimeDomainKHR,
 }
+unsafe impl Send for CalibratedTimestampInfoKHR {}
+unsafe impl Sync for CalibratedTimestampInfoKHR {}
 impl Default for CalibratedTimestampInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -24940,6 +26108,8 @@ pub struct SetDescriptorBufferOffsetsInfoEXT {
     pub p_buffer_indices: *const u32,
     pub p_offsets: *const DeviceSize,
 }
+unsafe impl Send for SetDescriptorBufferOffsetsInfoEXT {}
+unsafe impl Sync for SetDescriptorBufferOffsetsInfoEXT {}
 impl Default for SetDescriptorBufferOffsetsInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -24983,6 +26153,8 @@ pub struct BindDescriptorBufferEmbeddedSamplersInfoEXT {
     /// Optional
     pub set: u32,
 }
+unsafe impl Send for BindDescriptorBufferEmbeddedSamplersInfoEXT {}
+unsafe impl Sync for BindDescriptorBufferEmbeddedSamplersInfoEXT {}
 impl Default for BindDescriptorBufferEmbeddedSamplersInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -25017,6 +26189,8 @@ pub struct CopyMemoryIndirectCommandKHR {
     pub dst_address: DeviceAddress,
     pub size: DeviceSize,
 }
+unsafe impl Send for CopyMemoryIndirectCommandKHR {}
+unsafe impl Sync for CopyMemoryIndirectCommandKHR {}
 impl Default for CopyMemoryIndirectCommandKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25054,6 +26228,8 @@ pub struct CopyMemoryIndirectInfoKHR {
     pub copy_count: u32,
     pub copy_address_range: StridedDeviceAddressRangeKHR,
 }
+unsafe impl Send for CopyMemoryIndirectInfoKHR {}
+unsafe impl Sync for CopyMemoryIndirectInfoKHR {}
 impl Default for CopyMemoryIndirectInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25091,6 +26267,8 @@ pub struct CopyMemoryToImageIndirectCommandKHR {
     pub image_offset: Offset3D,
     pub image_extent: Extent3D,
 }
+unsafe impl Send for CopyMemoryToImageIndirectCommandKHR {}
+unsafe impl Sync for CopyMemoryToImageIndirectCommandKHR {}
 impl Default for CopyMemoryToImageIndirectCommandKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25132,6 +26310,8 @@ pub struct CopyMemoryToImageIndirectInfoKHR {
     pub dst_image_layout: ImageLayout,
     pub p_image_subresources: *const ImageSubresourceLayers,
 }
+unsafe impl Send for CopyMemoryToImageIndirectInfoKHR {}
+unsafe impl Sync for CopyMemoryToImageIndirectInfoKHR {}
 impl Default for CopyMemoryToImageIndirectInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25172,6 +26352,8 @@ pub struct PhysicalDeviceCopyMemoryIndirectFeaturesKHR {
     pub indirect_memory_copy: Bool32,
     pub indirect_memory_to_image_copy: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCopyMemoryIndirectFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceCopyMemoryIndirectFeaturesKHR {}
 impl Default for PhysicalDeviceCopyMemoryIndirectFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25212,6 +26394,8 @@ pub struct PhysicalDeviceCopyMemoryIndirectPropertiesKHR {
     pub p_next: *mut c_void,
     pub supported_queues: QueueFlags,
 }
+unsafe impl Send for PhysicalDeviceCopyMemoryIndirectPropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceCopyMemoryIndirectPropertiesKHR {}
 impl Default for PhysicalDeviceCopyMemoryIndirectPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25259,6 +26443,8 @@ pub struct VideoEncodeIntraRefreshCapabilitiesKHR {
     pub partition_independent_intra_refresh_regions: Bool32,
     pub non_rectangular_intra_refresh_regions: Bool32,
 }
+unsafe impl Send for VideoEncodeIntraRefreshCapabilitiesKHR {}
+unsafe impl Sync for VideoEncodeIntraRefreshCapabilitiesKHR {}
 impl Default for VideoEncodeIntraRefreshCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25299,6 +26485,8 @@ pub struct VideoEncodeSessionIntraRefreshCreateInfoKHR {
     /// Optional
     pub intra_refresh_mode: VideoEncodeIntraRefreshModeFlagKHR,
 }
+unsafe impl Send for VideoEncodeSessionIntraRefreshCreateInfoKHR {}
+unsafe impl Sync for VideoEncodeSessionIntraRefreshCreateInfoKHR {}
 impl Default for VideoEncodeSessionIntraRefreshCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25335,6 +26523,8 @@ pub struct VideoEncodeIntraRefreshInfoKHR {
     pub intra_refresh_cycle_duration: u32,
     pub intra_refresh_index: u32,
 }
+unsafe impl Send for VideoEncodeIntraRefreshInfoKHR {}
+unsafe impl Sync for VideoEncodeIntraRefreshInfoKHR {}
 impl Default for VideoEncodeIntraRefreshInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25370,6 +26560,8 @@ pub struct VideoReferenceIntraRefreshInfoKHR {
     pub p_next: *const c_void,
     pub dirty_intra_refresh_regions: u32,
 }
+unsafe impl Send for VideoReferenceIntraRefreshInfoKHR {}
+unsafe impl Sync for VideoReferenceIntraRefreshInfoKHR {}
 impl Default for VideoReferenceIntraRefreshInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25405,6 +26597,8 @@ pub struct PhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR {
     pub p_next: *mut c_void,
     pub video_encode_intra_refresh: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR {}
 impl Default for PhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25443,6 +26637,8 @@ pub struct VideoEncodeQuantizationMapCapabilitiesKHR {
     pub p_next: *mut c_void,
     pub max_quantization_map_extent: Extent2D,
 }
+unsafe impl Send for VideoEncodeQuantizationMapCapabilitiesKHR {}
+unsafe impl Sync for VideoEncodeQuantizationMapCapabilitiesKHR {}
 impl Default for VideoEncodeQuantizationMapCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25480,6 +26676,8 @@ pub struct VideoFormatQuantizationMapPropertiesKHR {
     pub p_next: *mut c_void,
     pub quantization_map_texel_size: Extent2D,
 }
+unsafe impl Send for VideoFormatQuantizationMapPropertiesKHR {}
+unsafe impl Sync for VideoFormatQuantizationMapPropertiesKHR {}
 impl Default for VideoFormatQuantizationMapPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25517,6 +26715,8 @@ pub struct VideoEncodeQuantizationMapInfoKHR {
     pub quantization_map: ImageView,
     pub quantization_map_extent: Extent2D,
 }
+unsafe impl Send for VideoEncodeQuantizationMapInfoKHR {}
+unsafe impl Sync for VideoEncodeQuantizationMapInfoKHR {}
 impl Default for VideoEncodeQuantizationMapInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25552,6 +26752,8 @@ pub struct VideoEncodeQuantizationMapSessionParametersCreateInfoKHR {
     pub p_next: *const c_void,
     pub quantization_map_texel_size: Extent2D,
 }
+unsafe impl Send for VideoEncodeQuantizationMapSessionParametersCreateInfoKHR {}
+unsafe impl Sync for VideoEncodeQuantizationMapSessionParametersCreateInfoKHR {}
 impl Default for VideoEncodeQuantizationMapSessionParametersCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25591,6 +26793,8 @@ pub struct PhysicalDeviceVideoEncodeQuantizationMapFeaturesKHR {
     pub p_next: *mut c_void,
     pub video_encode_quantization_map: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVideoEncodeQuantizationMapFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceVideoEncodeQuantizationMapFeaturesKHR {}
 impl Default for PhysicalDeviceVideoEncodeQuantizationMapFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25633,6 +26837,8 @@ pub struct VideoEncodeH264QuantizationMapCapabilitiesKHR {
     pub min_qp_delta: i32,
     pub max_qp_delta: i32,
 }
+unsafe impl Send for VideoEncodeH264QuantizationMapCapabilitiesKHR {}
+unsafe impl Sync for VideoEncodeH264QuantizationMapCapabilitiesKHR {}
 impl Default for VideoEncodeH264QuantizationMapCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25672,6 +26878,8 @@ pub struct VideoEncodeH265QuantizationMapCapabilitiesKHR {
     pub min_qp_delta: i32,
     pub max_qp_delta: i32,
 }
+unsafe impl Send for VideoEncodeH265QuantizationMapCapabilitiesKHR {}
+unsafe impl Sync for VideoEncodeH265QuantizationMapCapabilitiesKHR {}
 impl Default for VideoEncodeH265QuantizationMapCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25710,6 +26918,8 @@ pub struct VideoFormatH265QuantizationMapPropertiesKHR {
     pub p_next: *mut c_void,
     pub compatible_ctb_sizes: VideoEncodeH265CtbSizeFlagsKHR,
 }
+unsafe impl Send for VideoFormatH265QuantizationMapPropertiesKHR {}
+unsafe impl Sync for VideoFormatH265QuantizationMapPropertiesKHR {}
 impl Default for VideoFormatH265QuantizationMapPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25748,6 +26958,8 @@ pub struct VideoEncodeAV1QuantizationMapCapabilitiesKHR {
     pub min_q_index_delta: i32,
     pub max_q_index_delta: i32,
 }
+unsafe impl Send for VideoEncodeAV1QuantizationMapCapabilitiesKHR {}
+unsafe impl Sync for VideoEncodeAV1QuantizationMapCapabilitiesKHR {}
 impl Default for VideoEncodeAV1QuantizationMapCapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25786,6 +26998,8 @@ pub struct VideoFormatAV1QuantizationMapPropertiesKHR {
     pub p_next: *mut c_void,
     pub compatible_superblock_sizes: VideoEncodeAV1SuperblockSizeFlagsKHR,
 }
+unsafe impl Send for VideoFormatAV1QuantizationMapPropertiesKHR {}
+unsafe impl Sync for VideoFormatAV1QuantizationMapPropertiesKHR {}
 impl Default for VideoFormatAV1QuantizationMapPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25822,6 +27036,8 @@ pub struct PhysicalDeviceShaderRelaxedExtendedInstructionFeaturesKHR {
     pub p_next: *mut c_void,
     pub shader_relaxed_extended_instruction: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderRelaxedExtendedInstructionFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceShaderRelaxedExtendedInstructionFeaturesKHR {}
 impl Default for PhysicalDeviceShaderRelaxedExtendedInstructionFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25865,6 +27081,8 @@ pub struct PhysicalDeviceMaintenance7FeaturesKHR {
     pub p_next: *mut c_void,
     pub maintenance_7: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMaintenance7FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceMaintenance7FeaturesKHR {}
 impl Default for PhysicalDeviceMaintenance7FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25909,6 +27127,8 @@ pub struct PhysicalDeviceMaintenance7PropertiesKHR {
     pub max_descriptor_set_update_after_bind_total_storage_buffers_dynamic: u32,
     pub max_descriptor_set_update_after_bind_total_buffers_dynamic: u32,
 }
+unsafe impl Send for PhysicalDeviceMaintenance7PropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceMaintenance7PropertiesKHR {}
 impl Default for PhysicalDeviceMaintenance7PropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25956,6 +27176,8 @@ pub struct PhysicalDeviceLayeredApiPropertiesKHR {
     pub layered_api: PhysicalDeviceLayeredApiKHR,
     pub device_name: [c_char; VK_MAX_PHYSICAL_DEVICE_NAME_SIZE as usize],
 }
+unsafe impl Send for PhysicalDeviceLayeredApiPropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceLayeredApiPropertiesKHR {}
 impl Default for PhysicalDeviceLayeredApiPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -25995,6 +27217,8 @@ pub struct PhysicalDeviceLayeredApiPropertiesListKHR {
     /// Optional
     pub p_layered_apis: *mut PhysicalDeviceLayeredApiPropertiesKHR,
 }
+unsafe impl Send for PhysicalDeviceLayeredApiPropertiesListKHR {}
+unsafe impl Sync for PhysicalDeviceLayeredApiPropertiesListKHR {}
 impl Default for PhysicalDeviceLayeredApiPropertiesListKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26033,6 +27257,8 @@ pub struct PhysicalDeviceLayeredApiVulkanPropertiesKHR {
     pub p_next: *mut c_void,
     pub properties: PhysicalDeviceProperties2,
 }
+unsafe impl Send for PhysicalDeviceLayeredApiVulkanPropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceLayeredApiVulkanPropertiesKHR {}
 impl Default for PhysicalDeviceLayeredApiVulkanPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26075,6 +27301,8 @@ pub struct PhysicalDeviceFaultFeaturesKHR {
     pub device_fault_report_masked: Bool32,
     pub device_fault_device_lost_on_masked: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFaultFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceFaultFeaturesKHR {}
 impl Default for PhysicalDeviceFaultFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26115,6 +27343,8 @@ pub struct PhysicalDeviceFaultPropertiesKHR {
     pub p_next: *mut c_void,
     pub max_device_fault_count: u32,
 }
+unsafe impl Send for PhysicalDeviceFaultPropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceFaultPropertiesKHR {}
 impl Default for PhysicalDeviceFaultPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26149,6 +27379,8 @@ pub struct DeviceFaultAddressInfoKHR {
     pub reported_address: DeviceAddress,
     pub address_precision: DeviceSize,
 }
+unsafe impl Send for DeviceFaultAddressInfoKHR {}
+unsafe impl Sync for DeviceFaultAddressInfoKHR {}
 impl Default for DeviceFaultAddressInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26184,6 +27416,8 @@ pub struct DeviceFaultVendorInfoKHR {
     pub vendor_fault_code: u64,
     pub vendor_fault_data: u64,
 }
+unsafe impl Send for DeviceFaultVendorInfoKHR {}
+unsafe impl Sync for DeviceFaultVendorInfoKHR {}
 impl Default for DeviceFaultVendorInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26227,6 +27461,8 @@ pub struct DeviceFaultInfoKHR {
     /// Optional
     pub vendor_info: DeviceFaultVendorInfoKHR,
 }
+unsafe impl Send for DeviceFaultInfoKHR {}
+unsafe impl Sync for DeviceFaultInfoKHR {}
 impl Default for DeviceFaultInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26269,6 +27505,8 @@ pub struct DeviceFaultDebugInfoKHR {
     /// Optional
     pub p_vendor_binary_data: *mut c_void,
 }
+unsafe impl Send for DeviceFaultDebugInfoKHR {}
+unsafe impl Sync for DeviceFaultDebugInfoKHR {}
 impl Default for DeviceFaultDebugInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26309,6 +27547,8 @@ pub struct DeviceFaultVendorBinaryHeaderVersionOneKHR {
     pub engine_version: u32,
     pub api_version: u32,
 }
+unsafe impl Send for DeviceFaultVendorBinaryHeaderVersionOneKHR {}
+unsafe impl Sync for DeviceFaultVendorBinaryHeaderVersionOneKHR {}
 impl Default for DeviceFaultVendorBinaryHeaderVersionOneKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26357,6 +27597,8 @@ pub struct MemoryBarrierAccessFlags3KHR {
     /// Optional
     pub dst_access_mask_3: AccessFlags3KHR,
 }
+unsafe impl Send for MemoryBarrierAccessFlags3KHR {}
+unsafe impl Sync for MemoryBarrierAccessFlags3KHR {}
 impl Default for MemoryBarrierAccessFlags3KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26396,6 +27638,8 @@ pub struct PhysicalDeviceMaintenance8FeaturesKHR {
     pub p_next: *mut c_void,
     pub maintenance_8: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMaintenance8FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceMaintenance8FeaturesKHR {}
 impl Default for PhysicalDeviceMaintenance8FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26434,6 +27678,8 @@ pub struct PhysicalDeviceShaderFmaFeaturesKHR {
     pub shader_fma_float_32: Bool32,
     pub shader_fma_float_64: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderFmaFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceShaderFmaFeaturesKHR {}
 impl Default for PhysicalDeviceShaderFmaFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26472,6 +27718,8 @@ pub struct PhysicalDeviceMaintenance9FeaturesKHR {
     pub p_next: *mut c_void,
     pub maintenance_9: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMaintenance9FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceMaintenance9FeaturesKHR {}
 impl Default for PhysicalDeviceMaintenance9FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26510,6 +27758,8 @@ pub struct PhysicalDeviceMaintenance9PropertiesKHR {
     pub image_2_d_view_of_3_d_sparse: Bool32,
     pub default_vertex_attribute_value: DefaultVertexAttributeValueKHR,
 }
+unsafe impl Send for PhysicalDeviceMaintenance9PropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceMaintenance9PropertiesKHR {}
 impl Default for PhysicalDeviceMaintenance9PropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26548,6 +27798,8 @@ pub struct QueueFamilyOwnershipTransferPropertiesKHR {
     pub p_next: *mut c_void,
     pub optimal_image_transfer_to_queue_families: u32,
 }
+unsafe impl Send for QueueFamilyOwnershipTransferPropertiesKHR {}
+unsafe impl Sync for QueueFamilyOwnershipTransferPropertiesKHR {}
 impl Default for QueueFamilyOwnershipTransferPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26584,6 +27836,8 @@ pub struct PhysicalDeviceVideoMaintenance2FeaturesKHR {
     pub p_next: *mut c_void,
     pub video_maintenance_2: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVideoMaintenance2FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceVideoMaintenance2FeaturesKHR {}
 impl Default for PhysicalDeviceVideoMaintenance2FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26623,6 +27877,8 @@ pub struct VideoDecodeH264InlineSessionParametersInfoKHR {
     /// Optional
     pub p_std_pps: *const H264PictureParameterSet,
 }
+unsafe impl Send for VideoDecodeH264InlineSessionParametersInfoKHR {}
+unsafe impl Sync for VideoDecodeH264InlineSessionParametersInfoKHR {}
 impl Default for VideoDecodeH264InlineSessionParametersInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26664,6 +27920,8 @@ pub struct VideoDecodeH265InlineSessionParametersInfoKHR {
     /// Optional
     pub p_std_pps: *const H265PictureParameterSet,
 }
+unsafe impl Send for VideoDecodeH265InlineSessionParametersInfoKHR {}
+unsafe impl Sync for VideoDecodeH265InlineSessionParametersInfoKHR {}
 impl Default for VideoDecodeH265InlineSessionParametersInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26702,6 +27960,8 @@ pub struct VideoDecodeAV1InlineSessionParametersInfoKHR {
     /// Optional
     pub p_std_sequence_header: *const AV1SequenceHeader,
 }
+unsafe impl Send for VideoDecodeAV1InlineSessionParametersInfoKHR {}
+unsafe impl Sync for VideoDecodeAV1InlineSessionParametersInfoKHR {}
 impl Default for VideoDecodeAV1InlineSessionParametersInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26738,6 +27998,8 @@ pub struct PhysicalDeviceVideoEncodeFeedback2FeaturesKHR {
     pub p_next: *mut c_void,
     pub video_encode_feedback_2: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVideoEncodeFeedback2FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceVideoEncodeFeedback2FeaturesKHR {}
 impl Default for PhysicalDeviceVideoEncodeFeedback2FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26777,6 +28039,8 @@ pub struct VideoEncodeFeedback2CapabilitiesKHR {
     pub max_per_partition_feedback_entries: u32,
     pub supported_per_partition_encode_feedback_flags: VideoEncodePerPartitionFeedbackFlagsKHR,
 }
+unsafe impl Send for VideoEncodeFeedback2CapabilitiesKHR {}
+unsafe impl Sync for VideoEncodeFeedback2CapabilitiesKHR {}
 impl Default for VideoEncodeFeedback2CapabilitiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26815,6 +28079,8 @@ pub struct QueryPoolVideoEncodePerPartitionFeedbackCreateInfoKHR {
     /// Optional
     pub per_partition_encode_feedback_flags: VideoEncodePerPartitionFeedbackFlagsKHR,
 }
+unsafe impl Send for QueryPoolVideoEncodePerPartitionFeedbackCreateInfoKHR {}
+unsafe impl Sync for QueryPoolVideoEncodePerPartitionFeedbackCreateInfoKHR {}
 impl Default for QueryPoolVideoEncodePerPartitionFeedbackCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26853,6 +28119,8 @@ pub struct PhysicalDeviceDepthClampZeroOneFeaturesKHR {
     pub p_next: *mut c_void,
     pub depth_clamp_zero_one: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDepthClampZeroOneFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceDepthClampZeroOneFeaturesKHR {}
 impl Default for PhysicalDeviceDepthClampZeroOneFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26897,6 +28165,8 @@ pub struct PhysicalDeviceRobustness2FeaturesKHR {
     pub robust_image_access_2: Bool32,
     pub null_descriptor: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRobustness2FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceRobustness2FeaturesKHR {}
 impl Default for PhysicalDeviceRobustness2FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26942,6 +28212,8 @@ pub struct PhysicalDeviceRobustness2PropertiesKHR {
     pub robust_storage_buffer_access_size_alignment: DeviceSize,
     pub robust_uniform_buffer_access_size_alignment: DeviceSize,
 }
+unsafe impl Send for PhysicalDeviceRobustness2PropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceRobustness2PropertiesKHR {}
 impl Default for PhysicalDeviceRobustness2PropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -26984,6 +28256,8 @@ pub struct PhysicalDevicePresentModeFifoLatestReadyFeaturesKHR {
     pub p_next: *mut c_void,
     pub present_mode_fifo_latest_ready: Bool32,
 }
+unsafe impl Send for PhysicalDevicePresentModeFifoLatestReadyFeaturesKHR {}
+unsafe impl Sync for PhysicalDevicePresentModeFifoLatestReadyFeaturesKHR {}
 impl Default for PhysicalDevicePresentModeFifoLatestReadyFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27025,6 +28299,8 @@ pub struct MicromapUsageKHR {
     pub subdivision_level: u32,
     pub format: OpacityMicromapFormatKHR,
 }
+unsafe impl Send for MicromapUsageKHR {}
+unsafe impl Sync for MicromapUsageKHR {}
 impl Default for MicromapUsageKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27063,6 +28339,8 @@ pub struct AccelerationStructureGeometryMicromapDataKHR {
     pub triangle_array: DeviceAddress,
     pub triangle_array_stride: DeviceSize,
 }
+unsafe impl Send for AccelerationStructureGeometryMicromapDataKHR {}
+unsafe impl Sync for AccelerationStructureGeometryMicromapDataKHR {}
 impl Default for AccelerationStructureGeometryMicromapDataKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27107,6 +28385,8 @@ pub struct PhysicalDeviceOpacityMicromapFeaturesKHR {
     pub p_next: *mut c_void,
     pub micromap: Bool32,
 }
+unsafe impl Send for PhysicalDeviceOpacityMicromapFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceOpacityMicromapFeaturesKHR {}
 impl Default for PhysicalDeviceOpacityMicromapFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27148,6 +28428,8 @@ pub struct PhysicalDeviceOpacityMicromapPropertiesKHR {
     pub max_opacity_lossy_4_state_subdivision_level: u32,
     pub max_micromap_triangles: u64,
 }
+unsafe impl Send for PhysicalDeviceOpacityMicromapPropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceOpacityMicromapPropertiesKHR {}
 impl Default for PhysicalDeviceOpacityMicromapPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27184,6 +28466,8 @@ pub struct MicromapTriangleKHR {
     pub subdivision_level: u16,
     pub format: u16,
 }
+unsafe impl Send for MicromapTriangleKHR {}
+unsafe impl Sync for MicromapTriangleKHR {}
 impl Default for MicromapTriangleKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27224,6 +28508,8 @@ pub struct AccelerationStructureTrianglesOpacityMicromapKHR {
     /// Optional
     pub micromap: AccelerationStructureKHR,
 }
+unsafe impl Send for AccelerationStructureTrianglesOpacityMicromapKHR {}
+unsafe impl Sync for AccelerationStructureTrianglesOpacityMicromapKHR {}
 impl Default for AccelerationStructureTrianglesOpacityMicromapKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27271,6 +28557,8 @@ pub struct PhysicalDeviceMaintenance10FeaturesKHR {
     pub p_next: *mut c_void,
     pub maintenance_10: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMaintenance10FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceMaintenance10FeaturesKHR {}
 impl Default for PhysicalDeviceMaintenance10FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27311,6 +28599,8 @@ pub struct PhysicalDeviceMaintenance10PropertiesKHR {
     pub resolve_srgb_format_applies_transfer_function: Bool32,
     pub resolve_srgb_format_supports_transfer_function_control: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMaintenance10PropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceMaintenance10PropertiesKHR {}
 impl Default for PhysicalDeviceMaintenance10PropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27348,6 +28638,8 @@ pub struct RenderingEndInfoKHR {
     /// Optional
     pub p_next: *const c_void,
 }
+unsafe impl Send for RenderingEndInfoKHR {}
+unsafe impl Sync for RenderingEndInfoKHR {}
 impl Default for RenderingEndInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27385,6 +28677,8 @@ pub struct RenderingAttachmentFlagsInfoKHR {
     /// Optional
     pub flags: RenderingAttachmentFlagsKHR,
 }
+unsafe impl Send for RenderingAttachmentFlagsInfoKHR {}
+unsafe impl Sync for RenderingAttachmentFlagsInfoKHR {}
 impl Default for RenderingAttachmentFlagsInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27424,6 +28718,8 @@ pub struct ResolveImageModeInfoKHR {
     /// Optional
     pub stencil_resolve_mode: ResolveModeFlag,
 }
+unsafe impl Send for ResolveImageModeInfoKHR {}
+unsafe impl Sync for ResolveImageModeInfoKHR {}
 impl Default for ResolveImageModeInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27462,6 +28758,8 @@ pub struct PhysicalDevicePipelineLibraryGroupHandlesFeaturesKHR {
     pub p_next: *mut c_void,
     pub pipeline_library_group_handles: Bool32,
 }
+unsafe impl Send for PhysicalDevicePipelineLibraryGroupHandlesFeaturesKHR {}
+unsafe impl Sync for PhysicalDevicePipelineLibraryGroupHandlesFeaturesKHR {}
 impl Default for PhysicalDevicePipelineLibraryGroupHandlesFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27507,6 +28805,8 @@ pub struct PhysicalDeviceMaintenance11FeaturesKHR {
     pub p_next: *mut c_void,
     pub maintenance_11: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMaintenance11FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceMaintenance11FeaturesKHR {}
 impl Default for PhysicalDeviceMaintenance11FeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27545,6 +28845,8 @@ pub struct QueueFamilyOptimalImageTransferGranularityPropertiesKHR {
     pub p_next: *mut c_void,
     pub optimal_image_transfer_granularity: Extent3D,
 }
+unsafe impl Send for QueueFamilyOptimalImageTransferGranularityPropertiesKHR {}
+unsafe impl Sync for QueueFamilyOptimalImageTransferGranularityPropertiesKHR {}
 impl Default for QueueFamilyOptimalImageTransferGranularityPropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27590,6 +28892,8 @@ pub struct FormatProperties4KHR {
     /// Optional
     pub buffer_features: FormatFeatureFlags4KHR,
 }
+unsafe impl Send for FormatProperties4KHR {}
+unsafe impl Sync for FormatProperties4KHR {}
 impl Default for FormatProperties4KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27633,6 +28937,8 @@ pub struct ImageUsageFlags2CreateInfoKHR {
     pub p_next: *mut c_void,
     pub usage: ImageUsageFlags2KHR,
 }
+unsafe impl Send for ImageUsageFlags2CreateInfoKHR {}
+unsafe impl Sync for ImageUsageFlags2CreateInfoKHR {}
 impl Default for ImageUsageFlags2CreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27677,6 +28983,8 @@ pub struct ImageCreateFlags2CreateInfoKHR {
     pub p_next: *mut c_void,
     pub flags: ImageCreateFlags2KHR,
 }
+unsafe impl Send for ImageCreateFlags2CreateInfoKHR {}
+unsafe impl Sync for ImageCreateFlags2CreateInfoKHR {}
 impl Default for ImageCreateFlags2CreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27714,6 +29022,8 @@ pub struct ImageViewUsage2CreateInfoKHR {
     pub p_next: *mut c_void,
     pub usage: ImageUsageFlags2KHR,
 }
+unsafe impl Send for ImageViewUsage2CreateInfoKHR {}
+unsafe impl Sync for ImageViewUsage2CreateInfoKHR {}
 impl Default for ImageViewUsage2CreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27749,6 +29059,8 @@ pub struct PhysicalDeviceExtendedFlagsFeaturesKHR {
     pub p_next: *mut c_void,
     pub extended_flags: Bool32,
 }
+unsafe impl Send for PhysicalDeviceExtendedFlagsFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceExtendedFlagsFeaturesKHR {}
 impl Default for PhysicalDeviceExtendedFlagsFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27786,6 +29098,8 @@ pub struct ImageStencilUsage2CreateInfoKHR {
     pub p_next: *mut c_void,
     pub stencil_usage: ImageUsageFlags2KHR,
 }
+unsafe impl Send for ImageStencilUsage2CreateInfoKHR {}
+unsafe impl Sync for ImageStencilUsage2CreateInfoKHR {}
 impl Default for ImageStencilUsage2CreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27824,6 +29138,8 @@ pub struct SharedPresentSurfaceCapabilities2KHR {
     /// Optional
     pub shared_present_supported_usage_flags: ImageUsageFlags2KHR,
 }
+unsafe impl Send for SharedPresentSurfaceCapabilities2KHR {}
+unsafe impl Sync for SharedPresentSurfaceCapabilities2KHR {}
 impl Default for SharedPresentSurfaceCapabilities2KHR {
     #[inline(always)]
     fn default() -> Self {
@@ -27863,6 +29179,8 @@ pub struct DebugReportCallbackCreateInfoEXT {
     /// Optional
     pub p_user_data: *mut c_void,
 }
+unsafe impl Send for DebugReportCallbackCreateInfoEXT {}
+unsafe impl Sync for DebugReportCallbackCreateInfoEXT {}
 impl Default for DebugReportCallbackCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -27899,6 +29217,8 @@ pub struct PipelineRasterizationStateRasterizationOrderAMD {
     pub p_next: *const c_void,
     pub rasterization_order: RasterizationOrderAMD,
 }
+unsafe impl Send for PipelineRasterizationStateRasterizationOrderAMD {}
+unsafe impl Sync for PipelineRasterizationStateRasterizationOrderAMD {}
 impl Default for PipelineRasterizationStateRasterizationOrderAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -27939,6 +29259,8 @@ pub struct DebugMarkerObjectNameInfoEXT {
     /// Null terminated
     pub p_object_name: *const c_char,
 }
+unsafe impl Send for DebugMarkerObjectNameInfoEXT {}
+unsafe impl Sync for DebugMarkerObjectNameInfoEXT {}
 impl Default for DebugMarkerObjectNameInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -27977,6 +29299,8 @@ pub struct DebugMarkerObjectTagInfoEXT {
     pub tag_size: usize,
     pub p_tag: *const c_void,
 }
+unsafe impl Send for DebugMarkerObjectTagInfoEXT {}
+unsafe impl Sync for DebugMarkerObjectTagInfoEXT {}
 impl Default for DebugMarkerObjectTagInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -28015,6 +29339,8 @@ pub struct DebugMarkerMarkerInfoEXT {
     pub p_marker_name: *const c_char,
     pub color: [f32; 4 as usize],
 }
+unsafe impl Send for DebugMarkerMarkerInfoEXT {}
+unsafe impl Sync for DebugMarkerMarkerInfoEXT {}
 impl Default for DebugMarkerMarkerInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -28050,6 +29376,8 @@ pub struct DedicatedAllocationImageCreateInfoNV {
     pub p_next: *const c_void,
     pub dedicated_allocation: Bool32,
 }
+unsafe impl Send for DedicatedAllocationImageCreateInfoNV {}
+unsafe impl Sync for DedicatedAllocationImageCreateInfoNV {}
 impl Default for DedicatedAllocationImageCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -28085,6 +29413,8 @@ pub struct DedicatedAllocationBufferCreateInfoNV {
     pub p_next: *const c_void,
     pub dedicated_allocation: Bool32,
 }
+unsafe impl Send for DedicatedAllocationBufferCreateInfoNV {}
+unsafe impl Sync for DedicatedAllocationBufferCreateInfoNV {}
 impl Default for DedicatedAllocationBufferCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -28123,6 +29453,8 @@ pub struct DedicatedAllocationMemoryAllocateInfoNV {
     /// Optional
     pub buffer: Buffer,
 }
+unsafe impl Send for DedicatedAllocationMemoryAllocateInfoNV {}
+unsafe impl Sync for DedicatedAllocationMemoryAllocateInfoNV {}
 impl Default for DedicatedAllocationMemoryAllocateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -28161,6 +29493,8 @@ pub struct PhysicalDeviceTransformFeedbackFeaturesEXT {
     pub transform_feedback: Bool32,
     pub geometry_streams: Bool32,
 }
+unsafe impl Send for PhysicalDeviceTransformFeedbackFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceTransformFeedbackFeaturesEXT {}
 impl Default for PhysicalDeviceTransformFeedbackFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -28209,6 +29543,8 @@ pub struct PhysicalDeviceTransformFeedbackPropertiesEXT {
     pub transform_feedback_rasterization_stream_select: Bool32,
     pub transform_feedback_draw: Bool32,
 }
+unsafe impl Send for PhysicalDeviceTransformFeedbackPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceTransformFeedbackPropertiesEXT {}
 impl Default for PhysicalDeviceTransformFeedbackPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -28255,6 +29591,8 @@ pub struct PipelineRasterizationStateStreamCreateInfoEXT {
     pub flags: PipelineRasterizationStateStreamCreateFlagsEXT,
     pub rasterization_stream: u32,
 }
+unsafe impl Send for PipelineRasterizationStateStreamCreateInfoEXT {}
+unsafe impl Sync for PipelineRasterizationStateStreamCreateInfoEXT {}
 impl Default for PipelineRasterizationStateStreamCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -28296,6 +29634,8 @@ pub struct CuModuleCreateInfoNVX {
     pub data_size: usize,
     pub p_data: *const c_void,
 }
+unsafe impl Send for CuModuleCreateInfoNVX {}
+unsafe impl Sync for CuModuleCreateInfoNVX {}
 impl Default for CuModuleCreateInfoNVX {
     #[inline(always)]
     fn default() -> Self {
@@ -28330,6 +29670,8 @@ pub struct CuModuleTexturingModeCreateInfoNVX {
     pub p_next: *const c_void,
     pub use_64_bit_texturing: Bool32,
 }
+unsafe impl Send for CuModuleTexturingModeCreateInfoNVX {}
+unsafe impl Sync for CuModuleTexturingModeCreateInfoNVX {}
 impl Default for CuModuleTexturingModeCreateInfoNVX {
     #[inline(always)]
     fn default() -> Self {
@@ -28364,6 +29706,8 @@ pub struct CuFunctionCreateInfoNVX {
     /// Null terminated
     pub p_name: *const c_char,
 }
+unsafe impl Send for CuFunctionCreateInfoNVX {}
+unsafe impl Sync for CuFunctionCreateInfoNVX {}
 impl Default for CuFunctionCreateInfoNVX {
     #[inline(always)]
     fn default() -> Self {
@@ -28409,6 +29753,8 @@ pub struct CuLaunchInfoNVX {
     pub extra_count: usize,
     pub p_extras: *const *const c_void,
 }
+unsafe impl Send for CuLaunchInfoNVX {}
+unsafe impl Sync for CuLaunchInfoNVX {}
 impl Default for CuLaunchInfoNVX {
     #[inline(always)]
     fn default() -> Self {
@@ -28454,6 +29800,8 @@ pub struct ImageViewHandleInfoNVX {
     /// Optional
     pub sampler: Sampler,
 }
+unsafe impl Send for ImageViewHandleInfoNVX {}
+unsafe impl Sync for ImageViewHandleInfoNVX {}
 impl Default for ImageViewHandleInfoNVX {
     #[inline(always)]
     fn default() -> Self {
@@ -28490,6 +29838,8 @@ pub struct ImageViewAddressPropertiesNVX {
     pub device_address: DeviceAddress,
     pub size: DeviceSize,
 }
+unsafe impl Send for ImageViewAddressPropertiesNVX {}
+unsafe impl Sync for ImageViewAddressPropertiesNVX {}
 impl Default for ImageViewAddressPropertiesNVX {
     #[inline(always)]
     fn default() -> Self {
@@ -28526,6 +29876,8 @@ pub struct TextureLODGatherFormatPropertiesAMD {
     pub p_next: *mut c_void,
     pub supports_texture_gather_lod_bias_amd: Bool32,
 }
+unsafe impl Send for TextureLODGatherFormatPropertiesAMD {}
+unsafe impl Sync for TextureLODGatherFormatPropertiesAMD {}
 impl Default for TextureLODGatherFormatPropertiesAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -28561,6 +29913,8 @@ pub struct ShaderResourceUsageAMD {
     pub lds_usage_size_in_bytes: usize,
     pub scratch_mem_usage_in_bytes: usize,
 }
+unsafe impl Send for ShaderResourceUsageAMD {}
+unsafe impl Sync for ShaderResourceUsageAMD {}
 impl Default for ShaderResourceUsageAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -28596,6 +29950,8 @@ pub struct ShaderStatisticsInfoAMD {
     pub num_available_sgprs: u32,
     pub compute_work_group_size: [u32; 3 as usize],
 }
+unsafe impl Send for ShaderStatisticsInfoAMD {}
+unsafe impl Sync for ShaderStatisticsInfoAMD {}
 impl Default for ShaderStatisticsInfoAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -28630,6 +29986,8 @@ pub struct StreamDescriptorSurfaceCreateInfoGGP {
     pub flags: StreamDescriptorSurfaceCreateFlagsGGP,
     pub stream_descriptor: GgpStreamDescriptor,
 }
+unsafe impl Send for StreamDescriptorSurfaceCreateInfoGGP {}
+unsafe impl Sync for StreamDescriptorSurfaceCreateInfoGGP {}
 impl Default for StreamDescriptorSurfaceCreateInfoGGP {
     #[inline(always)]
     fn default() -> Self {
@@ -28665,6 +30023,8 @@ pub struct PhysicalDeviceCornerSampledImageFeaturesNV {
     pub p_next: *mut c_void,
     pub corner_sampled_image: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCornerSampledImageFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceCornerSampledImageFeaturesNV {}
 impl Default for PhysicalDeviceCornerSampledImageFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -28705,6 +30065,8 @@ pub struct ExternalImageFormatPropertiesNV {
     /// Optional
     pub compatible_handle_types: ExternalMemoryHandleTypeFlagsNV,
 }
+unsafe impl Send for ExternalImageFormatPropertiesNV {}
+unsafe impl Sync for ExternalImageFormatPropertiesNV {}
 impl Default for ExternalImageFormatPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -28738,6 +30100,8 @@ pub struct ExternalMemoryImageCreateInfoNV {
     /// Optional
     pub handle_types: ExternalMemoryHandleTypeFlagsNV,
 }
+unsafe impl Send for ExternalMemoryImageCreateInfoNV {}
+unsafe impl Sync for ExternalMemoryImageCreateInfoNV {}
 impl Default for ExternalMemoryImageCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -28774,6 +30138,8 @@ pub struct ExportMemoryAllocateInfoNV {
     /// Optional
     pub handle_types: ExternalMemoryHandleTypeFlagsNV,
 }
+unsafe impl Send for ExportMemoryAllocateInfoNV {}
+unsafe impl Sync for ExportMemoryAllocateInfoNV {}
 impl Default for ExportMemoryAllocateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -28812,6 +30178,8 @@ pub struct ImportMemoryWin32HandleInfoNV {
     /// Optional
     pub handle: HANDLE,
 }
+unsafe impl Send for ImportMemoryWin32HandleInfoNV {}
+unsafe impl Sync for ImportMemoryWin32HandleInfoNV {}
 impl Default for ImportMemoryWin32HandleInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -28851,6 +30219,8 @@ pub struct ExportMemoryWin32HandleInfoNV {
     /// Optional
     pub dw_access: DWORD,
 }
+unsafe impl Send for ExportMemoryWin32HandleInfoNV {}
+unsafe impl Sync for ExportMemoryWin32HandleInfoNV {}
 impl Default for ExportMemoryWin32HandleInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -28896,6 +30266,8 @@ pub struct Win32KeyedMutexAcquireReleaseInfoNV {
     pub p_release_syncs: *const DeviceMemory,
     pub p_release_keys: *const u64,
 }
+unsafe impl Send for Win32KeyedMutexAcquireReleaseInfoNV {}
+unsafe impl Sync for Win32KeyedMutexAcquireReleaseInfoNV {}
 impl Default for Win32KeyedMutexAcquireReleaseInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -28939,6 +30311,8 @@ pub struct ValidationFlagsEXT {
     pub disabled_validation_check_count: u32,
     pub p_disabled_validation_checks: *const ValidationCheckEXT,
 }
+unsafe impl Send for ValidationFlagsEXT {}
+unsafe impl Sync for ValidationFlagsEXT {}
 impl Default for ValidationFlagsEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -28974,6 +30348,8 @@ pub struct ViSurfaceCreateInfoNN {
     pub flags: ViSurfaceCreateFlagsNN,
     pub window: *mut c_void,
 }
+unsafe impl Send for ViSurfaceCreateInfoNN {}
+unsafe impl Sync for ViSurfaceCreateInfoNN {}
 impl Default for ViSurfaceCreateInfoNN {
     #[inline(always)]
     fn default() -> Self {
@@ -29008,6 +30384,8 @@ pub struct ImageViewASTCDecodeModeEXT {
     pub p_next: *const c_void,
     pub decode_mode: Format,
 }
+unsafe impl Send for ImageViewASTCDecodeModeEXT {}
+unsafe impl Sync for ImageViewASTCDecodeModeEXT {}
 impl Default for ImageViewASTCDecodeModeEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29043,6 +30421,8 @@ pub struct PhysicalDeviceASTCDecodeFeaturesEXT {
     pub p_next: *mut c_void,
     pub decode_mode_shared_exponent: Bool32,
 }
+unsafe impl Send for PhysicalDeviceASTCDecodeFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceASTCDecodeFeaturesEXT {}
 impl Default for PhysicalDeviceASTCDecodeFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29079,6 +30459,8 @@ pub struct ConditionalRenderingBeginInfoEXT {
     /// Optional
     pub flags: ConditionalRenderingFlagsEXT,
 }
+unsafe impl Send for ConditionalRenderingBeginInfoEXT {}
+unsafe impl Sync for ConditionalRenderingBeginInfoEXT {}
 impl Default for ConditionalRenderingBeginInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29116,6 +30498,8 @@ pub struct PhysicalDeviceConditionalRenderingFeaturesEXT {
     pub conditional_rendering: Bool32,
     pub inherited_conditional_rendering: Bool32,
 }
+unsafe impl Send for PhysicalDeviceConditionalRenderingFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceConditionalRenderingFeaturesEXT {}
 impl Default for PhysicalDeviceConditionalRenderingFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29153,6 +30537,8 @@ pub struct CommandBufferInheritanceConditionalRenderingInfoEXT {
     pub p_next: *const c_void,
     pub conditional_rendering_enable: Bool32,
 }
+unsafe impl Send for CommandBufferInheritanceConditionalRenderingInfoEXT {}
+unsafe impl Sync for CommandBufferInheritanceConditionalRenderingInfoEXT {}
 impl Default for CommandBufferInheritanceConditionalRenderingInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29187,6 +30573,8 @@ pub struct ViewportWScalingNV {
     pub xcoeff: f32,
     pub ycoeff: f32,
 }
+unsafe impl Send for ViewportWScalingNV {}
+unsafe impl Sync for ViewportWScalingNV {}
 impl Default for ViewportWScalingNV {
     #[inline(always)]
     fn default() -> Self {
@@ -29219,6 +30607,8 @@ pub struct PipelineViewportWScalingStateCreateInfoNV {
     /// Optional
     pub p_viewport_w_scalings: *const ViewportWScalingNV,
 }
+unsafe impl Send for PipelineViewportWScalingStateCreateInfoNV {}
+unsafe impl Sync for PipelineViewportWScalingStateCreateInfoNV {}
 impl Default for PipelineViewportWScalingStateCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -29267,6 +30657,8 @@ pub struct SurfaceCapabilities2EXT {
     /// Optional
     pub supported_surface_counters: SurfaceCounterFlagsEXT,
 }
+unsafe impl Send for SurfaceCapabilities2EXT {}
+unsafe impl Sync for SurfaceCapabilities2EXT {}
 impl Default for SurfaceCapabilities2EXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29308,6 +30700,8 @@ pub struct DisplayPowerInfoEXT {
     pub p_next: *const c_void,
     pub power_state: DisplayPowerStateEXT,
 }
+unsafe impl Send for DisplayPowerInfoEXT {}
+unsafe impl Sync for DisplayPowerInfoEXT {}
 impl Default for DisplayPowerInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29339,6 +30733,8 @@ pub struct DeviceEventInfoEXT {
     pub p_next: *const c_void,
     pub device_event: DeviceEventTypeEXT,
 }
+unsafe impl Send for DeviceEventInfoEXT {}
+unsafe impl Sync for DeviceEventInfoEXT {}
 impl Default for DeviceEventInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29370,6 +30766,8 @@ pub struct DisplayEventInfoEXT {
     pub p_next: *const c_void,
     pub display_event: DisplayEventTypeEXT,
 }
+unsafe impl Send for DisplayEventInfoEXT {}
+unsafe impl Sync for DisplayEventInfoEXT {}
 impl Default for DisplayEventInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29404,6 +30802,8 @@ pub struct SwapchainCounterCreateInfoEXT {
     /// Optional
     pub surface_counters: SurfaceCounterFlagsEXT,
 }
+unsafe impl Send for SwapchainCounterCreateInfoEXT {}
+unsafe impl Sync for SwapchainCounterCreateInfoEXT {}
 impl Default for SwapchainCounterCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29435,6 +30835,8 @@ unsafe impl Extends<SwapchainCreateInfoKHR> for SwapchainCounterCreateInfoEXT {}
 pub struct RefreshCycleDurationGOOGLE {
     pub refresh_duration: u64,
 }
+unsafe impl Send for RefreshCycleDurationGOOGLE {}
+unsafe impl Sync for RefreshCycleDurationGOOGLE {}
 impl Default for RefreshCycleDurationGOOGLE {
     #[inline(always)]
     fn default() -> Self {
@@ -29464,6 +30866,8 @@ pub struct PastPresentationTimingGOOGLE {
     pub earliest_present_time: u64,
     pub present_margin: u64,
 }
+unsafe impl Send for PastPresentationTimingGOOGLE {}
+unsafe impl Sync for PastPresentationTimingGOOGLE {}
 impl Default for PastPresentationTimingGOOGLE {
     #[inline(always)]
     fn default() -> Self {
@@ -29492,6 +30896,8 @@ pub struct PresentTimeGOOGLE {
     pub present_id: u32,
     pub desired_present_time: u64,
 }
+unsafe impl Send for PresentTimeGOOGLE {}
+unsafe impl Sync for PresentTimeGOOGLE {}
 impl Default for PresentTimeGOOGLE {
     #[inline(always)]
     fn default() -> Self {
@@ -29523,6 +30929,8 @@ pub struct PresentTimesInfoGOOGLE {
     /// Optional
     pub p_times: *const PresentTimeGOOGLE,
 }
+unsafe impl Send for PresentTimesInfoGOOGLE {}
+unsafe impl Sync for PresentTimesInfoGOOGLE {}
 impl Default for PresentTimesInfoGOOGLE {
     #[inline(always)]
     fn default() -> Self {
@@ -29560,6 +30968,8 @@ pub struct PhysicalDeviceMultiviewPerViewAttributesPropertiesNVX {
     pub p_next: *mut c_void,
     pub per_view_position_all_components: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMultiviewPerViewAttributesPropertiesNVX {}
+unsafe impl Sync for PhysicalDeviceMultiviewPerViewAttributesPropertiesNVX {}
 impl Default for PhysicalDeviceMultiviewPerViewAttributesPropertiesNVX {
     #[inline(always)]
     fn default() -> Self {
@@ -29601,6 +31011,8 @@ pub struct MultiviewPerViewAttributesInfoNVX {
     pub per_view_attributes: Bool32,
     pub per_view_attributes_position_x_only: Bool32,
 }
+unsafe impl Send for MultiviewPerViewAttributesInfoNVX {}
+unsafe impl Sync for MultiviewPerViewAttributesInfoNVX {}
 impl Default for MultiviewPerViewAttributesInfoNVX {
     #[inline(always)]
     fn default() -> Self {
@@ -29636,6 +31048,8 @@ pub struct ViewportSwizzleNV {
     pub z: ViewportCoordinateSwizzleNV,
     pub w: ViewportCoordinateSwizzleNV,
 }
+unsafe impl Send for ViewportSwizzleNV {}
+unsafe impl Sync for ViewportSwizzleNV {}
 impl Default for ViewportSwizzleNV {
     #[inline(always)]
     fn default() -> Self {
@@ -29670,6 +31084,8 @@ pub struct PipelineViewportSwizzleStateCreateInfoNV {
     pub viewport_count: u32,
     pub p_viewport_swizzles: *const ViewportSwizzleNV,
 }
+unsafe impl Send for PipelineViewportSwizzleStateCreateInfoNV {}
+unsafe impl Sync for PipelineViewportSwizzleStateCreateInfoNV {}
 impl Default for PipelineViewportSwizzleStateCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -29709,6 +31125,8 @@ pub struct PhysicalDeviceDiscardRectanglePropertiesEXT {
     pub p_next: *mut c_void,
     pub max_discard_rectangles: u32,
 }
+unsafe impl Send for PhysicalDeviceDiscardRectanglePropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceDiscardRectanglePropertiesEXT {}
 impl Default for PhysicalDeviceDiscardRectanglePropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29749,6 +31167,8 @@ pub struct PipelineDiscardRectangleStateCreateInfoEXT {
     pub discard_rectangle_count: u32,
     pub p_discard_rectangles: *const Rect2D,
 }
+unsafe impl Send for PipelineDiscardRectangleStateCreateInfoEXT {}
+unsafe impl Sync for PipelineDiscardRectangleStateCreateInfoEXT {}
 impl Default for PipelineDiscardRectangleStateCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29797,6 +31217,8 @@ pub struct PhysicalDeviceConservativeRasterizationPropertiesEXT {
     pub fully_covered_fragment_shader_input_variable: Bool32,
     pub conservative_rasterization_post_depth_coverage: Bool32,
 }
+unsafe impl Send for PhysicalDeviceConservativeRasterizationPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceConservativeRasterizationPropertiesEXT {}
 impl Default for PhysicalDeviceConservativeRasterizationPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29846,6 +31268,8 @@ pub struct PipelineRasterizationConservativeStateCreateInfoEXT {
     pub conservative_rasterization_mode: ConservativeRasterizationModeEXT,
     pub extra_primitive_overestimation_size: f32,
 }
+unsafe impl Send for PipelineRasterizationConservativeStateCreateInfoEXT {}
+unsafe impl Sync for PipelineRasterizationConservativeStateCreateInfoEXT {}
 impl Default for PipelineRasterizationConservativeStateCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29887,6 +31311,8 @@ pub struct PhysicalDeviceDepthClipEnableFeaturesEXT {
     pub p_next: *mut c_void,
     pub depth_clip_enable: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDepthClipEnableFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceDepthClipEnableFeaturesEXT {}
 impl Default for PhysicalDeviceDepthClipEnableFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29925,6 +31351,8 @@ pub struct PipelineRasterizationDepthClipStateCreateInfoEXT {
     pub flags: PipelineRasterizationDepthClipStateCreateFlagsEXT,
     pub depth_clip_enable: Bool32,
 }
+unsafe impl Send for PipelineRasterizationDepthClipStateCreateInfoEXT {}
+unsafe impl Sync for PipelineRasterizationDepthClipStateCreateInfoEXT {}
 impl Default for PipelineRasterizationDepthClipStateCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29960,6 +31388,8 @@ pub struct XYColorEXT {
     pub x: f32,
     pub y: f32,
 }
+unsafe impl Send for XYColorEXT {}
+unsafe impl Sync for XYColorEXT {}
 impl Default for XYColorEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -29996,6 +31426,8 @@ pub struct HdrMetadataEXT {
     pub max_content_light_level: f32,
     pub max_frame_average_light_level: f32,
 }
+unsafe impl Send for HdrMetadataEXT {}
+unsafe impl Sync for HdrMetadataEXT {}
 impl Default for HdrMetadataEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -30037,6 +31469,8 @@ pub struct PhysicalDeviceRelaxedLineRasterizationFeaturesIMG {
     pub p_next: *mut c_void,
     pub relaxed_line_rasterization: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRelaxedLineRasterizationFeaturesIMG {}
+unsafe impl Sync for PhysicalDeviceRelaxedLineRasterizationFeaturesIMG {}
 impl Default for PhysicalDeviceRelaxedLineRasterizationFeaturesIMG {
     #[inline(always)]
     fn default() -> Self {
@@ -30074,6 +31508,8 @@ pub struct IOSSurfaceCreateInfoMVK {
     pub flags: IOSSurfaceCreateFlagsMVK,
     pub p_view: *const c_void,
 }
+unsafe impl Send for IOSSurfaceCreateInfoMVK {}
+unsafe impl Sync for IOSSurfaceCreateInfoMVK {}
 impl Default for IOSSurfaceCreateInfoMVK {
     #[inline(always)]
     fn default() -> Self {
@@ -30109,6 +31545,8 @@ pub struct MacOSSurfaceCreateInfoMVK {
     pub flags: MacOSSurfaceCreateFlagsMVK,
     pub p_view: *const c_void,
 }
+unsafe impl Send for MacOSSurfaceCreateInfoMVK {}
+unsafe impl Sync for MacOSSurfaceCreateInfoMVK {}
 impl Default for MacOSSurfaceCreateInfoMVK {
     #[inline(always)]
     fn default() -> Self {
@@ -30143,6 +31581,8 @@ pub struct DebugUtilsLabelEXT {
     pub p_label_name: *const c_char,
     pub color: [f32; 4 as usize],
 }
+unsafe impl Send for DebugUtilsLabelEXT {}
+unsafe impl Sync for DebugUtilsLabelEXT {}
 impl Default for DebugUtilsLabelEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -30183,6 +31623,8 @@ pub struct DebugUtilsObjectNameInfoEXT {
     /// Null terminated
     pub p_object_name: *const c_char,
 }
+unsafe impl Send for DebugUtilsObjectNameInfoEXT {}
+unsafe impl Sync for DebugUtilsObjectNameInfoEXT {}
 impl Default for DebugUtilsObjectNameInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -30238,6 +31680,8 @@ pub struct DebugUtilsMessengerCallbackDataEXT {
     pub object_count: u32,
     pub p_objects: *const DebugUtilsObjectNameInfoEXT,
 }
+unsafe impl Send for DebugUtilsMessengerCallbackDataEXT {}
+unsafe impl Sync for DebugUtilsMessengerCallbackDataEXT {}
 impl Default for DebugUtilsMessengerCallbackDataEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -30286,6 +31730,8 @@ pub struct DebugUtilsMessengerCreateInfoEXT {
     /// Optional
     pub p_user_data: *mut c_void,
 }
+unsafe impl Send for DebugUtilsMessengerCreateInfoEXT {}
+unsafe impl Sync for DebugUtilsMessengerCreateInfoEXT {}
 impl Default for DebugUtilsMessengerCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -30327,6 +31773,8 @@ pub struct DebugUtilsObjectTagInfoEXT {
     pub tag_size: usize,
     pub p_tag: *const c_void,
 }
+unsafe impl Send for DebugUtilsObjectTagInfoEXT {}
+unsafe impl Sync for DebugUtilsObjectTagInfoEXT {}
 impl Default for DebugUtilsObjectTagInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -30366,6 +31814,8 @@ pub struct AndroidHardwareBufferUsageANDROID {
     pub p_next: *mut c_void,
     pub android_hardware_buffer_usage: u64,
 }
+unsafe impl Send for AndroidHardwareBufferUsageANDROID {}
+unsafe impl Sync for AndroidHardwareBufferUsageANDROID {}
 impl Default for AndroidHardwareBufferUsageANDROID {
     #[inline(always)]
     fn default() -> Self {
@@ -30405,6 +31855,8 @@ pub struct AndroidHardwareBufferPropertiesANDROID {
     pub allocation_size: DeviceSize,
     pub memory_type_bits: u32,
 }
+unsafe impl Send for AndroidHardwareBufferPropertiesANDROID {}
+unsafe impl Sync for AndroidHardwareBufferPropertiesANDROID {}
 impl Default for AndroidHardwareBufferPropertiesANDROID {
     #[inline(always)]
     fn default() -> Self {
@@ -30448,6 +31900,8 @@ pub struct AndroidHardwareBufferFormatPropertiesANDROID {
     pub suggested_x_chroma_offset: ChromaLocation,
     pub suggested_y_chroma_offset: ChromaLocation,
 }
+unsafe impl Send for AndroidHardwareBufferFormatPropertiesANDROID {}
+unsafe impl Sync for AndroidHardwareBufferFormatPropertiesANDROID {}
 impl Default for AndroidHardwareBufferFormatPropertiesANDROID {
     #[inline(always)]
     fn default() -> Self {
@@ -30493,6 +31947,8 @@ pub struct ImportAndroidHardwareBufferInfoANDROID {
     pub p_next: *const c_void,
     pub buffer: *mut AHardwareBuffer,
 }
+unsafe impl Send for ImportAndroidHardwareBufferInfoANDROID {}
+unsafe impl Sync for ImportAndroidHardwareBufferInfoANDROID {}
 impl Default for ImportAndroidHardwareBufferInfoANDROID {
     #[inline(always)]
     fn default() -> Self {
@@ -30526,6 +31982,8 @@ pub struct MemoryGetAndroidHardwareBufferInfoANDROID {
     pub p_next: *const c_void,
     pub memory: DeviceMemory,
 }
+unsafe impl Send for MemoryGetAndroidHardwareBufferInfoANDROID {}
+unsafe impl Sync for MemoryGetAndroidHardwareBufferInfoANDROID {}
 impl Default for MemoryGetAndroidHardwareBufferInfoANDROID {
     #[inline(always)]
     fn default() -> Self {
@@ -30564,6 +32022,8 @@ pub struct ExternalFormatANDROID {
     pub p_next: *mut c_void,
     pub external_format: u64,
 }
+unsafe impl Send for ExternalFormatANDROID {}
+unsafe impl Sync for ExternalFormatANDROID {}
 impl Default for ExternalFormatANDROID {
     #[inline(always)]
     fn default() -> Self {
@@ -30611,6 +32071,8 @@ pub struct AndroidHardwareBufferFormatProperties2ANDROID {
     pub suggested_x_chroma_offset: ChromaLocation,
     pub suggested_y_chroma_offset: ChromaLocation,
 }
+unsafe impl Send for AndroidHardwareBufferFormatProperties2ANDROID {}
+unsafe impl Sync for AndroidHardwareBufferFormatProperties2ANDROID {}
 impl Default for AndroidHardwareBufferFormatProperties2ANDROID {
     #[inline(always)]
     fn default() -> Self {
@@ -30657,6 +32119,8 @@ pub struct GpaPerfBlockPropertiesAMD {
     pub max_global_shared_counters: u32,
     pub max_streaming_counters: u32,
 }
+unsafe impl Send for GpaPerfBlockPropertiesAMD {}
+unsafe impl Sync for GpaPerfBlockPropertiesAMD {}
 impl Default for GpaPerfBlockPropertiesAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -30695,6 +32159,8 @@ pub struct PhysicalDeviceGpaFeaturesAMD {
     pub sq_thread_tracing: Bool32,
     pub clock_modes: Bool32,
 }
+unsafe impl Send for PhysicalDeviceGpaFeaturesAMD {}
+unsafe impl Sync for PhysicalDeviceGpaFeaturesAMD {}
 impl Default for PhysicalDeviceGpaFeaturesAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -30739,6 +32205,8 @@ pub struct PhysicalDeviceGpaPropertiesAMD {
     pub perf_block_count: u32,
     pub p_perf_blocks: *mut GpaPerfBlockPropertiesAMD,
 }
+unsafe impl Send for PhysicalDeviceGpaPropertiesAMD {}
+unsafe impl Sync for PhysicalDeviceGpaPropertiesAMD {}
 impl Default for PhysicalDeviceGpaPropertiesAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -30779,6 +32247,8 @@ pub struct PhysicalDeviceGpaProperties2AMD {
     pub p_next: *mut c_void,
     pub revision_id: u32,
 }
+unsafe impl Send for PhysicalDeviceGpaProperties2AMD {}
+unsafe impl Sync for PhysicalDeviceGpaProperties2AMD {}
 impl Default for PhysicalDeviceGpaProperties2AMD {
     #[inline(always)]
     fn default() -> Self {
@@ -30810,6 +32280,8 @@ pub struct GpaPerfCounterAMD {
     pub block_instance: u32,
     pub event_id: u32,
 }
+unsafe impl Send for GpaPerfCounterAMD {}
+unsafe impl Sync for GpaPerfCounterAMD {}
 impl Default for GpaPerfCounterAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -30854,6 +32326,8 @@ pub struct GpaSampleBeginInfoAMD {
     /// Optional
     pub timing_post_sample: PipelineStageFlags,
 }
+unsafe impl Send for GpaSampleBeginInfoAMD {}
+unsafe impl Sync for GpaSampleBeginInfoAMD {}
 impl Default for GpaSampleBeginInfoAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -30900,6 +32374,8 @@ pub struct GpaDeviceClockModeInfoAMD {
     pub memory_clock_ratio_to_peak: f32,
     pub engine_clock_ratio_to_peak: f32,
 }
+unsafe impl Send for GpaDeviceClockModeInfoAMD {}
+unsafe impl Sync for GpaDeviceClockModeInfoAMD {}
 impl Default for GpaDeviceClockModeInfoAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -30936,6 +32412,8 @@ pub struct GpaDeviceGetClockInfoAMD {
     pub memory_clock_frequency: u32,
     pub engine_clock_frequency: u32,
 }
+unsafe impl Send for GpaDeviceGetClockInfoAMD {}
+unsafe impl Sync for GpaDeviceGetClockInfoAMD {}
 impl Default for GpaDeviceGetClockInfoAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -30971,6 +32449,8 @@ pub struct GpaSessionCreateInfoAMD {
     /// Optional
     pub secondary_copy_source: GpaSessionAMD,
 }
+unsafe impl Send for GpaSessionCreateInfoAMD {}
+unsafe impl Sync for GpaSessionCreateInfoAMD {}
 impl Default for GpaSessionCreateInfoAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -31006,6 +32486,8 @@ pub struct PhysicalDeviceShaderEnqueueFeaturesAMDX {
     pub shader_enqueue: Bool32,
     pub shader_mesh_enqueue: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderEnqueueFeaturesAMDX {}
+unsafe impl Sync for PhysicalDeviceShaderEnqueueFeaturesAMDX {}
 impl Default for PhysicalDeviceShaderEnqueueFeaturesAMDX {
     #[inline(always)]
     fn default() -> Self {
@@ -31051,6 +32533,8 @@ pub struct PhysicalDeviceShaderEnqueuePropertiesAMDX {
     pub max_execution_graph_workgroup_count: [u32; 3 as usize],
     pub max_execution_graph_workgroups: u32,
 }
+unsafe impl Send for PhysicalDeviceShaderEnqueuePropertiesAMDX {}
+unsafe impl Sync for PhysicalDeviceShaderEnqueuePropertiesAMDX {}
 impl Default for PhysicalDeviceShaderEnqueuePropertiesAMDX {
     #[inline(always)]
     fn default() -> Self {
@@ -31092,6 +32576,8 @@ pub struct ExecutionGraphPipelineScratchSizeAMDX {
     pub max_size: DeviceSize,
     pub size_granularity: DeviceSize,
 }
+unsafe impl Send for ExecutionGraphPipelineScratchSizeAMDX {}
+unsafe impl Sync for ExecutionGraphPipelineScratchSizeAMDX {}
 impl Default for ExecutionGraphPipelineScratchSizeAMDX {
     #[inline(always)]
     fn default() -> Self {
@@ -31140,6 +32626,8 @@ pub struct ExecutionGraphPipelineCreateInfoAMDX {
     pub base_pipeline_handle: Pipeline,
     pub base_pipeline_index: i32,
 }
+unsafe impl Send for ExecutionGraphPipelineCreateInfoAMDX {}
+unsafe impl Sync for ExecutionGraphPipelineCreateInfoAMDX {}
 impl Default for ExecutionGraphPipelineCreateInfoAMDX {
     #[inline(always)]
     fn default() -> Self {
@@ -31175,6 +32663,8 @@ pub union DeviceOrHostAddressConstAMDX {
     pub device_address: DeviceAddress,
     pub host_address: *const c_void,
 }
+unsafe impl Send for DeviceOrHostAddressConstAMDX {}
+unsafe impl Sync for DeviceOrHostAddressConstAMDX {}
 impl std::fmt::Debug for DeviceOrHostAddressConstAMDX {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "DeviceOrHostAddressConstAMDX {{ .. }}")
@@ -31206,6 +32696,8 @@ pub struct DispatchGraphInfoAMDX {
     pub payloads: DeviceOrHostAddressConstAMDX,
     pub payload_stride: u64,
 }
+unsafe impl Send for DispatchGraphInfoAMDX {}
+unsafe impl Sync for DispatchGraphInfoAMDX {}
 impl Default for DispatchGraphInfoAMDX {
     #[inline(always)]
     fn default() -> Self {
@@ -31235,6 +32727,8 @@ pub struct DispatchGraphCountInfoAMDX {
     pub infos: DeviceOrHostAddressConstAMDX,
     pub stride: u64,
 }
+unsafe impl Send for DispatchGraphCountInfoAMDX {}
+unsafe impl Sync for DispatchGraphCountInfoAMDX {}
 impl Default for DispatchGraphCountInfoAMDX {
     #[inline(always)]
     fn default() -> Self {
@@ -31268,6 +32762,8 @@ pub struct PipelineShaderStageNodeCreateInfoAMDX {
     pub p_name: *const c_char,
     pub index: u32,
 }
+unsafe impl Send for PipelineShaderStageNodeCreateInfoAMDX {}
+unsafe impl Sync for PipelineShaderStageNodeCreateInfoAMDX {}
 impl Default for PipelineShaderStageNodeCreateInfoAMDX {
     #[inline(always)]
     fn default() -> Self {
@@ -31300,6 +32796,8 @@ pub struct HostAddressRangeEXT {
     pub address: *mut c_void,
     pub size: usize,
 }
+unsafe impl Send for HostAddressRangeEXT {}
+unsafe impl Sync for HostAddressRangeEXT {}
 impl Default for HostAddressRangeEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31325,6 +32823,8 @@ pub struct HostAddressRangeConstEXT {
     pub address: *const c_void,
     pub size: usize,
 }
+unsafe impl Send for HostAddressRangeConstEXT {}
+unsafe impl Sync for HostAddressRangeConstEXT {}
 impl Default for HostAddressRangeConstEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31353,6 +32853,8 @@ pub struct TexelBufferDescriptorInfoEXT {
     pub format: Format,
     pub address_range: DeviceAddressRangeEXT,
 }
+unsafe impl Send for TexelBufferDescriptorInfoEXT {}
+unsafe impl Sync for TexelBufferDescriptorInfoEXT {}
 impl Default for TexelBufferDescriptorInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31386,6 +32888,8 @@ pub struct ImageDescriptorInfoEXT {
     pub p_view: *const ImageViewCreateInfo,
     pub layout: ImageLayout,
 }
+unsafe impl Send for ImageDescriptorInfoEXT {}
+unsafe impl Sync for ImageDescriptorInfoEXT {}
 impl Default for ImageDescriptorInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31424,6 +32928,8 @@ pub struct TensorViewCreateInfoARM {
     pub tensor: TensorARM,
     pub format: Format,
 }
+unsafe impl Send for TensorViewCreateInfoARM {}
+unsafe impl Sync for TensorViewCreateInfoARM {}
 impl Default for TensorViewCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -31461,6 +32967,8 @@ pub union ResourceDescriptorDataEXT {
     /// Optional
     pub p_tensor_arm: *const TensorViewCreateInfoARM,
 }
+unsafe impl Send for ResourceDescriptorDataEXT {}
+unsafe impl Sync for ResourceDescriptorDataEXT {}
 impl std::fmt::Debug for ResourceDescriptorDataEXT {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "ResourceDescriptorDataEXT {{ .. }}")
@@ -31494,6 +33002,8 @@ pub struct ResourceDescriptorInfoEXT {
     pub type_: DescriptorType,
     pub data: ResourceDescriptorDataEXT,
 }
+unsafe impl Send for ResourceDescriptorInfoEXT {}
+unsafe impl Sync for ResourceDescriptorInfoEXT {}
 impl Default for ResourceDescriptorInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31528,6 +33038,8 @@ pub struct BindHeapInfoEXT {
     pub reserved_range_offset: DeviceSize,
     pub reserved_range_size: DeviceSize,
 }
+unsafe impl Send for BindHeapInfoEXT {}
+unsafe impl Sync for BindHeapInfoEXT {}
 impl Default for BindHeapInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31564,6 +33076,8 @@ pub struct PushDataInfoEXT {
     pub offset: u32,
     pub data: HostAddressRangeConstEXT,
 }
+unsafe impl Send for PushDataInfoEXT {}
+unsafe impl Sync for PushDataInfoEXT {}
 impl Default for PushDataInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31598,6 +33112,8 @@ pub struct DescriptorMappingSourceConstantOffsetEXT {
     pub sampler_heap_offset: u32,
     pub sampler_heap_array_stride: u32,
 }
+unsafe impl Send for DescriptorMappingSourceConstantOffsetEXT {}
+unsafe impl Sync for DescriptorMappingSourceConstantOffsetEXT {}
 impl Default for DescriptorMappingSourceConstantOffsetEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31635,6 +33151,8 @@ pub struct DescriptorMappingSourcePushIndexEXT {
     pub sampler_heap_index_stride: u32,
     pub sampler_heap_array_stride: u32,
 }
+unsafe impl Send for DescriptorMappingSourcePushIndexEXT {}
+unsafe impl Sync for DescriptorMappingSourcePushIndexEXT {}
 impl Default for DescriptorMappingSourcePushIndexEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31679,6 +33197,8 @@ pub struct DescriptorMappingSourceIndirectIndexEXT {
     pub sampler_heap_index_stride: u32,
     pub sampler_heap_array_stride: u32,
 }
+unsafe impl Send for DescriptorMappingSourceIndirectIndexEXT {}
+unsafe impl Sync for DescriptorMappingSourceIndirectIndexEXT {}
 impl Default for DescriptorMappingSourceIndirectIndexEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31714,6 +33234,8 @@ pub struct DescriptorMappingSourceHeapDataEXT {
     pub heap_offset: u32,
     pub push_offset: u32,
 }
+unsafe impl Send for DescriptorMappingSourceHeapDataEXT {}
+unsafe impl Sync for DescriptorMappingSourceHeapDataEXT {}
 impl Default for DescriptorMappingSourceHeapDataEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31739,6 +33261,8 @@ pub struct DescriptorMappingSourceIndirectAddressEXT {
     pub push_offset: u32,
     pub address_offset: u32,
 }
+unsafe impl Send for DescriptorMappingSourceIndirectAddressEXT {}
+unsafe impl Sync for DescriptorMappingSourceIndirectAddressEXT {}
 impl Default for DescriptorMappingSourceIndirectAddressEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31773,6 +33297,8 @@ pub struct DescriptorMappingSourceShaderRecordIndexEXT {
     pub sampler_heap_index_stride: u32,
     pub sampler_heap_array_stride: u32,
 }
+unsafe impl Send for DescriptorMappingSourceShaderRecordIndexEXT {}
+unsafe impl Sync for DescriptorMappingSourceShaderRecordIndexEXT {}
 impl Default for DescriptorMappingSourceShaderRecordIndexEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31815,6 +33341,8 @@ pub struct DescriptorMappingSourceIndirectIndexArrayEXT {
     pub sampler_address_offset: u32,
     pub sampler_heap_index_stride: u32,
 }
+unsafe impl Send for DescriptorMappingSourceIndirectIndexArrayEXT {}
+unsafe impl Sync for DescriptorMappingSourceIndirectIndexArrayEXT {}
 impl Default for DescriptorMappingSourceIndirectIndexArrayEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31857,6 +33385,8 @@ pub union DescriptorMappingSourceDataEXT {
     pub shader_record_data_offset: u32,
     pub shader_record_address_offset: u32,
 }
+unsafe impl Send for DescriptorMappingSourceDataEXT {}
+unsafe impl Sync for DescriptorMappingSourceDataEXT {}
 impl std::fmt::Debug for DescriptorMappingSourceDataEXT {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "DescriptorMappingSourceDataEXT {{ .. }}")
@@ -31894,6 +33424,8 @@ pub struct DescriptorSetAndBindingMappingEXT {
     pub source: DescriptorMappingSourceEXT,
     pub source_data: DescriptorMappingSourceDataEXT,
 }
+unsafe impl Send for DescriptorSetAndBindingMappingEXT {}
+unsafe impl Sync for DescriptorSetAndBindingMappingEXT {}
 impl Default for DescriptorSetAndBindingMappingEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31935,6 +33467,8 @@ pub struct ShaderDescriptorSetAndBindingMappingInfoEXT {
     pub mapping_count: u32,
     pub p_mappings: *const DescriptorSetAndBindingMappingEXT,
 }
+unsafe impl Send for ShaderDescriptorSetAndBindingMappingInfoEXT {}
+unsafe impl Sync for ShaderDescriptorSetAndBindingMappingInfoEXT {}
 impl Default for ShaderDescriptorSetAndBindingMappingInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -31974,6 +33508,8 @@ pub struct OpaqueCaptureDataCreateInfoEXT {
     /// Optional
     pub p_data: *const HostAddressRangeConstEXT,
 }
+unsafe impl Send for OpaqueCaptureDataCreateInfoEXT {}
+unsafe impl Sync for OpaqueCaptureDataCreateInfoEXT {}
 impl Default for OpaqueCaptureDataCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32011,6 +33547,8 @@ pub struct PhysicalDeviceDescriptorHeapFeaturesEXT {
     pub descriptor_heap: Bool32,
     pub descriptor_heap_capture_replay: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDescriptorHeapFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceDescriptorHeapFeaturesEXT {}
 impl Default for PhysicalDeviceDescriptorHeapFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32068,6 +33606,8 @@ pub struct PhysicalDeviceDescriptorHeapPropertiesEXT {
     pub sparse_descriptor_heaps: Bool32,
     pub protected_descriptor_heaps: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDescriptorHeapPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceDescriptorHeapPropertiesEXT {}
 impl Default for PhysicalDeviceDescriptorHeapPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32124,6 +33664,8 @@ pub struct CommandBufferInheritanceDescriptorHeapInfoEXT {
     /// Optional
     pub p_resource_heap_bind_info: *const BindHeapInfoEXT,
 }
+unsafe impl Send for CommandBufferInheritanceDescriptorHeapInfoEXT {}
+unsafe impl Sync for CommandBufferInheritanceDescriptorHeapInfoEXT {}
 impl Default for CommandBufferInheritanceDescriptorHeapInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32163,6 +33705,8 @@ pub struct SamplerCustomBorderColorIndexCreateInfoEXT {
     pub p_next: *const c_void,
     pub index: u32,
 }
+unsafe impl Send for SamplerCustomBorderColorIndexCreateInfoEXT {}
+unsafe impl Sync for SamplerCustomBorderColorIndexCreateInfoEXT {}
 impl Default for SamplerCustomBorderColorIndexCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32200,6 +33744,8 @@ pub struct SamplerCustomBorderColorCreateInfoEXT {
     pub custom_border_color: ClearColorValue,
     pub format: Format,
 }
+unsafe impl Send for SamplerCustomBorderColorCreateInfoEXT {}
+unsafe impl Sync for SamplerCustomBorderColorCreateInfoEXT {}
 impl Default for SamplerCustomBorderColorCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32237,6 +33783,8 @@ pub struct IndirectCommandsLayoutPushDataTokenNV {
     pub push_data_offset: u32,
     pub push_data_size: u32,
 }
+unsafe impl Send for IndirectCommandsLayoutPushDataTokenNV {}
+unsafe impl Sync for IndirectCommandsLayoutPushDataTokenNV {}
 impl Default for IndirectCommandsLayoutPushDataTokenNV {
     #[inline(always)]
     fn default() -> Self {
@@ -32273,6 +33821,8 @@ pub struct SubsampledImageFormatPropertiesEXT {
     pub p_next: *const c_void,
     pub subsampled_image_descriptor_count: u32,
 }
+unsafe impl Send for SubsampledImageFormatPropertiesEXT {}
+unsafe impl Sync for SubsampledImageFormatPropertiesEXT {}
 impl Default for SubsampledImageFormatPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32311,6 +33861,8 @@ pub struct PhysicalDeviceDescriptorHeapTensorPropertiesARM {
     pub tensor_descriptor_alignment: DeviceSize,
     pub tensor_capture_replay_opaque_data_size: usize,
 }
+unsafe impl Send for PhysicalDeviceDescriptorHeapTensorPropertiesARM {}
+unsafe impl Sync for PhysicalDeviceDescriptorHeapTensorPropertiesARM {}
 impl Default for PhysicalDeviceDescriptorHeapTensorPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -32354,6 +33906,8 @@ pub struct AttachmentSampleCountInfoAMD {
     /// Optional
     pub depth_stencil_attachment_samples: SampleCountFlag,
 }
+unsafe impl Send for AttachmentSampleCountInfoAMD {}
+unsafe impl Sync for AttachmentSampleCountInfoAMD {}
 impl Default for AttachmentSampleCountInfoAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -32391,6 +33945,8 @@ pub struct SampleLocationEXT {
     pub x: f32,
     pub y: f32,
 }
+unsafe impl Send for SampleLocationEXT {}
+unsafe impl Sync for SampleLocationEXT {}
 impl Default for SampleLocationEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32425,6 +33981,8 @@ pub struct SampleLocationsInfoEXT {
     pub sample_locations_count: u32,
     pub p_sample_locations: *const SampleLocationEXT,
 }
+unsafe impl Send for SampleLocationsInfoEXT {}
+unsafe impl Sync for SampleLocationsInfoEXT {}
 impl Default for SampleLocationsInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32459,6 +34017,8 @@ pub struct AttachmentSampleLocationsEXT {
     pub attachment_index: u32,
     pub sample_locations_info: SampleLocationsInfoEXT,
 }
+unsafe impl Send for AttachmentSampleLocationsEXT {}
+unsafe impl Sync for AttachmentSampleLocationsEXT {}
 impl Default for AttachmentSampleLocationsEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32484,6 +34044,8 @@ pub struct SubpassSampleLocationsEXT {
     pub subpass_index: u32,
     pub sample_locations_info: SampleLocationsInfoEXT,
 }
+unsafe impl Send for SubpassSampleLocationsEXT {}
+unsafe impl Sync for SubpassSampleLocationsEXT {}
 impl Default for SubpassSampleLocationsEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32518,6 +34080,8 @@ pub struct RenderPassSampleLocationsBeginInfoEXT {
     pub post_subpass_sample_locations_count: u32,
     pub p_post_subpass_sample_locations: *const SubpassSampleLocationsEXT,
 }
+unsafe impl Send for RenderPassSampleLocationsBeginInfoEXT {}
+unsafe impl Sync for RenderPassSampleLocationsBeginInfoEXT {}
 impl Default for RenderPassSampleLocationsBeginInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32559,6 +34123,8 @@ pub struct PipelineSampleLocationsStateCreateInfoEXT {
     pub sample_locations_enable: Bool32,
     pub sample_locations_info: SampleLocationsInfoEXT,
 }
+unsafe impl Send for PipelineSampleLocationsStateCreateInfoEXT {}
+unsafe impl Sync for PipelineSampleLocationsStateCreateInfoEXT {}
 impl Default for PipelineSampleLocationsStateCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32604,6 +34170,8 @@ pub struct PhysicalDeviceSampleLocationsPropertiesEXT {
     pub sample_location_sub_pixel_bits: u32,
     pub variable_sample_locations: Bool32,
 }
+unsafe impl Send for PhysicalDeviceSampleLocationsPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceSampleLocationsPropertiesEXT {}
 impl Default for PhysicalDeviceSampleLocationsPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32643,6 +34211,8 @@ pub struct MultisamplePropertiesEXT {
     pub p_next: *mut c_void,
     pub max_sample_location_grid_size: Extent2D,
 }
+unsafe impl Send for MultisamplePropertiesEXT {}
+unsafe impl Sync for MultisamplePropertiesEXT {}
 impl Default for MultisamplePropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32677,6 +34247,8 @@ pub struct PhysicalDeviceBlendOperationAdvancedFeaturesEXT {
     pub p_next: *mut c_void,
     pub advanced_blend_coherent_operations: Bool32,
 }
+unsafe impl Send for PhysicalDeviceBlendOperationAdvancedFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceBlendOperationAdvancedFeaturesEXT {}
 impl Default for PhysicalDeviceBlendOperationAdvancedFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32720,6 +34292,8 @@ pub struct PhysicalDeviceBlendOperationAdvancedPropertiesEXT {
     pub advanced_blend_correlated_overlap: Bool32,
     pub advanced_blend_all_operations: Bool32,
 }
+unsafe impl Send for PhysicalDeviceBlendOperationAdvancedPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceBlendOperationAdvancedPropertiesEXT {}
 impl Default for PhysicalDeviceBlendOperationAdvancedPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32765,6 +34339,8 @@ pub struct PipelineColorBlendAdvancedStateCreateInfoEXT {
     pub dst_premultiplied: Bool32,
     pub blend_overlap: BlendOverlapEXT,
 }
+unsafe impl Send for PipelineColorBlendAdvancedStateCreateInfoEXT {}
+unsafe impl Sync for PipelineColorBlendAdvancedStateCreateInfoEXT {}
 impl Default for PipelineColorBlendAdvancedStateCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -32809,6 +34385,8 @@ pub struct PipelineCoverageToColorStateCreateInfoNV {
     /// Optional
     pub coverage_to_color_location: u32,
 }
+unsafe impl Send for PipelineCoverageToColorStateCreateInfoNV {}
+unsafe impl Sync for PipelineCoverageToColorStateCreateInfoNV {}
 impl Default for PipelineCoverageToColorStateCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -32856,6 +34434,8 @@ pub struct PipelineCoverageModulationStateCreateInfoNV {
     /// Optional
     pub p_coverage_modulation_table: *const f32,
 }
+unsafe impl Send for PipelineCoverageModulationStateCreateInfoNV {}
+unsafe impl Sync for PipelineCoverageModulationStateCreateInfoNV {}
 impl Default for PipelineCoverageModulationStateCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -32901,6 +34481,8 @@ pub struct PhysicalDeviceShaderSMBuiltinsPropertiesNV {
     pub shader_sm_count: u32,
     pub shader_warps_per_sm: u32,
 }
+unsafe impl Send for PhysicalDeviceShaderSMBuiltinsPropertiesNV {}
+unsafe impl Sync for PhysicalDeviceShaderSMBuiltinsPropertiesNV {}
 impl Default for PhysicalDeviceShaderSMBuiltinsPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -32938,6 +34520,8 @@ pub struct PhysicalDeviceShaderSMBuiltinsFeaturesNV {
     pub p_next: *mut c_void,
     pub shader_sm_builtins: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderSMBuiltinsFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceShaderSMBuiltinsFeaturesNV {}
 impl Default for PhysicalDeviceShaderSMBuiltinsFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -32973,6 +34557,8 @@ pub struct DrmFormatModifierPropertiesEXT {
     pub drm_format_modifier_plane_count: u32,
     pub drm_format_modifier_tiling_features: FormatFeatureFlags,
 }
+unsafe impl Send for DrmFormatModifierPropertiesEXT {}
+unsafe impl Sync for DrmFormatModifierPropertiesEXT {}
 impl Default for DrmFormatModifierPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -33008,6 +34594,8 @@ pub struct DrmFormatModifierPropertiesListEXT {
     /// Optional
     pub p_drm_format_modifier_properties: *mut DrmFormatModifierPropertiesEXT,
 }
+unsafe impl Send for DrmFormatModifierPropertiesListEXT {}
+unsafe impl Sync for DrmFormatModifierPropertiesListEXT {}
 impl Default for DrmFormatModifierPropertiesListEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -33049,6 +34637,8 @@ pub struct PhysicalDeviceImageDrmFormatModifierInfoEXT {
     pub queue_family_index_count: u32,
     pub p_queue_family_indices: *const u32,
 }
+unsafe impl Send for PhysicalDeviceImageDrmFormatModifierInfoEXT {}
+unsafe impl Sync for PhysicalDeviceImageDrmFormatModifierInfoEXT {}
 impl Default for PhysicalDeviceImageDrmFormatModifierInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -33091,6 +34681,8 @@ pub struct ImageDrmFormatModifierListCreateInfoEXT {
     pub drm_format_modifier_count: u32,
     pub p_drm_format_modifiers: *const u64,
 }
+unsafe impl Send for ImageDrmFormatModifierListCreateInfoEXT {}
+unsafe impl Sync for ImageDrmFormatModifierListCreateInfoEXT {}
 impl Default for ImageDrmFormatModifierListCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -33129,6 +34721,8 @@ pub struct ImageDrmFormatModifierExplicitCreateInfoEXT {
     pub drm_format_modifier_plane_count: u32,
     pub p_plane_layouts: *const SubresourceLayout,
 }
+unsafe impl Send for ImageDrmFormatModifierExplicitCreateInfoEXT {}
+unsafe impl Sync for ImageDrmFormatModifierExplicitCreateInfoEXT {}
 impl Default for ImageDrmFormatModifierExplicitCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -33166,6 +34760,8 @@ pub struct ImageDrmFormatModifierPropertiesEXT {
     pub p_next: *mut c_void,
     pub drm_format_modifier: u64,
 }
+unsafe impl Send for ImageDrmFormatModifierPropertiesEXT {}
+unsafe impl Sync for ImageDrmFormatModifierPropertiesEXT {}
 impl Default for ImageDrmFormatModifierPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -33198,6 +34794,8 @@ pub struct DrmFormatModifierProperties2EXT {
     pub drm_format_modifier_plane_count: u32,
     pub drm_format_modifier_tiling_features: FormatFeatureFlags2,
 }
+unsafe impl Send for DrmFormatModifierProperties2EXT {}
+unsafe impl Sync for DrmFormatModifierProperties2EXT {}
 impl Default for DrmFormatModifierProperties2EXT {
     #[inline(always)]
     fn default() -> Self {
@@ -33233,6 +34831,8 @@ pub struct DrmFormatModifierPropertiesList2EXT {
     /// Optional
     pub p_drm_format_modifier_properties: *mut DrmFormatModifierProperties2EXT,
 }
+unsafe impl Send for DrmFormatModifierPropertiesList2EXT {}
+unsafe impl Sync for DrmFormatModifierPropertiesList2EXT {}
 impl Default for DrmFormatModifierPropertiesList2EXT {
     #[inline(always)]
     fn default() -> Self {
@@ -33272,6 +34872,8 @@ pub struct ValidationCacheCreateInfoEXT {
     pub initial_data_size: usize,
     pub p_initial_data: *const c_void,
 }
+unsafe impl Send for ValidationCacheCreateInfoEXT {}
+unsafe impl Sync for ValidationCacheCreateInfoEXT {}
 impl Default for ValidationCacheCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -33308,6 +34910,8 @@ pub struct ShaderModuleValidationCacheCreateInfoEXT {
     pub p_next: *const c_void,
     pub validation_cache: ValidationCacheEXT,
 }
+unsafe impl Send for ShaderModuleValidationCacheCreateInfoEXT {}
+unsafe impl Sync for ShaderModuleValidationCacheCreateInfoEXT {}
 impl Default for ShaderModuleValidationCacheCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -33340,6 +34944,8 @@ pub struct ShadingRatePaletteNV {
     pub shading_rate_palette_entry_count: u32,
     pub p_shading_rate_palette_entries: *const ShadingRatePaletteEntryNV,
 }
+unsafe impl Send for ShadingRatePaletteNV {}
+unsafe impl Sync for ShadingRatePaletteNV {}
 impl Default for ShadingRatePaletteNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33372,6 +34978,8 @@ pub struct PipelineViewportShadingRateImageStateCreateInfoNV {
     pub viewport_count: u32,
     pub p_shading_rate_palettes: *const ShadingRatePaletteNV,
 }
+unsafe impl Send for PipelineViewportShadingRateImageStateCreateInfoNV {}
+unsafe impl Sync for PipelineViewportShadingRateImageStateCreateInfoNV {}
 impl Default for PipelineViewportShadingRateImageStateCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33414,6 +35022,8 @@ pub struct PhysicalDeviceShadingRateImageFeaturesNV {
     pub shading_rate_image: Bool32,
     pub shading_rate_coarse_sample_order: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShadingRateImageFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceShadingRateImageFeaturesNV {}
 impl Default for PhysicalDeviceShadingRateImageFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33455,6 +35065,8 @@ pub struct PhysicalDeviceShadingRateImagePropertiesNV {
     pub shading_rate_palette_size: u32,
     pub shading_rate_max_coarse_samples: u32,
 }
+unsafe impl Send for PhysicalDeviceShadingRateImagePropertiesNV {}
+unsafe impl Sync for PhysicalDeviceShadingRateImagePropertiesNV {}
 impl Default for PhysicalDeviceShadingRateImagePropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33489,6 +35101,8 @@ pub struct CoarseSampleLocationNV {
     pub pixel_y: u32,
     pub sample: u32,
 }
+unsafe impl Send for CoarseSampleLocationNV {}
+unsafe impl Sync for CoarseSampleLocationNV {}
 impl Default for CoarseSampleLocationNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33517,6 +35131,8 @@ pub struct CoarseSampleOrderCustomNV {
     pub sample_location_count: u32,
     pub p_sample_locations: *const CoarseSampleLocationNV,
 }
+unsafe impl Send for CoarseSampleOrderCustomNV {}
+unsafe impl Sync for CoarseSampleOrderCustomNV {}
 impl Default for CoarseSampleOrderCustomNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33551,6 +35167,8 @@ pub struct PipelineViewportCoarseSampleOrderStateCreateInfoNV {
     pub custom_sample_order_count: u32,
     pub p_custom_sample_orders: *const CoarseSampleOrderCustomNV,
 }
+unsafe impl Send for PipelineViewportCoarseSampleOrderStateCreateInfoNV {}
+unsafe impl Sync for PipelineViewportCoarseSampleOrderStateCreateInfoNV {}
 impl Default for PipelineViewportCoarseSampleOrderStateCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33594,6 +35212,8 @@ pub struct RayTracingShaderGroupCreateInfoNV {
     pub any_hit_shader: u32,
     pub intersection_shader: u32,
 }
+unsafe impl Send for RayTracingShaderGroupCreateInfoNV {}
+unsafe impl Sync for RayTracingShaderGroupCreateInfoNV {}
 impl Default for RayTracingShaderGroupCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33644,6 +35264,8 @@ pub struct RayTracingPipelineCreateInfoNV {
     pub base_pipeline_handle: Pipeline,
     pub base_pipeline_index: i32,
 }
+unsafe impl Send for RayTracingPipelineCreateInfoNV {}
+unsafe impl Sync for RayTracingPipelineCreateInfoNV {}
 impl Default for RayTracingPipelineCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33697,6 +35319,8 @@ pub struct GeometryTrianglesNV {
     pub transform_data: Buffer,
     pub transform_offset: DeviceSize,
 }
+unsafe impl Send for GeometryTrianglesNV {}
+unsafe impl Sync for GeometryTrianglesNV {}
 impl Default for GeometryTrianglesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33743,6 +35367,8 @@ pub struct GeometryAABBNV {
     pub stride: u32,
     pub offset: DeviceSize,
 }
+unsafe impl Send for GeometryAABBNV {}
+unsafe impl Sync for GeometryAABBNV {}
 impl Default for GeometryAABBNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33776,6 +35402,8 @@ pub struct GeometryDataNV {
     pub triangles: GeometryTrianglesNV,
     pub aabbs: GeometryAABBNV,
 }
+unsafe impl Send for GeometryDataNV {}
+unsafe impl Sync for GeometryDataNV {}
 impl Default for GeometryDataNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33807,6 +35435,8 @@ pub struct GeometryNV {
     /// Optional
     pub flags: GeometryFlagsKHR,
 }
+unsafe impl Send for GeometryNV {}
+unsafe impl Sync for GeometryNV {}
 impl Default for GeometryNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33848,6 +35478,8 @@ pub struct AccelerationStructureInfoNV {
     pub geometry_count: u32,
     pub p_geometries: *const GeometryNV,
 }
+unsafe impl Send for AccelerationStructureInfoNV {}
+unsafe impl Sync for AccelerationStructureInfoNV {}
 impl Default for AccelerationStructureInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33887,6 +35519,8 @@ pub struct AccelerationStructureCreateInfoNV {
     pub compacted_size: DeviceSize,
     pub info: AccelerationStructureInfoNV,
 }
+unsafe impl Send for AccelerationStructureCreateInfoNV {}
+unsafe impl Sync for AccelerationStructureCreateInfoNV {}
 impl Default for AccelerationStructureCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33925,6 +35559,8 @@ pub struct BindAccelerationStructureMemoryInfoNV {
     pub device_index_count: u32,
     pub p_device_indices: *const u32,
 }
+unsafe impl Send for BindAccelerationStructureMemoryInfoNV {}
+unsafe impl Sync for BindAccelerationStructureMemoryInfoNV {}
 impl Default for BindAccelerationStructureMemoryInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -33964,6 +35600,8 @@ pub struct WriteDescriptorSetAccelerationStructureNV {
     pub acceleration_structure_count: u32,
     pub p_acceleration_structures: *const AccelerationStructureNV,
 }
+unsafe impl Send for WriteDescriptorSetAccelerationStructureNV {}
+unsafe impl Sync for WriteDescriptorSetAccelerationStructureNV {}
 impl Default for WriteDescriptorSetAccelerationStructureNV {
     #[inline(always)]
     fn default() -> Self {
@@ -34000,6 +35638,8 @@ pub struct AccelerationStructureMemoryRequirementsInfoNV {
     pub type_: AccelerationStructureMemoryRequirementsTypeNV,
     pub acceleration_structure: AccelerationStructureNV,
 }
+unsafe impl Send for AccelerationStructureMemoryRequirementsInfoNV {}
+unsafe impl Sync for AccelerationStructureMemoryRequirementsInfoNV {}
 impl Default for AccelerationStructureMemoryRequirementsInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -34045,6 +35685,8 @@ pub struct PhysicalDeviceRayTracingPropertiesNV {
     pub max_triangle_count: u64,
     pub max_descriptor_set_acceleration_structures: u32,
 }
+unsafe impl Send for PhysicalDeviceRayTracingPropertiesNV {}
+unsafe impl Sync for PhysicalDeviceRayTracingPropertiesNV {}
 impl Default for PhysicalDeviceRayTracingPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -34083,6 +35725,8 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceRayTracingPrope
 pub struct TransformMatrixKHR {
     pub matrix: [[f32; 3 as usize]; 4 as usize],
 }
+unsafe impl Send for TransformMatrixKHR {}
+unsafe impl Sync for TransformMatrixKHR {}
 impl Default for TransformMatrixKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -34117,6 +35761,8 @@ pub struct AabbPositionsKHR {
     pub max_y: f32,
     pub max_z: f32,
 }
+unsafe impl Send for AabbPositionsKHR {}
+unsafe impl Sync for AabbPositionsKHR {}
 impl Default for AabbPositionsKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -34157,6 +35803,8 @@ pub struct AccelerationStructureInstanceKHR {
     pub flags: GeometryInstanceFlagsKHR,
     pub acceleration_structure_reference: u64,
 }
+unsafe impl Send for AccelerationStructureInstanceKHR {}
+unsafe impl Sync for AccelerationStructureInstanceKHR {}
 impl Default for AccelerationStructureInstanceKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -34195,6 +35843,8 @@ pub struct PhysicalDeviceRepresentativeFragmentTestFeaturesNV {
     pub p_next: *mut c_void,
     pub representative_fragment_test: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRepresentativeFragmentTestFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceRepresentativeFragmentTestFeaturesNV {}
 impl Default for PhysicalDeviceRepresentativeFragmentTestFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -34234,6 +35884,8 @@ pub struct PipelineRepresentativeFragmentTestStateCreateInfoNV {
     pub p_next: *const c_void,
     pub representative_fragment_test_enable: Bool32,
 }
+unsafe impl Send for PipelineRepresentativeFragmentTestStateCreateInfoNV {}
+unsafe impl Sync for PipelineRepresentativeFragmentTestStateCreateInfoNV {}
 impl Default for PipelineRepresentativeFragmentTestStateCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -34272,6 +35924,8 @@ pub struct PhysicalDeviceImageViewImageFormatInfoEXT {
     pub p_next: *mut c_void,
     pub image_view_type: ImageViewType,
 }
+unsafe impl Send for PhysicalDeviceImageViewImageFormatInfoEXT {}
+unsafe impl Sync for PhysicalDeviceImageViewImageFormatInfoEXT {}
 impl Default for PhysicalDeviceImageViewImageFormatInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -34310,6 +35964,8 @@ pub struct FilterCubicImageViewImageFormatPropertiesEXT {
     pub filter_cubic: Bool32,
     pub filter_cubic_minmax: Bool32,
 }
+unsafe impl Send for FilterCubicImageViewImageFormatPropertiesEXT {}
+unsafe impl Sync for FilterCubicImageViewImageFormatPropertiesEXT {}
 impl Default for FilterCubicImageViewImageFormatPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -34347,6 +36003,8 @@ pub struct PhysicalDeviceCooperativeMatrixConversionFeaturesQCOM {
     pub p_next: *mut c_void,
     pub cooperative_matrix_conversion: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCooperativeMatrixConversionFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceCooperativeMatrixConversionFeaturesQCOM {}
 impl Default for PhysicalDeviceCooperativeMatrixConversionFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -34387,6 +36045,8 @@ pub struct PhysicalDeviceElapsedTimerQueryFeaturesQCOM {
     pub p_next: *mut c_void,
     pub elapsed_timer_query: Bool32,
 }
+unsafe impl Send for PhysicalDeviceElapsedTimerQueryFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceElapsedTimerQueryFeaturesQCOM {}
 impl Default for PhysicalDeviceElapsedTimerQueryFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -34424,6 +36084,8 @@ pub struct ImportMemoryHostPointerInfoEXT {
     pub handle_type: ExternalMemoryHandleTypeFlag,
     pub p_host_pointer: *mut c_void,
 }
+unsafe impl Send for ImportMemoryHostPointerInfoEXT {}
+unsafe impl Sync for ImportMemoryHostPointerInfoEXT {}
 impl Default for ImportMemoryHostPointerInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -34459,6 +36121,8 @@ pub struct MemoryHostPointerPropertiesEXT {
     pub p_next: *mut c_void,
     pub memory_type_bits: u32,
 }
+unsafe impl Send for MemoryHostPointerPropertiesEXT {}
+unsafe impl Sync for MemoryHostPointerPropertiesEXT {}
 impl Default for MemoryHostPointerPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -34494,6 +36158,8 @@ pub struct PhysicalDeviceExternalMemoryHostPropertiesEXT {
     pub p_next: *mut c_void,
     pub min_imported_host_pointer_alignment: DeviceSize,
 }
+unsafe impl Send for PhysicalDeviceExternalMemoryHostPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceExternalMemoryHostPropertiesEXT {}
 impl Default for PhysicalDeviceExternalMemoryHostPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -34532,6 +36198,8 @@ pub struct PipelineCompilerControlCreateInfoAMD {
     /// Optional
     pub compiler_control_flags: PipelineCompilerControlFlagsAMD,
 }
+unsafe impl Send for PipelineCompilerControlCreateInfoAMD {}
+unsafe impl Sync for PipelineCompilerControlCreateInfoAMD {}
 impl Default for PipelineCompilerControlCreateInfoAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -34583,6 +36251,8 @@ pub struct PhysicalDeviceShaderCorePropertiesAMD {
     pub max_vgpr_allocation: u32,
     pub vgpr_allocation_granularity: u32,
 }
+unsafe impl Send for PhysicalDeviceShaderCorePropertiesAMD {}
+unsafe impl Sync for PhysicalDeviceShaderCorePropertiesAMD {}
 impl Default for PhysicalDeviceShaderCorePropertiesAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -34630,6 +36300,8 @@ pub struct DeviceMemoryOverallocationCreateInfoAMD {
     pub p_next: *const c_void,
     pub overallocation_behavior: MemoryOverallocationBehaviorAMD,
 }
+unsafe impl Send for DeviceMemoryOverallocationCreateInfoAMD {}
+unsafe impl Sync for DeviceMemoryOverallocationCreateInfoAMD {}
 impl Default for DeviceMemoryOverallocationCreateInfoAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -34668,6 +36340,8 @@ pub struct PhysicalDeviceVertexAttributeDivisorPropertiesEXT {
     pub p_next: *mut c_void,
     pub max_vertex_attrib_divisor: u32,
 }
+unsafe impl Send for PhysicalDeviceVertexAttributeDivisorPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceVertexAttributeDivisorPropertiesEXT {}
 impl Default for PhysicalDeviceVertexAttributeDivisorPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -34706,6 +36380,8 @@ pub struct PresentFrameTokenGGP {
     pub p_next: *const c_void,
     pub frame_token: GgpFrameToken,
 }
+unsafe impl Send for PresentFrameTokenGGP {}
+unsafe impl Sync for PresentFrameTokenGGP {}
 impl Default for PresentFrameTokenGGP {
     #[inline(always)]
     fn default() -> Self {
@@ -34742,6 +36418,8 @@ pub struct PhysicalDeviceMeshShaderFeaturesNV {
     pub task_shader: Bool32,
     pub mesh_shader: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMeshShaderFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceMeshShaderFeaturesNV {}
 impl Default for PhysicalDeviceMeshShaderFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -34792,6 +36470,8 @@ pub struct PhysicalDeviceMeshShaderPropertiesNV {
     pub mesh_output_per_vertex_granularity: u32,
     pub mesh_output_per_primitive_granularity: u32,
 }
+unsafe impl Send for PhysicalDeviceMeshShaderPropertiesNV {}
+unsafe impl Sync for PhysicalDeviceMeshShaderPropertiesNV {}
 impl Default for PhysicalDeviceMeshShaderPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -34834,6 +36514,8 @@ pub struct DrawMeshTasksIndirectCommandNV {
     pub task_count: u32,
     pub first_task: u32,
 }
+unsafe impl Send for DrawMeshTasksIndirectCommandNV {}
+unsafe impl Sync for DrawMeshTasksIndirectCommandNV {}
 impl Default for DrawMeshTasksIndirectCommandNV {
     #[inline(always)]
     fn default() -> Self {
@@ -34864,6 +36546,8 @@ pub struct PhysicalDeviceShaderImageFootprintFeaturesNV {
     pub p_next: *mut c_void,
     pub image_footprint: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderImageFootprintFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceShaderImageFootprintFeaturesNV {}
 impl Default for PhysicalDeviceShaderImageFootprintFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -34902,6 +36586,8 @@ pub struct PipelineViewportExclusiveScissorStateCreateInfoNV {
     pub exclusive_scissor_count: u32,
     pub p_exclusive_scissors: *const Rect2D,
 }
+unsafe impl Send for PipelineViewportExclusiveScissorStateCreateInfoNV {}
+unsafe impl Sync for PipelineViewportExclusiveScissorStateCreateInfoNV {}
 impl Default for PipelineViewportExclusiveScissorStateCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -34942,6 +36628,8 @@ pub struct PhysicalDeviceExclusiveScissorFeaturesNV {
     pub p_next: *mut c_void,
     pub exclusive_scissor: Bool32,
 }
+unsafe impl Send for PhysicalDeviceExclusiveScissorFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceExclusiveScissorFeaturesNV {}
 impl Default for PhysicalDeviceExclusiveScissorFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -34980,6 +36668,8 @@ pub struct QueueFamilyCheckpointPropertiesNV {
     pub p_next: *mut c_void,
     pub checkpoint_execution_stage_mask: PipelineStageFlags,
 }
+unsafe impl Send for QueueFamilyCheckpointPropertiesNV {}
+unsafe impl Sync for QueueFamilyCheckpointPropertiesNV {}
 impl Default for QueueFamilyCheckpointPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -35015,6 +36705,8 @@ pub struct CheckpointDataNV {
     pub stage: PipelineStageFlag,
     pub p_checkpoint_marker: *mut c_void,
 }
+unsafe impl Send for CheckpointDataNV {}
+unsafe impl Sync for CheckpointDataNV {}
 impl Default for CheckpointDataNV {
     #[inline(always)]
     fn default() -> Self {
@@ -35051,6 +36743,8 @@ pub struct QueueFamilyCheckpointProperties2NV {
     pub p_next: *mut c_void,
     pub checkpoint_execution_stage_mask: PipelineStageFlags2,
 }
+unsafe impl Send for QueueFamilyCheckpointProperties2NV {}
+unsafe impl Sync for QueueFamilyCheckpointProperties2NV {}
 impl Default for QueueFamilyCheckpointProperties2NV {
     #[inline(always)]
     fn default() -> Self {
@@ -35086,6 +36780,8 @@ pub struct CheckpointData2NV {
     pub stage: PipelineStageFlags2,
     pub p_checkpoint_marker: *mut c_void,
 }
+unsafe impl Send for CheckpointData2NV {}
+unsafe impl Sync for CheckpointData2NV {}
 impl Default for CheckpointData2NV {
     #[inline(always)]
     fn default() -> Self {
@@ -35123,6 +36819,8 @@ pub struct PhysicalDevicePresentTimingFeaturesEXT {
     pub present_at_absolute_time: Bool32,
     pub present_at_relative_time: Bool32,
 }
+unsafe impl Send for PhysicalDevicePresentTimingFeaturesEXT {}
+unsafe impl Sync for PhysicalDevicePresentTimingFeaturesEXT {}
 impl Default for PhysicalDevicePresentTimingFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -35166,6 +36864,8 @@ pub struct PresentTimingSurfaceCapabilitiesEXT {
     pub present_at_relative_time_supported: Bool32,
     pub present_stage_queries: PresentStageFlagsEXT,
 }
+unsafe impl Send for PresentTimingSurfaceCapabilitiesEXT {}
+unsafe impl Sync for PresentTimingSurfaceCapabilitiesEXT {}
 impl Default for PresentTimingSurfaceCapabilitiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -35206,6 +36906,8 @@ pub struct SwapchainCalibratedTimestampInfoEXT {
     pub present_stage: PresentStageFlagsEXT,
     pub time_domain_id: u64,
 }
+unsafe impl Send for SwapchainCalibratedTimestampInfoEXT {}
+unsafe impl Sync for SwapchainCalibratedTimestampInfoEXT {}
 impl Default for SwapchainCalibratedTimestampInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -35243,6 +36945,8 @@ pub struct SwapchainTimingPropertiesEXT {
     pub refresh_duration: u64,
     pub refresh_interval: u64,
 }
+unsafe impl Send for SwapchainTimingPropertiesEXT {}
+unsafe impl Sync for SwapchainTimingPropertiesEXT {}
 impl Default for SwapchainTimingPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -35281,6 +36985,8 @@ pub struct SwapchainTimeDomainPropertiesEXT {
     /// Optional
     pub p_time_domain_ids: *mut u64,
 }
+unsafe impl Send for SwapchainTimeDomainPropertiesEXT {}
+unsafe impl Sync for SwapchainTimeDomainPropertiesEXT {}
 impl Default for SwapchainTimeDomainPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -35316,6 +37022,8 @@ pub struct PastPresentationTimingInfoEXT {
     pub flags: PastPresentationTimingFlagsEXT,
     pub swapchain: SwapchainKHR,
 }
+unsafe impl Send for PastPresentationTimingInfoEXT {}
+unsafe impl Sync for PastPresentationTimingInfoEXT {}
 impl Default for PastPresentationTimingInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -35348,6 +37056,8 @@ pub struct PresentStageTimeEXT {
     pub stage: PresentStageFlagsEXT,
     pub time: u64,
 }
+unsafe impl Send for PresentStageTimeEXT {}
+unsafe impl Sync for PresentStageTimeEXT {}
 impl Default for PresentStageTimeEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -35383,6 +37093,8 @@ pub struct PastPresentationTimingEXT {
     pub time_domain_id: u64,
     pub report_complete: Bool32,
 }
+unsafe impl Send for PastPresentationTimingEXT {}
+unsafe impl Sync for PastPresentationTimingEXT {}
 impl Default for PastPresentationTimingEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -35425,6 +37137,8 @@ pub struct PastPresentationTimingPropertiesEXT {
     pub presentation_timing_count: u32,
     pub p_presentation_timings: *mut PastPresentationTimingEXT,
 }
+unsafe impl Send for PastPresentationTimingPropertiesEXT {}
+unsafe impl Sync for PastPresentationTimingPropertiesEXT {}
 impl Default for PastPresentationTimingPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -35466,6 +37180,8 @@ pub struct PresentTimingInfoEXT {
     /// Optional
     pub target_time_domain_present_stage: PresentStageFlagsEXT,
 }
+unsafe impl Send for PresentTimingInfoEXT {}
+unsafe impl Sync for PresentTimingInfoEXT {}
 impl Default for PresentTimingInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -35505,6 +37221,8 @@ pub struct PresentTimingsInfoEXT {
     /// Optional
     pub p_timing_infos: *const PresentTimingInfoEXT,
 }
+unsafe impl Send for PresentTimingsInfoEXT {}
+unsafe impl Sync for PresentTimingsInfoEXT {}
 impl Default for PresentTimingsInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -35541,6 +37259,8 @@ pub struct PhysicalDeviceShaderIntegerFunctions2FeaturesINTEL {
     pub p_next: *mut c_void,
     pub shader_integer_functions_2: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderIntegerFunctions2FeaturesINTEL {}
+unsafe impl Sync for PhysicalDeviceShaderIntegerFunctions2FeaturesINTEL {}
 impl Default for PhysicalDeviceShaderIntegerFunctions2FeaturesINTEL {
     #[inline(always)]
     fn default() -> Self {
@@ -35580,6 +37300,8 @@ pub union PerformanceValueDataINTEL {
     /// Null terminated
     pub value_string: *const c_char,
 }
+unsafe impl Send for PerformanceValueDataINTEL {}
+unsafe impl Sync for PerformanceValueDataINTEL {}
 impl std::fmt::Debug for PerformanceValueDataINTEL {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "PerformanceValueDataINTEL {{ .. }}")
@@ -35610,6 +37332,8 @@ pub struct PerformanceValueINTEL {
     pub type_: PerformanceValueTypeINTEL,
     pub data: PerformanceValueDataINTEL,
 }
+unsafe impl Send for PerformanceValueINTEL {}
+unsafe impl Sync for PerformanceValueINTEL {}
 impl Default for PerformanceValueINTEL {
     #[inline(always)]
     fn default() -> Self {
@@ -35638,6 +37362,8 @@ pub struct InitializePerformanceApiInfoINTEL {
     /// Optional
     pub p_user_data: *mut c_void,
 }
+unsafe impl Send for InitializePerformanceApiInfoINTEL {}
+unsafe impl Sync for InitializePerformanceApiInfoINTEL {}
 impl Default for InitializePerformanceApiInfoINTEL {
     #[inline(always)]
     fn default() -> Self {
@@ -35671,6 +37397,8 @@ pub struct QueryPoolPerformanceQueryCreateInfoINTEL {
     pub p_next: *const c_void,
     pub performance_counters_sampling: QueryPoolSamplingModeINTEL,
 }
+unsafe impl Send for QueryPoolPerformanceQueryCreateInfoINTEL {}
+unsafe impl Sync for QueryPoolPerformanceQueryCreateInfoINTEL {}
 impl Default for QueryPoolPerformanceQueryCreateInfoINTEL {
     #[inline(always)]
     fn default() -> Self {
@@ -35708,6 +37436,8 @@ pub struct PerformanceMarkerInfoINTEL {
     pub p_next: *const c_void,
     pub marker: u64,
 }
+unsafe impl Send for PerformanceMarkerInfoINTEL {}
+unsafe impl Sync for PerformanceMarkerInfoINTEL {}
 impl Default for PerformanceMarkerInfoINTEL {
     #[inline(always)]
     fn default() -> Self {
@@ -35739,6 +37469,8 @@ pub struct PerformanceStreamMarkerInfoINTEL {
     pub p_next: *const c_void,
     pub marker: u32,
 }
+unsafe impl Send for PerformanceStreamMarkerInfoINTEL {}
+unsafe impl Sync for PerformanceStreamMarkerInfoINTEL {}
 impl Default for PerformanceStreamMarkerInfoINTEL {
     #[inline(always)]
     fn default() -> Self {
@@ -35772,6 +37504,8 @@ pub struct PerformanceOverrideInfoINTEL {
     pub enable: Bool32,
     pub parameter: u64,
 }
+unsafe impl Send for PerformanceOverrideInfoINTEL {}
+unsafe impl Sync for PerformanceOverrideInfoINTEL {}
 impl Default for PerformanceOverrideInfoINTEL {
     #[inline(always)]
     fn default() -> Self {
@@ -35805,6 +37539,8 @@ pub struct PerformanceConfigurationAcquireInfoINTEL {
     pub p_next: *const c_void,
     pub type_: PerformanceConfigurationTypeINTEL,
 }
+unsafe impl Send for PerformanceConfigurationAcquireInfoINTEL {}
+unsafe impl Sync for PerformanceConfigurationAcquireInfoINTEL {}
 impl Default for PerformanceConfigurationAcquireInfoINTEL {
     #[inline(always)]
     fn default() -> Self {
@@ -35844,6 +37580,8 @@ pub struct PhysicalDevicePCIBusInfoPropertiesEXT {
     pub pci_device: u32,
     pub pci_function: u32,
 }
+unsafe impl Send for PhysicalDevicePCIBusInfoPropertiesEXT {}
+unsafe impl Sync for PhysicalDevicePCIBusInfoPropertiesEXT {}
 impl Default for PhysicalDevicePCIBusInfoPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -35884,6 +37622,8 @@ pub struct DisplayNativeHdrSurfaceCapabilitiesAMD {
     pub p_next: *mut c_void,
     pub local_dimming_support: Bool32,
 }
+unsafe impl Send for DisplayNativeHdrSurfaceCapabilitiesAMD {}
+unsafe impl Sync for DisplayNativeHdrSurfaceCapabilitiesAMD {}
 impl Default for DisplayNativeHdrSurfaceCapabilitiesAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -35919,6 +37659,8 @@ pub struct SwapchainDisplayNativeHdrCreateInfoAMD {
     pub p_next: *const c_void,
     pub local_dimming_enable: Bool32,
 }
+unsafe impl Send for SwapchainDisplayNativeHdrCreateInfoAMD {}
+unsafe impl Sync for SwapchainDisplayNativeHdrCreateInfoAMD {}
 impl Default for SwapchainDisplayNativeHdrCreateInfoAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -35954,6 +37696,8 @@ pub struct ImagePipeSurfaceCreateInfoFUCHSIA {
     pub flags: ImagePipeSurfaceCreateFlagsFUCHSIA,
     pub image_pipe_handle: zx_handle_t,
 }
+unsafe impl Send for ImagePipeSurfaceCreateInfoFUCHSIA {}
+unsafe impl Sync for ImagePipeSurfaceCreateInfoFUCHSIA {}
 impl Default for ImagePipeSurfaceCreateInfoFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -35988,6 +37732,8 @@ pub struct MetalSurfaceCreateInfoEXT {
     pub flags: MetalSurfaceCreateFlagsEXT,
     pub p_layer: *const CAMetalLayer,
 }
+unsafe impl Send for MetalSurfaceCreateInfoEXT {}
+unsafe impl Sync for MetalSurfaceCreateInfoEXT {}
 impl Default for MetalSurfaceCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36025,6 +37771,8 @@ pub struct PhysicalDeviceFragmentDensityMapFeaturesEXT {
     pub fragment_density_map_dynamic: Bool32,
     pub fragment_density_map_non_subsampled_images: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFragmentDensityMapFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceFragmentDensityMapFeaturesEXT {}
 impl Default for PhysicalDeviceFragmentDensityMapFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36067,6 +37815,8 @@ pub struct PhysicalDeviceFragmentDensityMapPropertiesEXT {
     pub max_fragment_density_texel_size: Extent2D,
     pub fragment_density_invocations: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFragmentDensityMapPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceFragmentDensityMapPropertiesEXT {}
 impl Default for PhysicalDeviceFragmentDensityMapPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36105,6 +37855,8 @@ pub struct RenderPassFragmentDensityMapCreateInfoEXT {
     pub p_next: *const c_void,
     pub fragment_density_map_attachment: AttachmentReference,
 }
+unsafe impl Send for RenderPassFragmentDensityMapCreateInfoEXT {}
+unsafe impl Sync for RenderPassFragmentDensityMapCreateInfoEXT {}
 impl Default for RenderPassFragmentDensityMapCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36142,6 +37894,8 @@ pub struct RenderingFragmentDensityMapAttachmentInfoEXT {
     pub image_view: ImageView,
     pub image_layout: ImageLayout,
 }
+unsafe impl Send for RenderingFragmentDensityMapAttachmentInfoEXT {}
+unsafe impl Sync for RenderingFragmentDensityMapAttachmentInfoEXT {}
 impl Default for RenderingFragmentDensityMapAttachmentInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36181,6 +37935,8 @@ pub struct PhysicalDeviceShaderCoreProperties2AMD {
     pub shader_core_features: ShaderCorePropertiesFlagsAMD,
     pub active_compute_unit_count: u32,
 }
+unsafe impl Send for PhysicalDeviceShaderCoreProperties2AMD {}
+unsafe impl Sync for PhysicalDeviceShaderCoreProperties2AMD {}
 impl Default for PhysicalDeviceShaderCoreProperties2AMD {
     #[inline(always)]
     fn default() -> Self {
@@ -36218,6 +37974,8 @@ pub struct PhysicalDeviceCoherentMemoryFeaturesAMD {
     pub p_next: *mut c_void,
     pub device_coherent_memory: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCoherentMemoryFeaturesAMD {}
+unsafe impl Sync for PhysicalDeviceCoherentMemoryFeaturesAMD {}
 impl Default for PhysicalDeviceCoherentMemoryFeaturesAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -36256,6 +38014,8 @@ pub struct PhysicalDeviceShaderImageAtomicInt64FeaturesEXT {
     pub shader_image_int_64_atomics: Bool32,
     pub sparse_image_int_64_atomics: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderImageAtomicInt64FeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderImageAtomicInt64FeaturesEXT {}
 impl Default for PhysicalDeviceShaderImageAtomicInt64FeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36296,6 +38056,8 @@ pub struct PhysicalDeviceMemoryBudgetPropertiesEXT {
     pub heap_budget: [DeviceSize; VK_MAX_MEMORY_HEAPS as usize],
     pub heap_usage: [DeviceSize; VK_MAX_MEMORY_HEAPS as usize],
 }
+unsafe impl Send for PhysicalDeviceMemoryBudgetPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceMemoryBudgetPropertiesEXT {}
 impl Default for PhysicalDeviceMemoryBudgetPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36333,6 +38095,8 @@ pub struct PhysicalDeviceMemoryPriorityFeaturesEXT {
     pub p_next: *mut c_void,
     pub memory_priority: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMemoryPriorityFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceMemoryPriorityFeaturesEXT {}
 impl Default for PhysicalDeviceMemoryPriorityFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36369,6 +38133,8 @@ pub struct MemoryPriorityAllocateInfoEXT {
     pub p_next: *const c_void,
     pub priority: f32,
 }
+unsafe impl Send for MemoryPriorityAllocateInfoEXT {}
+unsafe impl Sync for MemoryPriorityAllocateInfoEXT {}
 impl Default for MemoryPriorityAllocateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36404,6 +38170,8 @@ pub struct PhysicalDeviceDedicatedAllocationImageAliasingFeaturesNV {
     pub p_next: *mut c_void,
     pub dedicated_allocation_image_aliasing: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDedicatedAllocationImageAliasingFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceDedicatedAllocationImageAliasingFeaturesNV {}
 impl Default for PhysicalDeviceDedicatedAllocationImageAliasingFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -36447,6 +38215,8 @@ pub struct PhysicalDeviceBufferDeviceAddressFeaturesEXT {
     pub buffer_device_address_capture_replay: Bool32,
     pub buffer_device_address_multi_device: Bool32,
 }
+unsafe impl Send for PhysicalDeviceBufferDeviceAddressFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceBufferDeviceAddressFeaturesEXT {}
 impl Default for PhysicalDeviceBufferDeviceAddressFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36491,6 +38261,8 @@ pub struct BufferDeviceAddressCreateInfoEXT {
     /// Optional
     pub device_address: DeviceAddress,
 }
+unsafe impl Send for BufferDeviceAddressCreateInfoEXT {}
+unsafe impl Sync for BufferDeviceAddressCreateInfoEXT {}
 impl Default for BufferDeviceAddressCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36537,6 +38309,8 @@ pub struct ValidationFeaturesEXT {
     pub disabled_validation_feature_count: u32,
     pub p_disabled_validation_features: *const ValidationFeatureDisableEXT,
 }
+unsafe impl Send for ValidationFeaturesEXT {}
+unsafe impl Sync for ValidationFeaturesEXT {}
 impl Default for ValidationFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36587,6 +38361,8 @@ pub struct CooperativeMatrixPropertiesNV {
     pub d_type: ComponentTypeNV,
     pub scope: ScopeNV,
 }
+unsafe impl Send for CooperativeMatrixPropertiesNV {}
+unsafe impl Sync for CooperativeMatrixPropertiesNV {}
 impl Default for CooperativeMatrixPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -36629,6 +38405,8 @@ pub struct PhysicalDeviceCooperativeMatrixFeaturesNV {
     pub cooperative_matrix: Bool32,
     pub cooperative_matrix_robust_buffer_access: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCooperativeMatrixFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceCooperativeMatrixFeaturesNV {}
 impl Default for PhysicalDeviceCooperativeMatrixFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -36668,6 +38446,8 @@ pub struct PhysicalDeviceCooperativeMatrixPropertiesNV {
     pub p_next: *mut c_void,
     pub cooperative_matrix_supported_stages: ShaderStageFlags,
 }
+unsafe impl Send for PhysicalDeviceCooperativeMatrixPropertiesNV {}
+unsafe impl Sync for PhysicalDeviceCooperativeMatrixPropertiesNV {}
 impl Default for PhysicalDeviceCooperativeMatrixPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -36704,6 +38484,8 @@ pub struct PhysicalDeviceCoverageReductionModeFeaturesNV {
     pub p_next: *mut c_void,
     pub coverage_reduction_mode: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCoverageReductionModeFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceCoverageReductionModeFeaturesNV {}
 impl Default for PhysicalDeviceCoverageReductionModeFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -36742,6 +38524,8 @@ pub struct PipelineCoverageReductionStateCreateInfoNV {
     pub flags: PipelineCoverageReductionStateCreateFlagsNV,
     pub coverage_reduction_mode: CoverageReductionModeNV,
 }
+unsafe impl Send for PipelineCoverageReductionStateCreateInfoNV {}
+unsafe impl Sync for PipelineCoverageReductionStateCreateInfoNV {}
 impl Default for PipelineCoverageReductionStateCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -36784,6 +38568,8 @@ pub struct FramebufferMixedSamplesCombinationNV {
     pub depth_stencil_samples: SampleCountFlags,
     pub color_samples: SampleCountFlags,
 }
+unsafe impl Send for FramebufferMixedSamplesCombinationNV {}
+unsafe impl Sync for FramebufferMixedSamplesCombinationNV {}
 impl Default for FramebufferMixedSamplesCombinationNV {
     #[inline(always)]
     fn default() -> Self {
@@ -36823,6 +38609,8 @@ pub struct PhysicalDeviceFragmentShaderInterlockFeaturesEXT {
     pub fragment_shader_pixel_interlock: Bool32,
     pub fragment_shader_shading_rate_interlock: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFragmentShaderInterlockFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceFragmentShaderInterlockFeaturesEXT {}
 impl Default for PhysicalDeviceFragmentShaderInterlockFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36862,6 +38650,8 @@ pub struct PhysicalDeviceYcbcrImageArraysFeaturesEXT {
     pub p_next: *mut c_void,
     pub ycbcr_image_arrays: Bool32,
 }
+unsafe impl Send for PhysicalDeviceYcbcrImageArraysFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceYcbcrImageArraysFeaturesEXT {}
 impl Default for PhysicalDeviceYcbcrImageArraysFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36900,6 +38690,8 @@ pub struct PhysicalDeviceProvokingVertexFeaturesEXT {
     pub provoking_vertex_last: Bool32,
     pub transform_feedback_preserves_provoking_vertex: Bool32,
 }
+unsafe impl Send for PhysicalDeviceProvokingVertexFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceProvokingVertexFeaturesEXT {}
 impl Default for PhysicalDeviceProvokingVertexFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36940,6 +38732,8 @@ pub struct PhysicalDeviceProvokingVertexPropertiesEXT {
     pub provoking_vertex_mode_per_pipeline: Bool32,
     pub transform_feedback_preserves_triangle_fan_provoking_vertex: Bool32,
 }
+unsafe impl Send for PhysicalDeviceProvokingVertexPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceProvokingVertexPropertiesEXT {}
 impl Default for PhysicalDeviceProvokingVertexPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -36976,6 +38770,8 @@ pub struct PipelineRasterizationProvokingVertexStateCreateInfoEXT {
     pub p_next: *const c_void,
     pub provoking_vertex_mode: ProvokingVertexModeEXT,
 }
+unsafe impl Send for PipelineRasterizationProvokingVertexStateCreateInfoEXT {}
+unsafe impl Sync for PipelineRasterizationProvokingVertexStateCreateInfoEXT {}
 impl Default for PipelineRasterizationProvokingVertexStateCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -37015,6 +38811,8 @@ pub struct SurfaceFullScreenExclusiveInfoEXT {
     pub p_next: *mut c_void,
     pub full_screen_exclusive: FullScreenExclusiveEXT,
 }
+unsafe impl Send for SurfaceFullScreenExclusiveInfoEXT {}
+unsafe impl Sync for SurfaceFullScreenExclusiveInfoEXT {}
 impl Default for SurfaceFullScreenExclusiveInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -37052,6 +38850,8 @@ pub struct SurfaceCapabilitiesFullScreenExclusiveEXT {
     pub p_next: *mut c_void,
     pub full_screen_exclusive_supported: Bool32,
 }
+unsafe impl Send for SurfaceCapabilitiesFullScreenExclusiveEXT {}
+unsafe impl Sync for SurfaceCapabilitiesFullScreenExclusiveEXT {}
 impl Default for SurfaceCapabilitiesFullScreenExclusiveEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -37088,6 +38888,8 @@ pub struct SurfaceFullScreenExclusiveWin32InfoEXT {
     pub p_next: *const c_void,
     pub hmonitor: HMONITOR,
 }
+unsafe impl Send for SurfaceFullScreenExclusiveWin32InfoEXT {}
+unsafe impl Sync for SurfaceFullScreenExclusiveWin32InfoEXT {}
 impl Default for SurfaceFullScreenExclusiveWin32InfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -37123,6 +38925,8 @@ pub struct HeadlessSurfaceCreateInfoEXT {
     /// Optional
     pub flags: HeadlessSurfaceCreateFlagsEXT,
 }
+unsafe impl Send for HeadlessSurfaceCreateInfoEXT {}
+unsafe impl Sync for HeadlessSurfaceCreateInfoEXT {}
 impl Default for HeadlessSurfaceCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -37168,6 +38972,8 @@ pub struct PhysicalDeviceShaderAtomicFloatFeaturesEXT {
     pub sparse_image_float_32_atomics: Bool32,
     pub sparse_image_float_32_atomic_add: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderAtomicFloatFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderAtomicFloatFeaturesEXT {}
 impl Default for PhysicalDeviceShaderAtomicFloatFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -37217,6 +39023,8 @@ pub struct PhysicalDeviceExtendedDynamicStateFeaturesEXT {
     pub p_next: *mut c_void,
     pub extended_dynamic_state: Bool32,
 }
+unsafe impl Send for PhysicalDeviceExtendedDynamicStateFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceExtendedDynamicStateFeaturesEXT {}
 impl Default for PhysicalDeviceExtendedDynamicStateFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -37256,6 +39064,8 @@ pub struct PhysicalDeviceMapMemoryPlacedFeaturesEXT {
     pub memory_map_range_placed: Bool32,
     pub memory_unmap_reserve: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMapMemoryPlacedFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceMapMemoryPlacedFeaturesEXT {}
 impl Default for PhysicalDeviceMapMemoryPlacedFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -37296,6 +39106,8 @@ pub struct PhysicalDeviceMapMemoryPlacedPropertiesEXT {
     pub p_next: *mut c_void,
     pub min_placed_memory_map_alignment: DeviceSize,
 }
+unsafe impl Send for PhysicalDeviceMapMemoryPlacedPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceMapMemoryPlacedPropertiesEXT {}
 impl Default for PhysicalDeviceMapMemoryPlacedPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -37331,6 +39143,8 @@ pub struct MemoryMapPlacedInfoEXT {
     pub p_next: *const c_void,
     pub p_placed_address: *mut c_void,
 }
+unsafe impl Send for MemoryMapPlacedInfoEXT {}
+unsafe impl Sync for MemoryMapPlacedInfoEXT {}
 impl Default for MemoryMapPlacedInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -37377,6 +39191,8 @@ pub struct PhysicalDeviceShaderAtomicFloat2FeaturesEXT {
     pub shader_image_float_32_atomic_min_max: Bool32,
     pub sparse_image_float_32_atomic_min_max: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderAtomicFloat2FeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderAtomicFloat2FeaturesEXT {}
 impl Default for PhysicalDeviceShaderAtomicFloat2FeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -37434,6 +39250,8 @@ pub struct PhysicalDeviceDeviceGeneratedCommandsPropertiesNV {
     pub min_sequences_index_buffer_offset_alignment: u32,
     pub min_indirect_commands_buffer_offset_alignment: u32,
 }
+unsafe impl Send for PhysicalDeviceDeviceGeneratedCommandsPropertiesNV {}
+unsafe impl Sync for PhysicalDeviceDeviceGeneratedCommandsPropertiesNV {}
 impl Default for PhysicalDeviceDeviceGeneratedCommandsPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37481,6 +39299,8 @@ pub struct PhysicalDeviceDeviceGeneratedCommandsFeaturesNV {
     pub p_next: *mut c_void,
     pub device_generated_commands: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDeviceGeneratedCommandsFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceDeviceGeneratedCommandsFeaturesNV {}
 impl Default for PhysicalDeviceDeviceGeneratedCommandsFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37520,6 +39340,8 @@ pub struct GraphicsShaderGroupCreateInfoNV {
     /// Optional
     pub p_tessellation_state: *const PipelineTessellationStateCreateInfo,
 }
+unsafe impl Send for GraphicsShaderGroupCreateInfoNV {}
+unsafe impl Sync for GraphicsShaderGroupCreateInfoNV {}
 impl Default for GraphicsShaderGroupCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37561,6 +39383,8 @@ pub struct GraphicsPipelineShaderGroupsCreateInfoNV {
     pub pipeline_count: u32,
     pub p_pipelines: *const Pipeline,
 }
+unsafe impl Send for GraphicsPipelineShaderGroupsCreateInfoNV {}
+unsafe impl Sync for GraphicsPipelineShaderGroupsCreateInfoNV {}
 impl Default for GraphicsPipelineShaderGroupsCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37594,6 +39418,8 @@ unsafe impl Extends<GraphicsPipelineCreateInfo> for GraphicsPipelineShaderGroups
 pub struct BindShaderGroupIndirectCommandNV {
     pub group_index: u32,
 }
+unsafe impl Send for BindShaderGroupIndirectCommandNV {}
+unsafe impl Sync for BindShaderGroupIndirectCommandNV {}
 impl Default for BindShaderGroupIndirectCommandNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37619,6 +39445,8 @@ pub struct BindIndexBufferIndirectCommandNV {
     pub size: u32,
     pub index_type: IndexType,
 }
+unsafe impl Send for BindIndexBufferIndirectCommandNV {}
+unsafe impl Sync for BindIndexBufferIndirectCommandNV {}
 impl Default for BindIndexBufferIndirectCommandNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37646,6 +39474,8 @@ pub struct BindVertexBufferIndirectCommandNV {
     pub size: u32,
     pub stride: u32,
 }
+unsafe impl Send for BindVertexBufferIndirectCommandNV {}
+unsafe impl Sync for BindVertexBufferIndirectCommandNV {}
 impl Default for BindVertexBufferIndirectCommandNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37671,6 +39501,8 @@ impl Default for BindVertexBufferIndirectCommandNV {
 pub struct SetStateFlagsIndirectCommandNV {
     pub data: u32,
 }
+unsafe impl Send for SetStateFlagsIndirectCommandNV {}
+unsafe impl Sync for SetStateFlagsIndirectCommandNV {}
 impl Default for SetStateFlagsIndirectCommandNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37695,6 +39527,8 @@ pub struct IndirectCommandsStreamNV {
     pub buffer: Buffer,
     pub offset: DeviceSize,
 }
+unsafe impl Send for IndirectCommandsStreamNV {}
+unsafe impl Sync for IndirectCommandsStreamNV {}
 impl Default for IndirectCommandsStreamNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37740,6 +39574,8 @@ pub struct IndirectCommandsLayoutTokenNV {
     pub p_index_types: *const IndexType,
     pub p_index_type_values: *const u32,
 }
+unsafe impl Send for IndirectCommandsLayoutTokenNV {}
+unsafe impl Sync for IndirectCommandsLayoutTokenNV {}
 impl Default for IndirectCommandsLayoutTokenNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37789,6 +39625,8 @@ pub struct IndirectCommandsLayoutCreateInfoNV {
     pub stream_count: u32,
     pub p_stream_strides: *const u32,
 }
+unsafe impl Send for IndirectCommandsLayoutCreateInfoNV {}
+unsafe impl Sync for IndirectCommandsLayoutCreateInfoNV {}
 impl Default for IndirectCommandsLayoutCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37840,6 +39678,8 @@ pub struct GeneratedCommandsInfoNV {
     pub sequences_index_buffer: Buffer,
     pub sequences_index_offset: DeviceSize,
 }
+unsafe impl Send for GeneratedCommandsInfoNV {}
+unsafe impl Sync for GeneratedCommandsInfoNV {}
 impl Default for GeneratedCommandsInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37887,6 +39727,8 @@ pub struct GeneratedCommandsMemoryRequirementsInfoNV {
     pub indirect_commands_layout: IndirectCommandsLayoutNV,
     pub max_sequences_count: u32,
 }
+unsafe impl Send for GeneratedCommandsMemoryRequirementsInfoNV {}
+unsafe impl Sync for GeneratedCommandsMemoryRequirementsInfoNV {}
 impl Default for GeneratedCommandsMemoryRequirementsInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37925,6 +39767,8 @@ pub struct PhysicalDeviceInheritedViewportScissorFeaturesNV {
     pub p_next: *mut c_void,
     pub inherited_viewport_scissor_2_d: Bool32,
 }
+unsafe impl Send for PhysicalDeviceInheritedViewportScissorFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceInheritedViewportScissorFeaturesNV {}
 impl Default for PhysicalDeviceInheritedViewportScissorFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -37963,6 +39807,8 @@ pub struct CommandBufferInheritanceViewportScissorInfoNV {
     pub viewport_depth_count: u32,
     pub p_viewport_depths: *const Viewport,
 }
+unsafe impl Send for CommandBufferInheritanceViewportScissorInfoNV {}
+unsafe impl Sync for CommandBufferInheritanceViewportScissorInfoNV {}
 impl Default for CommandBufferInheritanceViewportScissorInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -38005,6 +39851,8 @@ pub struct PhysicalDeviceTexelBufferAlignmentFeaturesEXT {
     pub p_next: *mut c_void,
     pub texel_buffer_alignment: Bool32,
 }
+unsafe impl Send for PhysicalDeviceTexelBufferAlignmentFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceTexelBufferAlignmentFeaturesEXT {}
 impl Default for PhysicalDeviceTexelBufferAlignmentFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -38041,6 +39889,8 @@ pub struct RenderPassTransformBeginInfoQCOM {
     pub p_next: *const c_void,
     pub transform: SurfaceTransformFlagKHR,
 }
+unsafe impl Send for RenderPassTransformBeginInfoQCOM {}
+unsafe impl Sync for RenderPassTransformBeginInfoQCOM {}
 impl Default for RenderPassTransformBeginInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -38076,6 +39926,8 @@ pub struct CommandBufferInheritanceRenderPassTransformInfoQCOM {
     pub transform: SurfaceTransformFlagKHR,
     pub render_area: Rect2D,
 }
+unsafe impl Send for CommandBufferInheritanceRenderPassTransformInfoQCOM {}
+unsafe impl Sync for CommandBufferInheritanceRenderPassTransformInfoQCOM {}
 impl Default for CommandBufferInheritanceRenderPassTransformInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -38119,6 +39971,8 @@ pub struct PhysicalDeviceDepthBiasControlFeaturesEXT {
     pub float_representation: Bool32,
     pub depth_bias_exact: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDepthBiasControlFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceDepthBiasControlFeaturesEXT {}
 impl Default for PhysicalDeviceDepthBiasControlFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -38160,6 +40014,8 @@ pub struct DepthBiasInfoEXT {
     pub depth_bias_clamp: f32,
     pub depth_bias_slope_factor: f32,
 }
+unsafe impl Send for DepthBiasInfoEXT {}
+unsafe impl Sync for DepthBiasInfoEXT {}
 impl Default for DepthBiasInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -38197,6 +40053,8 @@ pub struct DepthBiasRepresentationInfoEXT {
     pub depth_bias_representation: DepthBiasRepresentationEXT,
     pub depth_bias_exact: Bool32,
 }
+unsafe impl Send for DepthBiasRepresentationInfoEXT {}
+unsafe impl Sync for DepthBiasRepresentationInfoEXT {}
 impl Default for DepthBiasRepresentationInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -38234,6 +40092,8 @@ pub struct PhysicalDeviceDeviceMemoryReportFeaturesEXT {
     pub p_next: *mut c_void,
     pub device_memory_report: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDeviceMemoryReportFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceDeviceMemoryReportFeaturesEXT {}
 impl Default for PhysicalDeviceDeviceMemoryReportFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -38276,6 +40136,8 @@ pub struct DeviceMemoryReportCallbackDataEXT {
     pub object_handle: u64,
     pub heap_index: u32,
 }
+unsafe impl Send for DeviceMemoryReportCallbackDataEXT {}
+unsafe impl Sync for DeviceMemoryReportCallbackDataEXT {}
 impl Default for DeviceMemoryReportCallbackDataEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -38318,6 +40180,8 @@ pub struct DeviceDeviceMemoryReportCreateInfoEXT {
     /// Optional
     pub p_user_data: *mut c_void,
 }
+unsafe impl Send for DeviceDeviceMemoryReportCreateInfoEXT {}
+unsafe impl Sync for DeviceDeviceMemoryReportCreateInfoEXT {}
 impl Default for DeviceDeviceMemoryReportCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -38361,6 +40225,8 @@ pub struct PhysicalDeviceCustomBorderColorPropertiesEXT {
     pub p_next: *mut c_void,
     pub max_custom_border_color_samplers: u32,
 }
+unsafe impl Send for PhysicalDeviceCustomBorderColorPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceCustomBorderColorPropertiesEXT {}
 impl Default for PhysicalDeviceCustomBorderColorPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -38398,6 +40264,8 @@ pub struct PhysicalDeviceCustomBorderColorFeaturesEXT {
     pub custom_border_colors: Bool32,
     pub custom_border_color_without_format: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCustomBorderColorFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceCustomBorderColorFeaturesEXT {}
 impl Default for PhysicalDeviceCustomBorderColorFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -38436,6 +40304,8 @@ pub struct PhysicalDeviceTextureCompressionASTC3DFeaturesEXT {
     pub p_next: *mut c_void,
     pub texture_compression_astc_3_d: Bool32,
 }
+unsafe impl Send for PhysicalDeviceTextureCompressionASTC3DFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceTextureCompressionASTC3DFeaturesEXT {}
 impl Default for PhysicalDeviceTextureCompressionASTC3DFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -38473,6 +40343,8 @@ pub struct PhysicalDevicePresentBarrierFeaturesNV {
     pub p_next: *mut c_void,
     pub present_barrier: Bool32,
 }
+unsafe impl Send for PhysicalDevicePresentBarrierFeaturesNV {}
+unsafe impl Sync for PhysicalDevicePresentBarrierFeaturesNV {}
 impl Default for PhysicalDevicePresentBarrierFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -38511,6 +40383,8 @@ pub struct SurfaceCapabilitiesPresentBarrierNV {
     pub p_next: *mut c_void,
     pub present_barrier_supported: Bool32,
 }
+unsafe impl Send for SurfaceCapabilitiesPresentBarrierNV {}
+unsafe impl Sync for SurfaceCapabilitiesPresentBarrierNV {}
 impl Default for SurfaceCapabilitiesPresentBarrierNV {
     #[inline(always)]
     fn default() -> Self {
@@ -38545,6 +40419,8 @@ pub struct SwapchainPresentBarrierCreateInfoNV {
     pub p_next: *mut c_void,
     pub present_barrier_enable: Bool32,
 }
+unsafe impl Send for SwapchainPresentBarrierCreateInfoNV {}
+unsafe impl Sync for SwapchainPresentBarrierCreateInfoNV {}
 impl Default for SwapchainPresentBarrierCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -38580,6 +40456,8 @@ pub struct PhysicalDeviceDiagnosticsConfigFeaturesNV {
     pub p_next: *mut c_void,
     pub diagnostics_config: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDiagnosticsConfigFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceDiagnosticsConfigFeaturesNV {}
 impl Default for PhysicalDeviceDiagnosticsConfigFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -38617,6 +40495,8 @@ pub struct DeviceDiagnosticsConfigCreateInfoNV {
     /// Optional
     pub flags: DeviceDiagnosticsConfigFlagsNV,
 }
+unsafe impl Send for DeviceDiagnosticsConfigCreateInfoNV {}
+unsafe impl Sync for DeviceDiagnosticsConfigCreateInfoNV {}
 impl Default for DeviceDiagnosticsConfigCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -38650,6 +40530,8 @@ pub struct PerfHintInfoQCOM {
     pub type_: PerfHintTypeQCOM,
     pub scale: u32,
 }
+unsafe impl Send for PerfHintInfoQCOM {}
+unsafe impl Sync for PerfHintInfoQCOM {}
 impl Default for PerfHintInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -38685,6 +40567,8 @@ pub struct PhysicalDeviceQueuePerfHintFeaturesQCOM {
     pub p_next: *mut c_void,
     pub queue_perf_hint: Bool32,
 }
+unsafe impl Send for PhysicalDeviceQueuePerfHintFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceQueuePerfHintFeaturesQCOM {}
 impl Default for PhysicalDeviceQueuePerfHintFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -38723,6 +40607,8 @@ pub struct PhysicalDeviceQueuePerfHintPropertiesQCOM {
     pub p_next: *mut c_void,
     pub supported_queues: QueueFlags,
 }
+unsafe impl Send for PhysicalDeviceQueuePerfHintPropertiesQCOM {}
+unsafe impl Sync for PhysicalDeviceQueuePerfHintPropertiesQCOM {}
 impl Default for PhysicalDeviceQueuePerfHintPropertiesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -38761,6 +40647,8 @@ pub struct PhysicalDeviceImageProcessing3FeaturesQCOM {
     pub image_gather_extended_modes: Bool32,
     pub block_match_extended_clamp_to_edge: Bool32,
 }
+unsafe impl Send for PhysicalDeviceImageProcessing3FeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceImageProcessing3FeaturesQCOM {}
 impl Default for PhysicalDeviceImageProcessing3FeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -38800,6 +40688,8 @@ pub struct PhysicalDeviceShaderMultipleWaitQueuesFeaturesQCOM {
     pub p_next: *mut c_void,
     pub shader_multiple_wait_queues: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderMultipleWaitQueuesFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceShaderMultipleWaitQueuesFeaturesQCOM {}
 impl Default for PhysicalDeviceShaderMultipleWaitQueuesFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -38842,6 +40732,8 @@ pub struct PhysicalDeviceShaderMultipleWaitQueuesPropertiesQCOM {
     /// Optional
     pub max_shader_wait_queues: u32,
 }
+unsafe impl Send for PhysicalDeviceShaderMultipleWaitQueuesPropertiesQCOM {}
+unsafe impl Sync for PhysicalDeviceShaderMultipleWaitQueuesPropertiesQCOM {}
 impl Default for PhysicalDeviceShaderMultipleWaitQueuesPropertiesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -38881,6 +40773,8 @@ pub struct PhysicalDeviceShaderSplitBarrierFeaturesEXT {
     pub p_next: *mut c_void,
     pub shader_split_barrier: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderSplitBarrierFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderSplitBarrierFeaturesEXT {}
 impl Default for PhysicalDeviceShaderSplitBarrierFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -38919,6 +40813,8 @@ pub struct PhysicalDeviceShaderSplitBarrierPropertiesEXT {
     pub p_next: *mut c_void,
     pub split_barrier_reserved_shared_memory: u32,
 }
+unsafe impl Send for PhysicalDeviceShaderSplitBarrierPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderSplitBarrierPropertiesEXT {}
 impl Default for PhysicalDeviceShaderSplitBarrierPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -38953,6 +40849,8 @@ pub struct CudaModuleCreateInfoNV {
     pub data_size: usize,
     pub p_data: *const c_void,
 }
+unsafe impl Send for CudaModuleCreateInfoNV {}
+unsafe impl Sync for CudaModuleCreateInfoNV {}
 impl Default for CudaModuleCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -38987,6 +40885,8 @@ pub struct CudaFunctionCreateInfoNV {
     /// Null terminated
     pub p_name: *const c_char,
 }
+unsafe impl Send for CudaFunctionCreateInfoNV {}
+unsafe impl Sync for CudaFunctionCreateInfoNV {}
 impl Default for CudaFunctionCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -39032,6 +40932,8 @@ pub struct CudaLaunchInfoNV {
     pub extra_count: usize,
     pub p_extras: *const *const c_void,
 }
+unsafe impl Send for CudaLaunchInfoNV {}
+unsafe impl Sync for CudaLaunchInfoNV {}
 impl Default for CudaLaunchInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -39077,6 +40979,8 @@ pub struct PhysicalDeviceCudaKernelLaunchFeaturesNV {
     pub p_next: *mut c_void,
     pub cuda_kernel_launch_features: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCudaKernelLaunchFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceCudaKernelLaunchFeaturesNV {}
 impl Default for PhysicalDeviceCudaKernelLaunchFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -39116,6 +41020,8 @@ pub struct PhysicalDeviceCudaKernelLaunchPropertiesNV {
     pub compute_capability_minor: u32,
     pub compute_capability_major: u32,
 }
+unsafe impl Send for PhysicalDeviceCudaKernelLaunchPropertiesNV {}
+unsafe impl Sync for PhysicalDeviceCudaKernelLaunchPropertiesNV {}
 impl Default for PhysicalDeviceCudaKernelLaunchPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -39166,6 +41072,8 @@ pub struct PhysicalDeviceTileShadingFeaturesQCOM {
     pub tile_shading_atomic_ops: Bool32,
     pub tile_shading_image_processing: Bool32,
 }
+unsafe impl Send for PhysicalDeviceTileShadingFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceTileShadingFeaturesQCOM {}
 impl Default for PhysicalDeviceTileShadingFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -39219,6 +41127,8 @@ pub struct PhysicalDeviceTileShadingPropertiesQCOM {
     pub tile_granularity: Extent2D,
     pub max_tile_shading_rate: Extent2D,
 }
+unsafe impl Send for PhysicalDeviceTileShadingPropertiesQCOM {}
+unsafe impl Sync for PhysicalDeviceTileShadingPropertiesQCOM {}
 impl Default for PhysicalDeviceTileShadingPropertiesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -39263,6 +41173,8 @@ pub struct RenderPassTileShadingCreateInfoQCOM {
     /// Optional
     pub tile_apron_size: Extent2D,
 }
+unsafe impl Send for RenderPassTileShadingCreateInfoQCOM {}
+unsafe impl Sync for RenderPassTileShadingCreateInfoQCOM {}
 impl Default for RenderPassTileShadingCreateInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -39298,6 +41210,8 @@ pub struct PerTileBeginInfoQCOM {
     /// Optional
     pub p_next: *const c_void,
 }
+unsafe impl Send for PerTileBeginInfoQCOM {}
+unsafe impl Sync for PerTileBeginInfoQCOM {}
 impl Default for PerTileBeginInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -39327,6 +41241,8 @@ pub struct PerTileEndInfoQCOM {
     /// Optional
     pub p_next: *const c_void,
 }
+unsafe impl Send for PerTileEndInfoQCOM {}
+unsafe impl Sync for PerTileEndInfoQCOM {}
 impl Default for PerTileEndInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -39356,6 +41272,8 @@ pub struct DispatchTileInfoQCOM {
     /// Optional
     pub p_next: *const c_void,
 }
+unsafe impl Send for DispatchTileInfoQCOM {}
+unsafe impl Sync for DispatchTileInfoQCOM {}
 impl Default for DispatchTileInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -39389,6 +41307,8 @@ pub struct QueryLowLatencySupportNV {
     pub p_next: *const c_void,
     pub p_queried_low_latency_data: *mut c_void,
 }
+unsafe impl Send for QueryLowLatencySupportNV {}
+unsafe impl Sync for QueryLowLatencySupportNV {}
 impl Default for QueryLowLatencySupportNV {
     #[inline(always)]
     fn default() -> Self {
@@ -39430,6 +41350,8 @@ pub struct ExportMetalObjectCreateInfoEXT {
     /// Optional
     pub export_object_type: ExportMetalObjectTypeFlagEXT,
 }
+unsafe impl Send for ExportMetalObjectCreateInfoEXT {}
+unsafe impl Sync for ExportMetalObjectCreateInfoEXT {}
 impl Default for ExportMetalObjectCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39475,6 +41397,8 @@ pub struct ExportMetalObjectsInfoEXT {
     /// Optional
     pub p_next: *const c_void,
 }
+unsafe impl Send for ExportMetalObjectsInfoEXT {}
+unsafe impl Sync for ExportMetalObjectsInfoEXT {}
 impl Default for ExportMetalObjectsInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39507,6 +41431,8 @@ pub struct ExportMetalDeviceInfoEXT {
     pub p_next: *const c_void,
     pub mtl_device: MTLDevice_id,
 }
+unsafe impl Send for ExportMetalDeviceInfoEXT {}
+unsafe impl Sync for ExportMetalDeviceInfoEXT {}
 impl Default for ExportMetalDeviceInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39542,6 +41468,8 @@ pub struct ExportMetalCommandQueueInfoEXT {
     pub queue: QueueHandle,
     pub mtl_command_queue: MTLCommandQueue_id,
 }
+unsafe impl Send for ExportMetalCommandQueueInfoEXT {}
+unsafe impl Sync for ExportMetalCommandQueueInfoEXT {}
 impl Default for ExportMetalCommandQueueInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39579,6 +41507,8 @@ pub struct ExportMetalBufferInfoEXT {
     pub memory: DeviceMemory,
     pub mtl_buffer: MTLBuffer_id,
 }
+unsafe impl Send for ExportMetalBufferInfoEXT {}
+unsafe impl Sync for ExportMetalBufferInfoEXT {}
 impl Default for ExportMetalBufferInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39615,6 +41545,8 @@ pub struct ImportMetalBufferInfoEXT {
     pub p_next: *const c_void,
     pub mtl_buffer: MTLBuffer_id,
 }
+unsafe impl Send for ImportMetalBufferInfoEXT {}
+unsafe impl Sync for ImportMetalBufferInfoEXT {}
 impl Default for ImportMetalBufferInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39656,6 +41588,8 @@ pub struct ExportMetalTextureInfoEXT {
     pub plane: ImageAspectFlag,
     pub mtl_texture: MTLTexture_id,
 }
+unsafe impl Send for ExportMetalTextureInfoEXT {}
+unsafe impl Sync for ExportMetalTextureInfoEXT {}
 impl Default for ExportMetalTextureInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39696,6 +41630,8 @@ pub struct ImportMetalTextureInfoEXT {
     pub plane: ImageAspectFlag,
     pub mtl_texture: MTLTexture_id,
 }
+unsafe impl Send for ImportMetalTextureInfoEXT {}
+unsafe impl Sync for ImportMetalTextureInfoEXT {}
 impl Default for ImportMetalTextureInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39733,6 +41669,8 @@ pub struct ExportMetalIOSurfaceInfoEXT {
     pub image: Image,
     pub io_surface: IOSurfaceRef,
 }
+unsafe impl Send for ExportMetalIOSurfaceInfoEXT {}
+unsafe impl Sync for ExportMetalIOSurfaceInfoEXT {}
 impl Default for ExportMetalIOSurfaceInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39770,6 +41708,8 @@ pub struct ImportMetalIOSurfaceInfoEXT {
     /// Optional
     pub io_surface: IOSurfaceRef,
 }
+unsafe impl Send for ImportMetalIOSurfaceInfoEXT {}
+unsafe impl Sync for ImportMetalIOSurfaceInfoEXT {}
 impl Default for ImportMetalIOSurfaceInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39808,6 +41748,8 @@ pub struct ExportMetalSharedEventInfoEXT {
     pub event: Event,
     pub mtl_shared_event: MTLSharedEvent_id,
 }
+unsafe impl Send for ExportMetalSharedEventInfoEXT {}
+unsafe impl Sync for ExportMetalSharedEventInfoEXT {}
 impl Default for ExportMetalSharedEventInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39846,6 +41788,8 @@ pub struct ImportMetalSharedEventInfoEXT {
     pub p_next: *const c_void,
     pub mtl_shared_event: MTLSharedEvent_id,
 }
+unsafe impl Send for ImportMetalSharedEventInfoEXT {}
+unsafe impl Sync for ImportMetalSharedEventInfoEXT {}
 impl Default for ImportMetalSharedEventInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39916,6 +41860,8 @@ pub struct PhysicalDeviceDescriptorBufferPropertiesEXT {
     pub resource_descriptor_buffer_address_space_size: DeviceSize,
     pub descriptor_buffer_address_space_size: DeviceSize,
 }
+unsafe impl Send for PhysicalDeviceDescriptorBufferPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceDescriptorBufferPropertiesEXT {}
 impl Default for PhysicalDeviceDescriptorBufferPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -39988,6 +41934,8 @@ pub struct PhysicalDeviceDescriptorBufferFeaturesEXT {
     pub descriptor_buffer_image_layout_ignored: Bool32,
     pub descriptor_buffer_push_descriptors: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDescriptorBufferFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceDescriptorBufferFeaturesEXT {}
 impl Default for PhysicalDeviceDescriptorBufferFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40029,6 +41977,8 @@ pub struct DescriptorAddressInfoEXT {
     pub range: DeviceSize,
     pub format: Format,
 }
+unsafe impl Send for DescriptorAddressInfoEXT {}
+unsafe impl Sync for DescriptorAddressInfoEXT {}
 impl Default for DescriptorAddressInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40068,6 +42018,8 @@ pub struct DescriptorBufferBindingInfoEXT {
     /// Optional
     pub usage: BufferUsageFlags,
 }
+unsafe impl Send for DescriptorBufferBindingInfoEXT {}
+unsafe impl Sync for DescriptorBufferBindingInfoEXT {}
 impl Default for DescriptorBufferBindingInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40103,6 +42055,8 @@ pub struct DescriptorBufferBindingPushDescriptorBufferHandleEXT {
     pub p_next: *const c_void,
     pub buffer: Buffer,
 }
+unsafe impl Send for DescriptorBufferBindingPushDescriptorBufferHandleEXT {}
+unsafe impl Sync for DescriptorBufferBindingPushDescriptorBufferHandleEXT {}
 impl Default for DescriptorBufferBindingPushDescriptorBufferHandleEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40152,6 +42106,8 @@ pub union DescriptorDataEXT {
     pub p_storage_buffer: *const DescriptorAddressInfoEXT,
     pub acceleration_structure: DeviceAddress,
 }
+unsafe impl Send for DescriptorDataEXT {}
+unsafe impl Sync for DescriptorDataEXT {}
 impl std::fmt::Debug for DescriptorDataEXT {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "DescriptorDataEXT {{ .. }}")
@@ -40186,6 +42142,8 @@ pub struct DescriptorGetInfoEXT {
     pub type_: DescriptorType,
     pub data: DescriptorDataEXT,
 }
+unsafe impl Send for DescriptorGetInfoEXT {}
+unsafe impl Sync for DescriptorGetInfoEXT {}
 impl Default for DescriptorGetInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40219,6 +42177,8 @@ pub struct BufferCaptureDescriptorDataInfoEXT {
     pub p_next: *const c_void,
     pub buffer: Buffer,
 }
+unsafe impl Send for BufferCaptureDescriptorDataInfoEXT {}
+unsafe impl Sync for BufferCaptureDescriptorDataInfoEXT {}
 impl Default for BufferCaptureDescriptorDataInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40251,6 +42211,8 @@ pub struct ImageCaptureDescriptorDataInfoEXT {
     pub p_next: *const c_void,
     pub image: Image,
 }
+unsafe impl Send for ImageCaptureDescriptorDataInfoEXT {}
+unsafe impl Sync for ImageCaptureDescriptorDataInfoEXT {}
 impl Default for ImageCaptureDescriptorDataInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40283,6 +42245,8 @@ pub struct ImageViewCaptureDescriptorDataInfoEXT {
     pub p_next: *const c_void,
     pub image_view: ImageView,
 }
+unsafe impl Send for ImageViewCaptureDescriptorDataInfoEXT {}
+unsafe impl Sync for ImageViewCaptureDescriptorDataInfoEXT {}
 impl Default for ImageViewCaptureDescriptorDataInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40316,6 +42280,8 @@ pub struct SamplerCaptureDescriptorDataInfoEXT {
     pub p_next: *const c_void,
     pub sampler: Sampler,
 }
+unsafe impl Send for SamplerCaptureDescriptorDataInfoEXT {}
+unsafe impl Sync for SamplerCaptureDescriptorDataInfoEXT {}
 impl Default for SamplerCaptureDescriptorDataInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40358,6 +42324,8 @@ pub struct OpaqueCaptureDescriptorDataCreateInfoEXT {
     pub p_next: *const c_void,
     pub opaque_capture_descriptor_data: *const c_void,
 }
+unsafe impl Send for OpaqueCaptureDescriptorDataCreateInfoEXT {}
+unsafe impl Sync for OpaqueCaptureDescriptorDataCreateInfoEXT {}
 impl Default for OpaqueCaptureDescriptorDataCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40412,6 +42380,8 @@ pub struct AccelerationStructureCaptureDescriptorDataInfoEXT {
     /// Optional
     pub acceleration_structure_nv: AccelerationStructureNV,
 }
+unsafe impl Send for AccelerationStructureCaptureDescriptorDataInfoEXT {}
+unsafe impl Sync for AccelerationStructureCaptureDescriptorDataInfoEXT {}
 impl Default for AccelerationStructureCaptureDescriptorDataInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40450,6 +42420,8 @@ pub struct PhysicalDeviceDescriptorBufferDensityMapPropertiesEXT {
     pub p_next: *mut c_void,
     pub combined_image_sampler_density_map_descriptor_size: usize,
 }
+unsafe impl Send for PhysicalDeviceDescriptorBufferDensityMapPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceDescriptorBufferDensityMapPropertiesEXT {}
 impl Default for PhysicalDeviceDescriptorBufferDensityMapPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40489,6 +42461,8 @@ pub struct PhysicalDeviceGraphicsPipelineLibraryFeaturesEXT {
     pub p_next: *mut c_void,
     pub graphics_pipeline_library: Bool32,
 }
+unsafe impl Send for PhysicalDeviceGraphicsPipelineLibraryFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceGraphicsPipelineLibraryFeaturesEXT {}
 impl Default for PhysicalDeviceGraphicsPipelineLibraryFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40528,6 +42502,8 @@ pub struct PhysicalDeviceGraphicsPipelineLibraryPropertiesEXT {
     pub graphics_pipeline_library_fast_linking: Bool32,
     pub graphics_pipeline_library_independent_interpolation_decoration: Bool32,
 }
+unsafe impl Send for PhysicalDeviceGraphicsPipelineLibraryPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceGraphicsPipelineLibraryPropertiesEXT {}
 impl Default for PhysicalDeviceGraphicsPipelineLibraryPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40567,6 +42543,8 @@ pub struct GraphicsPipelineLibraryCreateInfoEXT {
     pub p_next: *const c_void,
     pub flags: GraphicsPipelineLibraryFlagsEXT,
 }
+unsafe impl Send for GraphicsPipelineLibraryCreateInfoEXT {}
+unsafe impl Sync for GraphicsPipelineLibraryCreateInfoEXT {}
 impl Default for GraphicsPipelineLibraryCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -40602,6 +42580,8 @@ pub struct PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesAMD {
     pub p_next: *mut c_void,
     pub shader_early_and_late_fragment_tests: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesAMD {}
+unsafe impl Sync for PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesAMD {}
 impl Default for PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -40645,6 +42625,8 @@ pub struct PhysicalDeviceFragmentShadingRateEnumsFeaturesNV {
     pub supersample_fragment_shading_rates: Bool32,
     pub no_invocation_fragment_shading_rates: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFragmentShadingRateEnumsFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceFragmentShadingRateEnumsFeaturesNV {}
 impl Default for PhysicalDeviceFragmentShadingRateEnumsFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -40685,6 +42667,8 @@ pub struct PhysicalDeviceFragmentShadingRateEnumsPropertiesNV {
     pub p_next: *mut c_void,
     pub max_fragment_shading_rate_invocation_count: SampleCountFlag,
 }
+unsafe impl Send for PhysicalDeviceFragmentShadingRateEnumsPropertiesNV {}
+unsafe impl Sync for PhysicalDeviceFragmentShadingRateEnumsPropertiesNV {}
 impl Default for PhysicalDeviceFragmentShadingRateEnumsPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -40725,6 +42709,8 @@ pub struct PipelineFragmentShadingRateEnumStateCreateInfoNV {
     pub shading_rate: FragmentShadingRateNV,
     pub combiner_ops: [FragmentShadingRateCombinerOpKHR; 2 as usize],
 }
+unsafe impl Send for PipelineFragmentShadingRateEnumStateCreateInfoNV {}
+unsafe impl Sync for PipelineFragmentShadingRateEnumStateCreateInfoNV {}
 impl Default for PipelineFragmentShadingRateEnumStateCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -40761,6 +42747,8 @@ pub union DeviceOrHostAddressConstKHR {
     pub device_address: DeviceAddress,
     pub host_address: *const c_void,
 }
+unsafe impl Send for DeviceOrHostAddressConstKHR {}
+unsafe impl Sync for DeviceOrHostAddressConstKHR {}
 impl std::fmt::Debug for DeviceOrHostAddressConstKHR {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "DeviceOrHostAddressConstKHR {{ .. }}")
@@ -40793,6 +42781,8 @@ pub struct AccelerationStructureGeometryMotionTrianglesDataNV {
     pub p_next: *const c_void,
     pub vertex_data: DeviceOrHostAddressConstKHR,
 }
+unsafe impl Send for AccelerationStructureGeometryMotionTrianglesDataNV {}
+unsafe impl Sync for AccelerationStructureGeometryMotionTrianglesDataNV {}
 impl Default for AccelerationStructureGeometryMotionTrianglesDataNV {
     #[inline(always)]
     fn default() -> Self {
@@ -40833,6 +42823,8 @@ pub struct AccelerationStructureMotionInfoNV {
     /// Optional
     pub flags: AccelerationStructureMotionInfoFlagsNV,
 }
+unsafe impl Send for AccelerationStructureMotionInfoNV {}
+unsafe impl Sync for AccelerationStructureMotionInfoNV {}
 impl Default for AccelerationStructureMotionInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -40870,6 +42862,8 @@ pub struct AccelerationStructureMatrixMotionInstanceNV {
     pub flags: GeometryInstanceFlagsKHR,
     pub acceleration_structure_reference: u64,
 }
+unsafe impl Send for AccelerationStructureMatrixMotionInstanceNV {}
+unsafe impl Sync for AccelerationStructureMatrixMotionInstanceNV {}
 impl Default for AccelerationStructureMatrixMotionInstanceNV {
     #[inline(always)]
     fn default() -> Self {
@@ -40914,6 +42908,8 @@ pub struct SRTDataNV {
     pub ty: f32,
     pub tz: f32,
 }
+unsafe impl Send for SRTDataNV {}
+unsafe impl Sync for SRTDataNV {}
 impl Default for SRTDataNV {
     #[inline(always)]
     fn default() -> Self {
@@ -40959,6 +42955,8 @@ pub struct AccelerationStructureSRTMotionInstanceNV {
     pub flags: GeometryInstanceFlagsKHR,
     pub acceleration_structure_reference: u64,
 }
+unsafe impl Send for AccelerationStructureSRTMotionInstanceNV {}
+unsafe impl Sync for AccelerationStructureSRTMotionInstanceNV {}
 impl Default for AccelerationStructureSRTMotionInstanceNV {
     #[inline(always)]
     fn default() -> Self {
@@ -40990,6 +42988,8 @@ pub union AccelerationStructureMotionInstanceDataNV {
     pub matrix_motion_instance: AccelerationStructureMatrixMotionInstanceNV,
     pub srt_motion_instance: AccelerationStructureSRTMotionInstanceNV,
 }
+unsafe impl Send for AccelerationStructureMotionInstanceDataNV {}
+unsafe impl Sync for AccelerationStructureMotionInstanceDataNV {}
 impl std::fmt::Debug for AccelerationStructureMotionInstanceDataNV {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "AccelerationStructureMotionInstanceDataNV {{ .. }}")
@@ -41020,6 +43020,8 @@ pub struct AccelerationStructureMotionInstanceNV {
     pub flags: AccelerationStructureMotionInstanceFlagsNV,
     pub data: AccelerationStructureMotionInstanceDataNV,
 }
+unsafe impl Send for AccelerationStructureMotionInstanceNV {}
+unsafe impl Sync for AccelerationStructureMotionInstanceNV {}
 impl Default for AccelerationStructureMotionInstanceNV {
     #[inline(always)]
     fn default() -> Self {
@@ -41052,6 +43054,8 @@ pub struct PhysicalDeviceRayTracingMotionBlurFeaturesNV {
     pub ray_tracing_motion_blur: Bool32,
     pub ray_tracing_motion_blur_pipeline_trace_rays_indirect: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRayTracingMotionBlurFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceRayTracingMotionBlurFeaturesNV {}
 impl Default for PhysicalDeviceRayTracingMotionBlurFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -41091,6 +43095,8 @@ pub struct PhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT {
     pub p_next: *mut c_void,
     pub ycbcr_2_plane_444_formats: Bool32,
 }
+unsafe impl Send for PhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT {}
 impl Default for PhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41128,6 +43134,8 @@ pub struct PhysicalDeviceFragmentDensityMap2FeaturesEXT {
     pub p_next: *mut c_void,
     pub fragment_density_map_deferred: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFragmentDensityMap2FeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceFragmentDensityMap2FeaturesEXT {}
 impl Default for PhysicalDeviceFragmentDensityMap2FeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41169,6 +43177,8 @@ pub struct PhysicalDeviceFragmentDensityMap2PropertiesEXT {
     pub max_subsampled_array_layers: u32,
     pub max_descriptor_set_subsampled_samplers: u32,
 }
+unsafe impl Send for PhysicalDeviceFragmentDensityMap2PropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceFragmentDensityMap2PropertiesEXT {}
 impl Default for PhysicalDeviceFragmentDensityMap2PropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41209,6 +43219,8 @@ pub struct CopyCommandTransformInfoQCOM {
     pub p_next: *const c_void,
     pub transform: SurfaceTransformFlagKHR,
 }
+unsafe impl Send for CopyCommandTransformInfoQCOM {}
+unsafe impl Sync for CopyCommandTransformInfoQCOM {}
 impl Default for CopyCommandTransformInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -41246,6 +43258,8 @@ pub struct PhysicalDeviceImageCompressionControlFeaturesEXT {
     pub p_next: *mut c_void,
     pub image_compression_control: Bool32,
 }
+unsafe impl Send for PhysicalDeviceImageCompressionControlFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceImageCompressionControlFeaturesEXT {}
 impl Default for PhysicalDeviceImageCompressionControlFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41287,6 +43301,8 @@ pub struct ImageCompressionControlEXT {
     pub compression_control_plane_count: u32,
     pub p_fixed_rate_flags: *mut ImageCompressionFixedRateFlagsEXT,
 }
+unsafe impl Send for ImageCompressionControlEXT {}
+unsafe impl Sync for ImageCompressionControlEXT {}
 impl Default for ImageCompressionControlEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41330,6 +43346,8 @@ pub struct ImageCompressionPropertiesEXT {
     pub image_compression_flags: ImageCompressionFlagsEXT,
     pub image_compression_fixed_rate_flags: ImageCompressionFixedRateFlagsEXT,
 }
+unsafe impl Send for ImageCompressionPropertiesEXT {}
+unsafe impl Sync for ImageCompressionPropertiesEXT {}
 impl Default for ImageCompressionPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41368,6 +43386,8 @@ pub struct PhysicalDeviceAttachmentFeedbackLoopLayoutFeaturesEXT {
     pub p_next: *mut c_void,
     pub attachment_feedback_loop_layout: Bool32,
 }
+unsafe impl Send for PhysicalDeviceAttachmentFeedbackLoopLayoutFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceAttachmentFeedbackLoopLayoutFeaturesEXT {}
 impl Default for PhysicalDeviceAttachmentFeedbackLoopLayoutFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41410,6 +43430,8 @@ pub struct PhysicalDevice4444FormatsFeaturesEXT {
     pub format_a_4_r_4_g_4_b_4: Bool32,
     pub format_a_4_b_4_g_4_r_4: Bool32,
 }
+unsafe impl Send for PhysicalDevice4444FormatsFeaturesEXT {}
+unsafe impl Sync for PhysicalDevice4444FormatsFeaturesEXT {}
 impl Default for PhysicalDevice4444FormatsFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41449,6 +43471,8 @@ pub struct PhysicalDeviceFaultFeaturesEXT {
     pub device_fault: Bool32,
     pub device_fault_vendor_binary: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFaultFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceFaultFeaturesEXT {}
 impl Default for PhysicalDeviceFaultFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41489,6 +43513,8 @@ pub struct DeviceFaultCountsEXT {
     /// Optional
     pub vendor_binary_size: DeviceSize,
 }
+unsafe impl Send for DeviceFaultCountsEXT {}
+unsafe impl Sync for DeviceFaultCountsEXT {}
 impl Default for DeviceFaultCountsEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41532,6 +43558,8 @@ pub struct DeviceFaultInfoEXT {
     /// Optional
     pub p_vendor_binary_data: *mut c_void,
 }
+unsafe impl Send for DeviceFaultInfoEXT {}
+unsafe impl Sync for DeviceFaultInfoEXT {}
 impl Default for DeviceFaultInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41572,6 +43600,8 @@ pub struct PhysicalDeviceRasterizationOrderAttachmentAccessFeaturesEXT {
     pub rasterization_order_depth_attachment_access: Bool32,
     pub rasterization_order_stencil_attachment_access: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRasterizationOrderAttachmentAccessFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceRasterizationOrderAttachmentAccessFeaturesEXT {}
 impl Default for PhysicalDeviceRasterizationOrderAttachmentAccessFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41623,6 +43653,8 @@ pub struct PhysicalDeviceRGBA10X6FormatsFeaturesEXT {
     pub p_next: *mut c_void,
     pub format_rgba_10_x_6_without_y_cb_cr_sampler: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRGBA10X6FormatsFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceRGBA10X6FormatsFeaturesEXT {}
 impl Default for PhysicalDeviceRGBA10X6FormatsFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41660,6 +43692,8 @@ pub struct DirectFBSurfaceCreateInfoEXT {
     pub dfb: *mut IDirectFB,
     pub surface: *mut IDirectFBSurface,
 }
+unsafe impl Send for DirectFBSurfaceCreateInfoEXT {}
+unsafe impl Sync for DirectFBSurfaceCreateInfoEXT {}
 impl Default for DirectFBSurfaceCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41697,6 +43731,8 @@ pub struct PhysicalDeviceMutableDescriptorTypeFeaturesEXT {
     pub p_next: *mut c_void,
     pub mutable_descriptor_type: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMutableDescriptorTypeFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceMutableDescriptorTypeFeaturesEXT {}
 impl Default for PhysicalDeviceMutableDescriptorTypeFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41736,6 +43772,8 @@ pub struct MutableDescriptorTypeListEXT {
     pub descriptor_type_count: u32,
     pub p_descriptor_types: *const DescriptorType,
 }
+unsafe impl Send for MutableDescriptorTypeListEXT {}
+unsafe impl Sync for MutableDescriptorTypeListEXT {}
 impl Default for MutableDescriptorTypeListEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41773,6 +43811,8 @@ pub struct MutableDescriptorTypeCreateInfoEXT {
     pub mutable_descriptor_type_list_count: u32,
     pub p_mutable_descriptor_type_lists: *const MutableDescriptorTypeListEXT,
 }
+unsafe impl Send for MutableDescriptorTypeCreateInfoEXT {}
+unsafe impl Sync for MutableDescriptorTypeCreateInfoEXT {}
 impl Default for MutableDescriptorTypeCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41814,6 +43854,8 @@ pub struct PhysicalDeviceVertexInputDynamicStateFeaturesEXT {
     pub p_next: *mut c_void,
     pub vertex_input_dynamic_state: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVertexInputDynamicStateFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceVertexInputDynamicStateFeaturesEXT {}
 impl Default for PhysicalDeviceVertexInputDynamicStateFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41852,6 +43894,8 @@ pub struct VertexInputBindingDescription2EXT {
     pub input_rate: VertexInputRate,
     pub divisor: u32,
 }
+unsafe impl Send for VertexInputBindingDescription2EXT {}
+unsafe impl Sync for VertexInputBindingDescription2EXT {}
 impl Default for VertexInputBindingDescription2EXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41890,6 +43934,8 @@ pub struct VertexInputAttributeDescription2EXT {
     pub format: Format,
     pub offset: u32,
 }
+unsafe impl Send for VertexInputAttributeDescription2EXT {}
+unsafe impl Sync for VertexInputAttributeDescription2EXT {}
 impl Default for VertexInputAttributeDescription2EXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41933,6 +43979,8 @@ pub struct PhysicalDeviceDrmPropertiesEXT {
     pub render_major: i64,
     pub render_minor: i64,
 }
+unsafe impl Send for PhysicalDeviceDrmPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceDrmPropertiesEXT {}
 impl Default for PhysicalDeviceDrmPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -41973,6 +44021,8 @@ pub struct PhysicalDeviceAddressBindingReportFeaturesEXT {
     pub p_next: *mut c_void,
     pub report_address_binding: Bool32,
 }
+unsafe impl Send for PhysicalDeviceAddressBindingReportFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceAddressBindingReportFeaturesEXT {}
 impl Default for PhysicalDeviceAddressBindingReportFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -42013,6 +44063,8 @@ pub struct DeviceAddressBindingCallbackDataEXT {
     pub size: DeviceSize,
     pub binding_type: DeviceAddressBindingTypeEXT,
 }
+unsafe impl Send for DeviceAddressBindingCallbackDataEXT {}
+unsafe impl Sync for DeviceAddressBindingCallbackDataEXT {}
 impl Default for DeviceAddressBindingCallbackDataEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -42051,6 +44103,8 @@ pub struct PhysicalDeviceDepthClipControlFeaturesEXT {
     pub p_next: *mut c_void,
     pub depth_clip_control: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDepthClipControlFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceDepthClipControlFeaturesEXT {}
 impl Default for PhysicalDeviceDepthClipControlFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -42087,6 +44141,8 @@ pub struct PipelineViewportDepthClipControlCreateInfoEXT {
     pub p_next: *const c_void,
     pub negative_one_to_one: Bool32,
 }
+unsafe impl Send for PipelineViewportDepthClipControlCreateInfoEXT {}
+unsafe impl Sync for PipelineViewportDepthClipControlCreateInfoEXT {}
 impl Default for PipelineViewportDepthClipControlCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -42127,6 +44183,8 @@ pub struct PhysicalDevicePrimitiveTopologyListRestartFeaturesEXT {
     pub primitive_topology_list_restart: Bool32,
     pub primitive_topology_patch_list_restart: Bool32,
 }
+unsafe impl Send for PhysicalDevicePrimitiveTopologyListRestartFeaturesEXT {}
+unsafe impl Sync for PhysicalDevicePrimitiveTopologyListRestartFeaturesEXT {}
 impl Default for PhysicalDevicePrimitiveTopologyListRestartFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -42170,6 +44228,8 @@ pub struct ImportMemoryZirconHandleInfoFUCHSIA {
     /// Optional
     pub handle: zx_handle_t,
 }
+unsafe impl Send for ImportMemoryZirconHandleInfoFUCHSIA {}
+unsafe impl Sync for ImportMemoryZirconHandleInfoFUCHSIA {}
 impl Default for ImportMemoryZirconHandleInfoFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42205,6 +44265,8 @@ pub struct MemoryZirconHandlePropertiesFUCHSIA {
     pub p_next: *mut c_void,
     pub memory_type_bits: u32,
 }
+unsafe impl Send for MemoryZirconHandlePropertiesFUCHSIA {}
+unsafe impl Sync for MemoryZirconHandlePropertiesFUCHSIA {}
 impl Default for MemoryZirconHandlePropertiesFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42237,6 +44299,8 @@ pub struct MemoryGetZirconHandleInfoFUCHSIA {
     pub memory: DeviceMemory,
     pub handle_type: ExternalMemoryHandleTypeFlag,
 }
+unsafe impl Send for MemoryGetZirconHandleInfoFUCHSIA {}
+unsafe impl Sync for MemoryGetZirconHandleInfoFUCHSIA {}
 impl Default for MemoryGetZirconHandleInfoFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42273,6 +44337,8 @@ pub struct ImportSemaphoreZirconHandleInfoFUCHSIA {
     pub handle_type: ExternalSemaphoreHandleTypeFlag,
     pub zircon_handle: zx_handle_t,
 }
+unsafe impl Send for ImportSemaphoreZirconHandleInfoFUCHSIA {}
+unsafe impl Sync for ImportSemaphoreZirconHandleInfoFUCHSIA {}
 impl Default for ImportSemaphoreZirconHandleInfoFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42309,6 +44375,8 @@ pub struct SemaphoreGetZirconHandleInfoFUCHSIA {
     pub semaphore: Semaphore,
     pub handle_type: ExternalSemaphoreHandleTypeFlag,
 }
+unsafe impl Send for SemaphoreGetZirconHandleInfoFUCHSIA {}
+unsafe impl Sync for SemaphoreGetZirconHandleInfoFUCHSIA {}
 impl Default for SemaphoreGetZirconHandleInfoFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42341,6 +44409,8 @@ pub struct BufferCollectionCreateInfoFUCHSIA {
     pub p_next: *const c_void,
     pub collection_token: zx_handle_t,
 }
+unsafe impl Send for BufferCollectionCreateInfoFUCHSIA {}
+unsafe impl Sync for BufferCollectionCreateInfoFUCHSIA {}
 impl Default for BufferCollectionCreateInfoFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42375,6 +44445,8 @@ pub struct ImportMemoryBufferCollectionFUCHSIA {
     pub collection: BufferCollectionFUCHSIA,
     pub index: u32,
 }
+unsafe impl Send for ImportMemoryBufferCollectionFUCHSIA {}
+unsafe impl Sync for ImportMemoryBufferCollectionFUCHSIA {}
 impl Default for ImportMemoryBufferCollectionFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42411,6 +44483,8 @@ pub struct BufferCollectionImageCreateInfoFUCHSIA {
     pub collection: BufferCollectionFUCHSIA,
     pub index: u32,
 }
+unsafe impl Send for BufferCollectionImageCreateInfoFUCHSIA {}
+unsafe impl Sync for BufferCollectionImageCreateInfoFUCHSIA {}
 impl Default for BufferCollectionImageCreateInfoFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42449,6 +44523,8 @@ pub struct BufferCollectionConstraintsInfoFUCHSIA {
     pub min_buffer_count_for_dedicated_slack: u32,
     pub min_buffer_count_for_shared_slack: u32,
 }
+unsafe impl Send for BufferCollectionConstraintsInfoFUCHSIA {}
+unsafe impl Sync for BufferCollectionConstraintsInfoFUCHSIA {}
 impl Default for BufferCollectionConstraintsInfoFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42487,6 +44563,8 @@ pub struct BufferConstraintsInfoFUCHSIA {
     pub required_format_features: FormatFeatureFlags,
     pub buffer_collection_constraints: BufferCollectionConstraintsInfoFUCHSIA,
 }
+unsafe impl Send for BufferConstraintsInfoFUCHSIA {}
+unsafe impl Sync for BufferConstraintsInfoFUCHSIA {}
 impl Default for BufferConstraintsInfoFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42523,6 +44601,8 @@ pub struct BufferCollectionBufferCreateInfoFUCHSIA {
     pub collection: BufferCollectionFUCHSIA,
     pub index: u32,
 }
+unsafe impl Send for BufferCollectionBufferCreateInfoFUCHSIA {}
+unsafe impl Sync for BufferCollectionBufferCreateInfoFUCHSIA {}
 impl Default for BufferCollectionBufferCreateInfoFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42557,6 +44637,8 @@ pub struct SysmemColorSpaceFUCHSIA {
     pub p_next: *const c_void,
     pub color_space: u32,
 }
+unsafe impl Send for SysmemColorSpaceFUCHSIA {}
+unsafe impl Sync for SysmemColorSpaceFUCHSIA {}
 impl Default for SysmemColorSpaceFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42600,6 +44682,8 @@ pub struct BufferCollectionPropertiesFUCHSIA {
     pub suggested_x_chroma_offset: ChromaLocation,
     pub suggested_y_chroma_offset: ChromaLocation,
 }
+unsafe impl Send for BufferCollectionPropertiesFUCHSIA {}
+unsafe impl Sync for BufferCollectionPropertiesFUCHSIA {}
 impl Default for BufferCollectionPropertiesFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42648,6 +44732,8 @@ pub struct ImageFormatConstraintsInfoFUCHSIA {
     pub color_space_count: u32,
     pub p_color_spaces: *const SysmemColorSpaceFUCHSIA,
 }
+unsafe impl Send for ImageFormatConstraintsInfoFUCHSIA {}
+unsafe impl Sync for ImageFormatConstraintsInfoFUCHSIA {}
 impl Default for ImageFormatConstraintsInfoFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42688,6 +44774,8 @@ pub struct ImageConstraintsInfoFUCHSIA {
     /// Optional
     pub flags: ImageConstraintsInfoFlagsFUCHSIA,
 }
+unsafe impl Send for ImageConstraintsInfoFUCHSIA {}
+unsafe impl Sync for ImageConstraintsInfoFUCHSIA {}
 impl Default for ImageConstraintsInfoFUCHSIA {
     #[inline(always)]
     fn default() -> Self {
@@ -42725,6 +44813,8 @@ pub struct SubpassShadingPipelineCreateInfoHUAWEI {
     pub render_pass: RenderPass,
     pub subpass: u32,
 }
+unsafe impl Send for SubpassShadingPipelineCreateInfoHUAWEI {}
+unsafe impl Sync for SubpassShadingPipelineCreateInfoHUAWEI {}
 impl Default for SubpassShadingPipelineCreateInfoHUAWEI {
     #[inline(always)]
     fn default() -> Self {
@@ -42762,6 +44852,8 @@ pub struct PhysicalDeviceSubpassShadingFeaturesHUAWEI {
     pub p_next: *mut c_void,
     pub subpass_shading: Bool32,
 }
+unsafe impl Send for PhysicalDeviceSubpassShadingFeaturesHUAWEI {}
+unsafe impl Sync for PhysicalDeviceSubpassShadingFeaturesHUAWEI {}
 impl Default for PhysicalDeviceSubpassShadingFeaturesHUAWEI {
     #[inline(always)]
     fn default() -> Self {
@@ -42800,6 +44892,8 @@ pub struct PhysicalDeviceSubpassShadingPropertiesHUAWEI {
     pub p_next: *mut c_void,
     pub max_subpass_shading_workgroup_size_aspect_ratio: u32,
 }
+unsafe impl Send for PhysicalDeviceSubpassShadingPropertiesHUAWEI {}
+unsafe impl Sync for PhysicalDeviceSubpassShadingPropertiesHUAWEI {}
 impl Default for PhysicalDeviceSubpassShadingPropertiesHUAWEI {
     #[inline(always)]
     fn default() -> Self {
@@ -42836,6 +44930,8 @@ pub struct PhysicalDeviceInvocationMaskFeaturesHUAWEI {
     pub p_next: *mut c_void,
     pub invocation_mask: Bool32,
 }
+unsafe impl Send for PhysicalDeviceInvocationMaskFeaturesHUAWEI {}
+unsafe impl Sync for PhysicalDeviceInvocationMaskFeaturesHUAWEI {}
 impl Default for PhysicalDeviceInvocationMaskFeaturesHUAWEI {
     #[inline(always)]
     fn default() -> Self {
@@ -42871,6 +44967,8 @@ pub struct MemoryGetRemoteAddressInfoNV {
     pub memory: DeviceMemory,
     pub handle_type: ExternalMemoryHandleTypeFlag,
 }
+unsafe impl Send for MemoryGetRemoteAddressInfoNV {}
+unsafe impl Sync for MemoryGetRemoteAddressInfoNV {}
 impl Default for MemoryGetRemoteAddressInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -42906,6 +45004,8 @@ pub struct PhysicalDeviceExternalMemoryRDMAFeaturesNV {
     pub p_next: *mut c_void,
     pub external_memory_rdma: Bool32,
 }
+unsafe impl Send for PhysicalDeviceExternalMemoryRDMAFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceExternalMemoryRDMAFeaturesNV {}
 impl Default for PhysicalDeviceExternalMemoryRDMAFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -42942,6 +45042,8 @@ pub struct PipelinePropertiesIdentifierEXT {
     pub p_next: *mut c_void,
     pub pipeline_identifier: [u8; VK_UUID_SIZE as usize],
 }
+unsafe impl Send for PipelinePropertiesIdentifierEXT {}
+unsafe impl Sync for PipelinePropertiesIdentifierEXT {}
 impl Default for PipelinePropertiesIdentifierEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -42976,6 +45078,8 @@ pub struct PhysicalDevicePipelinePropertiesFeaturesEXT {
     pub p_next: *mut c_void,
     pub pipeline_properties_identifier: Bool32,
 }
+unsafe impl Send for PhysicalDevicePipelinePropertiesFeaturesEXT {}
+unsafe impl Sync for PhysicalDevicePipelinePropertiesFeaturesEXT {}
 impl Default for PhysicalDevicePipelinePropertiesFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43013,6 +45117,8 @@ pub struct PhysicalDeviceFrameBoundaryFeaturesEXT {
     pub p_next: *mut c_void,
     pub frame_boundary: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFrameBoundaryFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceFrameBoundaryFeaturesEXT {}
 impl Default for PhysicalDeviceFrameBoundaryFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43068,6 +45174,8 @@ pub struct FrameBoundaryEXT {
     /// Optional
     pub p_tag: *const c_void,
 }
+unsafe impl Send for FrameBoundaryEXT {}
+unsafe impl Sync for FrameBoundaryEXT {}
 impl Default for FrameBoundaryEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43114,6 +45222,8 @@ pub struct PhysicalDeviceMultisampledRenderToSingleSampledFeaturesEXT {
     pub p_next: *mut c_void,
     pub multisampled_render_to_single_sampled: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMultisampledRenderToSingleSampledFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceMultisampledRenderToSingleSampledFeaturesEXT {}
 impl Default for PhysicalDeviceMultisampledRenderToSingleSampledFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43159,6 +45269,8 @@ pub struct SubpassResolvePerformanceQueryEXT {
     pub p_next: *mut c_void,
     pub optimal: Bool32,
 }
+unsafe impl Send for SubpassResolvePerformanceQueryEXT {}
+unsafe impl Sync for SubpassResolvePerformanceQueryEXT {}
 impl Default for SubpassResolvePerformanceQueryEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43195,6 +45307,8 @@ pub struct MultisampledRenderToSingleSampledInfoEXT {
     pub multisampled_render_to_single_sampled_enable: Bool32,
     pub rasterization_samples: SampleCountFlag,
 }
+unsafe impl Send for MultisampledRenderToSingleSampledInfoEXT {}
+unsafe impl Sync for MultisampledRenderToSingleSampledInfoEXT {}
 impl Default for MultisampledRenderToSingleSampledInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43236,6 +45350,8 @@ pub struct PhysicalDeviceExtendedDynamicState2FeaturesEXT {
     pub extended_dynamic_state_2_logic_op: Bool32,
     pub extended_dynamic_state_2_patch_control_points: Bool32,
 }
+unsafe impl Send for PhysicalDeviceExtendedDynamicState2FeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceExtendedDynamicState2FeaturesEXT {}
 impl Default for PhysicalDeviceExtendedDynamicState2FeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43275,6 +45391,8 @@ pub struct ScreenSurfaceCreateInfoQNX {
     pub context: *mut _screen_context,
     pub window: *mut _screen_window,
 }
+unsafe impl Send for ScreenSurfaceCreateInfoQNX {}
+unsafe impl Sync for ScreenSurfaceCreateInfoQNX {}
 impl Default for ScreenSurfaceCreateInfoQNX {
     #[inline(always)]
     fn default() -> Self {
@@ -43311,6 +45429,8 @@ pub struct PhysicalDeviceColorWriteEnableFeaturesEXT {
     pub p_next: *mut c_void,
     pub color_write_enable: Bool32,
 }
+unsafe impl Send for PhysicalDeviceColorWriteEnableFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceColorWriteEnableFeaturesEXT {}
 impl Default for PhysicalDeviceColorWriteEnableFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43349,6 +45469,8 @@ pub struct PipelineColorWriteCreateInfoEXT {
     pub attachment_count: u32,
     pub p_color_write_enables: *const Bool32,
 }
+unsafe impl Send for PipelineColorWriteCreateInfoEXT {}
+unsafe impl Sync for PipelineColorWriteCreateInfoEXT {}
 impl Default for PipelineColorWriteCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43387,6 +45509,8 @@ pub struct PhysicalDevicePrimitivesGeneratedQueryFeaturesEXT {
     pub primitives_generated_query_with_rasterizer_discard: Bool32,
     pub primitives_generated_query_with_non_zero_streams: Bool32,
 }
+unsafe impl Send for PhysicalDevicePrimitivesGeneratedQueryFeaturesEXT {}
+unsafe impl Sync for PhysicalDevicePrimitivesGeneratedQueryFeaturesEXT {}
 impl Default for PhysicalDevicePrimitivesGeneratedQueryFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43426,6 +45550,8 @@ pub struct PhysicalDeviceVideoEncodeRgbConversionFeaturesVALVE {
     pub p_next: *mut c_void,
     pub video_encode_rgb_conversion: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVideoEncodeRgbConversionFeaturesVALVE {}
+unsafe impl Sync for PhysicalDeviceVideoEncodeRgbConversionFeaturesVALVE {}
 impl Default for PhysicalDeviceVideoEncodeRgbConversionFeaturesVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -43470,6 +45596,8 @@ pub struct VideoEncodeRgbConversionCapabilitiesVALVE {
     pub x_chroma_offsets: VideoEncodeRgbChromaOffsetFlagsVALVE,
     pub y_chroma_offsets: VideoEncodeRgbChromaOffsetFlagsVALVE,
 }
+unsafe impl Send for VideoEncodeRgbConversionCapabilitiesVALVE {}
+unsafe impl Sync for VideoEncodeRgbConversionCapabilitiesVALVE {}
 impl Default for VideoEncodeRgbConversionCapabilitiesVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -43508,6 +45636,8 @@ pub struct VideoEncodeProfileRgbConversionInfoVALVE {
     pub p_next: *const c_void,
     pub perform_encode_rgb_conversion: Bool32,
 }
+unsafe impl Send for VideoEncodeProfileRgbConversionInfoVALVE {}
+unsafe impl Sync for VideoEncodeProfileRgbConversionInfoVALVE {}
 impl Default for VideoEncodeProfileRgbConversionInfoVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -43546,6 +45676,8 @@ pub struct VideoEncodeSessionRgbConversionCreateInfoVALVE {
     pub x_chroma_offset: VideoEncodeRgbChromaOffsetFlagVALVE,
     pub y_chroma_offset: VideoEncodeRgbChromaOffsetFlagVALVE,
 }
+unsafe impl Send for VideoEncodeSessionRgbConversionCreateInfoVALVE {}
+unsafe impl Sync for VideoEncodeSessionRgbConversionCreateInfoVALVE {}
 impl Default for VideoEncodeSessionRgbConversionCreateInfoVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -43585,6 +45717,8 @@ pub struct PhysicalDeviceImageViewMinLodFeaturesEXT {
     pub p_next: *mut c_void,
     pub min_lod: Bool32,
 }
+unsafe impl Send for PhysicalDeviceImageViewMinLodFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceImageViewMinLodFeaturesEXT {}
 impl Default for PhysicalDeviceImageViewMinLodFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43621,6 +45755,8 @@ pub struct ImageViewMinLodCreateInfoEXT {
     pub p_next: *const c_void,
     pub min_lod: f32,
 }
+unsafe impl Send for ImageViewMinLodCreateInfoEXT {}
+unsafe impl Sync for ImageViewMinLodCreateInfoEXT {}
 impl Default for ImageViewMinLodCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43656,6 +45792,8 @@ pub struct PhysicalDeviceMultiDrawFeaturesEXT {
     pub p_next: *mut c_void,
     pub multi_draw: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMultiDrawFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceMultiDrawFeaturesEXT {}
 impl Default for PhysicalDeviceMultiDrawFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43693,6 +45831,8 @@ pub struct PhysicalDeviceMultiDrawPropertiesEXT {
     pub p_next: *mut c_void,
     pub max_multi_draw_count: u32,
 }
+unsafe impl Send for PhysicalDeviceMultiDrawPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceMultiDrawPropertiesEXT {}
 impl Default for PhysicalDeviceMultiDrawPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43723,6 +45863,8 @@ pub struct MultiDrawInfoEXT {
     pub first_vertex: u32,
     pub vertex_count: u32,
 }
+unsafe impl Send for MultiDrawInfoEXT {}
+unsafe impl Sync for MultiDrawInfoEXT {}
 impl Default for MultiDrawInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43749,6 +45891,8 @@ pub struct MultiDrawIndexedInfoEXT {
     pub index_count: u32,
     pub vertex_offset: i32,
 }
+unsafe impl Send for MultiDrawIndexedInfoEXT {}
+unsafe impl Sync for MultiDrawIndexedInfoEXT {}
 impl Default for MultiDrawIndexedInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43781,6 +45925,8 @@ pub struct PhysicalDeviceImage2DViewOf3DFeaturesEXT {
     pub image_2_d_view_of_3_d: Bool32,
     pub sampler_2_d_view_of_3_d: Bool32,
 }
+unsafe impl Send for PhysicalDeviceImage2DViewOf3DFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceImage2DViewOf3DFeaturesEXT {}
 impl Default for PhysicalDeviceImage2DViewOf3DFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43821,6 +45967,8 @@ pub struct PhysicalDeviceShaderTileImageFeaturesEXT {
     pub shader_tile_image_depth_read_access: Bool32,
     pub shader_tile_image_stencil_read_access: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderTileImageFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderTileImageFeaturesEXT {}
 impl Default for PhysicalDeviceShaderTileImageFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43863,6 +46011,8 @@ pub struct PhysicalDeviceShaderTileImagePropertiesEXT {
     pub shader_tile_image_read_sample_from_pixel_rate_invocation: Bool32,
     pub shader_tile_image_read_from_helper_invocation: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderTileImagePropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderTileImagePropertiesEXT {}
 impl Default for PhysicalDeviceShaderTileImagePropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43898,6 +46048,8 @@ pub struct MicromapUsageEXT {
     pub subdivision_level: u32,
     pub format: u32,
 }
+unsafe impl Send for MicromapUsageEXT {}
+unsafe impl Sync for MicromapUsageEXT {}
 impl Default for MicromapUsageEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -43925,6 +46077,8 @@ pub union DeviceOrHostAddressKHR {
     pub device_address: DeviceAddress,
     pub host_address: *mut c_void,
 }
+unsafe impl Send for DeviceOrHostAddressKHR {}
+unsafe impl Sync for DeviceOrHostAddressKHR {}
 impl std::fmt::Debug for DeviceOrHostAddressKHR {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "DeviceOrHostAddressKHR {{ .. }}")
@@ -43971,6 +46125,8 @@ pub struct MicromapBuildInfoEXT {
     pub triangle_array: DeviceOrHostAddressConstKHR,
     pub triangle_array_stride: DeviceSize,
 }
+unsafe impl Send for MicromapBuildInfoEXT {}
+unsafe impl Sync for MicromapBuildInfoEXT {}
 impl Default for MicromapBuildInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44020,6 +46176,8 @@ pub struct MicromapCreateInfoEXT {
     /// Optional
     pub device_address: DeviceAddress,
 }
+unsafe impl Send for MicromapCreateInfoEXT {}
+unsafe impl Sync for MicromapCreateInfoEXT {}
 impl Default for MicromapCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44062,6 +46220,8 @@ pub struct PhysicalDeviceOpacityMicromapFeaturesEXT {
     pub micromap_capture_replay: Bool32,
     pub micromap_host_commands: Bool32,
 }
+unsafe impl Send for PhysicalDeviceOpacityMicromapFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceOpacityMicromapFeaturesEXT {}
 impl Default for PhysicalDeviceOpacityMicromapFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44104,6 +46264,8 @@ pub struct PhysicalDeviceOpacityMicromapPropertiesEXT {
     pub max_opacity_2_state_subdivision_level: u32,
     pub max_opacity_4_state_subdivision_level: u32,
 }
+unsafe impl Send for PhysicalDeviceOpacityMicromapPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceOpacityMicromapPropertiesEXT {}
 impl Default for PhysicalDeviceOpacityMicromapPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44139,6 +46301,8 @@ pub struct MicromapVersionInfoEXT {
     pub p_next: *const c_void,
     pub p_version_data: *const u8,
 }
+unsafe impl Send for MicromapVersionInfoEXT {}
+unsafe impl Sync for MicromapVersionInfoEXT {}
 impl Default for MicromapVersionInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44173,6 +46337,8 @@ pub struct CopyMicromapToMemoryInfoEXT {
     pub dst: DeviceOrHostAddressKHR,
     pub mode: CopyMicromapModeEXT,
 }
+unsafe impl Send for CopyMicromapToMemoryInfoEXT {}
+unsafe impl Sync for CopyMicromapToMemoryInfoEXT {}
 impl Default for CopyMicromapToMemoryInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44209,6 +46375,8 @@ pub struct CopyMemoryToMicromapInfoEXT {
     pub dst: MicromapEXT,
     pub mode: CopyMicromapModeEXT,
 }
+unsafe impl Send for CopyMemoryToMicromapInfoEXT {}
+unsafe impl Sync for CopyMemoryToMicromapInfoEXT {}
 impl Default for CopyMemoryToMicromapInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44245,6 +46413,8 @@ pub struct CopyMicromapInfoEXT {
     pub dst: MicromapEXT,
     pub mode: CopyMicromapModeEXT,
 }
+unsafe impl Send for CopyMicromapInfoEXT {}
+unsafe impl Sync for CopyMicromapInfoEXT {}
 impl Default for CopyMicromapInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44281,6 +46451,8 @@ pub struct MicromapBuildSizesInfoEXT {
     pub build_scratch_size: DeviceSize,
     pub discardable: Bool32,
 }
+unsafe impl Send for MicromapBuildSizesInfoEXT {}
+unsafe impl Sync for MicromapBuildSizesInfoEXT {}
 impl Default for MicromapBuildSizesInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44329,6 +46501,8 @@ pub struct AccelerationStructureTrianglesOpacityMicromapEXT {
     /// Optional
     pub micromap: MicromapEXT,
 }
+unsafe impl Send for AccelerationStructureTrianglesOpacityMicromapEXT {}
+unsafe impl Sync for AccelerationStructureTrianglesOpacityMicromapEXT {}
 impl Default for AccelerationStructureTrianglesOpacityMicromapEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44380,6 +46554,8 @@ pub struct PhysicalDeviceDisplacementMicromapFeaturesNV {
     pub p_next: *mut c_void,
     pub displacement_micromap: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDisplacementMicromapFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceDisplacementMicromapFeaturesNV {}
 impl Default for PhysicalDeviceDisplacementMicromapFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -44419,6 +46595,8 @@ pub struct PhysicalDeviceDisplacementMicromapPropertiesNV {
     pub p_next: *mut c_void,
     pub max_displacement_micromap_subdivision_level: u32,
 }
+unsafe impl Send for PhysicalDeviceDisplacementMicromapPropertiesNV {}
+unsafe impl Sync for PhysicalDeviceDisplacementMicromapPropertiesNV {}
 impl Default for PhysicalDeviceDisplacementMicromapPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -44474,6 +46652,8 @@ pub struct AccelerationStructureTrianglesDisplacementMicromapNV {
     /// Optional
     pub micromap: MicromapEXT,
 }
+unsafe impl Send for AccelerationStructureTrianglesDisplacementMicromapNV {}
+unsafe impl Sync for AccelerationStructureTrianglesDisplacementMicromapNV {}
 impl Default for AccelerationStructureTrianglesDisplacementMicromapNV {
     #[inline(always)]
     fn default() -> Self {
@@ -44531,6 +46711,8 @@ pub struct PhysicalDeviceClusterCullingShaderFeaturesHUAWEI {
     pub clusterculling_shader: Bool32,
     pub multiview_cluster_culling_shader: Bool32,
 }
+unsafe impl Send for PhysicalDeviceClusterCullingShaderFeaturesHUAWEI {}
+unsafe impl Sync for PhysicalDeviceClusterCullingShaderFeaturesHUAWEI {}
 impl Default for PhysicalDeviceClusterCullingShaderFeaturesHUAWEI {
     #[inline(always)]
     fn default() -> Self {
@@ -44573,6 +46755,8 @@ pub struct PhysicalDeviceClusterCullingShaderPropertiesHUAWEI {
     pub max_output_cluster_count: u32,
     pub indirect_buffer_offset_alignment: DeviceSize,
 }
+unsafe impl Send for PhysicalDeviceClusterCullingShaderPropertiesHUAWEI {}
+unsafe impl Sync for PhysicalDeviceClusterCullingShaderPropertiesHUAWEI {}
 impl Default for PhysicalDeviceClusterCullingShaderPropertiesHUAWEI {
     #[inline(always)]
     fn default() -> Self {
@@ -44614,6 +46798,8 @@ pub struct PhysicalDeviceClusterCullingShaderVrsFeaturesHUAWEI {
     pub p_next: *mut c_void,
     pub cluster_shading_rate: Bool32,
 }
+unsafe impl Send for PhysicalDeviceClusterCullingShaderVrsFeaturesHUAWEI {}
+unsafe impl Sync for PhysicalDeviceClusterCullingShaderVrsFeaturesHUAWEI {}
 impl Default for PhysicalDeviceClusterCullingShaderVrsFeaturesHUAWEI {
     #[inline(always)]
     fn default() -> Self {
@@ -44654,6 +46840,8 @@ pub struct PhysicalDeviceBorderColorSwizzleFeaturesEXT {
     pub border_color_swizzle: Bool32,
     pub border_color_swizzle_from_image: Bool32,
 }
+unsafe impl Send for PhysicalDeviceBorderColorSwizzleFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceBorderColorSwizzleFeaturesEXT {}
 impl Default for PhysicalDeviceBorderColorSwizzleFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44692,6 +46880,8 @@ pub struct SamplerBorderColorComponentMappingCreateInfoEXT {
     pub components: ComponentMapping,
     pub srgb: Bool32,
 }
+unsafe impl Send for SamplerBorderColorComponentMappingCreateInfoEXT {}
+unsafe impl Sync for SamplerBorderColorComponentMappingCreateInfoEXT {}
 impl Default for SamplerBorderColorComponentMappingCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44729,6 +46919,8 @@ pub struct PhysicalDevicePageableDeviceLocalMemoryFeaturesEXT {
     pub p_next: *mut c_void,
     pub pageable_device_local_memory: Bool32,
 }
+unsafe impl Send for PhysicalDevicePageableDeviceLocalMemoryFeaturesEXT {}
+unsafe impl Sync for PhysicalDevicePageableDeviceLocalMemoryFeaturesEXT {}
 impl Default for PhysicalDevicePageableDeviceLocalMemoryFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -44772,6 +46964,8 @@ pub struct PhysicalDeviceShaderCorePropertiesARM {
     pub texel_rate: u32,
     pub fma_rate: u32,
 }
+unsafe impl Send for PhysicalDeviceShaderCorePropertiesARM {}
+unsafe impl Sync for PhysicalDeviceShaderCorePropertiesARM {}
 impl Default for PhysicalDeviceShaderCorePropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -44809,6 +47003,8 @@ pub struct DeviceQueueShaderCoreControlCreateInfoARM {
     pub p_next: *mut c_void,
     pub shader_core_count: u32,
 }
+unsafe impl Send for DeviceQueueShaderCoreControlCreateInfoARM {}
+unsafe impl Sync for DeviceQueueShaderCoreControlCreateInfoARM {}
 impl Default for DeviceQueueShaderCoreControlCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -44846,6 +47042,8 @@ pub struct PhysicalDeviceSchedulingControlsFeaturesARM {
     pub p_next: *mut c_void,
     pub scheduling_controls: Bool32,
 }
+unsafe impl Send for PhysicalDeviceSchedulingControlsFeaturesARM {}
+unsafe impl Sync for PhysicalDeviceSchedulingControlsFeaturesARM {}
 impl Default for PhysicalDeviceSchedulingControlsFeaturesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -44884,6 +47082,8 @@ pub struct PhysicalDeviceSchedulingControlsPropertiesARM {
     pub p_next: *mut c_void,
     pub scheduling_controls_flags: PhysicalDeviceSchedulingControlsFlagsARM,
 }
+unsafe impl Send for PhysicalDeviceSchedulingControlsPropertiesARM {}
+unsafe impl Sync for PhysicalDeviceSchedulingControlsPropertiesARM {}
 impl Default for PhysicalDeviceSchedulingControlsPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -44922,6 +47122,8 @@ pub struct DispatchParametersARM {
     /// Optional
     pub max_warps_per_shader_core: u32,
 }
+unsafe impl Send for DispatchParametersARM {}
+unsafe impl Sync for DispatchParametersARM {}
 impl Default for DispatchParametersARM {
     #[inline(always)]
     fn default() -> Self {
@@ -44961,6 +47163,8 @@ pub struct PhysicalDeviceSchedulingControlsDispatchParametersPropertiesARM {
     pub scheduling_controls_max_queued_batches_count: u32,
     pub scheduling_controls_max_work_group_batch_size: u32,
 }
+unsafe impl Send for PhysicalDeviceSchedulingControlsDispatchParametersPropertiesARM {}
+unsafe impl Sync for PhysicalDeviceSchedulingControlsDispatchParametersPropertiesARM {}
 impl Default for PhysicalDeviceSchedulingControlsDispatchParametersPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -45002,6 +47206,8 @@ pub struct PhysicalDeviceImageSlicedViewOf3DFeaturesEXT {
     pub p_next: *mut c_void,
     pub image_sliced_view_of_3_d: Bool32,
 }
+unsafe impl Send for PhysicalDeviceImageSlicedViewOf3DFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceImageSlicedViewOf3DFeaturesEXT {}
 impl Default for PhysicalDeviceImageSlicedViewOf3DFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -45039,6 +47245,8 @@ pub struct ImageViewSlicedCreateInfoEXT {
     pub slice_offset: u32,
     pub slice_count: u32,
 }
+unsafe impl Send for ImageViewSlicedCreateInfoEXT {}
+unsafe impl Sync for ImageViewSlicedCreateInfoEXT {}
 impl Default for ImageViewSlicedCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -45075,6 +47283,8 @@ pub struct PhysicalDeviceDescriptorSetHostMappingFeaturesVALVE {
     pub p_next: *mut c_void,
     pub descriptor_set_host_mapping: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDescriptorSetHostMappingFeaturesVALVE {}
+unsafe impl Sync for PhysicalDeviceDescriptorSetHostMappingFeaturesVALVE {}
 impl Default for PhysicalDeviceDescriptorSetHostMappingFeaturesVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -45113,6 +47323,8 @@ pub struct DescriptorSetBindingReferenceVALVE {
     pub descriptor_set_layout: DescriptorSetLayout,
     pub binding: u32,
 }
+unsafe impl Send for DescriptorSetBindingReferenceVALVE {}
+unsafe impl Sync for DescriptorSetBindingReferenceVALVE {}
 impl Default for DescriptorSetBindingReferenceVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -45146,6 +47358,8 @@ pub struct DescriptorSetLayoutHostMappingInfoVALVE {
     pub descriptor_offset: usize,
     pub descriptor_size: u32,
 }
+unsafe impl Send for DescriptorSetLayoutHostMappingInfoVALVE {}
+unsafe impl Sync for DescriptorSetLayoutHostMappingInfoVALVE {}
 impl Default for DescriptorSetLayoutHostMappingInfoVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -45182,6 +47396,8 @@ pub struct PhysicalDeviceNonSeamlessCubeMapFeaturesEXT {
     pub p_next: *mut c_void,
     pub non_seamless_cube_map: Bool32,
 }
+unsafe impl Send for PhysicalDeviceNonSeamlessCubeMapFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceNonSeamlessCubeMapFeaturesEXT {}
 impl Default for PhysicalDeviceNonSeamlessCubeMapFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -45219,6 +47435,8 @@ pub struct PhysicalDeviceRenderPassStripedFeaturesARM {
     pub p_next: *mut c_void,
     pub render_pass_striped: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRenderPassStripedFeaturesARM {}
+unsafe impl Sync for PhysicalDeviceRenderPassStripedFeaturesARM {}
 impl Default for PhysicalDeviceRenderPassStripedFeaturesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -45258,6 +47476,8 @@ pub struct PhysicalDeviceRenderPassStripedPropertiesARM {
     pub render_pass_stripe_granularity: Extent2D,
     pub max_render_pass_stripes: u32,
 }
+unsafe impl Send for PhysicalDeviceRenderPassStripedPropertiesARM {}
+unsafe impl Sync for PhysicalDeviceRenderPassStripedPropertiesARM {}
 impl Default for PhysicalDeviceRenderPassStripedPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -45292,6 +47512,8 @@ pub struct RenderPassStripeInfoARM {
     pub p_next: *const c_void,
     pub stripe_area: Rect2D,
 }
+unsafe impl Send for RenderPassStripeInfoARM {}
+unsafe impl Sync for RenderPassStripeInfoARM {}
 impl Default for RenderPassStripeInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -45327,6 +47549,8 @@ pub struct RenderPassStripeBeginInfoARM {
     pub stripe_info_count: u32,
     pub p_stripe_infos: *const RenderPassStripeInfoARM,
 }
+unsafe impl Send for RenderPassStripeBeginInfoARM {}
+unsafe impl Sync for RenderPassStripeBeginInfoARM {}
 impl Default for RenderPassStripeBeginInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -45364,6 +47588,8 @@ pub struct RenderPassStripeSubmitInfoARM {
     pub stripe_semaphore_info_count: u32,
     pub p_stripe_semaphore_infos: *const SemaphoreSubmitInfo,
 }
+unsafe impl Send for RenderPassStripeSubmitInfoARM {}
+unsafe impl Sync for RenderPassStripeSubmitInfoARM {}
 impl Default for RenderPassStripeSubmitInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -45401,6 +47627,8 @@ pub struct PhysicalDeviceFragmentDensityMapOffsetFeaturesEXT {
     pub p_next: *mut c_void,
     pub fragment_density_map_offset: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFragmentDensityMapOffsetFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceFragmentDensityMapOffsetFeaturesEXT {}
 impl Default for PhysicalDeviceFragmentDensityMapOffsetFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -45445,6 +47673,8 @@ pub struct PhysicalDeviceFragmentDensityMapOffsetPropertiesEXT {
     pub p_next: *mut c_void,
     pub fragment_density_offset_granularity: Extent2D,
 }
+unsafe impl Send for PhysicalDeviceFragmentDensityMapOffsetPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceFragmentDensityMapOffsetPropertiesEXT {}
 impl Default for PhysicalDeviceFragmentDensityMapOffsetPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -45492,6 +47722,8 @@ pub struct RenderPassFragmentDensityMapOffsetEndInfoEXT {
     pub fragment_density_offset_count: u32,
     pub p_fragment_density_offsets: *const Offset2D,
 }
+unsafe impl Send for RenderPassFragmentDensityMapOffsetEndInfoEXT {}
+unsafe impl Sync for RenderPassFragmentDensityMapOffsetEndInfoEXT {}
 impl Default for RenderPassFragmentDensityMapOffsetEndInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -45535,6 +47767,8 @@ pub struct PhysicalDeviceCopyMemoryIndirectFeaturesNV {
     pub p_next: *mut c_void,
     pub indirect_copy: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCopyMemoryIndirectFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceCopyMemoryIndirectFeaturesNV {}
 impl Default for PhysicalDeviceCopyMemoryIndirectFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -45571,6 +47805,8 @@ pub struct DecompressMemoryRegionNV {
     pub decompressed_size: DeviceSize,
     pub decompression_method: MemoryDecompressionMethodFlagsEXT,
 }
+unsafe impl Send for DecompressMemoryRegionNV {}
+unsafe impl Sync for DecompressMemoryRegionNV {}
 impl Default for DecompressMemoryRegionNV {
     #[inline(always)]
     fn default() -> Self {
@@ -45605,6 +47841,8 @@ pub struct PhysicalDeviceMemoryDecompressionFeaturesEXT {
     pub p_next: *mut c_void,
     pub memory_decompression: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMemoryDecompressionFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceMemoryDecompressionFeaturesEXT {}
 impl Default for PhysicalDeviceMemoryDecompressionFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -45649,6 +47887,8 @@ pub struct PhysicalDeviceMemoryDecompressionPropertiesEXT {
     pub decompression_methods: MemoryDecompressionMethodFlagsEXT,
     pub max_decompression_indirect_count: u64,
 }
+unsafe impl Send for PhysicalDeviceMemoryDecompressionPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceMemoryDecompressionPropertiesEXT {}
 impl Default for PhysicalDeviceMemoryDecompressionPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -45693,6 +47933,8 @@ pub struct PhysicalDeviceDeviceGeneratedCommandsComputeFeaturesNV {
     pub device_generated_compute_pipelines: Bool32,
     pub device_generated_compute_capture_replay: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDeviceGeneratedCommandsComputeFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceDeviceGeneratedCommandsComputeFeaturesNV {}
 impl Default for PhysicalDeviceDeviceGeneratedCommandsComputeFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -45737,6 +47979,8 @@ pub struct ComputePipelineIndirectBufferInfoNV {
     /// Optional
     pub pipeline_device_address_capture_replay: DeviceAddress,
 }
+unsafe impl Send for ComputePipelineIndirectBufferInfoNV {}
+unsafe impl Sync for ComputePipelineIndirectBufferInfoNV {}
 impl Default for ComputePipelineIndirectBufferInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -45772,6 +48016,8 @@ pub struct PipelineIndirectDeviceAddressInfoNV {
     pub pipeline_bind_point: PipelineBindPoint,
     pub pipeline: Pipeline,
 }
+unsafe impl Send for PipelineIndirectDeviceAddressInfoNV {}
+unsafe impl Sync for PipelineIndirectDeviceAddressInfoNV {}
 impl Default for PipelineIndirectDeviceAddressInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -45801,6 +48047,8 @@ unsafe impl Extendable for PipelineIndirectDeviceAddressInfoNV {
 pub struct BindPipelineIndirectCommandNV {
     pub pipeline_address: DeviceAddress,
 }
+unsafe impl Send for BindPipelineIndirectCommandNV {}
+unsafe impl Sync for BindPipelineIndirectCommandNV {}
 impl Default for BindPipelineIndirectCommandNV {
     #[inline(always)]
     fn default() -> Self {
@@ -45831,6 +48079,8 @@ pub struct PhysicalDeviceRayTracingLinearSweptSpheresFeaturesNV {
     pub spheres: Bool32,
     pub linear_swept_spheres: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRayTracingLinearSweptSpheresFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceRayTracingLinearSweptSpheresFeaturesNV {}
 impl Default for PhysicalDeviceRayTracingLinearSweptSpheresFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -45881,6 +48131,8 @@ pub struct AccelerationStructureGeometryLinearSweptSpheresDataNV {
     pub indexing_mode: RayTracingLssIndexingModeNV,
     pub end_caps_mode: RayTracingLssPrimitiveEndCapsModeNV,
 }
+unsafe impl Send for AccelerationStructureGeometryLinearSweptSpheresDataNV {}
+unsafe impl Sync for AccelerationStructureGeometryLinearSweptSpheresDataNV {}
 impl Default for AccelerationStructureGeometryLinearSweptSpheresDataNV {
     #[inline(always)]
     fn default() -> Self {
@@ -45937,6 +48189,8 @@ pub struct AccelerationStructureGeometrySpheresDataNV {
     pub index_data: DeviceOrHostAddressConstKHR,
     pub index_stride: DeviceSize,
 }
+unsafe impl Send for AccelerationStructureGeometrySpheresDataNV {}
+unsafe impl Sync for AccelerationStructureGeometrySpheresDataNV {}
 impl Default for AccelerationStructureGeometrySpheresDataNV {
     #[inline(always)]
     fn default() -> Self {
@@ -45984,6 +48238,8 @@ pub struct PhysicalDeviceLinearColorAttachmentFeaturesNV {
     pub p_next: *mut c_void,
     pub linear_color_attachment: Bool32,
 }
+unsafe impl Send for PhysicalDeviceLinearColorAttachmentFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceLinearColorAttachmentFeaturesNV {}
 impl Default for PhysicalDeviceLinearColorAttachmentFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -46021,6 +48277,8 @@ pub struct PhysicalDeviceImageCompressionControlSwapchainFeaturesEXT {
     pub p_next: *mut c_void,
     pub image_compression_control_swapchain: Bool32,
 }
+unsafe impl Send for PhysicalDeviceImageCompressionControlSwapchainFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceImageCompressionControlSwapchainFeaturesEXT {}
 impl Default for PhysicalDeviceImageCompressionControlSwapchainFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46065,6 +48323,8 @@ pub struct ImageViewSampleWeightCreateInfoQCOM {
     pub filter_size: Extent2D,
     pub num_phases: u32,
 }
+unsafe impl Send for ImageViewSampleWeightCreateInfoQCOM {}
+unsafe impl Sync for ImageViewSampleWeightCreateInfoQCOM {}
 impl Default for ImageViewSampleWeightCreateInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -46104,6 +48364,8 @@ pub struct PhysicalDeviceImageProcessingFeaturesQCOM {
     pub texture_box_filter: Bool32,
     pub texture_block_match: Bool32,
 }
+unsafe impl Send for PhysicalDeviceImageProcessingFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceImageProcessingFeaturesQCOM {}
 impl Default for PhysicalDeviceImageProcessingFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -46151,6 +48413,8 @@ pub struct PhysicalDeviceImageProcessingPropertiesQCOM {
     /// Optional
     pub max_box_filter_block_size: Extent2D,
 }
+unsafe impl Send for PhysicalDeviceImageProcessingPropertiesQCOM {}
+unsafe impl Sync for PhysicalDeviceImageProcessingPropertiesQCOM {}
 impl Default for PhysicalDeviceImageProcessingPropertiesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -46192,6 +48456,8 @@ pub struct PhysicalDeviceNestedCommandBufferFeaturesEXT {
     pub nested_command_buffer_rendering: Bool32,
     pub nested_command_buffer_simultaneous_use: Bool32,
 }
+unsafe impl Send for PhysicalDeviceNestedCommandBufferFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceNestedCommandBufferFeaturesEXT {}
 impl Default for PhysicalDeviceNestedCommandBufferFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46232,6 +48498,8 @@ pub struct PhysicalDeviceNestedCommandBufferPropertiesEXT {
     pub p_next: *mut c_void,
     pub max_command_buffer_nesting_level: u32,
 }
+unsafe impl Send for PhysicalDeviceNestedCommandBufferPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceNestedCommandBufferPropertiesEXT {}
 impl Default for PhysicalDeviceNestedCommandBufferPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46269,6 +48537,8 @@ pub struct NativeBufferUsageOHOS {
     pub p_next: *mut c_void,
     pub ohos_native_buffer_usage: u64,
 }
+unsafe impl Send for NativeBufferUsageOHOS {}
+unsafe impl Sync for NativeBufferUsageOHOS {}
 impl Default for NativeBufferUsageOHOS {
     #[inline(always)]
     fn default() -> Self {
@@ -46306,6 +48576,8 @@ pub struct NativeBufferPropertiesOHOS {
     pub allocation_size: DeviceSize,
     pub memory_type_bits: u32,
 }
+unsafe impl Send for NativeBufferPropertiesOHOS {}
+unsafe impl Sync for NativeBufferPropertiesOHOS {}
 impl Default for NativeBufferPropertiesOHOS {
     #[inline(always)]
     fn default() -> Self {
@@ -46349,6 +48621,8 @@ pub struct NativeBufferFormatPropertiesOHOS {
     pub suggested_x_chroma_offset: ChromaLocation,
     pub suggested_y_chroma_offset: ChromaLocation,
 }
+unsafe impl Send for NativeBufferFormatPropertiesOHOS {}
+unsafe impl Sync for NativeBufferFormatPropertiesOHOS {}
 impl Default for NativeBufferFormatPropertiesOHOS {
     #[inline(always)]
     fn default() -> Self {
@@ -46390,6 +48664,8 @@ pub struct ImportNativeBufferInfoOHOS {
     pub p_next: *const c_void,
     pub buffer: *mut OH_NativeBuffer,
 }
+unsafe impl Send for ImportNativeBufferInfoOHOS {}
+unsafe impl Sync for ImportNativeBufferInfoOHOS {}
 impl Default for ImportNativeBufferInfoOHOS {
     #[inline(always)]
     fn default() -> Self {
@@ -46422,6 +48698,8 @@ pub struct MemoryGetNativeBufferInfoOHOS {
     pub p_next: *const c_void,
     pub memory: DeviceMemory,
 }
+unsafe impl Send for MemoryGetNativeBufferInfoOHOS {}
+unsafe impl Sync for MemoryGetNativeBufferInfoOHOS {}
 impl Default for MemoryGetNativeBufferInfoOHOS {
     #[inline(always)]
     fn default() -> Self {
@@ -46459,6 +48737,8 @@ pub struct ExternalFormatOHOS {
     pub p_next: *mut c_void,
     pub external_format: u64,
 }
+unsafe impl Send for ExternalFormatOHOS {}
+unsafe impl Sync for ExternalFormatOHOS {}
 impl Default for ExternalFormatOHOS {
     #[inline(always)]
     fn default() -> Self {
@@ -46500,6 +48780,8 @@ pub struct ExternalMemoryAcquireUnmodifiedEXT {
     pub p_next: *const c_void,
     pub acquire_unmodified_memory: Bool32,
 }
+unsafe impl Send for ExternalMemoryAcquireUnmodifiedEXT {}
+unsafe impl Sync for ExternalMemoryAcquireUnmodifiedEXT {}
 impl Default for ExternalMemoryAcquireUnmodifiedEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46568,6 +48850,8 @@ pub struct PhysicalDeviceExtendedDynamicState3FeaturesEXT {
     pub extended_dynamic_state_3_representative_fragment_test_enable: Bool32,
     pub extended_dynamic_state_3_shading_rate_image_enable: Bool32,
 }
+unsafe impl Send for PhysicalDeviceExtendedDynamicState3FeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceExtendedDynamicState3FeaturesEXT {}
 impl Default for PhysicalDeviceExtendedDynamicState3FeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46636,6 +48920,8 @@ pub struct PhysicalDeviceExtendedDynamicState3PropertiesEXT {
     pub p_next: *mut c_void,
     pub dynamic_primitive_topology_unrestricted: Bool32,
 }
+unsafe impl Send for PhysicalDeviceExtendedDynamicState3PropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceExtendedDynamicState3PropertiesEXT {}
 impl Default for PhysicalDeviceExtendedDynamicState3PropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46675,6 +48961,8 @@ pub struct ColorBlendEquationEXT {
     pub dst_alpha_blend_factor: BlendFactor,
     pub alpha_blend_op: BlendOp,
 }
+unsafe impl Send for ColorBlendEquationEXT {}
+unsafe impl Sync for ColorBlendEquationEXT {}
 impl Default for ColorBlendEquationEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46708,6 +48996,8 @@ pub struct ColorBlendAdvancedEXT {
     pub blend_overlap: BlendOverlapEXT,
     pub clamp_results: Bool32,
 }
+unsafe impl Send for ColorBlendAdvancedEXT {}
+unsafe impl Sync for ColorBlendAdvancedEXT {}
 impl Default for ColorBlendAdvancedEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46741,6 +49031,8 @@ pub struct PhysicalDeviceSubpassMergeFeedbackFeaturesEXT {
     pub p_next: *mut c_void,
     pub subpass_merge_feedback: Bool32,
 }
+unsafe impl Send for PhysicalDeviceSubpassMergeFeedbackFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceSubpassMergeFeedbackFeaturesEXT {}
 impl Default for PhysicalDeviceSubpassMergeFeedbackFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46778,6 +49070,8 @@ pub struct RenderPassCreationControlEXT {
     pub p_next: *const c_void,
     pub disallow_merging: Bool32,
 }
+unsafe impl Send for RenderPassCreationControlEXT {}
+unsafe impl Sync for RenderPassCreationControlEXT {}
 impl Default for RenderPassCreationControlEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46810,6 +49104,8 @@ unsafe impl Extends<SubpassDescription2> for RenderPassCreationControlEXT {}
 pub struct RenderPassCreationFeedbackInfoEXT {
     pub post_merge_subpass_count: u32,
 }
+unsafe impl Send for RenderPassCreationFeedbackInfoEXT {}
+unsafe impl Sync for RenderPassCreationFeedbackInfoEXT {}
 impl Default for RenderPassCreationFeedbackInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46838,6 +49134,8 @@ pub struct RenderPassCreationFeedbackCreateInfoEXT {
     pub p_next: *const c_void,
     pub p_render_pass_feedback: *mut RenderPassCreationFeedbackInfoEXT,
 }
+unsafe impl Send for RenderPassCreationFeedbackCreateInfoEXT {}
+unsafe impl Sync for RenderPassCreationFeedbackCreateInfoEXT {}
 impl Default for RenderPassCreationFeedbackCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46873,6 +49171,8 @@ pub struct RenderPassSubpassFeedbackInfoEXT {
     pub description: [c_char; VK_MAX_DESCRIPTION_SIZE as usize],
     pub post_merge_index: u32,
 }
+unsafe impl Send for RenderPassSubpassFeedbackInfoEXT {}
+unsafe impl Sync for RenderPassSubpassFeedbackInfoEXT {}
 impl Default for RenderPassSubpassFeedbackInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46903,6 +49203,8 @@ pub struct RenderPassSubpassFeedbackCreateInfoEXT {
     pub p_next: *const c_void,
     pub p_subpass_feedback: *mut RenderPassSubpassFeedbackInfoEXT,
 }
+unsafe impl Send for RenderPassSubpassFeedbackCreateInfoEXT {}
+unsafe impl Sync for RenderPassSubpassFeedbackCreateInfoEXT {}
 impl Default for RenderPassSubpassFeedbackCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -46937,6 +49239,8 @@ pub struct DirectDriverLoadingInfoLUNARG {
     pub flags: DirectDriverLoadingFlagsLUNARG,
     pub pfn_get_instance_proc_addr: Option<FnGetInstanceProcAddrLUNARG>,
 }
+unsafe impl Send for DirectDriverLoadingInfoLUNARG {}
+unsafe impl Sync for DirectDriverLoadingInfoLUNARG {}
 impl Default for DirectDriverLoadingInfoLUNARG {
     #[inline(always)]
     fn default() -> Self {
@@ -46973,6 +49277,8 @@ pub struct DirectDriverLoadingListLUNARG {
     pub driver_count: u32,
     pub p_drivers: *const DirectDriverLoadingInfoLUNARG,
 }
+unsafe impl Send for DirectDriverLoadingListLUNARG {}
+unsafe impl Sync for DirectDriverLoadingListLUNARG {}
 impl Default for DirectDriverLoadingListLUNARG {
     #[inline(always)]
     fn default() -> Self {
@@ -47016,6 +49322,8 @@ pub struct TensorDescriptionARM {
     pub p_strides: *const i64,
     pub usage: TensorUsageFlagsARM,
 }
+unsafe impl Send for TensorDescriptionARM {}
+unsafe impl Sync for TensorDescriptionARM {}
 impl Default for TensorDescriptionARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47065,6 +49373,8 @@ pub struct TensorCreateInfoARM {
     pub queue_family_index_count: u32,
     pub p_queue_family_indices: *const u32,
 }
+unsafe impl Send for TensorCreateInfoARM {}
+unsafe impl Sync for TensorCreateInfoARM {}
 impl Default for TensorCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47100,6 +49410,8 @@ pub struct TensorMemoryRequirementsInfoARM {
     pub p_next: *const c_void,
     pub tensor: TensorARM,
 }
+unsafe impl Send for TensorMemoryRequirementsInfoARM {}
+unsafe impl Sync for TensorMemoryRequirementsInfoARM {}
 impl Default for TensorMemoryRequirementsInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47133,6 +49445,8 @@ pub struct BindTensorMemoryInfoARM {
     pub memory: DeviceMemory,
     pub memory_offset: DeviceSize,
 }
+unsafe impl Send for BindTensorMemoryInfoARM {}
+unsafe impl Sync for BindTensorMemoryInfoARM {}
 impl Default for BindTensorMemoryInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47169,6 +49483,8 @@ pub struct WriteDescriptorSetTensorARM {
     pub tensor_view_count: u32,
     pub p_tensor_views: *const TensorViewARM,
 }
+unsafe impl Send for WriteDescriptorSetTensorARM {}
+unsafe impl Sync for WriteDescriptorSetTensorARM {}
 impl Default for WriteDescriptorSetTensorARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47207,6 +49523,8 @@ pub struct TensorFormatPropertiesARM {
     pub optimal_tiling_tensor_features: FormatFeatureFlags2,
     pub linear_tiling_tensor_features: FormatFeatureFlags2,
 }
+unsafe impl Send for TensorFormatPropertiesARM {}
+unsafe impl Sync for TensorFormatPropertiesARM {}
 impl Default for TensorFormatPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47256,6 +49574,8 @@ pub struct PhysicalDeviceTensorPropertiesARM {
     pub shader_storage_tensor_array_non_uniform_indexing_native: Bool32,
     pub shader_tensor_supported_stages: ShaderStageFlags,
 }
+unsafe impl Send for PhysicalDeviceTensorPropertiesARM {}
+unsafe impl Sync for PhysicalDeviceTensorPropertiesARM {}
 impl Default for PhysicalDeviceTensorPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47312,6 +49632,8 @@ pub struct TensorMemoryBarrierARM {
     pub dst_queue_family_index: u32,
     pub tensor: TensorARM,
 }
+unsafe impl Send for TensorMemoryBarrierARM {}
+unsafe impl Sync for TensorMemoryBarrierARM {}
 impl Default for TensorMemoryBarrierARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47353,6 +49675,8 @@ pub struct TensorDependencyInfoARM {
     pub tensor_memory_barrier_count: u32,
     pub p_tensor_memory_barriers: *const TensorMemoryBarrierARM,
 }
+unsafe impl Send for TensorDependencyInfoARM {}
+unsafe impl Sync for TensorDependencyInfoARM {}
 impl Default for TensorDependencyInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47394,6 +49718,8 @@ pub struct PhysicalDeviceTensorFeaturesARM {
     pub descriptor_binding_storage_tensor_update_after_bind: Bool32,
     pub tensors: Bool32,
 }
+unsafe impl Send for PhysicalDeviceTensorFeaturesARM {}
+unsafe impl Sync for PhysicalDeviceTensorFeaturesARM {}
 impl Default for PhysicalDeviceTensorFeaturesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47432,6 +49758,8 @@ pub struct DeviceTensorMemoryRequirementsARM {
     pub p_next: *const c_void,
     pub p_create_info: *const TensorCreateInfoARM,
 }
+unsafe impl Send for DeviceTensorMemoryRequirementsARM {}
+unsafe impl Sync for DeviceTensorMemoryRequirementsARM {}
 impl Default for DeviceTensorMemoryRequirementsARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47470,6 +49798,8 @@ pub struct TensorCopyARM {
     /// Optional
     pub p_extent: *const u64,
 }
+unsafe impl Send for TensorCopyARM {}
+unsafe impl Sync for TensorCopyARM {}
 impl Default for TensorCopyARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47507,6 +49837,8 @@ pub struct CopyTensorInfoARM {
     pub region_count: u32,
     pub p_regions: *const TensorCopyARM,
 }
+unsafe impl Send for CopyTensorInfoARM {}
+unsafe impl Sync for CopyTensorInfoARM {}
 impl Default for CopyTensorInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47543,6 +49875,8 @@ pub struct MemoryDedicatedAllocateInfoTensorARM {
     pub p_next: *const c_void,
     pub tensor: TensorARM,
 }
+unsafe impl Send for MemoryDedicatedAllocateInfoTensorARM {}
+unsafe impl Sync for MemoryDedicatedAllocateInfoTensorARM {}
 impl Default for MemoryDedicatedAllocateInfoTensorARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47578,6 +49912,8 @@ pub struct PhysicalDeviceExternalTensorInfoARM {
     pub p_description: *const TensorDescriptionARM,
     pub handle_type: ExternalMemoryHandleTypeFlag,
 }
+unsafe impl Send for PhysicalDeviceExternalTensorInfoARM {}
+unsafe impl Sync for PhysicalDeviceExternalTensorInfoARM {}
 impl Default for PhysicalDeviceExternalTensorInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47611,6 +49947,8 @@ pub struct ExternalTensorPropertiesARM {
     pub p_next: *const c_void,
     pub external_memory_properties: ExternalMemoryProperties,
 }
+unsafe impl Send for ExternalTensorPropertiesARM {}
+unsafe impl Sync for ExternalTensorPropertiesARM {}
 impl Default for ExternalTensorPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47645,6 +49983,8 @@ pub struct ExternalMemoryTensorCreateInfoARM {
     /// Optional
     pub handle_types: ExternalMemoryHandleTypeFlags,
 }
+unsafe impl Send for ExternalMemoryTensorCreateInfoARM {}
+unsafe impl Sync for ExternalMemoryTensorCreateInfoARM {}
 impl Default for ExternalMemoryTensorCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47680,6 +50020,8 @@ pub struct PhysicalDeviceDescriptorBufferTensorFeaturesARM {
     pub p_next: *mut c_void,
     pub descriptor_buffer_tensor_descriptors: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDescriptorBufferTensorFeaturesARM {}
+unsafe impl Sync for PhysicalDeviceDescriptorBufferTensorFeaturesARM {}
 impl Default for PhysicalDeviceDescriptorBufferTensorFeaturesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47718,6 +50060,8 @@ pub struct PhysicalDeviceDescriptorBufferTensorPropertiesARM {
     pub tensor_view_capture_replay_descriptor_data_size: usize,
     pub tensor_descriptor_size: usize,
 }
+unsafe impl Send for PhysicalDeviceDescriptorBufferTensorPropertiesARM {}
+unsafe impl Sync for PhysicalDeviceDescriptorBufferTensorPropertiesARM {}
 impl Default for PhysicalDeviceDescriptorBufferTensorPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47759,6 +50103,8 @@ pub struct DescriptorGetTensorInfoARM {
     /// Optional
     pub tensor_view: TensorViewARM,
 }
+unsafe impl Send for DescriptorGetTensorInfoARM {}
+unsafe impl Sync for DescriptorGetTensorInfoARM {}
 impl Default for DescriptorGetTensorInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47791,6 +50137,8 @@ pub struct TensorCaptureDescriptorDataInfoARM {
     pub p_next: *const c_void,
     pub tensor: TensorARM,
 }
+unsafe impl Send for TensorCaptureDescriptorDataInfoARM {}
+unsafe impl Sync for TensorCaptureDescriptorDataInfoARM {}
 impl Default for TensorCaptureDescriptorDataInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47822,6 +50170,8 @@ pub struct TensorViewCaptureDescriptorDataInfoARM {
     pub p_next: *const c_void,
     pub tensor_view: TensorViewARM,
 }
+unsafe impl Send for TensorViewCaptureDescriptorDataInfoARM {}
+unsafe impl Sync for TensorViewCaptureDescriptorDataInfoARM {}
 impl Default for TensorViewCaptureDescriptorDataInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47860,6 +50210,8 @@ pub struct FrameBoundaryTensorsARM {
     pub tensor_count: u32,
     pub p_tensors: *const TensorARM,
 }
+unsafe impl Send for FrameBoundaryTensorsARM {}
+unsafe impl Sync for FrameBoundaryTensorsARM {}
 impl Default for FrameBoundaryTensorsARM {
     #[inline(always)]
     fn default() -> Self {
@@ -47899,6 +50251,8 @@ pub struct PhysicalDeviceShaderModuleIdentifierFeaturesEXT {
     pub p_next: *mut c_void,
     pub shader_module_identifier: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderModuleIdentifierFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderModuleIdentifierFeaturesEXT {}
 impl Default for PhysicalDeviceShaderModuleIdentifierFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -47937,6 +50291,8 @@ pub struct PhysicalDeviceShaderModuleIdentifierPropertiesEXT {
     pub p_next: *mut c_void,
     pub shader_module_identifier_algorithm_uuid: [u8; VK_UUID_SIZE as usize],
 }
+unsafe impl Send for PhysicalDeviceShaderModuleIdentifierPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderModuleIdentifierPropertiesEXT {}
 impl Default for PhysicalDeviceShaderModuleIdentifierPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -47977,6 +50333,8 @@ pub struct PipelineShaderStageModuleIdentifierCreateInfoEXT {
     pub identifier_size: u32,
     pub p_identifier: *const u8,
 }
+unsafe impl Send for PipelineShaderStageModuleIdentifierCreateInfoEXT {}
+unsafe impl Sync for PipelineShaderStageModuleIdentifierCreateInfoEXT {}
 impl Default for PipelineShaderStageModuleIdentifierCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -48017,6 +50375,8 @@ pub struct ShaderModuleIdentifierEXT {
     pub identifier_size: u32,
     pub identifier: [u8; VK_MAX_SHADER_MODULE_IDENTIFIER_SIZE_EXT as usize],
 }
+unsafe impl Send for ShaderModuleIdentifierEXT {}
+unsafe impl Sync for ShaderModuleIdentifierEXT {}
 impl Default for ShaderModuleIdentifierEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -48052,6 +50412,8 @@ pub struct PhysicalDeviceOpticalFlowFeaturesNV {
     pub p_next: *mut c_void,
     pub optical_flow: Bool32,
 }
+unsafe impl Send for PhysicalDeviceOpticalFlowFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceOpticalFlowFeaturesNV {}
 impl Default for PhysicalDeviceOpticalFlowFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -48099,6 +50461,8 @@ pub struct PhysicalDeviceOpticalFlowPropertiesNV {
     pub max_height: u32,
     pub max_num_regions_of_interest: u32,
 }
+unsafe impl Send for PhysicalDeviceOpticalFlowPropertiesNV {}
+unsafe impl Sync for PhysicalDeviceOpticalFlowPropertiesNV {}
 impl Default for PhysicalDeviceOpticalFlowPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -48144,6 +50508,8 @@ pub struct OpticalFlowImageFormatInfoNV {
     pub p_next: *const c_void,
     pub usage: OpticalFlowUsageFlagsNV,
 }
+unsafe impl Send for OpticalFlowImageFormatInfoNV {}
+unsafe impl Sync for OpticalFlowImageFormatInfoNV {}
 impl Default for OpticalFlowImageFormatInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -48179,6 +50545,8 @@ pub struct OpticalFlowImageFormatPropertiesNV {
     pub p_next: *mut c_void,
     pub format: Format,
 }
+unsafe impl Send for OpticalFlowImageFormatPropertiesNV {}
+unsafe impl Sync for OpticalFlowImageFormatPropertiesNV {}
 impl Default for OpticalFlowImageFormatPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -48224,6 +50592,8 @@ pub struct OpticalFlowSessionCreateInfoNV {
     /// Optional
     pub flags: OpticalFlowSessionCreateFlagsNV,
 }
+unsafe impl Send for OpticalFlowSessionCreateInfoNV {}
+unsafe impl Sync for OpticalFlowSessionCreateInfoNV {}
 impl Default for OpticalFlowSessionCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -48267,6 +50637,8 @@ pub struct OpticalFlowSessionCreatePrivateDataInfoNV {
     pub size: u32,
     pub p_private_data: *const c_void,
 }
+unsafe impl Send for OpticalFlowSessionCreatePrivateDataInfoNV {}
+unsafe impl Sync for OpticalFlowSessionCreatePrivateDataInfoNV {}
 impl Default for OpticalFlowSessionCreatePrivateDataInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -48306,6 +50678,8 @@ pub struct OpticalFlowExecuteInfoNV {
     pub region_count: u32,
     pub p_regions: *const Rect2D,
 }
+unsafe impl Send for OpticalFlowExecuteInfoNV {}
+unsafe impl Sync for OpticalFlowExecuteInfoNV {}
 impl Default for OpticalFlowExecuteInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -48342,6 +50716,8 @@ pub struct PhysicalDeviceLegacyDitheringFeaturesEXT {
     pub p_next: *mut c_void,
     pub legacy_dithering: Bool32,
 }
+unsafe impl Send for PhysicalDeviceLegacyDitheringFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceLegacyDitheringFeaturesEXT {}
 impl Default for PhysicalDeviceLegacyDitheringFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -48379,6 +50755,8 @@ pub struct PhysicalDeviceExternalFormatResolveFeaturesANDROID {
     pub p_next: *mut c_void,
     pub external_format_resolve: Bool32,
 }
+unsafe impl Send for PhysicalDeviceExternalFormatResolveFeaturesANDROID {}
+unsafe impl Sync for PhysicalDeviceExternalFormatResolveFeaturesANDROID {}
 impl Default for PhysicalDeviceExternalFormatResolveFeaturesANDROID {
     #[inline(always)]
     fn default() -> Self {
@@ -48422,6 +50800,8 @@ pub struct PhysicalDeviceExternalFormatResolvePropertiesANDROID {
     pub external_format_resolve_chroma_offset_x: ChromaLocation,
     pub external_format_resolve_chroma_offset_y: ChromaLocation,
 }
+unsafe impl Send for PhysicalDeviceExternalFormatResolvePropertiesANDROID {}
+unsafe impl Sync for PhysicalDeviceExternalFormatResolvePropertiesANDROID {}
 impl Default for PhysicalDeviceExternalFormatResolvePropertiesANDROID {
     #[inline(always)]
     fn default() -> Self {
@@ -48464,6 +50844,8 @@ pub struct AndroidHardwareBufferFormatResolvePropertiesANDROID {
     pub p_next: *mut c_void,
     pub color_attachment_format: Format,
 }
+unsafe impl Send for AndroidHardwareBufferFormatResolvePropertiesANDROID {}
+unsafe impl Sync for AndroidHardwareBufferFormatResolvePropertiesANDROID {}
 impl Default for AndroidHardwareBufferFormatResolvePropertiesANDROID {
     #[inline(always)]
     fn default() -> Self {
@@ -48503,6 +50885,8 @@ pub struct PhysicalDeviceAntiLagFeaturesAMD {
     pub p_next: *mut c_void,
     pub anti_lag: Bool32,
 }
+unsafe impl Send for PhysicalDeviceAntiLagFeaturesAMD {}
+unsafe impl Sync for PhysicalDeviceAntiLagFeaturesAMD {}
 impl Default for PhysicalDeviceAntiLagFeaturesAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -48537,6 +50921,8 @@ pub struct AntiLagPresentationInfoAMD {
     pub stage: AntiLagStageAMD,
     pub frame_index: u64,
 }
+unsafe impl Send for AntiLagPresentationInfoAMD {}
+unsafe impl Sync for AntiLagPresentationInfoAMD {}
 impl Default for AntiLagPresentationInfoAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -48572,6 +50958,8 @@ pub struct AntiLagDataAMD {
     /// Optional
     pub p_presentation_info: *const AntiLagPresentationInfoAMD,
 }
+unsafe impl Send for AntiLagDataAMD {}
+unsafe impl Sync for AntiLagDataAMD {}
 impl Default for AntiLagDataAMD {
     #[inline(always)]
     fn default() -> Self {
@@ -48608,6 +50996,8 @@ pub struct PhysicalDeviceDenseGeometryFormatFeaturesAMDX {
     pub p_next: *mut c_void,
     pub dense_geometry_format: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDenseGeometryFormatFeaturesAMDX {}
+unsafe impl Sync for PhysicalDeviceDenseGeometryFormatFeaturesAMDX {}
 impl Default for PhysicalDeviceDenseGeometryFormatFeaturesAMDX {
     #[inline(always)]
     fn default() -> Self {
@@ -48653,6 +51043,8 @@ pub struct AccelerationStructureDenseGeometryFormatTrianglesDataAMDX {
     pub max_geometry_index: u32,
     pub format: CompressedTriangleFormatAMDX,
 }
+unsafe impl Send for AccelerationStructureDenseGeometryFormatTrianglesDataAMDX {}
+unsafe impl Sync for AccelerationStructureDenseGeometryFormatTrianglesDataAMDX {}
 impl Default for AccelerationStructureDenseGeometryFormatTrianglesDataAMDX {
     #[inline(always)]
     fn default() -> Self {
@@ -48698,6 +51090,8 @@ pub struct PhysicalDeviceShaderObjectFeaturesEXT {
     pub p_next: *mut c_void,
     pub shader_object: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderObjectFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderObjectFeaturesEXT {}
 impl Default for PhysicalDeviceShaderObjectFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -48736,6 +51130,8 @@ pub struct PhysicalDeviceShaderObjectPropertiesEXT {
     pub shader_binary_uuid: [u8; VK_UUID_SIZE as usize],
     pub shader_binary_version: u32,
 }
+unsafe impl Send for PhysicalDeviceShaderObjectPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderObjectPropertiesEXT {}
 impl Default for PhysicalDeviceShaderObjectPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -48795,6 +51191,8 @@ pub struct ShaderCreateInfoEXT {
     /// Optional
     pub p_specialization_info: *const SpecializationInfo,
 }
+unsafe impl Send for ShaderCreateInfoEXT {}
+unsafe impl Sync for ShaderCreateInfoEXT {}
 impl Default for ShaderCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -48836,6 +51234,8 @@ pub struct DepthClampRangeEXT {
     pub min_depth_clamp: f32,
     pub max_depth_clamp: f32,
 }
+unsafe impl Send for DepthClampRangeEXT {}
+unsafe impl Sync for DepthClampRangeEXT {}
 impl Default for DepthClampRangeEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -48866,6 +51266,8 @@ pub struct PhysicalDeviceTilePropertiesFeaturesQCOM {
     pub p_next: *mut c_void,
     pub tile_properties: Bool32,
 }
+unsafe impl Send for PhysicalDeviceTilePropertiesFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceTilePropertiesFeaturesQCOM {}
 impl Default for PhysicalDeviceTilePropertiesFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -48902,6 +51304,8 @@ pub struct TilePropertiesQCOM {
     pub apron_size: Extent2D,
     pub origin: Offset2D,
 }
+unsafe impl Send for TilePropertiesQCOM {}
+unsafe impl Sync for TilePropertiesQCOM {}
 impl Default for TilePropertiesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -48938,6 +51342,8 @@ pub struct PhysicalDeviceAmigoProfilingFeaturesSEC {
     pub p_next: *mut c_void,
     pub amigo_profiling: Bool32,
 }
+unsafe impl Send for PhysicalDeviceAmigoProfilingFeaturesSEC {}
+unsafe impl Sync for PhysicalDeviceAmigoProfilingFeaturesSEC {}
 impl Default for PhysicalDeviceAmigoProfilingFeaturesSEC {
     #[inline(always)]
     fn default() -> Self {
@@ -48975,6 +51381,8 @@ pub struct AmigoProfilingSubmitInfoSEC {
     pub first_draw_timestamp: u64,
     pub swap_buffer_timestamp: u64,
 }
+unsafe impl Send for AmigoProfilingSubmitInfoSEC {}
+unsafe impl Sync for AmigoProfilingSubmitInfoSEC {}
 impl Default for AmigoProfilingSubmitInfoSEC {
     #[inline(always)]
     fn default() -> Self {
@@ -49011,6 +51419,8 @@ pub struct PhysicalDeviceMultiviewPerViewViewportsFeaturesQCOM {
     pub p_next: *mut c_void,
     pub multiview_per_view_viewports: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMultiviewPerViewViewportsFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceMultiviewPerViewViewportsFeaturesQCOM {}
 impl Default for PhysicalDeviceMultiviewPerViewViewportsFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -49053,6 +51463,8 @@ pub struct PhysicalDeviceRayTracingInvocationReorderPropertiesNV {
     pub p_next: *mut c_void,
     pub ray_tracing_invocation_reorder_reordering_hint: RayTracingInvocationReorderModeEXT,
 }
+unsafe impl Send for PhysicalDeviceRayTracingInvocationReorderPropertiesNV {}
+unsafe impl Sync for PhysicalDeviceRayTracingInvocationReorderPropertiesNV {}
 impl Default for PhysicalDeviceRayTracingInvocationReorderPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49093,6 +51505,8 @@ pub struct PhysicalDeviceRayTracingInvocationReorderFeaturesNV {
     pub p_next: *mut c_void,
     pub ray_tracing_invocation_reorder: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRayTracingInvocationReorderFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceRayTracingInvocationReorderFeaturesNV {}
 impl Default for PhysicalDeviceRayTracingInvocationReorderFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49137,6 +51551,8 @@ pub struct PhysicalDeviceCooperativeVectorPropertiesNV {
     pub cooperative_vector_training_float_32_accumulation: Bool32,
     pub max_cooperative_vector_components: u32,
 }
+unsafe impl Send for PhysicalDeviceCooperativeVectorPropertiesNV {}
+unsafe impl Sync for PhysicalDeviceCooperativeVectorPropertiesNV {}
 impl Default for PhysicalDeviceCooperativeVectorPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49177,6 +51593,8 @@ pub struct PhysicalDeviceCooperativeVectorFeaturesNV {
     pub cooperative_vector: Bool32,
     pub cooperative_vector_training: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCooperativeVectorFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceCooperativeVectorFeaturesNV {}
 impl Default for PhysicalDeviceCooperativeVectorFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49217,6 +51635,8 @@ pub struct CooperativeVectorPropertiesNV {
     pub result_type: ComponentTypeKHR,
     pub transpose: Bool32,
 }
+unsafe impl Send for CooperativeVectorPropertiesNV {}
+unsafe impl Sync for CooperativeVectorPropertiesNV {}
 impl Default for CooperativeVectorPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49264,6 +51684,8 @@ pub struct ConvertCooperativeVectorMatrixInfoNV {
     pub dst_layout: CooperativeVectorMatrixLayoutNV,
     pub dst_stride: usize,
 }
+unsafe impl Send for ConvertCooperativeVectorMatrixInfoNV {}
+unsafe impl Sync for ConvertCooperativeVectorMatrixInfoNV {}
 impl Default for ConvertCooperativeVectorMatrixInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49309,6 +51731,8 @@ pub struct PhysicalDeviceExtendedSparseAddressSpaceFeaturesNV {
     pub p_next: *mut c_void,
     pub extended_sparse_address_space: Bool32,
 }
+unsafe impl Send for PhysicalDeviceExtendedSparseAddressSpaceFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceExtendedSparseAddressSpaceFeaturesNV {}
 impl Default for PhysicalDeviceExtendedSparseAddressSpaceFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49352,6 +51776,8 @@ pub struct PhysicalDeviceExtendedSparseAddressSpacePropertiesNV {
     pub extended_sparse_image_usage_flags: ImageUsageFlags,
     pub extended_sparse_buffer_usage_flags: BufferUsageFlags,
 }
+unsafe impl Send for PhysicalDeviceExtendedSparseAddressSpacePropertiesNV {}
+unsafe impl Sync for PhysicalDeviceExtendedSparseAddressSpacePropertiesNV {}
 impl Default for PhysicalDeviceExtendedSparseAddressSpacePropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49393,6 +51819,8 @@ pub struct PhysicalDeviceLegacyVertexAttributesFeaturesEXT {
     pub p_next: *mut c_void,
     pub legacy_vertex_attributes: Bool32,
 }
+unsafe impl Send for PhysicalDeviceLegacyVertexAttributesFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceLegacyVertexAttributesFeaturesEXT {}
 impl Default for PhysicalDeviceLegacyVertexAttributesFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -49431,6 +51859,8 @@ pub struct PhysicalDeviceLegacyVertexAttributesPropertiesEXT {
     pub p_next: *mut c_void,
     pub native_unaligned_performance: Bool32,
 }
+unsafe impl Send for PhysicalDeviceLegacyVertexAttributesPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceLegacyVertexAttributesPropertiesEXT {}
 impl Default for PhysicalDeviceLegacyVertexAttributesPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -49471,6 +51901,8 @@ pub struct LayerSettingEXT {
     pub value_count: u32,
     pub p_values: *const c_void,
 }
+unsafe impl Send for LayerSettingEXT {}
+unsafe impl Sync for LayerSettingEXT {}
 impl Default for LayerSettingEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -49505,6 +51937,8 @@ pub struct LayerSettingsCreateInfoEXT {
     pub setting_count: u32,
     pub p_settings: *const LayerSettingEXT,
 }
+unsafe impl Send for LayerSettingsCreateInfoEXT {}
+unsafe impl Sync for LayerSettingsCreateInfoEXT {}
 impl Default for LayerSettingsCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -49542,6 +51976,8 @@ pub struct PhysicalDeviceShaderCoreBuiltinsFeaturesARM {
     pub p_next: *mut c_void,
     pub shader_core_builtins: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderCoreBuiltinsFeaturesARM {}
+unsafe impl Sync for PhysicalDeviceShaderCoreBuiltinsFeaturesARM {}
 impl Default for PhysicalDeviceShaderCoreBuiltinsFeaturesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -49582,6 +52018,8 @@ pub struct PhysicalDeviceShaderCoreBuiltinsPropertiesARM {
     pub shader_core_count: u32,
     pub shader_warps_per_core: u32,
 }
+unsafe impl Send for PhysicalDeviceShaderCoreBuiltinsPropertiesARM {}
+unsafe impl Sync for PhysicalDeviceShaderCoreBuiltinsPropertiesARM {}
 impl Default for PhysicalDeviceShaderCoreBuiltinsPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -49620,6 +52058,8 @@ pub struct PhysicalDeviceDynamicRenderingUnusedAttachmentsFeaturesEXT {
     pub p_next: *mut c_void,
     pub dynamic_rendering_unused_attachments: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDynamicRenderingUnusedAttachmentsFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceDynamicRenderingUnusedAttachmentsFeaturesEXT {}
 impl Default for PhysicalDeviceDynamicRenderingUnusedAttachmentsFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -49663,6 +52103,8 @@ pub struct LatencySleepModeInfoNV {
     pub low_latency_boost: Bool32,
     pub minimum_interval_us: u32,
 }
+unsafe impl Send for LatencySleepModeInfoNV {}
+unsafe impl Sync for LatencySleepModeInfoNV {}
 impl Default for LatencySleepModeInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49697,6 +52139,8 @@ pub struct LatencySleepInfoNV {
     pub signal_semaphore: Semaphore,
     pub value: u64,
 }
+unsafe impl Send for LatencySleepInfoNV {}
+unsafe impl Sync for LatencySleepInfoNV {}
 impl Default for LatencySleepInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49730,6 +52174,8 @@ pub struct SetLatencyMarkerInfoNV {
     pub present_id: u64,
     pub marker: LatencyMarkerNV,
 }
+unsafe impl Send for SetLatencyMarkerInfoNV {}
+unsafe impl Sync for SetLatencyMarkerInfoNV {}
 impl Default for SetLatencyMarkerInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49777,6 +52223,8 @@ pub struct LatencyTimingsFrameReportNV {
     pub gpu_render_start_time_us: u64,
     pub gpu_render_end_time_us: u64,
 }
+unsafe impl Send for LatencyTimingsFrameReportNV {}
+unsafe impl Sync for LatencyTimingsFrameReportNV {}
 impl Default for LatencyTimingsFrameReportNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49824,6 +52272,8 @@ pub struct GetLatencyMarkerInfoNV {
     /// Optional
     pub p_timings: *mut LatencyTimingsFrameReportNV,
 }
+unsafe impl Send for GetLatencyMarkerInfoNV {}
+unsafe impl Sync for GetLatencyMarkerInfoNV {}
 impl Default for GetLatencyMarkerInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49859,6 +52309,8 @@ pub struct LatencySubmissionPresentIdNV {
     pub p_next: *const c_void,
     pub present_id: u64,
 }
+unsafe impl Send for LatencySubmissionPresentIdNV {}
+unsafe impl Sync for LatencySubmissionPresentIdNV {}
 impl Default for LatencySubmissionPresentIdNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49895,6 +52347,8 @@ pub struct SwapchainLatencyCreateInfoNV {
     /// Optional
     pub latency_mode_enable: Bool32,
 }
+unsafe impl Send for SwapchainLatencyCreateInfoNV {}
+unsafe impl Sync for SwapchainLatencyCreateInfoNV {}
 impl Default for SwapchainLatencyCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49927,6 +52381,8 @@ pub struct OutOfBandQueueTypeInfoNV {
     pub p_next: *const c_void,
     pub queue_type: OutOfBandQueueTypeNV,
 }
+unsafe impl Send for OutOfBandQueueTypeInfoNV {}
+unsafe impl Sync for OutOfBandQueueTypeInfoNV {}
 impl Default for OutOfBandQueueTypeInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -49963,6 +52419,8 @@ pub struct LatencySurfaceCapabilitiesNV {
     /// Optional
     pub p_present_modes: *mut PresentModeKHR,
 }
+unsafe impl Send for LatencySurfaceCapabilitiesNV {}
+unsafe impl Sync for LatencySurfaceCapabilitiesNV {}
 impl Default for LatencySurfaceCapabilitiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -50003,6 +52461,8 @@ pub struct PhysicalDeviceDataGraphFeaturesARM {
     pub data_graph_descriptor_buffer: Bool32,
     pub data_graph_shader_module: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDataGraphFeaturesARM {}
+unsafe impl Sync for PhysicalDeviceDataGraphFeaturesARM {}
 impl Default for PhysicalDeviceDataGraphFeaturesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50044,6 +52504,8 @@ pub struct DataGraphPipelineConstantARM {
     pub id: u32,
     pub p_constant_data: *const c_void,
 }
+unsafe impl Send for DataGraphPipelineConstantARM {}
+unsafe impl Sync for DataGraphPipelineConstantARM {}
 impl Default for DataGraphPipelineConstantARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50082,6 +52544,8 @@ pub struct DataGraphPipelineResourceInfoARM {
     /// Optional
     pub array_element: u32,
 }
+unsafe impl Send for DataGraphPipelineResourceInfoARM {}
+unsafe impl Sync for DataGraphPipelineResourceInfoARM {}
 impl Default for DataGraphPipelineResourceInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50118,6 +52582,8 @@ pub struct DataGraphPipelineCompilerControlCreateInfoARM {
     /// Null terminated
     pub p_vendor_options: *const c_char,
 }
+unsafe impl Send for DataGraphPipelineCompilerControlCreateInfoARM {}
+unsafe impl Sync for DataGraphPipelineCompilerControlCreateInfoARM {}
 impl Default for DataGraphPipelineCompilerControlCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50170,6 +52636,8 @@ pub struct DataGraphPipelineCreateInfoARM {
     pub resource_info_count: u32,
     pub p_resource_infos: *const DataGraphPipelineResourceInfoARM,
 }
+unsafe impl Send for DataGraphPipelineCreateInfoARM {}
+unsafe impl Sync for DataGraphPipelineCreateInfoARM {}
 impl Default for DataGraphPipelineCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50215,6 +52683,8 @@ pub struct DataGraphPipelineShaderModuleCreateInfoARM {
     /// Optional
     pub p_constants: *const DataGraphPipelineConstantARM,
 }
+unsafe impl Send for DataGraphPipelineShaderModuleCreateInfoARM {}
+unsafe impl Sync for DataGraphPipelineShaderModuleCreateInfoARM {}
 impl Default for DataGraphPipelineShaderModuleCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50256,6 +52726,8 @@ pub struct DataGraphPipelineSessionCreateInfoARM {
     pub flags: DataGraphPipelineSessionCreateFlagsARM,
     pub data_graph_pipeline: Pipeline,
 }
+unsafe impl Send for DataGraphPipelineSessionCreateInfoARM {}
+unsafe impl Sync for DataGraphPipelineSessionCreateInfoARM {}
 impl Default for DataGraphPipelineSessionCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50289,6 +52761,8 @@ pub struct DataGraphPipelineSessionBindPointRequirementsInfoARM {
     pub p_next: *const c_void,
     pub session: DataGraphPipelineSessionARM,
 }
+unsafe impl Send for DataGraphPipelineSessionBindPointRequirementsInfoARM {}
+unsafe impl Sync for DataGraphPipelineSessionBindPointRequirementsInfoARM {}
 impl Default for DataGraphPipelineSessionBindPointRequirementsInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50325,6 +52799,8 @@ pub struct DataGraphPipelineSessionBindPointRequirementARM {
     pub bind_point_type: DataGraphPipelineSessionBindPointTypeARM,
     pub num_objects: u32,
 }
+unsafe impl Send for DataGraphPipelineSessionBindPointRequirementARM {}
+unsafe impl Sync for DataGraphPipelineSessionBindPointRequirementARM {}
 impl Default for DataGraphPipelineSessionBindPointRequirementARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50361,6 +52837,8 @@ pub struct DataGraphPipelineSessionMemoryRequirementsInfoARM {
     pub bind_point: DataGraphPipelineSessionBindPointARM,
     pub object_index: u32,
 }
+unsafe impl Send for DataGraphPipelineSessionMemoryRequirementsInfoARM {}
+unsafe impl Sync for DataGraphPipelineSessionMemoryRequirementsInfoARM {}
 impl Default for DataGraphPipelineSessionMemoryRequirementsInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50399,6 +52877,8 @@ pub struct BindDataGraphPipelineSessionMemoryInfoARM {
     pub memory: DeviceMemory,
     pub memory_offset: DeviceSize,
 }
+unsafe impl Send for BindDataGraphPipelineSessionMemoryInfoARM {}
+unsafe impl Sync for BindDataGraphPipelineSessionMemoryInfoARM {}
 impl Default for BindDataGraphPipelineSessionMemoryInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50435,6 +52915,8 @@ pub struct DataGraphPipelineInfoARM {
     pub p_next: *const c_void,
     pub data_graph_pipeline: Pipeline,
 }
+unsafe impl Send for DataGraphPipelineInfoARM {}
+unsafe impl Sync for DataGraphPipelineInfoARM {}
 impl Default for DataGraphPipelineInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50471,6 +52953,8 @@ pub struct DataGraphPipelinePropertyQueryResultARM {
     /// Optional
     pub p_data: *mut c_void,
 }
+unsafe impl Send for DataGraphPipelinePropertyQueryResultARM {}
+unsafe impl Sync for DataGraphPipelinePropertyQueryResultARM {}
 impl Default for DataGraphPipelinePropertyQueryResultARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50509,6 +52993,8 @@ pub struct DataGraphPipelineIdentifierCreateInfoARM {
     pub identifier_size: u32,
     pub p_identifier: *const u8,
 }
+unsafe impl Send for DataGraphPipelineIdentifierCreateInfoARM {}
+unsafe impl Sync for DataGraphPipelineIdentifierCreateInfoARM {}
 impl Default for DataGraphPipelineIdentifierCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50546,6 +53032,8 @@ pub struct DataGraphPipelineDispatchInfoARM {
     /// Optional
     pub flags: DataGraphPipelineDispatchFlagsARM,
 }
+unsafe impl Send for DataGraphPipelineDispatchInfoARM {}
+unsafe impl Sync for DataGraphPipelineDispatchInfoARM {}
 impl Default for DataGraphPipelineDispatchInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50575,6 +53063,8 @@ pub struct PhysicalDeviceDataGraphProcessingEngineARM {
     pub type_: PhysicalDeviceDataGraphProcessingEngineTypeARM,
     pub is_foreign: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDataGraphProcessingEngineARM {}
+unsafe impl Sync for PhysicalDeviceDataGraphProcessingEngineARM {}
 impl Default for PhysicalDeviceDataGraphProcessingEngineARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50602,6 +53092,8 @@ pub struct PhysicalDeviceDataGraphOperationSupportARM {
     pub name: [c_char; VK_MAX_PHYSICAL_DEVICE_DATA_GRAPH_OPERATION_SET_NAME_SIZE_ARM as usize],
     pub version: u32,
 }
+unsafe impl Send for PhysicalDeviceDataGraphOperationSupportARM {}
+unsafe impl Sync for PhysicalDeviceDataGraphOperationSupportARM {}
 impl Default for PhysicalDeviceDataGraphOperationSupportARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50633,6 +53125,8 @@ pub struct QueueFamilyDataGraphPropertiesARM {
     pub engine: PhysicalDeviceDataGraphProcessingEngineARM,
     pub operation: PhysicalDeviceDataGraphOperationSupportARM,
 }
+unsafe impl Send for QueueFamilyDataGraphPropertiesARM {}
+unsafe impl Sync for QueueFamilyDataGraphPropertiesARM {}
 impl Default for QueueFamilyDataGraphPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50670,6 +53164,8 @@ pub struct DataGraphProcessingEngineCreateInfoARM {
     pub processing_engine_count: u32,
     pub p_processing_engines: *mut PhysicalDeviceDataGraphProcessingEngineARM,
 }
+unsafe impl Send for DataGraphProcessingEngineCreateInfoARM {}
+unsafe impl Sync for DataGraphProcessingEngineCreateInfoARM {}
 impl Default for DataGraphProcessingEngineCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50707,6 +53203,8 @@ pub struct PhysicalDeviceQueueFamilyDataGraphProcessingEngineInfoARM {
     pub queue_family_index: u32,
     pub engine_type: PhysicalDeviceDataGraphProcessingEngineTypeARM,
 }
+unsafe impl Send for PhysicalDeviceQueueFamilyDataGraphProcessingEngineInfoARM {}
+unsafe impl Sync for PhysicalDeviceQueueFamilyDataGraphProcessingEngineInfoARM {}
 impl Default for PhysicalDeviceQueueFamilyDataGraphProcessingEngineInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50744,6 +53242,8 @@ pub struct QueueFamilyDataGraphProcessingEnginePropertiesARM {
     pub foreign_semaphore_handle_types: ExternalSemaphoreHandleTypeFlags,
     pub foreign_memory_handle_types: ExternalMemoryHandleTypeFlags,
 }
+unsafe impl Send for QueueFamilyDataGraphProcessingEnginePropertiesARM {}
+unsafe impl Sync for QueueFamilyDataGraphProcessingEnginePropertiesARM {}
 impl Default for QueueFamilyDataGraphProcessingEnginePropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50781,6 +53281,8 @@ pub struct DataGraphPipelineConstantTensorSemiStructuredSparsityInfoARM {
     pub zero_count: u32,
     pub group_size: u32,
 }
+unsafe impl Send for DataGraphPipelineConstantTensorSemiStructuredSparsityInfoARM {}
+unsafe impl Sync for DataGraphPipelineConstantTensorSemiStructuredSparsityInfoARM {}
 impl Default for DataGraphPipelineConstantTensorSemiStructuredSparsityInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50825,6 +53327,8 @@ pub struct DataGraphTOSANameQualityARM {
     pub name: [c_char; VK_MAX_DATA_GRAPH_TOSA_NAME_SIZE_ARM as usize],
     pub quality_flags: DataGraphTOSAQualityFlagsARM,
 }
+unsafe impl Send for DataGraphTOSANameQualityARM {}
+unsafe impl Sync for DataGraphTOSANameQualityARM {}
 impl Default for DataGraphTOSANameQualityARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50858,6 +53362,8 @@ pub struct QueueFamilyDataGraphTOSAPropertiesARM {
     pub p_extensions: *const DataGraphTOSANameQualityARM,
     pub level: DataGraphTOSALevelARM,
 }
+unsafe impl Send for QueueFamilyDataGraphTOSAPropertiesARM {}
+unsafe impl Sync for QueueFamilyDataGraphTOSAPropertiesARM {}
 impl Default for QueueFamilyDataGraphTOSAPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -50897,6 +53403,8 @@ pub struct PhysicalDeviceMultiviewPerViewRenderAreasFeaturesQCOM {
     pub p_next: *mut c_void,
     pub multiview_per_view_render_areas: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMultiviewPerViewRenderAreasFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceMultiviewPerViewRenderAreasFeaturesQCOM {}
 impl Default for PhysicalDeviceMultiviewPerViewRenderAreasFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -50939,6 +53447,8 @@ pub struct MultiviewPerViewRenderAreasRenderPassBeginInfoQCOM {
     pub per_view_render_area_count: u32,
     pub p_per_view_render_areas: *const Rect2D,
 }
+unsafe impl Send for MultiviewPerViewRenderAreasRenderPassBeginInfoQCOM {}
+unsafe impl Sync for MultiviewPerViewRenderAreasRenderPassBeginInfoQCOM {}
 impl Default for MultiviewPerViewRenderAreasRenderPassBeginInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -50979,6 +53489,8 @@ pub struct PhysicalDevicePerStageDescriptorSetFeaturesNV {
     pub per_stage_descriptor_set: Bool32,
     pub dynamic_pipeline_layout: Bool32,
 }
+unsafe impl Send for PhysicalDevicePerStageDescriptorSetFeaturesNV {}
+unsafe impl Sync for PhysicalDevicePerStageDescriptorSetFeaturesNV {}
 impl Default for PhysicalDevicePerStageDescriptorSetFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -51017,6 +53529,8 @@ pub struct PhysicalDeviceImageProcessing2FeaturesQCOM {
     pub p_next: *mut c_void,
     pub texture_block_match_2: Bool32,
 }
+unsafe impl Send for PhysicalDeviceImageProcessing2FeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceImageProcessing2FeaturesQCOM {}
 impl Default for PhysicalDeviceImageProcessing2FeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51056,6 +53570,8 @@ pub struct PhysicalDeviceImageProcessing2PropertiesQCOM {
     /// Optional
     pub max_block_match_window: Extent2D,
 }
+unsafe impl Send for PhysicalDeviceImageProcessing2PropertiesQCOM {}
+unsafe impl Sync for PhysicalDeviceImageProcessing2PropertiesQCOM {}
 impl Default for PhysicalDeviceImageProcessing2PropertiesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51092,6 +53608,8 @@ pub struct SamplerBlockMatchWindowCreateInfoQCOM {
     pub window_extent: Extent2D,
     pub window_compare_mode: BlockMatchWindowCompareModeQCOM,
 }
+unsafe impl Send for SamplerBlockMatchWindowCreateInfoQCOM {}
+unsafe impl Sync for SamplerBlockMatchWindowCreateInfoQCOM {}
 impl Default for SamplerBlockMatchWindowCreateInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51129,6 +53647,8 @@ pub struct PhysicalDeviceCubicWeightsFeaturesQCOM {
     pub p_next: *mut c_void,
     pub selectable_cubic_weights: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCubicWeightsFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceCubicWeightsFeaturesQCOM {}
 impl Default for PhysicalDeviceCubicWeightsFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51165,6 +53685,8 @@ pub struct SamplerCubicWeightsCreateInfoQCOM {
     pub p_next: *const c_void,
     pub cubic_weights: CubicFilterWeightsQCOM,
 }
+unsafe impl Send for SamplerCubicWeightsCreateInfoQCOM {}
+unsafe impl Sync for SamplerCubicWeightsCreateInfoQCOM {}
 impl Default for SamplerCubicWeightsCreateInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51199,6 +53721,8 @@ pub struct BlitImageCubicWeightsInfoQCOM {
     pub p_next: *const c_void,
     pub cubic_weights: CubicFilterWeightsQCOM,
 }
+unsafe impl Send for BlitImageCubicWeightsInfoQCOM {}
+unsafe impl Sync for BlitImageCubicWeightsInfoQCOM {}
 impl Default for BlitImageCubicWeightsInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51234,6 +53758,8 @@ pub struct PhysicalDeviceYcbcrDegammaFeaturesQCOM {
     pub p_next: *mut c_void,
     pub ycbcr_degamma: Bool32,
 }
+unsafe impl Send for PhysicalDeviceYcbcrDegammaFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceYcbcrDegammaFeaturesQCOM {}
 impl Default for PhysicalDeviceYcbcrDegammaFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51271,6 +53797,8 @@ pub struct SamplerYcbcrConversionYcbcrDegammaCreateInfoQCOM {
     pub enable_y_degamma: Bool32,
     pub enable_cb_cr_degamma: Bool32,
 }
+unsafe impl Send for SamplerYcbcrConversionYcbcrDegammaCreateInfoQCOM {}
+unsafe impl Sync for SamplerYcbcrConversionYcbcrDegammaCreateInfoQCOM {}
 impl Default for SamplerYcbcrConversionYcbcrDegammaCreateInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51311,6 +53839,8 @@ pub struct PhysicalDeviceCubicClampFeaturesQCOM {
     pub p_next: *mut c_void,
     pub cubic_range_clamp: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCubicClampFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceCubicClampFeaturesQCOM {}
 impl Default for PhysicalDeviceCubicClampFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51347,6 +53877,8 @@ pub struct PhysicalDeviceAttachmentFeedbackLoopDynamicStateFeaturesEXT {
     pub p_next: *mut c_void,
     pub attachment_feedback_loop_dynamic_state: Bool32,
 }
+unsafe impl Send for PhysicalDeviceAttachmentFeedbackLoopDynamicStateFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceAttachmentFeedbackLoopDynamicStateFeaturesEXT {}
 impl Default for PhysicalDeviceAttachmentFeedbackLoopDynamicStateFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -51393,6 +53925,8 @@ pub struct ScreenBufferPropertiesQNX {
     pub allocation_size: DeviceSize,
     pub memory_type_bits: u32,
 }
+unsafe impl Send for ScreenBufferPropertiesQNX {}
+unsafe impl Sync for ScreenBufferPropertiesQNX {}
 impl Default for ScreenBufferPropertiesQNX {
     #[inline(always)]
     fn default() -> Self {
@@ -51437,6 +53971,8 @@ pub struct ScreenBufferFormatPropertiesQNX {
     pub suggested_x_chroma_offset: ChromaLocation,
     pub suggested_y_chroma_offset: ChromaLocation,
 }
+unsafe impl Send for ScreenBufferFormatPropertiesQNX {}
+unsafe impl Sync for ScreenBufferFormatPropertiesQNX {}
 impl Default for ScreenBufferFormatPropertiesQNX {
     #[inline(always)]
     fn default() -> Self {
@@ -51479,6 +54015,8 @@ pub struct ImportScreenBufferInfoQNX {
     pub p_next: *const c_void,
     pub buffer: *mut _screen_buffer,
 }
+unsafe impl Send for ImportScreenBufferInfoQNX {}
+unsafe impl Sync for ImportScreenBufferInfoQNX {}
 impl Default for ImportScreenBufferInfoQNX {
     #[inline(always)]
     fn default() -> Self {
@@ -51514,6 +54052,8 @@ pub struct ExternalFormatQNX {
     pub p_next: *mut c_void,
     pub external_format: u64,
 }
+unsafe impl Send for ExternalFormatQNX {}
+unsafe impl Sync for ExternalFormatQNX {}
 impl Default for ExternalFormatQNX {
     #[inline(always)]
     fn default() -> Self {
@@ -51550,6 +54090,8 @@ pub struct PhysicalDeviceExternalMemoryScreenBufferFeaturesQNX {
     pub p_next: *mut c_void,
     pub screen_buffer_import: Bool32,
 }
+unsafe impl Send for PhysicalDeviceExternalMemoryScreenBufferFeaturesQNX {}
+unsafe impl Sync for PhysicalDeviceExternalMemoryScreenBufferFeaturesQNX {}
 impl Default for PhysicalDeviceExternalMemoryScreenBufferFeaturesQNX {
     #[inline(always)]
     fn default() -> Self {
@@ -51591,6 +54133,8 @@ pub struct PhysicalDeviceLayeredDriverPropertiesMSFT {
     pub p_next: *mut c_void,
     pub underlying_api: LayeredDriverUnderlyingApiMSFT,
 }
+unsafe impl Send for PhysicalDeviceLayeredDriverPropertiesMSFT {}
+unsafe impl Sync for PhysicalDeviceLayeredDriverPropertiesMSFT {}
 impl Default for PhysicalDeviceLayeredDriverPropertiesMSFT {
     #[inline(always)]
     fn default() -> Self {
@@ -51627,6 +54171,8 @@ pub struct PhysicalDeviceDescriptorPoolOverallocationFeaturesNV {
     pub p_next: *mut c_void,
     pub descriptor_pool_overallocation: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDescriptorPoolOverallocationFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceDescriptorPoolOverallocationFeaturesNV {}
 impl Default for PhysicalDeviceDescriptorPoolOverallocationFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -51667,6 +54213,8 @@ pub struct PhysicalDeviceTileMemoryHeapFeaturesQCOM {
     pub p_next: *mut c_void,
     pub tile_memory_heap: Bool32,
 }
+unsafe impl Send for PhysicalDeviceTileMemoryHeapFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceTileMemoryHeapFeaturesQCOM {}
 impl Default for PhysicalDeviceTileMemoryHeapFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51704,6 +54252,8 @@ pub struct PhysicalDeviceTileMemoryHeapPropertiesQCOM {
     pub queue_submit_boundary: Bool32,
     pub tile_buffer_transfers: Bool32,
 }
+unsafe impl Send for PhysicalDeviceTileMemoryHeapPropertiesQCOM {}
+unsafe impl Sync for PhysicalDeviceTileMemoryHeapPropertiesQCOM {}
 impl Default for PhysicalDeviceTileMemoryHeapPropertiesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51741,6 +54291,8 @@ pub struct TileMemoryRequirementsQCOM {
     pub size: DeviceSize,
     pub alignment: DeviceSize,
 }
+unsafe impl Send for TileMemoryRequirementsQCOM {}
+unsafe impl Sync for TileMemoryRequirementsQCOM {}
 impl Default for TileMemoryRequirementsQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51776,6 +54328,8 @@ pub struct TileMemoryBindInfoQCOM {
     pub p_next: *const c_void,
     pub memory: DeviceMemory,
 }
+unsafe impl Send for TileMemoryBindInfoQCOM {}
+unsafe impl Sync for TileMemoryBindInfoQCOM {}
 impl Default for TileMemoryBindInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51812,6 +54366,8 @@ pub struct TileMemorySizeInfoQCOM {
     pub p_next: *const c_void,
     pub size: DeviceSize,
 }
+unsafe impl Send for TileMemorySizeInfoQCOM {}
+unsafe impl Sync for TileMemorySizeInfoQCOM {}
 impl Default for TileMemorySizeInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -51846,6 +54402,8 @@ pub struct DecompressMemoryRegionEXT {
     pub compressed_size: DeviceSize,
     pub decompressed_size: DeviceSize,
 }
+unsafe impl Send for DecompressMemoryRegionEXT {}
+unsafe impl Sync for DecompressMemoryRegionEXT {}
 impl Default for DecompressMemoryRegionEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -51877,6 +54435,8 @@ pub struct DecompressMemoryInfoEXT {
     pub region_count: u32,
     pub p_regions: *const DecompressMemoryRegionEXT,
 }
+unsafe impl Send for DecompressMemoryInfoEXT {}
+unsafe impl Sync for DecompressMemoryInfoEXT {}
 impl Default for DecompressMemoryInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -51912,6 +54472,8 @@ pub struct DisplaySurfaceStereoCreateInfoNV {
     pub p_next: *const c_void,
     pub stereo_type: DisplaySurfaceStereoTypeNV,
 }
+unsafe impl Send for DisplaySurfaceStereoCreateInfoNV {}
+unsafe impl Sync for DisplaySurfaceStereoCreateInfoNV {}
 impl Default for DisplaySurfaceStereoCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -51948,6 +54510,8 @@ pub struct DisplayModeStereoPropertiesNV {
     pub p_next: *mut c_void,
     pub hdmi_3_d_supported: Bool32,
 }
+unsafe impl Send for DisplayModeStereoPropertiesNV {}
+unsafe impl Sync for DisplayModeStereoPropertiesNV {}
 impl Default for DisplayModeStereoPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -51983,6 +54547,8 @@ pub struct PhysicalDeviceRawAccessChainsFeaturesNV {
     pub p_next: *mut c_void,
     pub shader_raw_access_chains: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRawAccessChainsFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceRawAccessChainsFeaturesNV {}
 impl Default for PhysicalDeviceRawAccessChainsFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52019,6 +54585,8 @@ pub struct ExternalComputeQueueDeviceCreateInfoNV {
     pub p_next: *const c_void,
     pub reserved_external_queues: u32,
 }
+unsafe impl Send for ExternalComputeQueueDeviceCreateInfoNV {}
+unsafe impl Sync for ExternalComputeQueueDeviceCreateInfoNV {}
 impl Default for ExternalComputeQueueDeviceCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52052,6 +54620,8 @@ pub struct ExternalComputeQueueCreateInfoNV {
     pub p_next: *const c_void,
     pub preferred_queue: QueueHandle,
 }
+unsafe impl Send for ExternalComputeQueueCreateInfoNV {}
+unsafe impl Sync for ExternalComputeQueueCreateInfoNV {}
 impl Default for ExternalComputeQueueCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52083,6 +54653,8 @@ pub struct ExternalComputeQueueDataParamsNV {
     pub p_next: *const c_void,
     pub device_index: u32,
 }
+unsafe impl Send for ExternalComputeQueueDataParamsNV {}
+unsafe impl Sync for ExternalComputeQueueDataParamsNV {}
 impl Default for ExternalComputeQueueDataParamsNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52119,6 +54691,8 @@ pub struct PhysicalDeviceExternalComputeQueuePropertiesNV {
     pub external_data_size: u32,
     pub max_external_queues: u32,
 }
+unsafe impl Send for PhysicalDeviceExternalComputeQueuePropertiesNV {}
+unsafe impl Sync for PhysicalDeviceExternalComputeQueuePropertiesNV {}
 impl Default for PhysicalDeviceExternalComputeQueuePropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52156,6 +54730,8 @@ pub struct PhysicalDeviceCommandBufferInheritanceFeaturesNV {
     pub p_next: *mut c_void,
     pub command_buffer_inheritance: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCommandBufferInheritanceFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceCommandBufferInheritanceFeaturesNV {}
 impl Default for PhysicalDeviceCommandBufferInheritanceFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52193,6 +54769,8 @@ pub struct PhysicalDeviceShaderAtomicFloat16VectorFeaturesNV {
     pub p_next: *mut c_void,
     pub shader_float_16_vector_atomics: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderAtomicFloat16VectorFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceShaderAtomicFloat16VectorFeaturesNV {}
 impl Default for PhysicalDeviceShaderAtomicFloat16VectorFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52230,6 +54808,8 @@ pub struct PhysicalDeviceShaderReplicatedCompositesFeaturesEXT {
     pub p_next: *mut c_void,
     pub shader_replicated_composites: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderReplicatedCompositesFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderReplicatedCompositesFeaturesEXT {}
 impl Default for PhysicalDeviceShaderReplicatedCompositesFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -52269,6 +54849,8 @@ pub struct TensorRollingBackingCreateInfoARM {
     pub p_next: *const c_void,
     pub wraps: [u32; VK_MAX_TENSOR_CREATE_INFO_ROLLING_BACKING_WRAP_COUNT_ARM as usize],
 }
+unsafe impl Send for TensorRollingBackingCreateInfoARM {}
+unsafe impl Sync for TensorRollingBackingCreateInfoARM {}
 impl Default for TensorRollingBackingCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -52309,6 +54891,8 @@ pub struct TensorExplicitTilingFormatPropertiesARM {
     pub block_u_tiling_tensor_features: FormatFeatureFlags2,
     pub block_u_64_k_tiling_tensor_features: FormatFeatureFlags2,
 }
+unsafe impl Send for TensorExplicitTilingFormatPropertiesARM {}
+unsafe impl Sync for TensorExplicitTilingFormatPropertiesARM {}
 impl Default for TensorExplicitTilingFormatPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -52350,6 +54934,8 @@ pub struct PhysicalDeviceShaderFloat8FeaturesEXT {
     pub shader_float_8: Bool32,
     pub shader_float_8_cooperative_matrix: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderFloat8FeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderFloat8FeaturesEXT {}
 impl Default for PhysicalDeviceShaderFloat8FeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -52387,6 +54973,8 @@ pub struct PhysicalDeviceRayTracingValidationFeaturesNV {
     pub p_next: *mut c_void,
     pub ray_tracing_validation: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRayTracingValidationFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceRayTracingValidationFeaturesNV {}
 impl Default for PhysicalDeviceRayTracingValidationFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52424,6 +55012,8 @@ pub struct PhysicalDeviceClusterAccelerationStructureFeaturesNV {
     pub p_next: *mut c_void,
     pub cluster_acceleration_structure: Bool32,
 }
+unsafe impl Send for PhysicalDeviceClusterAccelerationStructureFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceClusterAccelerationStructureFeaturesNV {}
 impl Default for PhysicalDeviceClusterAccelerationStructureFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52472,6 +55062,8 @@ pub struct PhysicalDeviceClusterAccelerationStructurePropertiesNV {
     pub cluster_template_bounds_byte_alignment: u32,
     pub max_cluster_geometry_index: u32,
 }
+unsafe impl Send for PhysicalDeviceClusterAccelerationStructurePropertiesNV {}
+unsafe impl Sync for PhysicalDeviceClusterAccelerationStructurePropertiesNV {}
 impl Default for PhysicalDeviceClusterAccelerationStructurePropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52516,6 +55108,8 @@ pub struct ClusterAccelerationStructureClustersBottomLevelInputNV {
     pub max_total_cluster_count: u32,
     pub max_cluster_count_per_acceleration_structure: u32,
 }
+unsafe impl Send for ClusterAccelerationStructureClustersBottomLevelInputNV {}
+unsafe impl Sync for ClusterAccelerationStructureClustersBottomLevelInputNV {}
 impl Default for ClusterAccelerationStructureClustersBottomLevelInputNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52556,6 +55150,8 @@ pub struct ClusterAccelerationStructureTriangleClusterInputNV {
     pub max_total_vertex_count: u32,
     pub min_position_truncate_bit_count: u32,
 }
+unsafe impl Send for ClusterAccelerationStructureTriangleClusterInputNV {}
+unsafe impl Sync for ClusterAccelerationStructureTriangleClusterInputNV {}
 impl Default for ClusterAccelerationStructureTriangleClusterInputNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52597,6 +55193,8 @@ pub struct ClusterAccelerationStructureMoveObjectsInputNV {
     pub no_move_overlap: Bool32,
     pub max_moved_bytes: DeviceSize,
 }
+unsafe impl Send for ClusterAccelerationStructureMoveObjectsInputNV {}
+unsafe impl Sync for ClusterAccelerationStructureMoveObjectsInputNV {}
 impl Default for ClusterAccelerationStructureMoveObjectsInputNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52630,6 +55228,8 @@ pub union ClusterAccelerationStructureOpInputNV {
     pub p_triangle_clusters: *mut ClusterAccelerationStructureTriangleClusterInputNV,
     pub p_move_objects: *mut ClusterAccelerationStructureMoveObjectsInputNV,
 }
+unsafe impl Send for ClusterAccelerationStructureOpInputNV {}
+unsafe impl Sync for ClusterAccelerationStructureOpInputNV {}
 impl std::fmt::Debug for ClusterAccelerationStructureOpInputNV {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "ClusterAccelerationStructureOpInputNV {{ .. }}")
@@ -52665,6 +55265,8 @@ pub struct ClusterAccelerationStructureInputInfoNV {
     pub op_mode: ClusterAccelerationStructureOpModeNV,
     pub op_input: ClusterAccelerationStructureOpInputNV,
 }
+unsafe impl Send for ClusterAccelerationStructureInputInfoNV {}
+unsafe impl Sync for ClusterAccelerationStructureInputInfoNV {}
 impl Default for ClusterAccelerationStructureInputInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52702,6 +55304,8 @@ pub struct StridedDeviceAddressRegionKHR {
     pub stride: DeviceSize,
     pub size: DeviceSize,
 }
+unsafe impl Send for StridedDeviceAddressRegionKHR {}
+unsafe impl Sync for StridedDeviceAddressRegionKHR {}
 impl Default for StridedDeviceAddressRegionKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -52740,6 +55344,8 @@ pub struct ClusterAccelerationStructureCommandsInfoNV {
     /// Optional
     pub address_resolution_flags: ClusterAccelerationStructureAddressResolutionFlagsNV,
 }
+unsafe impl Send for ClusterAccelerationStructureCommandsInfoNV {}
+unsafe impl Sync for ClusterAccelerationStructureCommandsInfoNV {}
 impl Default for ClusterAccelerationStructureCommandsInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52777,6 +55383,8 @@ pub struct StridedDeviceAddressNV {
     pub start_address: DeviceAddress,
     pub stride_in_bytes: DeviceSize,
 }
+unsafe impl Send for StridedDeviceAddressNV {}
+unsafe impl Sync for StridedDeviceAddressNV {}
 impl Default for StridedDeviceAddressNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52803,6 +55411,8 @@ pub struct ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV {
     pub reserved: u32,
     pub geometry_flags: u32,
 }
+unsafe impl Send for ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV {}
+unsafe impl Sync for ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV {}
 impl Default for ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52828,6 +55438,8 @@ impl Default for ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV {
 pub struct ClusterAccelerationStructureMoveObjectsInfoNV {
     pub src_acceleration_structure: DeviceAddress,
 }
+unsafe impl Send for ClusterAccelerationStructureMoveObjectsInfoNV {}
+unsafe impl Sync for ClusterAccelerationStructureMoveObjectsInfoNV {}
 impl Default for ClusterAccelerationStructureMoveObjectsInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52853,6 +55465,8 @@ pub struct ClusterAccelerationStructureBuildClustersBottomLevelInfoNV {
     pub cluster_references_stride: u32,
     pub cluster_references: DeviceAddress,
 }
+unsafe impl Send for ClusterAccelerationStructureBuildClustersBottomLevelInfoNV {}
+unsafe impl Sync for ClusterAccelerationStructureBuildClustersBottomLevelInfoNV {}
 impl Default for ClusterAccelerationStructureBuildClustersBottomLevelInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52899,6 +55513,8 @@ pub struct ClusterAccelerationStructureBuildTriangleClusterInfoNV {
     /// Optional
     pub opacity_micromap_index_buffer: DeviceAddress,
 }
+unsafe impl Send for ClusterAccelerationStructureBuildTriangleClusterInfoNV {}
+unsafe impl Sync for ClusterAccelerationStructureBuildTriangleClusterInfoNV {}
 impl Default for ClusterAccelerationStructureBuildTriangleClusterInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -52962,6 +55578,8 @@ pub struct ClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV {
     /// Optional
     pub instantiation_bounding_box_limit: DeviceAddress,
 }
+unsafe impl Send for ClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV {}
+unsafe impl Sync for ClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV {}
 impl Default for ClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53006,6 +55624,8 @@ pub struct ClusterAccelerationStructureInstantiateClusterInfoNV {
     pub cluster_template_address: DeviceAddress,
     pub vertex_buffer: StridedDeviceAddressNV,
 }
+unsafe impl Send for ClusterAccelerationStructureInstantiateClusterInfoNV {}
+unsafe impl Sync for ClusterAccelerationStructureInstantiateClusterInfoNV {}
 impl Default for ClusterAccelerationStructureInstantiateClusterInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53033,6 +55653,8 @@ impl Default for ClusterAccelerationStructureInstantiateClusterInfoNV {
 pub struct ClusterAccelerationStructureGetTemplateIndicesInfoNV {
     pub cluster_template_address: DeviceAddress,
 }
+unsafe impl Send for ClusterAccelerationStructureGetTemplateIndicesInfoNV {}
+unsafe impl Sync for ClusterAccelerationStructureGetTemplateIndicesInfoNV {}
 impl Default for ClusterAccelerationStructureGetTemplateIndicesInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53064,6 +55686,8 @@ pub struct AccelerationStructureBuildSizesInfoKHR {
     pub update_scratch_size: DeviceSize,
     pub build_scratch_size: DeviceSize,
 }
+unsafe impl Send for AccelerationStructureBuildSizesInfoKHR {}
+unsafe impl Sync for AccelerationStructureBuildSizesInfoKHR {}
 impl Default for AccelerationStructureBuildSizesInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -53100,6 +55724,8 @@ pub struct RayTracingPipelineClusterAccelerationStructureCreateInfoNV {
     pub p_next: *mut c_void,
     pub allow_cluster_acceleration_structure: Bool32,
 }
+unsafe impl Send for RayTracingPipelineClusterAccelerationStructureCreateInfoNV {}
+unsafe impl Sync for RayTracingPipelineClusterAccelerationStructureCreateInfoNV {}
 impl Default for RayTracingPipelineClusterAccelerationStructureCreateInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53140,6 +55766,8 @@ pub struct PhysicalDevicePartitionedAccelerationStructureFeaturesNV {
     pub p_next: *mut c_void,
     pub partitioned_acceleration_structure: Bool32,
 }
+unsafe impl Send for PhysicalDevicePartitionedAccelerationStructureFeaturesNV {}
+unsafe impl Sync for PhysicalDevicePartitionedAccelerationStructureFeaturesNV {}
 impl Default for PhysicalDevicePartitionedAccelerationStructureFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53181,6 +55809,8 @@ pub struct PhysicalDevicePartitionedAccelerationStructurePropertiesNV {
     pub p_next: *mut c_void,
     pub max_partition_count: u32,
 }
+unsafe impl Send for PhysicalDevicePartitionedAccelerationStructurePropertiesNV {}
+unsafe impl Sync for PhysicalDevicePartitionedAccelerationStructurePropertiesNV {}
 impl Default for PhysicalDevicePartitionedAccelerationStructurePropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53219,6 +55849,8 @@ pub struct PartitionedAccelerationStructureFlagsNV {
     pub p_next: *mut c_void,
     pub enable_partition_translation: Bool32,
 }
+unsafe impl Send for PartitionedAccelerationStructureFlagsNV {}
+unsafe impl Sync for PartitionedAccelerationStructureFlagsNV {}
 impl Default for PartitionedAccelerationStructureFlagsNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53254,6 +55886,8 @@ pub struct BuildPartitionedAccelerationStructureIndirectCommandNV {
     pub arg_count: u32,
     pub arg_data: StridedDeviceAddressNV,
 }
+unsafe impl Send for BuildPartitionedAccelerationStructureIndirectCommandNV {}
+unsafe impl Sync for BuildPartitionedAccelerationStructureIndirectCommandNV {}
 impl Default for BuildPartitionedAccelerationStructureIndirectCommandNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53288,6 +55922,8 @@ pub struct PartitionedAccelerationStructureWriteInstanceDataNV {
     pub partition_index: u32,
     pub acceleration_structure: DeviceAddress,
 }
+unsafe impl Send for PartitionedAccelerationStructureWriteInstanceDataNV {}
+unsafe impl Sync for PartitionedAccelerationStructureWriteInstanceDataNV {}
 impl Default for PartitionedAccelerationStructureWriteInstanceDataNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53321,6 +55957,8 @@ pub struct PartitionedAccelerationStructureUpdateInstanceDataNV {
     pub instance_contribution_to_hit_group_index: u32,
     pub acceleration_structure: DeviceAddress,
 }
+unsafe impl Send for PartitionedAccelerationStructureUpdateInstanceDataNV {}
+unsafe impl Sync for PartitionedAccelerationStructureUpdateInstanceDataNV {}
 impl Default for PartitionedAccelerationStructureUpdateInstanceDataNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53347,6 +55985,8 @@ pub struct PartitionedAccelerationStructureWritePartitionTranslationDataNV {
     pub partition_index: u32,
     pub partition_translation: [f32; 3 as usize],
 }
+unsafe impl Send for PartitionedAccelerationStructureWritePartitionTranslationDataNV {}
+unsafe impl Sync for PartitionedAccelerationStructureWritePartitionTranslationDataNV {}
 impl Default for PartitionedAccelerationStructureWritePartitionTranslationDataNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53377,6 +56017,8 @@ pub struct WriteDescriptorSetPartitionedAccelerationStructureNV {
     pub acceleration_structure_count: u32,
     pub p_acceleration_structures: *const DeviceAddress,
 }
+unsafe impl Send for WriteDescriptorSetPartitionedAccelerationStructureNV {}
+unsafe impl Sync for WriteDescriptorSetPartitionedAccelerationStructureNV {}
 impl Default for WriteDescriptorSetPartitionedAccelerationStructureNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53418,6 +56060,8 @@ pub struct PartitionedAccelerationStructureInstancesInputNV {
     pub partition_count: u32,
     pub max_instance_in_global_partition_count: u32,
 }
+unsafe impl Send for PartitionedAccelerationStructureInstancesInputNV {}
+unsafe impl Sync for PartitionedAccelerationStructureInstancesInputNV {}
 impl Default for PartitionedAccelerationStructureInstancesInputNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53460,6 +56104,8 @@ pub struct BuildPartitionedAccelerationStructureInfoNV {
     pub src_infos: DeviceAddress,
     pub src_infos_count: DeviceAddress,
 }
+unsafe impl Send for BuildPartitionedAccelerationStructureInfoNV {}
+unsafe impl Sync for BuildPartitionedAccelerationStructureInfoNV {}
 impl Default for BuildPartitionedAccelerationStructureInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -53501,6 +56147,8 @@ pub struct PhysicalDeviceDeviceGeneratedCommandsFeaturesEXT {
     pub device_generated_commands: Bool32,
     pub dynamic_generated_pipeline_layout: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDeviceGeneratedCommandsFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceDeviceGeneratedCommandsFeaturesEXT {}
 impl Default for PhysicalDeviceDeviceGeneratedCommandsFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53551,6 +56199,8 @@ pub struct PhysicalDeviceDeviceGeneratedCommandsPropertiesEXT {
     pub device_generated_commands_transform_feedback: Bool32,
     pub device_generated_commands_multi_draw_indirect_count: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDeviceGeneratedCommandsPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceDeviceGeneratedCommandsPropertiesEXT {}
 impl Default for PhysicalDeviceDeviceGeneratedCommandsPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53605,6 +56255,8 @@ pub struct GeneratedCommandsMemoryRequirementsInfoEXT {
     pub max_sequence_count: u32,
     pub max_draw_count: u32,
 }
+unsafe impl Send for GeneratedCommandsMemoryRequirementsInfoEXT {}
+unsafe impl Sync for GeneratedCommandsMemoryRequirementsInfoEXT {}
 impl Default for GeneratedCommandsMemoryRequirementsInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53641,6 +56293,8 @@ pub struct IndirectExecutionSetPipelineInfoEXT {
     pub initial_pipeline: Pipeline,
     pub max_pipeline_count: u32,
 }
+unsafe impl Send for IndirectExecutionSetPipelineInfoEXT {}
+unsafe impl Sync for IndirectExecutionSetPipelineInfoEXT {}
 impl Default for IndirectExecutionSetPipelineInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53675,6 +56329,8 @@ pub struct IndirectExecutionSetShaderLayoutInfoEXT {
     pub set_layout_count: u32,
     pub p_set_layouts: *const DescriptorSetLayout,
 }
+unsafe impl Send for IndirectExecutionSetShaderLayoutInfoEXT {}
+unsafe impl Sync for IndirectExecutionSetShaderLayoutInfoEXT {}
 impl Default for IndirectExecutionSetShaderLayoutInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53715,6 +56371,8 @@ pub struct IndirectExecutionSetShaderInfoEXT {
     pub push_constant_range_count: u32,
     pub p_push_constant_ranges: *const PushConstantRange,
 }
+unsafe impl Send for IndirectExecutionSetShaderInfoEXT {}
+unsafe impl Sync for IndirectExecutionSetShaderInfoEXT {}
 impl Default for IndirectExecutionSetShaderInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53749,6 +56407,8 @@ pub union IndirectExecutionSetInfoEXT {
     pub p_pipeline_info: *const IndirectExecutionSetPipelineInfoEXT,
     pub p_shader_info: *const IndirectExecutionSetShaderInfoEXT,
 }
+unsafe impl Send for IndirectExecutionSetInfoEXT {}
+unsafe impl Sync for IndirectExecutionSetInfoEXT {}
 impl std::fmt::Debug for IndirectExecutionSetInfoEXT {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "IndirectExecutionSetInfoEXT {{ .. }}")
@@ -53780,6 +56440,8 @@ pub struct IndirectExecutionSetCreateInfoEXT {
     pub type_: IndirectExecutionSetInfoTypeEXT,
     pub info: IndirectExecutionSetInfoEXT,
 }
+unsafe impl Send for IndirectExecutionSetCreateInfoEXT {}
+unsafe impl Sync for IndirectExecutionSetCreateInfoEXT {}
 impl Default for IndirectExecutionSetCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53827,6 +56489,8 @@ pub struct GeneratedCommandsInfoEXT {
     pub sequence_count_address: DeviceAddress,
     pub max_draw_count: u32,
 }
+unsafe impl Send for GeneratedCommandsInfoEXT {}
+unsafe impl Sync for GeneratedCommandsInfoEXT {}
 impl Default for GeneratedCommandsInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53868,6 +56532,8 @@ pub struct WriteIndirectExecutionSetPipelineEXT {
     pub index: u32,
     pub pipeline: Pipeline,
 }
+unsafe impl Send for WriteIndirectExecutionSetPipelineEXT {}
+unsafe impl Sync for WriteIndirectExecutionSetPipelineEXT {}
 impl Default for WriteIndirectExecutionSetPipelineEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53897,6 +56563,8 @@ unsafe impl Extendable for WriteIndirectExecutionSetPipelineEXT {
 pub struct IndirectCommandsPushConstantTokenEXT {
     pub update_range: PushConstantRange,
 }
+unsafe impl Send for IndirectCommandsPushConstantTokenEXT {}
+unsafe impl Sync for IndirectCommandsPushConstantTokenEXT {}
 impl Default for IndirectCommandsPushConstantTokenEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53920,6 +56588,8 @@ impl Default for IndirectCommandsPushConstantTokenEXT {
 pub struct IndirectCommandsVertexBufferTokenEXT {
     pub vertex_binding_unit: u32,
 }
+unsafe impl Send for IndirectCommandsVertexBufferTokenEXT {}
+unsafe impl Sync for IndirectCommandsVertexBufferTokenEXT {}
 impl Default for IndirectCommandsVertexBufferTokenEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53943,6 +56613,8 @@ impl Default for IndirectCommandsVertexBufferTokenEXT {
 pub struct IndirectCommandsIndexBufferTokenEXT {
     pub mode: IndirectCommandsInputModeFlagEXT,
 }
+unsafe impl Send for IndirectCommandsIndexBufferTokenEXT {}
+unsafe impl Sync for IndirectCommandsIndexBufferTokenEXT {}
 impl Default for IndirectCommandsIndexBufferTokenEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53967,6 +56639,8 @@ pub struct IndirectCommandsExecutionSetTokenEXT {
     pub type_: IndirectExecutionSetInfoTypeEXT,
     pub shader_stages: ShaderStageFlags,
 }
+unsafe impl Send for IndirectCommandsExecutionSetTokenEXT {}
+unsafe impl Sync for IndirectCommandsExecutionSetTokenEXT {}
 impl Default for IndirectCommandsExecutionSetTokenEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -53994,6 +56668,8 @@ pub union IndirectCommandsTokenDataEXT {
     pub p_index_buffer: *const IndirectCommandsIndexBufferTokenEXT,
     pub p_execution_set: *const IndirectCommandsExecutionSetTokenEXT,
 }
+unsafe impl Send for IndirectCommandsTokenDataEXT {}
+unsafe impl Sync for IndirectCommandsTokenDataEXT {}
 impl std::fmt::Debug for IndirectCommandsTokenDataEXT {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "IndirectCommandsTokenDataEXT {{ .. }}")
@@ -54028,6 +56704,8 @@ pub struct IndirectCommandsLayoutTokenEXT {
     pub data: IndirectCommandsTokenDataEXT,
     pub offset: u32,
 }
+unsafe impl Send for IndirectCommandsLayoutTokenEXT {}
+unsafe impl Sync for IndirectCommandsLayoutTokenEXT {}
 impl Default for IndirectCommandsLayoutTokenEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -54070,6 +56748,8 @@ pub struct IndirectCommandsLayoutCreateInfoEXT {
     pub token_count: u32,
     pub p_tokens: *const IndirectCommandsLayoutTokenEXT,
 }
+unsafe impl Send for IndirectCommandsLayoutCreateInfoEXT {}
+unsafe impl Sync for IndirectCommandsLayoutCreateInfoEXT {}
 impl Default for IndirectCommandsLayoutCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -54105,6 +56785,8 @@ pub struct DrawIndirectCountIndirectCommandEXT {
     pub stride: u32,
     pub command_count: u32,
 }
+unsafe impl Send for DrawIndirectCountIndirectCommandEXT {}
+unsafe impl Sync for DrawIndirectCountIndirectCommandEXT {}
 impl Default for DrawIndirectCountIndirectCommandEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -54132,6 +56814,8 @@ pub struct BindVertexBufferIndirectCommandEXT {
     pub size: u32,
     pub stride: u32,
 }
+unsafe impl Send for BindVertexBufferIndirectCommandEXT {}
+unsafe impl Sync for BindVertexBufferIndirectCommandEXT {}
 impl Default for BindVertexBufferIndirectCommandEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -54159,6 +56843,8 @@ pub struct BindIndexBufferIndirectCommandEXT {
     pub size: u32,
     pub index_type: IndexType,
 }
+unsafe impl Send for BindIndexBufferIndirectCommandEXT {}
+unsafe impl Sync for BindIndexBufferIndirectCommandEXT {}
 impl Default for BindIndexBufferIndirectCommandEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -54190,6 +56876,8 @@ pub struct GeneratedCommandsPipelineInfoEXT {
     pub p_next: *mut c_void,
     pub pipeline: Pipeline,
 }
+unsafe impl Send for GeneratedCommandsPipelineInfoEXT {}
+unsafe impl Sync for GeneratedCommandsPipelineInfoEXT {}
 impl Default for GeneratedCommandsPipelineInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -54230,6 +56918,8 @@ pub struct GeneratedCommandsShaderInfoEXT {
     pub shader_count: u32,
     pub p_shaders: *const ShaderEXT,
 }
+unsafe impl Send for GeneratedCommandsShaderInfoEXT {}
+unsafe impl Sync for GeneratedCommandsShaderInfoEXT {}
 impl Default for GeneratedCommandsShaderInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -54265,6 +56955,8 @@ pub struct WriteIndirectExecutionSetShaderEXT {
     pub index: u32,
     pub shader: ShaderEXT,
 }
+unsafe impl Send for WriteIndirectExecutionSetShaderEXT {}
+unsafe impl Sync for WriteIndirectExecutionSetShaderEXT {}
 impl Default for WriteIndirectExecutionSetShaderEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -54300,6 +56992,8 @@ pub struct PhysicalDeviceImageAlignmentControlFeaturesMESA {
     pub p_next: *mut c_void,
     pub image_alignment_control: Bool32,
 }
+unsafe impl Send for PhysicalDeviceImageAlignmentControlFeaturesMESA {}
+unsafe impl Sync for PhysicalDeviceImageAlignmentControlFeaturesMESA {}
 impl Default for PhysicalDeviceImageAlignmentControlFeaturesMESA {
     #[inline(always)]
     fn default() -> Self {
@@ -54338,6 +57032,8 @@ pub struct PhysicalDeviceImageAlignmentControlPropertiesMESA {
     pub p_next: *mut c_void,
     pub supported_image_alignment_mask: u32,
 }
+unsafe impl Send for PhysicalDeviceImageAlignmentControlPropertiesMESA {}
+unsafe impl Sync for PhysicalDeviceImageAlignmentControlPropertiesMESA {}
 impl Default for PhysicalDeviceImageAlignmentControlPropertiesMESA {
     #[inline(always)]
     fn default() -> Self {
@@ -54376,6 +57072,8 @@ pub struct ImageAlignmentControlCreateInfoMESA {
     pub p_next: *const c_void,
     pub maximum_requested_alignment: u32,
 }
+unsafe impl Send for ImageAlignmentControlCreateInfoMESA {}
+unsafe impl Sync for ImageAlignmentControlCreateInfoMESA {}
 impl Default for ImageAlignmentControlCreateInfoMESA {
     #[inline(always)]
     fn default() -> Self {
@@ -54413,6 +57111,8 @@ pub struct PushConstantBankInfoNV {
     pub p_next: *const c_void,
     pub bank: u32,
 }
+unsafe impl Send for PushConstantBankInfoNV {}
+unsafe impl Sync for PushConstantBankInfoNV {}
 impl Default for PushConstantBankInfoNV {
     #[inline(always)]
     fn default() -> Self {
@@ -54451,6 +57151,8 @@ pub struct PhysicalDevicePushConstantBankFeaturesNV {
     pub p_next: *mut c_void,
     pub push_constant_bank: Bool32,
 }
+unsafe impl Send for PhysicalDevicePushConstantBankFeaturesNV {}
+unsafe impl Sync for PhysicalDevicePushConstantBankFeaturesNV {}
 impl Default for PhysicalDevicePushConstantBankFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -54492,6 +57194,8 @@ pub struct PhysicalDevicePushConstantBankPropertiesNV {
     pub max_graphics_push_data_banks: u32,
     pub max_compute_push_data_banks: u32,
 }
+unsafe impl Send for PhysicalDevicePushConstantBankPropertiesNV {}
+unsafe impl Sync for PhysicalDevicePushConstantBankPropertiesNV {}
 impl Default for PhysicalDevicePushConstantBankPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -54533,6 +57237,8 @@ pub struct PhysicalDeviceRayTracingInvocationReorderPropertiesEXT {
     pub ray_tracing_invocation_reorder_reordering_hint: RayTracingInvocationReorderModeEXT,
     pub max_shader_binding_table_record_index: u32,
 }
+unsafe impl Send for PhysicalDeviceRayTracingInvocationReorderPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceRayTracingInvocationReorderPropertiesEXT {}
 impl Default for PhysicalDeviceRayTracingInvocationReorderPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -54573,6 +57279,8 @@ pub struct PhysicalDeviceRayTracingInvocationReorderFeaturesEXT {
     pub p_next: *mut c_void,
     pub ray_tracing_invocation_reorder: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRayTracingInvocationReorderFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceRayTracingInvocationReorderFeaturesEXT {}
 impl Default for PhysicalDeviceRayTracingInvocationReorderFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -54613,6 +57321,8 @@ pub struct PhysicalDeviceDepthClampControlFeaturesEXT {
     pub p_next: *mut c_void,
     pub depth_clamp_control: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDepthClampControlFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceDepthClampControlFeaturesEXT {}
 impl Default for PhysicalDeviceDepthClampControlFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -54651,6 +57361,8 @@ pub struct PipelineViewportDepthClampControlCreateInfoEXT {
     /// Optional
     pub p_depth_clamp_range: *const DepthClampRangeEXT,
 }
+unsafe impl Send for PipelineViewportDepthClampControlCreateInfoEXT {}
+unsafe impl Sync for PipelineViewportDepthClampControlCreateInfoEXT {}
 impl Default for PipelineViewportDepthClampControlCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -54690,6 +57402,8 @@ pub struct SurfaceCreateInfoOHOS {
     pub flags: SurfaceCreateFlagsOHOS,
     pub window: *mut OHNativeWindow,
 }
+unsafe impl Send for SurfaceCreateInfoOHOS {}
+unsafe impl Sync for SurfaceCreateInfoOHOS {}
 impl Default for SurfaceCreateInfoOHOS {
     #[inline(always)]
     fn default() -> Self {
@@ -54725,6 +57439,8 @@ pub struct PhysicalDeviceHdrVividFeaturesHUAWEI {
     pub p_next: *mut c_void,
     pub hdr_vivid: Bool32,
 }
+unsafe impl Send for PhysicalDeviceHdrVividFeaturesHUAWEI {}
+unsafe impl Sync for PhysicalDeviceHdrVividFeaturesHUAWEI {}
 impl Default for PhysicalDeviceHdrVividFeaturesHUAWEI {
     #[inline(always)]
     fn default() -> Self {
@@ -54761,6 +57477,8 @@ pub struct HdrVividDynamicMetadataHUAWEI {
     pub dynamic_metadata_size: usize,
     pub p_dynamic_metadata: *const c_void,
 }
+unsafe impl Send for HdrVividDynamicMetadataHUAWEI {}
+unsafe impl Sync for HdrVividDynamicMetadataHUAWEI {}
 impl Default for HdrVividDynamicMetadataHUAWEI {
     #[inline(always)]
     fn default() -> Self {
@@ -54805,6 +57523,8 @@ pub struct CooperativeMatrixFlexibleDimensionsPropertiesNV {
     pub scope: ScopeKHR,
     pub workgroup_invocations: u32,
 }
+unsafe impl Send for CooperativeMatrixFlexibleDimensionsPropertiesNV {}
+unsafe impl Sync for CooperativeMatrixFlexibleDimensionsPropertiesNV {}
 impl Default for CooperativeMatrixFlexibleDimensionsPropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -54855,6 +57575,8 @@ pub struct PhysicalDeviceCooperativeMatrix2FeaturesNV {
     pub cooperative_matrix_tensor_addressing: Bool32,
     pub cooperative_matrix_block_loads: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCooperativeMatrix2FeaturesNV {}
+unsafe impl Sync for PhysicalDeviceCooperativeMatrix2FeaturesNV {}
 impl Default for PhysicalDeviceCooperativeMatrix2FeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -54901,6 +57623,8 @@ pub struct PhysicalDeviceCooperativeMatrix2PropertiesNV {
     pub cooperative_matrix_flexible_dimensions_max_dimension: u32,
     pub cooperative_matrix_workgroup_scope_reserved_shared_memory: u32,
 }
+unsafe impl Send for PhysicalDeviceCooperativeMatrix2PropertiesNV {}
+unsafe impl Sync for PhysicalDeviceCooperativeMatrix2PropertiesNV {}
 impl Default for PhysicalDeviceCooperativeMatrix2PropertiesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -54939,6 +57663,8 @@ pub struct PhysicalDevicePipelineOpacityMicromapFeaturesARM {
     pub p_next: *mut c_void,
     pub pipeline_opacity_micromap: Bool32,
 }
+unsafe impl Send for PhysicalDevicePipelineOpacityMicromapFeaturesARM {}
+unsafe impl Sync for PhysicalDevicePipelineOpacityMicromapFeaturesARM {}
 impl Default for PhysicalDevicePipelineOpacityMicromapFeaturesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -54978,6 +57704,8 @@ pub struct ImportMemoryMetalHandleInfoEXT {
     /// Optional
     pub handle: *mut c_void,
 }
+unsafe impl Send for ImportMemoryMetalHandleInfoEXT {}
+unsafe impl Sync for ImportMemoryMetalHandleInfoEXT {}
 impl Default for ImportMemoryMetalHandleInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -55013,6 +57741,8 @@ pub struct MemoryMetalHandlePropertiesEXT {
     pub p_next: *mut c_void,
     pub memory_type_bits: u32,
 }
+unsafe impl Send for MemoryMetalHandlePropertiesEXT {}
+unsafe impl Sync for MemoryMetalHandlePropertiesEXT {}
 impl Default for MemoryMetalHandlePropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -55045,6 +57775,8 @@ pub struct MemoryGetMetalHandleInfoEXT {
     pub memory: DeviceMemory,
     pub handle_type: ExternalMemoryHandleTypeFlag,
 }
+unsafe impl Send for MemoryGetMetalHandleInfoEXT {}
+unsafe impl Sync for MemoryGetMetalHandleInfoEXT {}
 impl Default for MemoryGetMetalHandleInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -55080,6 +57812,8 @@ pub struct PhysicalDevicePerformanceCountersByRegionFeaturesARM {
     pub p_next: *mut c_void,
     pub performance_counters_by_region: Bool32,
 }
+unsafe impl Send for PhysicalDevicePerformanceCountersByRegionFeaturesARM {}
+unsafe impl Sync for PhysicalDevicePerformanceCountersByRegionFeaturesARM {}
 impl Default for PhysicalDevicePerformanceCountersByRegionFeaturesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -55125,6 +57859,8 @@ pub struct PhysicalDevicePerformanceCountersByRegionPropertiesARM {
     pub region_alignment: u32,
     pub identity_transform_order: Bool32,
 }
+unsafe impl Send for PhysicalDevicePerformanceCountersByRegionPropertiesARM {}
+unsafe impl Sync for PhysicalDevicePerformanceCountersByRegionPropertiesARM {}
 impl Default for PhysicalDevicePerformanceCountersByRegionPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -55167,6 +57903,8 @@ pub struct PerformanceCounterARM {
     pub p_next: *mut c_void,
     pub counter_id: u32,
 }
+unsafe impl Send for PerformanceCounterARM {}
+unsafe impl Sync for PerformanceCounterARM {}
 impl Default for PerformanceCounterARM {
     #[inline(always)]
     fn default() -> Self {
@@ -55203,6 +57941,8 @@ pub struct PerformanceCounterDescriptionARM {
     /// Null terminated
     pub name: [c_char; VK_MAX_DESCRIPTION_SIZE as usize],
 }
+unsafe impl Send for PerformanceCounterDescriptionARM {}
+unsafe impl Sync for PerformanceCounterDescriptionARM {}
 impl Default for PerformanceCounterDescriptionARM {
     #[inline(always)]
     fn default() -> Self {
@@ -55242,6 +57982,8 @@ pub struct RenderPassPerformanceCountersByRegionBeginInfoARM {
     pub counter_index_count: u32,
     pub p_counter_indices: *mut u32,
 }
+unsafe impl Send for RenderPassPerformanceCountersByRegionBeginInfoARM {}
+unsafe impl Sync for RenderPassPerformanceCountersByRegionBeginInfoARM {}
 impl Default for RenderPassPerformanceCountersByRegionBeginInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -55283,6 +58025,8 @@ pub struct PhysicalDeviceShaderInstrumentationFeaturesARM {
     pub p_next: *mut c_void,
     pub shader_instrumentation: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderInstrumentationFeaturesARM {}
+unsafe impl Sync for PhysicalDeviceShaderInstrumentationFeaturesARM {}
 impl Default for PhysicalDeviceShaderInstrumentationFeaturesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -55322,6 +58066,8 @@ pub struct PhysicalDeviceShaderInstrumentationPropertiesARM {
     pub num_metrics: u32,
     pub per_basic_block_granularity: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderInstrumentationPropertiesARM {}
+unsafe impl Sync for PhysicalDeviceShaderInstrumentationPropertiesARM {}
 impl Default for PhysicalDeviceShaderInstrumentationPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -55358,6 +58104,8 @@ pub struct ShaderInstrumentationCreateInfoARM {
     /// Optional
     pub p_next: *mut c_void,
 }
+unsafe impl Send for ShaderInstrumentationCreateInfoARM {}
+unsafe impl Sync for ShaderInstrumentationCreateInfoARM {}
 impl Default for ShaderInstrumentationCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -55391,6 +58139,8 @@ pub struct ShaderInstrumentationMetricDescriptionARM {
     /// Null terminated
     pub description: [c_char; VK_MAX_DESCRIPTION_SIZE as usize],
 }
+unsafe impl Send for ShaderInstrumentationMetricDescriptionARM {}
+unsafe impl Sync for ShaderInstrumentationMetricDescriptionARM {}
 impl Default for ShaderInstrumentationMetricDescriptionARM {
     #[inline(always)]
     fn default() -> Self {
@@ -55424,6 +58174,8 @@ pub struct ShaderInstrumentationMetricDataHeaderARM {
     pub stages: ShaderStageFlags,
     pub basic_block_index: u32,
 }
+unsafe impl Send for ShaderInstrumentationMetricDataHeaderARM {}
+unsafe impl Sync for ShaderInstrumentationMetricDataHeaderARM {}
 impl Default for ShaderInstrumentationMetricDataHeaderARM {
     #[inline(always)]
     fn default() -> Self {
@@ -55457,6 +58209,8 @@ pub struct PhysicalDeviceVertexAttributeRobustnessFeaturesEXT {
     pub p_next: *mut c_void,
     pub vertex_attribute_robustness: Bool32,
 }
+unsafe impl Send for PhysicalDeviceVertexAttributeRobustnessFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceVertexAttributeRobustnessFeaturesEXT {}
 impl Default for PhysicalDeviceVertexAttributeRobustnessFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -55497,6 +58251,8 @@ pub struct PhysicalDeviceFormatPackFeaturesARM {
     pub p_next: *mut c_void,
     pub format_pack: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFormatPackFeaturesARM {}
+unsafe impl Sync for PhysicalDeviceFormatPackFeaturesARM {}
 impl Default for PhysicalDeviceFormatPackFeaturesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -55533,6 +58289,8 @@ pub struct PhysicalDeviceFragmentDensityMapLayeredFeaturesVALVE {
     pub p_next: *mut c_void,
     pub fragment_density_map_layered: Bool32,
 }
+unsafe impl Send for PhysicalDeviceFragmentDensityMapLayeredFeaturesVALVE {}
+unsafe impl Sync for PhysicalDeviceFragmentDensityMapLayeredFeaturesVALVE {}
 impl Default for PhysicalDeviceFragmentDensityMapLayeredFeaturesVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -55574,6 +58332,8 @@ pub struct PhysicalDeviceFragmentDensityMapLayeredPropertiesVALVE {
     pub p_next: *mut c_void,
     pub max_fragment_density_map_layers: u32,
 }
+unsafe impl Send for PhysicalDeviceFragmentDensityMapLayeredPropertiesVALVE {}
+unsafe impl Sync for PhysicalDeviceFragmentDensityMapLayeredPropertiesVALVE {}
 impl Default for PhysicalDeviceFragmentDensityMapLayeredPropertiesVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -55612,6 +58372,8 @@ pub struct PipelineFragmentDensityMapLayeredCreateInfoVALVE {
     pub p_next: *const c_void,
     pub max_fragment_density_map_layers: u32,
 }
+unsafe impl Send for PipelineFragmentDensityMapLayeredCreateInfoVALVE {}
+unsafe impl Sync for PipelineFragmentDensityMapLayeredCreateInfoVALVE {}
 impl Default for PipelineFragmentDensityMapLayeredCreateInfoVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -55651,6 +58413,8 @@ pub struct SetPresentConfigNV {
     pub num_frames_per_batch: u32,
     pub present_config_feedback: u32,
 }
+unsafe impl Send for SetPresentConfigNV {}
+unsafe impl Sync for SetPresentConfigNV {}
 impl Default for SetPresentConfigNV {
     #[inline(always)]
     fn default() -> Self {
@@ -55687,6 +58451,8 @@ pub struct PhysicalDevicePresentMeteringFeaturesNV {
     pub p_next: *mut c_void,
     pub present_metering: Bool32,
 }
+unsafe impl Send for PhysicalDevicePresentMeteringFeaturesNV {}
+unsafe impl Sync for PhysicalDevicePresentMeteringFeaturesNV {}
 impl Default for PhysicalDevicePresentMeteringFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -55724,6 +58490,8 @@ pub struct PhysicalDeviceMultisampledRenderToSwapchainFeaturesEXT {
     pub p_next: *mut c_void,
     pub multisampled_render_to_swapchain: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMultisampledRenderToSwapchainFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceMultisampledRenderToSwapchainFeaturesEXT {}
 impl Default for PhysicalDeviceMultisampledRenderToSwapchainFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -55766,6 +58534,8 @@ pub struct SwapchainFlagsSurfaceCapabilitiesEXT {
     /// Optional
     pub swapchain_supported_flags: SwapchainCreateFlagsKHR,
 }
+unsafe impl Send for SwapchainFlagsSurfaceCapabilitiesEXT {}
+unsafe impl Sync for SwapchainFlagsSurfaceCapabilitiesEXT {}
 impl Default for SwapchainFlagsSurfaceCapabilitiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -55801,6 +58571,8 @@ pub struct PhysicalDeviceZeroInitializeDeviceMemoryFeaturesEXT {
     pub p_next: *mut c_void,
     pub zero_initialize_device_memory: Bool32,
 }
+unsafe impl Send for PhysicalDeviceZeroInitializeDeviceMemoryFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceZeroInitializeDeviceMemoryFeaturesEXT {}
 impl Default for PhysicalDeviceZeroInitializeDeviceMemoryFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -55841,6 +58613,8 @@ pub struct PhysicalDeviceShader64BitIndexingFeaturesEXT {
     pub p_next: *mut c_void,
     pub shader_64_bit_indexing: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShader64BitIndexingFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShader64BitIndexingFeaturesEXT {}
 impl Default for PhysicalDeviceShader64BitIndexingFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -55878,6 +58652,8 @@ pub struct PhysicalDeviceCustomResolveFeaturesEXT {
     pub p_next: *mut c_void,
     pub custom_resolve: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCustomResolveFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceCustomResolveFeaturesEXT {}
 impl Default for PhysicalDeviceCustomResolveFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -55911,6 +58687,8 @@ pub struct BeginCustomResolveInfoEXT {
     /// Optional
     pub p_next: *mut c_void,
 }
+unsafe impl Send for BeginCustomResolveInfoEXT {}
+unsafe impl Sync for BeginCustomResolveInfoEXT {}
 impl Default for BeginCustomResolveInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -55950,6 +58728,8 @@ pub struct CustomResolveCreateInfoEXT {
     pub depth_attachment_format: Format,
     pub stencil_attachment_format: Format,
 }
+unsafe impl Send for CustomResolveCreateInfoEXT {}
+unsafe impl Sync for CustomResolveCreateInfoEXT {}
 impl Default for CustomResolveCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -55989,6 +58769,8 @@ pub struct PipelineCacheHeaderVersionDataGraphQCOM {
     pub cache_version: u32,
     pub toolchain_version: [u32; VK_DATA_GRAPH_MODEL_TOOLCHAIN_VERSION_LENGTH_QCOM as usize],
 }
+unsafe impl Send for PipelineCacheHeaderVersionDataGraphQCOM {}
+unsafe impl Sync for PipelineCacheHeaderVersionDataGraphQCOM {}
 impl Default for PipelineCacheHeaderVersionDataGraphQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -56021,6 +58803,8 @@ pub struct DataGraphPipelineBuiltinModelCreateInfoQCOM {
     pub p_next: *const c_void,
     pub p_operation: *const PhysicalDeviceDataGraphOperationSupportARM,
 }
+unsafe impl Send for DataGraphPipelineBuiltinModelCreateInfoQCOM {}
+unsafe impl Sync for DataGraphPipelineBuiltinModelCreateInfoQCOM {}
 impl Default for DataGraphPipelineBuiltinModelCreateInfoQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -56060,6 +58844,8 @@ pub struct PhysicalDeviceDataGraphModelFeaturesQCOM {
     pub p_next: *mut c_void,
     pub data_graph_model: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDataGraphModelFeaturesQCOM {}
+unsafe impl Sync for PhysicalDeviceDataGraphModelFeaturesQCOM {}
 impl Default for PhysicalDeviceDataGraphModelFeaturesQCOM {
     #[inline(always)]
     fn default() -> Self {
@@ -56097,6 +58883,8 @@ pub struct PhysicalDeviceDataGraphOpticalFlowFeaturesARM {
     pub p_next: *mut c_void,
     pub data_graph_optical_flow: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDataGraphOpticalFlowFeaturesARM {}
+unsafe impl Sync for PhysicalDeviceDataGraphOpticalFlowFeaturesARM {}
 impl Default for PhysicalDeviceDataGraphOpticalFlowFeaturesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -56140,6 +58928,8 @@ pub struct QueueFamilyDataGraphOpticalFlowPropertiesARM {
     pub max_width: u32,
     pub max_height: u32,
 }
+unsafe impl Send for QueueFamilyDataGraphOpticalFlowPropertiesARM {}
+unsafe impl Sync for QueueFamilyDataGraphOpticalFlowPropertiesARM {}
 impl Default for QueueFamilyDataGraphOpticalFlowPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -56192,6 +58982,8 @@ pub struct DataGraphPipelineOpticalFlowCreateInfoARM {
     /// Optional
     pub flags: DataGraphOpticalFlowCreateFlagsARM,
 }
+unsafe impl Send for DataGraphPipelineOpticalFlowCreateInfoARM {}
+unsafe impl Sync for DataGraphPipelineOpticalFlowCreateInfoARM {}
 impl Default for DataGraphPipelineOpticalFlowCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -56235,6 +59027,8 @@ pub struct DataGraphOpticalFlowImageFormatPropertiesARM {
     pub p_next: *mut c_void,
     pub format: Format,
 }
+unsafe impl Send for DataGraphOpticalFlowImageFormatPropertiesARM {}
+unsafe impl Sync for DataGraphOpticalFlowImageFormatPropertiesARM {}
 impl Default for DataGraphOpticalFlowImageFormatPropertiesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -56270,6 +59064,8 @@ pub struct DataGraphOpticalFlowImageFormatInfoARM {
     pub p_next: *const c_void,
     pub usage: DataGraphOpticalFlowImageUsageFlagsARM,
 }
+unsafe impl Send for DataGraphOpticalFlowImageFormatInfoARM {}
+unsafe impl Sync for DataGraphOpticalFlowImageFormatInfoARM {}
 impl Default for DataGraphOpticalFlowImageFormatInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -56309,6 +59105,8 @@ pub struct DataGraphPipelineOpticalFlowDispatchInfoARM {
     /// Optional
     pub mean_flow_l_1_norm_hint: u32,
 }
+unsafe impl Send for DataGraphPipelineOpticalFlowDispatchInfoARM {}
+unsafe impl Sync for DataGraphPipelineOpticalFlowDispatchInfoARM {}
 impl Default for DataGraphPipelineOpticalFlowDispatchInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -56348,6 +59146,8 @@ pub struct DataGraphPipelineResourceInfoImageLayoutARM {
     pub p_next: *const c_void,
     pub layout: ImageLayout,
 }
+unsafe impl Send for DataGraphPipelineResourceInfoImageLayoutARM {}
+unsafe impl Sync for DataGraphPipelineResourceInfoImageLayoutARM {}
 impl Default for DataGraphPipelineResourceInfoImageLayoutARM {
     #[inline(always)]
     fn default() -> Self {
@@ -56386,6 +59186,8 @@ pub struct DataGraphPipelineSingleNodeConnectionARM {
     pub binding: u32,
     pub connection: DataGraphPipelineNodeConnectionTypeARM,
 }
+unsafe impl Send for DataGraphPipelineSingleNodeConnectionARM {}
+unsafe impl Sync for DataGraphPipelineSingleNodeConnectionARM {}
 impl Default for DataGraphPipelineSingleNodeConnectionARM {
     #[inline(always)]
     fn default() -> Self {
@@ -56424,6 +59226,8 @@ pub struct DataGraphPipelineSingleNodeCreateInfoARM {
     pub connection_count: u32,
     pub p_connections: *const DataGraphPipelineSingleNodeConnectionARM,
 }
+unsafe impl Send for DataGraphPipelineSingleNodeCreateInfoARM {}
+unsafe impl Sync for DataGraphPipelineSingleNodeCreateInfoARM {}
 impl Default for DataGraphPipelineSingleNodeCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -56462,6 +59266,8 @@ pub struct PhysicalDeviceShaderLongVectorFeaturesEXT {
     pub p_next: *mut c_void,
     pub long_vector: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderLongVectorFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderLongVectorFeaturesEXT {}
 impl Default for PhysicalDeviceShaderLongVectorFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -56500,6 +59306,8 @@ pub struct PhysicalDeviceShaderLongVectorPropertiesEXT {
     pub p_next: *mut c_void,
     pub max_vector_components: u32,
 }
+unsafe impl Send for PhysicalDeviceShaderLongVectorPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderLongVectorPropertiesEXT {}
 impl Default for PhysicalDeviceShaderLongVectorPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -56536,6 +59344,8 @@ pub struct PhysicalDevicePipelineCacheIncrementalModeFeaturesSEC {
     pub p_next: *mut c_void,
     pub pipeline_cache_incremental_mode: Bool32,
 }
+unsafe impl Send for PhysicalDevicePipelineCacheIncrementalModeFeaturesSEC {}
+unsafe impl Sync for PhysicalDevicePipelineCacheIncrementalModeFeaturesSEC {}
 impl Default for PhysicalDevicePipelineCacheIncrementalModeFeaturesSEC {
     #[inline(always)]
     fn default() -> Self {
@@ -56576,6 +59386,8 @@ pub struct PhysicalDeviceShaderUniformBufferUnsizedArrayFeaturesEXT {
     pub p_next: *mut c_void,
     pub shader_uniform_buffer_unsized_array: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderUniformBufferUnsizedArrayFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderUniformBufferUnsizedArrayFeaturesEXT {}
 impl Default for PhysicalDeviceShaderUniformBufferUnsizedArrayFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -56614,6 +59426,8 @@ pub struct ComputeOccupancyPriorityParametersNV {
     pub occupancy_priority: f32,
     pub occupancy_throttling: f32,
 }
+unsafe impl Send for ComputeOccupancyPriorityParametersNV {}
+unsafe impl Sync for ComputeOccupancyPriorityParametersNV {}
 impl Default for ComputeOccupancyPriorityParametersNV {
     #[inline(always)]
     fn default() -> Self {
@@ -56649,6 +59463,8 @@ pub struct PhysicalDeviceComputeOccupancyPriorityFeaturesNV {
     pub p_next: *mut c_void,
     pub compute_occupancy_priority: Bool32,
 }
+unsafe impl Send for PhysicalDeviceComputeOccupancyPriorityFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceComputeOccupancyPriorityFeaturesNV {}
 impl Default for PhysicalDeviceComputeOccupancyPriorityFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -56691,6 +59507,8 @@ pub struct CooperativeMatrixProperties2EXT {
     pub c_type: ComponentTypeKHR,
     pub result_type: ComponentTypeKHR,
 }
+unsafe impl Send for CooperativeMatrixProperties2EXT {}
+unsafe impl Sync for CooperativeMatrixProperties2EXT {}
 impl Default for CooperativeMatrixProperties2EXT {
     #[inline(always)]
     fn default() -> Self {
@@ -56734,6 +59552,8 @@ pub struct PhysicalDeviceCooperativeMatrixInfo2EXT {
     /// Optional
     pub flags: CooperativeMatrixFlagsEXT,
 }
+unsafe impl Send for PhysicalDeviceCooperativeMatrixInfo2EXT {}
+unsafe impl Sync for PhysicalDeviceCooperativeMatrixInfo2EXT {}
 impl Default for PhysicalDeviceCooperativeMatrixInfo2EXT {
     #[inline(always)]
     fn default() -> Self {
@@ -56776,6 +59596,8 @@ pub struct PhysicalDeviceCooperativeMatrixMaintenance1FeaturesEXT {
     pub cooperative_matrix_per_element_operations: Bool32,
     pub cooperative_matrix_get_coordinate: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCooperativeMatrixMaintenance1FeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceCooperativeMatrixMaintenance1FeaturesEXT {}
 impl Default for PhysicalDeviceCooperativeMatrixMaintenance1FeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -56820,6 +59642,8 @@ pub struct PhysicalDeviceShaderSubgroupPartitionedFeaturesEXT {
     pub p_next: *mut c_void,
     pub shader_subgroup_partitioned: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderSubgroupPartitionedFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderSubgroupPartitionedFeaturesEXT {}
 impl Default for PhysicalDeviceShaderSubgroupPartitionedFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -56860,6 +59684,8 @@ pub struct UbmSurfaceCreateInfoSEC {
     pub device: *mut ubm_device,
     pub surface: *mut ubm_surface,
 }
+unsafe impl Send for UbmSurfaceCreateInfoSEC {}
+unsafe impl Sync for UbmSurfaceCreateInfoSEC {}
 impl Default for UbmSurfaceCreateInfoSEC {
     #[inline(always)]
     fn default() -> Self {
@@ -56899,6 +59725,8 @@ pub struct PhysicalDeviceShaderOCPMicroscalingTypesFeaturesEXT {
     pub shader_float_8_unsigned_e_8_m_0: Bool32,
     pub shader_mx_int_8: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderOCPMicroscalingTypesFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderOCPMicroscalingTypesFeaturesEXT {}
 impl Default for PhysicalDeviceShaderOCPMicroscalingTypesFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -56945,6 +59773,8 @@ pub struct PhysicalDeviceShaderMixedFloatDotProductFeaturesVALVE {
     pub shader_mixed_float_dot_product_b_float_16_acc: Bool32,
     pub shader_mixed_float_dot_product_float_8_acc_float_32: Bool32,
 }
+unsafe impl Send for PhysicalDeviceShaderMixedFloatDotProductFeaturesVALVE {}
+unsafe impl Sync for PhysicalDeviceShaderMixedFloatDotProductFeaturesVALVE {}
 impl Default for PhysicalDeviceShaderMixedFloatDotProductFeaturesVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -56987,6 +59817,8 @@ pub struct ThrottleHintSubmitInfoSEC {
     pub p_next: *const c_void,
     pub throttle_hint: ThrottleHintTypeSEC,
 }
+unsafe impl Send for ThrottleHintSubmitInfoSEC {}
+unsafe impl Sync for ThrottleHintSubmitInfoSEC {}
 impl Default for ThrottleHintSubmitInfoSEC {
     #[inline(always)]
     fn default() -> Self {
@@ -57022,6 +59854,8 @@ pub struct PhysicalDeviceThrottleHintFeaturesSEC {
     pub p_next: *mut c_void,
     pub throttle_hint: Bool32,
 }
+unsafe impl Send for PhysicalDeviceThrottleHintFeaturesSEC {}
+unsafe impl Sync for PhysicalDeviceThrottleHintFeaturesSEC {}
 impl Default for PhysicalDeviceThrottleHintFeaturesSEC {
     #[inline(always)]
     fn default() -> Self {
@@ -57058,6 +59892,8 @@ pub struct PhysicalDeviceDataGraphNeuralAcceleratorStatisticsFeaturesARM {
     pub p_next: *mut c_void,
     pub data_graph_neural_accelerator_statistics: Bool32,
 }
+unsafe impl Send for PhysicalDeviceDataGraphNeuralAcceleratorStatisticsFeaturesARM {}
+unsafe impl Sync for PhysicalDeviceDataGraphNeuralAcceleratorStatisticsFeaturesARM {}
 impl Default for PhysicalDeviceDataGraphNeuralAcceleratorStatisticsFeaturesARM {
     #[inline(always)]
     fn default() -> Self {
@@ -57101,6 +59937,8 @@ pub struct DataGraphPipelineNeuralStatisticsCreateInfoARM {
     pub p_next: *const c_void,
     pub allow_neural_statistics: Bool32,
 }
+unsafe impl Send for DataGraphPipelineNeuralStatisticsCreateInfoARM {}
+unsafe impl Sync for DataGraphPipelineNeuralStatisticsCreateInfoARM {}
 impl Default for DataGraphPipelineNeuralStatisticsCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -57139,6 +59977,8 @@ pub struct DataGraphPipelineSessionNeuralStatisticsCreateInfoARM {
     pub p_next: *const c_void,
     pub mode: NeuralAcceleratorStatisticsModeARM,
 }
+unsafe impl Send for DataGraphPipelineSessionNeuralStatisticsCreateInfoARM {}
+unsafe impl Sync for DataGraphPipelineSessionNeuralStatisticsCreateInfoARM {}
 impl Default for DataGraphPipelineSessionNeuralStatisticsCreateInfoARM {
     #[inline(always)]
     fn default() -> Self {
@@ -57178,6 +60018,8 @@ pub struct PhysicalDevicePrimitiveRestartIndexFeaturesEXT {
     pub p_next: *mut c_void,
     pub primitive_restart_index: Bool32,
 }
+unsafe impl Send for PhysicalDevicePrimitiveRestartIndexFeaturesEXT {}
+unsafe impl Sync for PhysicalDevicePrimitiveRestartIndexFeaturesEXT {}
 impl Default for PhysicalDevicePrimitiveRestartIndexFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -57215,6 +60057,8 @@ pub struct PhysicalDeviceImageTilingControlFeaturesEXT {
     pub p_next: *mut c_void,
     pub image_tiling_control: Bool32,
 }
+unsafe impl Send for PhysicalDeviceImageTilingControlFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceImageTilingControlFeaturesEXT {}
 impl Default for PhysicalDeviceImageTilingControlFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -57251,6 +60095,8 @@ pub struct ImageTilingControlCreateInfoEXT {
     pub p_next: *const c_void,
     pub tiling_control: ImageTilingControlEXT,
 }
+unsafe impl Send for ImageTilingControlCreateInfoEXT {}
+unsafe impl Sync for ImageTilingControlCreateInfoEXT {}
 impl Default for ImageTilingControlCreateInfoEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -57286,6 +60132,8 @@ pub struct PhysicalDeviceCooperativeMatrixDecodeVectorFeaturesNV {
     pub p_next: *mut c_void,
     pub cooperative_matrix_decode_vector: Bool32,
 }
+unsafe impl Send for PhysicalDeviceCooperativeMatrixDecodeVectorFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceCooperativeMatrixDecodeVectorFeaturesNV {}
 impl Default for PhysicalDeviceCooperativeMatrixDecodeVectorFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -57326,6 +60174,8 @@ pub struct PhysicalDevicePrivateDataBaseHandleFeaturesNV {
     pub p_next: *mut c_void,
     pub private_data_base_handle: Bool32,
 }
+unsafe impl Send for PhysicalDevicePrivateDataBaseHandleFeaturesNV {}
+unsafe impl Sync for PhysicalDevicePrivateDataBaseHandleFeaturesNV {}
 impl Default for PhysicalDevicePrivateDataBaseHandleFeaturesNV {
     #[inline(always)]
     fn default() -> Self {
@@ -57363,6 +60213,8 @@ pub struct PhysicalDeviceBufferDeviceAddressAllocationAlignmentFeaturesVALVE {
     pub p_next: *mut c_void,
     pub buffer_device_address_allocation_alignment: Bool32,
 }
+unsafe impl Send for PhysicalDeviceBufferDeviceAddressAllocationAlignmentFeaturesVALVE {}
+unsafe impl Sync for PhysicalDeviceBufferDeviceAddressAllocationAlignmentFeaturesVALVE {}
 impl Default for PhysicalDeviceBufferDeviceAddressAllocationAlignmentFeaturesVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -57405,6 +60257,8 @@ pub struct PhysicalDeviceBufferDeviceAddressAllocationAlignmentPropertiesVALVE {
     pub p_next: *mut c_void,
     pub max_buffer_device_address_allocation_alignment: u32,
 }
+unsafe impl Send for PhysicalDeviceBufferDeviceAddressAllocationAlignmentPropertiesVALVE {}
+unsafe impl Sync for PhysicalDeviceBufferDeviceAddressAllocationAlignmentPropertiesVALVE {}
 impl Default for PhysicalDeviceBufferDeviceAddressAllocationAlignmentPropertiesVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -57444,6 +60298,8 @@ pub struct BufferDeviceAddressAlignmentAllocateInfoVALVE {
     pub p_next: *mut c_void,
     pub alignment: u32,
 }
+unsafe impl Send for BufferDeviceAddressAlignmentAllocateInfoVALVE {}
+unsafe impl Sync for BufferDeviceAddressAlignmentAllocateInfoVALVE {}
 impl Default for BufferDeviceAddressAlignmentAllocateInfoVALVE {
     #[inline(always)]
     fn default() -> Self {
@@ -57478,6 +60334,8 @@ pub struct AccelerationStructureBuildRangeInfoKHR {
     pub first_vertex: u32,
     pub transform_offset: u32,
 }
+unsafe impl Send for AccelerationStructureBuildRangeInfoKHR {}
+unsafe impl Sync for AccelerationStructureBuildRangeInfoKHR {}
 impl Default for AccelerationStructureBuildRangeInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -57518,6 +60376,8 @@ pub struct AccelerationStructureGeometryTrianglesDataKHR {
     pub index_data: DeviceOrHostAddressConstKHR,
     pub transform_data: DeviceOrHostAddressConstKHR,
 }
+unsafe impl Send for AccelerationStructureGeometryTrianglesDataKHR {}
+unsafe impl Sync for AccelerationStructureGeometryTrianglesDataKHR {}
 impl Default for AccelerationStructureGeometryTrianglesDataKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -57557,6 +60417,8 @@ pub struct AccelerationStructureGeometryAabbsDataKHR {
     pub data: DeviceOrHostAddressConstKHR,
     pub stride: DeviceSize,
 }
+unsafe impl Send for AccelerationStructureGeometryAabbsDataKHR {}
+unsafe impl Sync for AccelerationStructureGeometryAabbsDataKHR {}
 impl Default for AccelerationStructureGeometryAabbsDataKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -57591,6 +60453,8 @@ pub struct AccelerationStructureGeometryInstancesDataKHR {
     pub array_of_pointers: Bool32,
     pub data: DeviceOrHostAddressConstKHR,
 }
+unsafe impl Send for AccelerationStructureGeometryInstancesDataKHR {}
+unsafe impl Sync for AccelerationStructureGeometryInstancesDataKHR {}
 impl Default for AccelerationStructureGeometryInstancesDataKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -57623,6 +60487,8 @@ pub union AccelerationStructureGeometryDataKHR {
     pub aabbs: AccelerationStructureGeometryAabbsDataKHR,
     pub instances: AccelerationStructureGeometryInstancesDataKHR,
 }
+unsafe impl Send for AccelerationStructureGeometryDataKHR {}
+unsafe impl Sync for AccelerationStructureGeometryDataKHR {}
 impl std::fmt::Debug for AccelerationStructureGeometryDataKHR {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         write!(f, "AccelerationStructureGeometryDataKHR {{ .. }}")
@@ -57661,6 +60527,8 @@ pub struct AccelerationStructureGeometryKHR {
     /// Optional
     pub flags: GeometryFlagsKHR,
 }
+unsafe impl Send for AccelerationStructureGeometryKHR {}
+unsafe impl Sync for AccelerationStructureGeometryKHR {}
 impl Default for AccelerationStructureGeometryKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -57708,6 +60576,8 @@ pub struct AccelerationStructureBuildGeometryInfoKHR {
     pub pp_geometries: *const *const AccelerationStructureGeometryKHR,
     pub scratch_data: DeviceOrHostAddressKHR,
 }
+unsafe impl Send for AccelerationStructureBuildGeometryInfoKHR {}
+unsafe impl Sync for AccelerationStructureBuildGeometryInfoKHR {}
 impl Default for AccelerationStructureBuildGeometryInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -57758,6 +60628,8 @@ pub struct AccelerationStructureCreateInfoKHR {
     /// Optional
     pub device_address: DeviceAddress,
 }
+unsafe impl Send for AccelerationStructureCreateInfoKHR {}
+unsafe impl Sync for AccelerationStructureCreateInfoKHR {}
 impl Default for AccelerationStructureCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -57797,6 +60669,8 @@ pub struct WriteDescriptorSetAccelerationStructureKHR {
     pub acceleration_structure_count: u32,
     pub p_acceleration_structures: *const AccelerationStructureKHR,
 }
+unsafe impl Send for WriteDescriptorSetAccelerationStructureKHR {}
+unsafe impl Sync for WriteDescriptorSetAccelerationStructureKHR {}
 impl Default for WriteDescriptorSetAccelerationStructureKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -57838,6 +60712,8 @@ pub struct PhysicalDeviceAccelerationStructureFeaturesKHR {
     pub acceleration_structure_host_commands: Bool32,
     pub descriptor_binding_acceleration_structure_update_after_bind: Bool32,
 }
+unsafe impl Send for PhysicalDeviceAccelerationStructureFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceAccelerationStructureFeaturesKHR {}
 impl Default for PhysicalDeviceAccelerationStructureFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -57887,6 +60763,8 @@ pub struct PhysicalDeviceAccelerationStructurePropertiesKHR {
     pub max_descriptor_set_update_after_bind_acceleration_structures: u32,
     pub min_acceleration_structure_scratch_offset_alignment: u32,
 }
+unsafe impl Send for PhysicalDeviceAccelerationStructurePropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceAccelerationStructurePropertiesKHR {}
 impl Default for PhysicalDeviceAccelerationStructurePropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -57930,6 +60808,8 @@ pub struct AccelerationStructureDeviceAddressInfoKHR {
     pub p_next: *const c_void,
     pub acceleration_structure: AccelerationStructureKHR,
 }
+unsafe impl Send for AccelerationStructureDeviceAddressInfoKHR {}
+unsafe impl Sync for AccelerationStructureDeviceAddressInfoKHR {}
 impl Default for AccelerationStructureDeviceAddressInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -57962,6 +60842,8 @@ pub struct AccelerationStructureVersionInfoKHR {
     pub p_next: *const c_void,
     pub p_version_data: *const u8,
 }
+unsafe impl Send for AccelerationStructureVersionInfoKHR {}
+unsafe impl Sync for AccelerationStructureVersionInfoKHR {}
 impl Default for AccelerationStructureVersionInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -57995,6 +60877,8 @@ pub struct CopyAccelerationStructureToMemoryInfoKHR {
     pub dst: DeviceOrHostAddressKHR,
     pub mode: CopyAccelerationStructureModeKHR,
 }
+unsafe impl Send for CopyAccelerationStructureToMemoryInfoKHR {}
+unsafe impl Sync for CopyAccelerationStructureToMemoryInfoKHR {}
 impl Default for CopyAccelerationStructureToMemoryInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -58031,6 +60915,8 @@ pub struct CopyMemoryToAccelerationStructureInfoKHR {
     pub dst: AccelerationStructureKHR,
     pub mode: CopyAccelerationStructureModeKHR,
 }
+unsafe impl Send for CopyMemoryToAccelerationStructureInfoKHR {}
+unsafe impl Sync for CopyMemoryToAccelerationStructureInfoKHR {}
 impl Default for CopyMemoryToAccelerationStructureInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -58067,6 +60953,8 @@ pub struct CopyAccelerationStructureInfoKHR {
     pub dst: AccelerationStructureKHR,
     pub mode: CopyAccelerationStructureModeKHR,
 }
+unsafe impl Send for CopyAccelerationStructureInfoKHR {}
+unsafe impl Sync for CopyAccelerationStructureInfoKHR {}
 impl Default for CopyAccelerationStructureInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -58106,6 +60994,8 @@ pub struct RayTracingShaderGroupCreateInfoKHR {
     /// Optional
     pub p_shader_group_capture_replay_handle: *const c_void,
 }
+unsafe impl Send for RayTracingShaderGroupCreateInfoKHR {}
+unsafe impl Sync for RayTracingShaderGroupCreateInfoKHR {}
 impl Default for RayTracingShaderGroupCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -58145,6 +61035,8 @@ pub struct RayTracingPipelineInterfaceCreateInfoKHR {
     pub max_pipeline_ray_payload_size: u32,
     pub max_pipeline_ray_hit_attribute_size: u32,
 }
+unsafe impl Send for RayTracingPipelineInterfaceCreateInfoKHR {}
+unsafe impl Sync for RayTracingPipelineInterfaceCreateInfoKHR {}
 impl Default for RayTracingPipelineInterfaceCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -58204,6 +61096,8 @@ pub struct RayTracingPipelineCreateInfoKHR {
     pub base_pipeline_handle: Pipeline,
     pub base_pipeline_index: i32,
 }
+unsafe impl Send for RayTracingPipelineCreateInfoKHR {}
+unsafe impl Sync for RayTracingPipelineCreateInfoKHR {}
 impl Default for RayTracingPipelineCreateInfoKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -58253,6 +61147,8 @@ pub struct PhysicalDeviceRayTracingPipelineFeaturesKHR {
     pub ray_tracing_pipeline_trace_rays_indirect: Bool32,
     pub ray_traversal_primitive_culling: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRayTracingPipelineFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceRayTracingPipelineFeaturesKHR {}
 impl Default for PhysicalDeviceRayTracingPipelineFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -58302,6 +61198,8 @@ pub struct PhysicalDeviceRayTracingPipelinePropertiesKHR {
     pub shader_group_handle_alignment: u32,
     pub max_ray_hit_attribute_size: u32,
 }
+unsafe impl Send for PhysicalDeviceRayTracingPipelinePropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceRayTracingPipelinePropertiesKHR {}
 impl Default for PhysicalDeviceRayTracingPipelinePropertiesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -58341,6 +61239,8 @@ pub struct TraceRaysIndirectCommandKHR {
     pub height: u32,
     pub depth: u32,
 }
+unsafe impl Send for TraceRaysIndirectCommandKHR {}
+unsafe impl Sync for TraceRaysIndirectCommandKHR {}
 impl Default for TraceRaysIndirectCommandKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -58372,6 +61272,8 @@ pub struct PhysicalDeviceRayQueryFeaturesKHR {
     pub p_next: *mut c_void,
     pub ray_query: Bool32,
 }
+unsafe impl Send for PhysicalDeviceRayQueryFeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceRayQueryFeaturesKHR {}
 impl Default for PhysicalDeviceRayQueryFeaturesKHR {
     #[inline(always)]
     fn default() -> Self {
@@ -58412,6 +61314,8 @@ pub struct PhysicalDeviceMeshShaderFeaturesEXT {
     pub primitive_fragment_shading_rate_mesh_shader: Bool32,
     pub mesh_shader_queries: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMeshShaderFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceMeshShaderFeaturesEXT {}
 impl Default for PhysicalDeviceMeshShaderFeaturesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -58480,6 +61384,8 @@ pub struct PhysicalDeviceMeshShaderPropertiesEXT {
     pub prefers_compact_vertex_output: Bool32,
     pub prefers_compact_primitive_output: Bool32,
 }
+unsafe impl Send for PhysicalDeviceMeshShaderPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceMeshShaderPropertiesEXT {}
 impl Default for PhysicalDeviceMeshShaderPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -58538,6 +61444,8 @@ pub struct DrawMeshTasksIndirectCommandEXT {
     pub group_count_y: u32,
     pub group_count_z: u32,
 }
+unsafe impl Send for DrawMeshTasksIndirectCommandEXT {}
+unsafe impl Sync for DrawMeshTasksIndirectCommandEXT {}
 impl Default for DrawMeshTasksIndirectCommandEXT {
     #[inline(always)]
     fn default() -> Self {
@@ -58568,6 +61476,8 @@ pub struct H264SpsVuiFlags {
     pub nal_hrd_parameters_present_flag: u32,
     pub vcl_hrd_parameters_present_flag: u32,
 }
+unsafe impl Send for H264SpsVuiFlags {}
+unsafe impl Sync for H264SpsVuiFlags {}
 impl Default for H264SpsVuiFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -58606,6 +61516,8 @@ pub struct H264HrdParameters {
     pub dpb_output_delay_length_minus_1: u32,
     pub time_offset_length: u32,
 }
+unsafe impl Send for H264HrdParameters {}
+unsafe impl Sync for H264HrdParameters {}
 impl Default for H264HrdParameters {
     #[inline(always)]
     fn default() -> Self {
@@ -58649,6 +61561,8 @@ pub struct H264SequenceParameterSetVui {
     /// Optional
     pub p_hrd_parameters: *const H264HrdParameters,
 }
+unsafe impl Send for H264SequenceParameterSetVui {}
+unsafe impl Sync for H264SequenceParameterSetVui {}
 impl Default for H264SequenceParameterSetVui {
     #[inline(always)]
     fn default() -> Self {
@@ -58696,6 +61610,8 @@ pub struct H264SpsFlags {
     pub seq_scaling_matrix_present_flag: u32,
     pub vui_parameters_present_flag: u32,
 }
+unsafe impl Send for H264SpsFlags {}
+unsafe impl Sync for H264SpsFlags {}
 impl Default for H264SpsFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -58733,6 +61649,8 @@ pub struct H264ScalingLists {
     pub scaling_list_8_x_8: [[u8; STD_VIDEO_H264_SCALING_LIST_8X8_NUM_LISTS as usize];
         STD_VIDEO_H264_SCALING_LIST_8X8_NUM_ELEMENTS as usize],
 }
+unsafe impl Send for H264ScalingLists {}
+unsafe impl Sync for H264ScalingLists {}
 impl Default for H264ScalingLists {
     #[inline(always)]
     fn default() -> Self {
@@ -58779,6 +61697,8 @@ pub struct H264SequenceParameterSet {
     /// Optional
     pub p_sequence_parameter_set_vui: *const H264SequenceParameterSetVui,
 }
+unsafe impl Send for H264SequenceParameterSet {}
+unsafe impl Sync for H264SequenceParameterSet {}
 impl Default for H264SequenceParameterSet {
     #[inline(always)]
     fn default() -> Self {
@@ -58827,6 +61747,8 @@ pub struct H264PpsFlags {
     pub entropy_coding_mode_flag: u32,
     pub pic_scaling_matrix_present_flag: u32,
 }
+unsafe impl Send for H264PpsFlags {}
+unsafe impl Sync for H264PpsFlags {}
 impl Default for H264PpsFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -58862,6 +61784,8 @@ pub struct H264PictureParameterSet {
     /// Optional
     pub p_scaling_lists: *const H264ScalingLists,
 }
+unsafe impl Send for H264PictureParameterSet {}
+unsafe impl Sync for H264PictureParameterSet {}
 impl Default for H264PictureParameterSet {
     #[inline(always)]
     fn default() -> Self {
@@ -58894,6 +61818,8 @@ pub struct DecodeH264PictureInfoFlags {
     pub is_reference: u32,
     pub complementary_field_pair: u32,
 }
+unsafe impl Send for DecodeH264PictureInfoFlags {}
+unsafe impl Sync for DecodeH264PictureInfoFlags {}
 impl Default for DecodeH264PictureInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -58923,6 +61849,8 @@ pub struct DecodeH264PictureInfo {
     pub idr_pic_id: u16,
     pub pic_order_cnt: [i32; STD_VIDEO_DECODE_H264_FIELD_ORDER_COUNT_LIST_SIZE as usize],
 }
+unsafe impl Send for DecodeH264PictureInfo {}
+unsafe impl Sync for DecodeH264PictureInfo {}
 impl Default for DecodeH264PictureInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -58950,6 +61878,8 @@ pub struct DecodeH264ReferenceInfoFlags {
     pub used_for_long_term_reference: u32,
     pub is_non_existing: u32,
 }
+unsafe impl Send for DecodeH264ReferenceInfoFlags {}
+unsafe impl Sync for DecodeH264ReferenceInfoFlags {}
 impl Default for DecodeH264ReferenceInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -58973,6 +61903,8 @@ pub struct DecodeH264ReferenceInfo {
     pub reserved: u16,
     pub pic_order_cnt: [i32; STD_VIDEO_DECODE_H264_FIELD_ORDER_COUNT_LIST_SIZE as usize],
 }
+unsafe impl Send for DecodeH264ReferenceInfo {}
+unsafe impl Sync for DecodeH264ReferenceInfo {}
 impl Default for DecodeH264ReferenceInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -58996,6 +61928,8 @@ pub struct EncodeH264WeightTableFlags {
     pub luma_weight_l_1_flag: u32,
     pub chroma_weight_l_1_flag: u32,
 }
+unsafe impl Send for EncodeH264WeightTableFlags {}
+unsafe impl Sync for EncodeH264WeightTableFlags {}
 impl Default for EncodeH264WeightTableFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -59030,6 +61964,8 @@ pub struct EncodeH264WeightTable {
     pub chroma_offset_l_1:
         [[i8; STD_VIDEO_H264_MAX_NUM_LIST_REF as usize]; STD_VIDEO_H264_MAX_CHROMA_PLANES as usize],
 }
+unsafe impl Send for EncodeH264WeightTable {}
+unsafe impl Sync for EncodeH264WeightTable {}
 impl Default for EncodeH264WeightTable {
     #[inline(always)]
     fn default() -> Self {
@@ -59059,6 +61995,8 @@ pub struct EncodeH264SliceHeaderFlags {
     pub num_ref_idx_active_override_flag: u32,
     pub reserved: u32,
 }
+unsafe impl Send for EncodeH264SliceHeaderFlags {}
+unsafe impl Sync for EncodeH264SliceHeaderFlags {}
 impl Default for EncodeH264SliceHeaderFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -59083,6 +62021,8 @@ pub struct EncodeH264PictureInfoFlags {
     pub adaptive_ref_pic_marking_mode_flag: u32,
     pub reserved: u32,
 }
+unsafe impl Send for EncodeH264PictureInfoFlags {}
+unsafe impl Sync for EncodeH264PictureInfoFlags {}
 impl Default for EncodeH264PictureInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -59106,6 +62046,8 @@ pub struct EncodeH264ReferenceInfoFlags {
     pub used_for_long_term_reference: u32,
     pub reserved: u32,
 }
+unsafe impl Send for EncodeH264ReferenceInfoFlags {}
+unsafe impl Sync for EncodeH264ReferenceInfoFlags {}
 impl Default for EncodeH264ReferenceInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -59126,6 +62068,8 @@ pub struct EncodeH264ReferenceListsInfoFlags {
     pub ref_pic_list_modification_flag_l_1: u32,
     pub reserved: u32,
 }
+unsafe impl Send for EncodeH264ReferenceListsInfoFlags {}
+unsafe impl Sync for EncodeH264ReferenceListsInfoFlags {}
 impl Default for EncodeH264ReferenceListsInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -59147,6 +62091,8 @@ pub struct EncodeH264RefListModEntry {
     pub abs_diff_pic_num_minus_1: u16,
     pub long_term_pic_num: u16,
 }
+unsafe impl Send for EncodeH264RefListModEntry {}
+unsafe impl Sync for EncodeH264RefListModEntry {}
 impl Default for EncodeH264RefListModEntry {
     #[inline(always)]
     fn default() -> Self {
@@ -59170,6 +62116,8 @@ pub struct EncodeH264RefPicMarkingEntry {
     pub long_term_frame_idx: u16,
     pub max_long_term_frame_idx_plus_1: u16,
 }
+unsafe impl Send for EncodeH264RefPicMarkingEntry {}
+unsafe impl Sync for EncodeH264RefPicMarkingEntry {}
 impl Default for EncodeH264RefPicMarkingEntry {
     #[inline(always)]
     fn default() -> Self {
@@ -59202,6 +62150,8 @@ pub struct EncodeH264ReferenceListsInfo {
     pub p_ref_list_1_mod_operations: *const EncodeH264RefListModEntry,
     pub p_ref_pic_marking_operations: *const EncodeH264RefPicMarkingEntry,
 }
+unsafe impl Send for EncodeH264ReferenceListsInfo {}
+unsafe impl Sync for EncodeH264ReferenceListsInfo {}
 impl Default for EncodeH264ReferenceListsInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -59240,6 +62190,8 @@ pub struct EncodeH264PictureInfo {
     /// Optional
     pub p_ref_lists: *const EncodeH264ReferenceListsInfo,
 }
+unsafe impl Send for EncodeH264PictureInfo {}
+unsafe impl Sync for EncodeH264PictureInfo {}
 impl Default for EncodeH264PictureInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -59272,6 +62224,8 @@ pub struct EncodeH264ReferenceInfo {
     pub long_term_frame_idx: u16,
     pub temporal_id: u8,
 }
+unsafe impl Send for EncodeH264ReferenceInfo {}
+unsafe impl Sync for EncodeH264ReferenceInfo {}
 impl Default for EncodeH264ReferenceInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -59305,6 +62259,8 @@ pub struct EncodeH264SliceHeader {
     /// Optional
     pub p_weight_table: *const EncodeH264WeightTable,
 }
+unsafe impl Send for EncodeH264SliceHeader {}
+unsafe impl Sync for EncodeH264SliceHeader {}
 impl Default for EncodeH264SliceHeader {
     #[inline(always)]
     fn default() -> Self {
@@ -59333,6 +62289,8 @@ pub struct H265DecPicBufMgr {
     pub max_dec_pic_buffering_minus_1: [u8; STD_VIDEO_H265_SUBLAYERS_LIST_SIZE as usize],
     pub max_num_reorder_pics: [u8; STD_VIDEO_H265_SUBLAYERS_LIST_SIZE as usize],
 }
+unsafe impl Send for H265DecPicBufMgr {}
+unsafe impl Sync for H265DecPicBufMgr {}
 impl Default for H265DecPicBufMgr {
     #[inline(always)]
     fn default() -> Self {
@@ -59356,6 +62314,8 @@ pub struct H265SubLayerHrdParameters {
     pub bit_rate_du_value_minus_1: [u32; STD_VIDEO_H265_CPB_CNT_LIST_SIZE as usize],
     pub cbr_flag: u32,
 }
+unsafe impl Send for H265SubLayerHrdParameters {}
+unsafe impl Sync for H265SubLayerHrdParameters {}
 impl Default for H265SubLayerHrdParameters {
     #[inline(always)]
     fn default() -> Self {
@@ -59383,6 +62343,8 @@ pub struct H265HrdFlags {
     pub fixed_pic_rate_within_cvs_flag: u32,
     pub low_delay_hrd_flag: u32,
 }
+unsafe impl Send for H265HrdFlags {}
+unsafe impl Sync for H265HrdFlags {}
 impl Default for H265HrdFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -59422,6 +62384,8 @@ pub struct H265HrdParameters {
     /// Optional
     pub p_sub_layer_hrd_parameters_vcl: *const H265SubLayerHrdParameters,
 }
+unsafe impl Send for H265HrdParameters {}
+unsafe impl Sync for H265HrdParameters {}
 impl Default for H265HrdParameters {
     #[inline(always)]
     fn default() -> Self {
@@ -59456,6 +62420,8 @@ pub struct H265VpsFlags {
     pub vps_timing_info_present_flag: u32,
     pub vps_poc_proportional_to_timing_flag: u32,
 }
+unsafe impl Send for H265VpsFlags {}
+unsafe impl Sync for H265VpsFlags {}
 impl Default for H265VpsFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -59480,6 +62446,8 @@ pub struct H265ProfileTierLevelFlags {
     pub general_non_packed_constraint_flag: u32,
     pub general_frame_only_constraint_flag: u32,
 }
+unsafe impl Send for H265ProfileTierLevelFlags {}
+unsafe impl Sync for H265ProfileTierLevelFlags {}
 impl Default for H265ProfileTierLevelFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -59503,6 +62471,8 @@ pub struct H265ProfileTierLevel {
     pub general_profile_idc: H265ProfileIdc,
     pub general_level_idc: H265LevelIdc,
 }
+unsafe impl Send for H265ProfileTierLevel {}
+unsafe impl Sync for H265ProfileTierLevel {}
 impl Default for H265ProfileTierLevel {
     #[inline(always)]
     fn default() -> Self {
@@ -59536,6 +62506,8 @@ pub struct H265VideoParameterSet {
     /// Optional
     pub p_profile_tier_level: *const H265ProfileTierLevel,
 }
+unsafe impl Send for H265VideoParameterSet {}
+unsafe impl Sync for H265VideoParameterSet {}
 impl Default for H265VideoParameterSet {
     #[inline(always)]
     fn default() -> Self {
@@ -59573,6 +62545,8 @@ pub struct H265ScalingLists {
     pub scaling_list_dc_coef_16_x_16: [u8; STD_VIDEO_H265_SCALING_LIST_16X16_NUM_LISTS as usize],
     pub scaling_list_dc_coef_32_x_32: [u8; STD_VIDEO_H265_SCALING_LIST_32X32_NUM_LISTS as usize],
 }
+unsafe impl Send for H265ScalingLists {}
+unsafe impl Sync for H265ScalingLists {}
 impl Default for H265ScalingLists {
     #[inline(always)]
     fn default() -> Self {
@@ -59612,6 +62586,8 @@ pub struct H265SpsVuiFlags {
     pub motion_vectors_over_pic_boundaries_flag: u32,
     pub restricted_ref_pic_lists_flag: u32,
 }
+unsafe impl Send for H265SpsVuiFlags {}
+unsafe impl Sync for H265SpsVuiFlags {}
 impl Default for H265SpsVuiFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -59672,6 +62648,8 @@ pub struct H265SequenceParameterSetVui {
     /// Optional
     pub p_hrd_parameters: *const H265HrdParameters,
 }
+unsafe impl Send for H265SequenceParameterSetVui {}
+unsafe impl Sync for H265SequenceParameterSetVui {}
 impl Default for H265SequenceParameterSetVui {
     #[inline(always)]
     fn default() -> Self {
@@ -59716,6 +62694,8 @@ pub struct H265PredictorPaletteEntries {
         as usize];
         STD_VIDEO_H265_PREDICTOR_PALETTE_COMP_ENTRIES_LIST_SIZE as usize],
 }
+unsafe impl Send for H265PredictorPaletteEntries {}
+unsafe impl Sync for H265PredictorPaletteEntries {}
 impl Default for H265PredictorPaletteEntries {
     #[inline(always)]
     fn default() -> Self {
@@ -59762,6 +62742,8 @@ pub struct H265SpsFlags {
     pub sps_palette_predictor_initializers_present_flag: u32,
     pub intra_boundary_filtering_disabled_flag: u32,
 }
+unsafe impl Send for H265SpsFlags {}
+unsafe impl Sync for H265SpsFlags {}
 impl Default for H265SpsFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -59809,6 +62791,8 @@ pub struct H265ShortTermRefPicSetFlags {
     pub inter_ref_pic_set_prediction_flag: u32,
     pub delta_rps_sign: u32,
 }
+unsafe impl Send for H265ShortTermRefPicSetFlags {}
+unsafe impl Sync for H265ShortTermRefPicSetFlags {}
 impl Default for H265ShortTermRefPicSetFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -59840,6 +62824,8 @@ pub struct H265ShortTermRefPicSet {
     pub delta_poc_s_0_minus_1: [u16; STD_VIDEO_H265_MAX_DPB_SIZE as usize],
     pub delta_poc_s_1_minus_1: [u16; STD_VIDEO_H265_MAX_DPB_SIZE as usize],
 }
+unsafe impl Send for H265ShortTermRefPicSet {}
+unsafe impl Sync for H265ShortTermRefPicSet {}
 impl Default for H265ShortTermRefPicSet {
     #[inline(always)]
     fn default() -> Self {
@@ -59871,6 +62857,8 @@ pub struct H265LongTermRefPicsSps {
     pub used_by_curr_pic_lt_sps_flag: u32,
     pub lt_ref_pic_poc_lsb_sps: [u32; STD_VIDEO_H265_MAX_LONG_TERM_REF_PICS_SPS as usize],
 }
+unsafe impl Send for H265LongTermRefPicsSps {}
+unsafe impl Sync for H265LongTermRefPicsSps {}
 impl Default for H265LongTermRefPicsSps {
     #[inline(always)]
     fn default() -> Self {
@@ -59933,6 +62921,8 @@ pub struct H265SequenceParameterSet {
     /// Optional
     pub p_predictor_palette_entries: *const H265PredictorPaletteEntries,
 }
+unsafe impl Send for H265SequenceParameterSet {}
+unsafe impl Sync for H265SequenceParameterSet {}
 impl Default for H265SequenceParameterSet {
     #[inline(always)]
     fn default() -> Self {
@@ -60018,6 +63008,8 @@ pub struct H265PpsFlags {
     pub monochrome_palette_flag: u32,
     pub pps_range_extension_flag: u32,
 }
+unsafe impl Send for H265PpsFlags {}
+unsafe impl Sync for H265PpsFlags {}
 impl Default for H265PpsFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60102,6 +63094,8 @@ pub struct H265PictureParameterSet {
     /// Optional
     pub p_predictor_palette_entries: *const H265PredictorPaletteEntries,
 }
+unsafe impl Send for H265PictureParameterSet {}
+unsafe impl Sync for H265PictureParameterSet {}
 impl Default for H265PictureParameterSet {
     #[inline(always)]
     fn default() -> Self {
@@ -60157,6 +63151,8 @@ pub struct DecodeH265PictureInfoFlags {
     pub is_reference: u32,
     pub short_term_ref_pic_set_sps_flag: u32,
 }
+unsafe impl Send for DecodeH265PictureInfoFlags {}
+unsafe impl Sync for DecodeH265PictureInfoFlags {}
 impl Default for DecodeH265PictureInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60187,6 +63183,8 @@ pub struct DecodeH265PictureInfo {
     pub ref_pic_set_st_curr_after: [u8; STD_VIDEO_DECODE_H265_REF_PIC_SET_LIST_SIZE as usize],
     pub ref_pic_set_lt_curr: [u8; STD_VIDEO_DECODE_H265_REF_PIC_SET_LIST_SIZE as usize],
 }
+unsafe impl Send for DecodeH265PictureInfo {}
+unsafe impl Sync for DecodeH265PictureInfo {}
 impl Default for DecodeH265PictureInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -60215,6 +63213,8 @@ pub struct DecodeH265ReferenceInfoFlags {
     pub used_for_long_term_reference: u32,
     pub unused_for_reference: u32,
 }
+unsafe impl Send for DecodeH265ReferenceInfoFlags {}
+unsafe impl Sync for DecodeH265ReferenceInfoFlags {}
 impl Default for DecodeH265ReferenceInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60234,6 +63234,8 @@ pub struct DecodeH265ReferenceInfo {
     pub flags: DecodeH265ReferenceInfoFlags,
     pub pic_order_cnt_val: i32,
 }
+unsafe impl Send for DecodeH265ReferenceInfo {}
+unsafe impl Sync for DecodeH265ReferenceInfo {}
 impl Default for DecodeH265ReferenceInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -60255,6 +63257,8 @@ pub struct EncodeH265WeightTableFlags {
     pub luma_weight_l_1_flag: u16,
     pub chroma_weight_l_1_flag: u16,
 }
+unsafe impl Send for EncodeH265WeightTableFlags {}
+unsafe impl Sync for EncodeH265WeightTableFlags {}
 impl Default for EncodeH265WeightTableFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60289,6 +63293,8 @@ pub struct EncodeH265WeightTable {
     pub delta_chroma_offset_l_1:
         [[i8; STD_VIDEO_H265_MAX_NUM_LIST_REF as usize]; STD_VIDEO_H265_MAX_CHROMA_PLANES as usize],
 }
+unsafe impl Send for EncodeH265WeightTable {}
+unsafe impl Sync for EncodeH265WeightTable {}
 impl Default for EncodeH265WeightTable {
     #[inline(always)]
     fn default() -> Self {
@@ -60328,6 +63334,8 @@ pub struct EncodeH265SliceSegmentHeaderFlags {
     pub slice_loop_filter_across_slices_enabled_flag: u32,
     pub reserved: u32,
 }
+unsafe impl Send for EncodeH265SliceSegmentHeaderFlags {}
+unsafe impl Sync for EncodeH265SliceSegmentHeaderFlags {}
 impl Default for EncodeH265SliceSegmentHeaderFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60372,6 +63380,8 @@ pub struct EncodeH265SliceSegmentHeader {
     /// Optional
     pub p_weight_table: *const EncodeH265WeightTable,
 }
+unsafe impl Send for EncodeH265SliceSegmentHeader {}
+unsafe impl Sync for EncodeH265SliceSegmentHeader {}
 impl Default for EncodeH265SliceSegmentHeader {
     #[inline(always)]
     fn default() -> Self {
@@ -60405,6 +63415,8 @@ pub struct EncodeH265ReferenceListsInfoFlags {
     pub ref_pic_list_modification_flag_l_1: u32,
     pub reserved: u32,
 }
+unsafe impl Send for EncodeH265ReferenceListsInfoFlags {}
+unsafe impl Sync for EncodeH265ReferenceListsInfoFlags {}
 impl Default for EncodeH265ReferenceListsInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60430,6 +63442,8 @@ pub struct EncodeH265ReferenceListsInfo {
     pub list_entry_l_0: [u8; STD_VIDEO_H265_MAX_NUM_LIST_REF as usize],
     pub list_entry_l_1: [u8; STD_VIDEO_H265_MAX_NUM_LIST_REF as usize],
 }
+unsafe impl Send for EncodeH265ReferenceListsInfo {}
+unsafe impl Sync for EncodeH265ReferenceListsInfo {}
 impl Default for EncodeH265ReferenceListsInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -60462,6 +63476,8 @@ pub struct EncodeH265PictureInfoFlags {
     pub slice_temporal_mvp_enabled_flag: u32,
     pub reserved: u32,
 }
+unsafe impl Send for EncodeH265PictureInfoFlags {}
+unsafe impl Sync for EncodeH265PictureInfoFlags {}
 impl Default for EncodeH265PictureInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60494,6 +63510,8 @@ pub struct EncodeH265LongTermRefPics {
     pub delta_poc_msb_present_flag: [u8; STD_VIDEO_H265_MAX_DELTA_POC as usize],
     pub delta_poc_msb_cycle_lt: [u8; STD_VIDEO_H265_MAX_DELTA_POC as usize],
 }
+unsafe impl Send for EncodeH265LongTermRefPics {}
+unsafe impl Sync for EncodeH265LongTermRefPics {}
 impl Default for EncodeH265LongTermRefPics {
     #[inline(always)]
     fn default() -> Self {
@@ -60531,6 +63549,8 @@ pub struct EncodeH265PictureInfo {
     /// Optional
     pub p_long_term_ref_pics: *const EncodeH265LongTermRefPics,
 }
+unsafe impl Send for EncodeH265PictureInfo {}
+unsafe impl Sync for EncodeH265PictureInfo {}
 impl Default for EncodeH265PictureInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -60561,6 +63581,8 @@ pub struct EncodeH265ReferenceInfoFlags {
     pub unused_for_reference: u32,
     pub reserved: u32,
 }
+unsafe impl Send for EncodeH265ReferenceInfoFlags {}
+unsafe impl Sync for EncodeH265ReferenceInfoFlags {}
 impl Default for EncodeH265ReferenceInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60583,6 +63605,8 @@ pub struct EncodeH265ReferenceInfo {
     pub pic_order_cnt_val: i32,
     pub temporal_id: u8,
 }
+unsafe impl Send for EncodeH265ReferenceInfo {}
+unsafe impl Sync for EncodeH265ReferenceInfo {}
 impl Default for EncodeH265ReferenceInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -60607,6 +63631,8 @@ pub struct AV1ColorConfigFlags {
     pub color_description_present_flag: u32,
     pub reserved: u32,
 }
+unsafe impl Send for AV1ColorConfigFlags {}
+unsafe impl Sync for AV1ColorConfigFlags {}
 impl Default for AV1ColorConfigFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60636,6 +63662,8 @@ pub struct AV1ColorConfig {
     pub matrix_coefficients: AV1MatrixCoefficients,
     pub chroma_sample_position: AV1ChromaSamplePosition,
 }
+unsafe impl Send for AV1ColorConfig {}
+unsafe impl Sync for AV1ColorConfig {}
 impl Default for AV1ColorConfig {
     #[inline(always)]
     fn default() -> Self {
@@ -60662,6 +63690,8 @@ pub struct AV1TimingInfoFlags {
     pub equal_picture_interval: u32,
     pub reserved: u32,
 }
+unsafe impl Send for AV1TimingInfoFlags {}
+unsafe impl Sync for AV1TimingInfoFlags {}
 impl Default for AV1TimingInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60683,6 +63713,8 @@ pub struct AV1TimingInfo {
     pub time_scale: u32,
     pub num_ticks_per_picture_minus_1: u32,
 }
+unsafe impl Send for AV1TimingInfo {}
+unsafe impl Sync for AV1TimingInfo {}
 impl Default for AV1TimingInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -60705,6 +63737,8 @@ pub struct AV1LoopFilterFlags {
     pub loop_filter_delta_update: u32,
     pub reserved: u32,
 }
+unsafe impl Send for AV1LoopFilterFlags {}
+unsafe impl Sync for AV1LoopFilterFlags {}
 impl Default for AV1LoopFilterFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60730,6 +63764,8 @@ pub struct AV1LoopFilter {
     pub update_mode_delta: u8,
     pub loop_filter_mode_deltas: [i8; STD_VIDEO_AV1_LOOP_FILTER_ADJUSTMENTS as usize],
 }
+unsafe impl Send for AV1LoopFilter {}
+unsafe impl Sync for AV1LoopFilter {}
 impl Default for AV1LoopFilter {
     #[inline(always)]
     fn default() -> Self {
@@ -60755,6 +63791,8 @@ pub struct AV1QuantizationFlags {
     pub diff_uv_delta: u32,
     pub reserved: u32,
 }
+unsafe impl Send for AV1QuantizationFlags {}
+unsafe impl Sync for AV1QuantizationFlags {}
 impl Default for AV1QuantizationFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60783,6 +63821,8 @@ pub struct AV1Quantization {
     pub qm_u: u8,
     pub qm_v: u8,
 }
+unsafe impl Send for AV1Quantization {}
+unsafe impl Sync for AV1Quantization {}
 impl Default for AV1Quantization {
     #[inline(always)]
     fn default() -> Self {
@@ -60811,6 +63851,8 @@ pub struct AV1Segmentation {
     pub feature_data:
         [[i16; STD_VIDEO_AV1_MAX_SEGMENTS as usize]; STD_VIDEO_AV1_SEG_LVL_MAX as usize],
 }
+unsafe impl Send for AV1Segmentation {}
+unsafe impl Sync for AV1Segmentation {}
 impl Default for AV1Segmentation {
     #[inline(always)]
     fn default() -> Self {
@@ -60830,6 +63872,8 @@ pub struct AV1TileInfoFlags {
     pub uniform_tile_spacing_flag: u32,
     pub reserved: u32,
 }
+unsafe impl Send for AV1TileInfoFlags {}
+unsafe impl Sync for AV1TileInfoFlags {}
 impl Default for AV1TileInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60857,6 +63901,8 @@ pub struct AV1TileInfo {
     pub p_width_in_sbs_minus_1: *const u16,
     pub p_height_in_sbs_minus_1: *const u16,
 }
+unsafe impl Send for AV1TileInfo {}
+unsafe impl Sync for AV1TileInfo {}
 impl Default for AV1TileInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -60888,6 +63934,8 @@ pub struct AV1CDEF {
     pub cdef_uv_pri_strength: [u8; STD_VIDEO_AV1_MAX_CDEF_FILTER_STRENGTHS as usize],
     pub cdef_uv_sec_strength: [u8; STD_VIDEO_AV1_MAX_CDEF_FILTER_STRENGTHS as usize],
 }
+unsafe impl Send for AV1CDEF {}
+unsafe impl Sync for AV1CDEF {}
 impl Default for AV1CDEF {
     #[inline(always)]
     fn default() -> Self {
@@ -60911,6 +63959,8 @@ pub struct AV1LoopRestoration {
     pub frame_restoration_type: [AV1FrameRestorationType; STD_VIDEO_AV1_MAX_NUM_PLANES as usize],
     pub loop_restoration_size: [u16; STD_VIDEO_AV1_MAX_NUM_PLANES as usize],
 }
+unsafe impl Send for AV1LoopRestoration {}
+unsafe impl Sync for AV1LoopRestoration {}
 impl Default for AV1LoopRestoration {
     #[inline(always)]
     fn default() -> Self {
@@ -60931,6 +63981,8 @@ pub struct AV1GlobalMotion {
     pub gm_params:
         [[i32; STD_VIDEO_AV1_NUM_REF_FRAMES as usize]; STD_VIDEO_AV1_GLOBAL_MOTION_PARAMS as usize],
 }
+unsafe impl Send for AV1GlobalMotion {}
+unsafe impl Sync for AV1GlobalMotion {}
 impl Default for AV1GlobalMotion {
     #[inline(always)]
     fn default() -> Self {
@@ -60953,6 +64005,8 @@ pub struct AV1FilmGrainFlags {
     pub update_grain: u32,
     pub reserved: u32,
 }
+unsafe impl Send for AV1FilmGrainFlags {}
+unsafe impl Sync for AV1FilmGrainFlags {}
 impl Default for AV1FilmGrainFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -60998,6 +64052,8 @@ pub struct AV1FilmGrain {
     pub cr_luma_mult: u8,
     pub cr_offset: u16,
 }
+unsafe impl Send for AV1FilmGrain {}
+unsafe impl Sync for AV1FilmGrain {}
 impl Default for AV1FilmGrain {
     #[inline(always)]
     fn default() -> Self {
@@ -61058,6 +64114,8 @@ pub struct AV1SequenceHeaderFlags {
     pub initial_display_delay_present_flag: u32,
     pub reserved: u32,
 }
+unsafe impl Send for AV1SequenceHeaderFlags {}
+unsafe impl Sync for AV1SequenceHeaderFlags {}
 impl Default for AV1SequenceHeaderFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -61108,6 +64166,8 @@ pub struct AV1SequenceHeader {
     /// Optional
     pub p_timing_info: *const AV1TimingInfo,
 }
+unsafe impl Send for AV1SequenceHeader {}
+unsafe impl Sync for AV1SequenceHeader {}
 impl Default for AV1SequenceHeader {
     #[inline(always)]
     fn default() -> Self {
@@ -61167,6 +64227,8 @@ pub struct DecodeAV1PictureInfoFlags {
     pub apply_grain: u32,
     pub reserved: u32,
 }
+unsafe impl Send for DecodeAV1PictureInfoFlags {}
+unsafe impl Sync for DecodeAV1PictureInfoFlags {}
 impl Default for DecodeAV1PictureInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -61240,6 +64302,8 @@ pub struct DecodeAV1PictureInfo {
     /// Optional
     pub p_film_grain: *const AV1FilmGrain,
 }
+unsafe impl Send for DecodeAV1PictureInfo {}
+unsafe impl Sync for DecodeAV1PictureInfo {}
 impl Default for DecodeAV1PictureInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -61282,6 +64346,8 @@ pub struct DecodeAV1ReferenceInfoFlags {
     pub segmentation_enabled: u32,
     pub reserved: u32,
 }
+unsafe impl Send for DecodeAV1ReferenceInfoFlags {}
+unsafe impl Sync for DecodeAV1ReferenceInfoFlags {}
 impl Default for DecodeAV1ReferenceInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -61305,6 +64371,8 @@ pub struct DecodeAV1ReferenceInfo {
     pub order_hint: u8,
     pub saved_order_hints: [u8; STD_VIDEO_AV1_NUM_REF_FRAMES as usize],
 }
+unsafe impl Send for DecodeAV1ReferenceInfo {}
+unsafe impl Sync for DecodeAV1ReferenceInfo {}
 impl Default for DecodeAV1ReferenceInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -61330,6 +64398,8 @@ pub struct EncodeAV1DecoderModelInfo {
     pub reserved_1: u8,
     pub num_units_in_decoding_tick: u32,
 }
+unsafe impl Send for EncodeAV1DecoderModelInfo {}
+unsafe impl Sync for EncodeAV1DecoderModelInfo {}
 impl Default for EncodeAV1DecoderModelInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -61352,6 +64422,8 @@ pub struct EncodeAV1ExtensionHeader {
     pub temporal_id: u8,
     pub spatial_id: u8,
 }
+unsafe impl Send for EncodeAV1ExtensionHeader {}
+unsafe impl Sync for EncodeAV1ExtensionHeader {}
 impl Default for EncodeAV1ExtensionHeader {
     #[inline(always)]
     fn default() -> Self {
@@ -61373,6 +64445,8 @@ pub struct EncodeAV1OperatingPointInfoFlags {
     pub initial_display_delay_present_for_this_op: u32,
     pub reserved: u32,
 }
+unsafe impl Send for EncodeAV1OperatingPointInfoFlags {}
+unsafe impl Sync for EncodeAV1OperatingPointInfoFlags {}
 impl Default for EncodeAV1OperatingPointInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -61399,6 +64473,8 @@ pub struct EncodeAV1OperatingPointInfo {
     pub encoder_buffer_delay: u32,
     pub initial_display_delay_minus_1: u8,
 }
+unsafe impl Send for EncodeAV1OperatingPointInfo {}
+unsafe impl Sync for EncodeAV1OperatingPointInfo {}
 impl Default for EncodeAV1OperatingPointInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -61451,6 +64527,8 @@ pub struct EncodeAV1PictureInfoFlags {
     pub showable_frame: u32,
     pub reserved: u32,
 }
+unsafe impl Send for EncodeAV1PictureInfoFlags {}
+unsafe impl Sync for EncodeAV1PictureInfoFlags {}
 impl Default for EncodeAV1PictureInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -61529,6 +64607,8 @@ pub struct EncodeAV1PictureInfo {
     /// Optional
     pub p_buffer_removal_times: *const u32,
 }
+unsafe impl Send for EncodeAV1PictureInfo {}
+unsafe impl Sync for EncodeAV1PictureInfo {}
 impl Default for EncodeAV1PictureInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -61574,6 +64654,8 @@ pub struct EncodeAV1ReferenceInfoFlags {
     pub segmentation_enabled: u32,
     pub reserved: u32,
 }
+unsafe impl Send for EncodeAV1ReferenceInfoFlags {}
+unsafe impl Sync for EncodeAV1ReferenceInfoFlags {}
 impl Default for EncodeAV1ReferenceInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -61599,6 +64681,8 @@ pub struct EncodeAV1ReferenceInfo {
     /// Optional
     pub p_extension_header: *const EncodeAV1ExtensionHeader,
 }
+unsafe impl Send for EncodeAV1ReferenceInfo {}
+unsafe impl Sync for EncodeAV1ReferenceInfo {}
 impl Default for EncodeAV1ReferenceInfo {
     #[inline(always)]
     fn default() -> Self {
@@ -61622,6 +64706,8 @@ pub struct VP9ColorConfigFlags {
     pub color_range: u32,
     pub reserved: u32,
 }
+unsafe impl Send for VP9ColorConfigFlags {}
+unsafe impl Sync for VP9ColorConfigFlags {}
 impl Default for VP9ColorConfigFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -61645,6 +64731,8 @@ pub struct VP9ColorConfig {
     pub reserved_1: u8,
     pub color_space: VP9ColorSpace,
 }
+unsafe impl Send for VP9ColorConfig {}
+unsafe impl Sync for VP9ColorConfig {}
 impl Default for VP9ColorConfig {
     #[inline(always)]
     fn default() -> Self {
@@ -61669,6 +64757,8 @@ pub struct VP9LoopFilterFlags {
     pub loop_filter_delta_update: u32,
     pub reserved: u32,
 }
+unsafe impl Send for VP9LoopFilterFlags {}
+unsafe impl Sync for VP9LoopFilterFlags {}
 impl Default for VP9LoopFilterFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -61694,6 +64784,8 @@ pub struct VP9LoopFilter {
     pub update_mode_delta: u8,
     pub loop_filter_mode_deltas: [i8; STD_VIDEO_VP9_LOOP_FILTER_ADJUSTMENTS as usize],
 }
+unsafe impl Send for VP9LoopFilter {}
+unsafe impl Sync for VP9LoopFilter {}
 impl Default for VP9LoopFilter {
     #[inline(always)]
     fn default() -> Self {
@@ -61721,6 +64813,8 @@ pub struct VP9SegmentationFlags {
     pub segmentation_abs_or_delta_update: u32,
     pub reserved: u32,
 }
+unsafe impl Send for VP9SegmentationFlags {}
+unsafe impl Sync for VP9SegmentationFlags {}
 impl Default for VP9SegmentationFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -61747,6 +64841,8 @@ pub struct VP9Segmentation {
     pub feature_data:
         [[i16; STD_VIDEO_VP9_MAX_SEGMENTS as usize]; STD_VIDEO_VP9_SEG_LVL_MAX as usize],
 }
+unsafe impl Send for VP9Segmentation {}
+unsafe impl Sync for VP9Segmentation {}
 impl Default for VP9Segmentation {
     #[inline(always)]
     fn default() -> Self {
@@ -61776,6 +64872,8 @@ pub struct DecodeVP9PictureInfoFlags {
     pub use_prev_frame_mvs: u32,
     pub reserved: u32,
 }
+unsafe impl Send for DecodeVP9PictureInfoFlags {}
+unsafe impl Sync for DecodeVP9PictureInfoFlags {}
 impl Default for DecodeVP9PictureInfoFlags {
     #[inline(always)]
     fn default() -> Self {
@@ -61819,6 +64917,8 @@ pub struct DecodeVP9PictureInfo {
     /// Optional
     pub p_segmentation: *const VP9Segmentation,
 }
+unsafe impl Send for DecodeVP9PictureInfo {}
+unsafe impl Sync for DecodeVP9PictureInfo {}
 impl Default for DecodeVP9PictureInfo {
     #[inline(always)]
     fn default() -> Self {
