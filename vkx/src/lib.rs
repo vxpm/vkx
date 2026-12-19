@@ -10,7 +10,9 @@
 //!
 //! `vkx` does not try to "rustify" the Vulkan API too much - arguments are kept as pointers, and
 //! return values through out parameters are kept like that. It also does _not_ introduce lifetimes
-//! into structures to add some pseudo-safety to structure chains.
+//! into structures to add some pseudo-safety to structure chains. However, whenever something can
+//! make ethe API nicer, clearly improving ergonomics, without introducing hidden costs, `vkx` will
+//! not shy away from doing it.
 //!
 //! This version of `vkx` has been built against Vulkan
 #![doc = concat!(include_str!("../version.md"), ".")]
@@ -50,7 +52,7 @@
 //! ```
 //!
 //! # Dispatchable handles
-//! All dispatchable handles are suffixed with `Handle` to indicate they're the just the handle
+//! All dispatchable handles are suffixed with `Handle` to indicate they're just the vulkan handle
 //! itself: [`InstanceHandle`], [`PhysicalDeviceHandle`], [`DeviceHandle`], [`QueueHandle`] and
 //! [`CommandBufferHandle`].
 //!
@@ -62,7 +64,16 @@
 //! e.g. to create a [`Device`], use [`PhysicalDevice::create_device`]. The only exception is
 //! [`Instance`] since it is the "entrypoint" and uses [`Instance::create`].
 //!
-//! These handles do _not_ destroy themselves - you still need to destroy them properly when needed.
+//! The wrappers provide the following conveniences:
+//! - They contain methods to allow executing related vulkan commands on them with a slightly nicer
+//!   API than you'd get by just calling the function pointers.
+//! - They are [`Send`], but not [`Sync`]: while only some of the handles actually need external
+//!   synchronization for operations, all of them require it _at least_ for destruction.
+//! - They are not [`Clone`]: helps ensuring proper synchronization (the `!Sync`ness of the handles
+//!   would be quite useless if you could just clone them and [`Send`] to another thread).
+//!
+//! However, these wrappers do _not_ destroy themselves on drop - you still need to destroy them
+//! properly when needed.
 //!
 //! # Special items
 //! These items are not in the Vulkan API - they're purely `vkx` utilities:
@@ -70,7 +81,10 @@
 //! - [`Extension`]
 //! - [`SuccessCode`]
 //! - [`ErrorCode`]
-//! - Dispatchable handle wrappers
+//! - [`GlobalCommand`]
+//! - [`InstanceCommand`]
+//! - [`DeviceCommand`]
+//! - Dispatchable handle wrappers (mentioned before)
 //!
 //! # Safety
 //! Almost everything is `unsafe`: the Vulkan library is dynamically loaded, so there's no guarantee
