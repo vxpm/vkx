@@ -204,9 +204,9 @@ impl Instance {
     /// Destroys this instance. This will destroy the handle _and_ deallocate the vtable.
     ///
     /// # Safety
-    /// You must not call any method on a child of this instance or on another handle to this same
+    /// You must not call any method on a child of this instance or on a handle to this same
     /// instance after this method is called (otherwise it will cause an use-after-free).
-    pub unsafe fn destroy(self, allocator: Option<*const crate::AllocationCallbacks>) {
+    pub unsafe fn destroy(&self, allocator: Option<*const crate::AllocationCallbacks>) {
         unsafe {
             self.raw_destroy(allocator);
             std::mem::drop(Box::from_raw(self.vtable.cast_mut()))
@@ -370,9 +370,9 @@ impl Device {
     /// Destroys this device. This will destroy the handle _and_ deallocate the vtable.
     ///
     /// # Safety
-    /// You must not call any method on a child of this device or on another handle to this same
+    /// You must not call any method on a child of this device or on a handle to this same
     /// device after this method is called (otherwise it will cause an use-after-free).
-    pub unsafe fn destroy(self, allocator: Option<*const crate::AllocationCallbacks>) {
+    pub unsafe fn destroy(&self, allocator: Option<*const crate::AllocationCallbacks>) {
         unsafe {
             self.raw_destroy_device(allocator);
             std::mem::drop(Box::from_raw(self.vtable.cast_mut()))
