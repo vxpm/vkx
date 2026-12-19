@@ -115,7 +115,6 @@ pub unsafe fn setup() -> Result<(), libloading::Error> {
 ///
 /// Child handles of this instance carry a reference to the same vtable, but calling any
 /// function on them _after_ this instance is [destroyed](Self::destroy) is _undefined behaviour_.
-#[derive(Clone)]
 pub struct Instance {
     pub(crate) handle: crate::InstanceHandle,
     pub(crate) vtable: *const InstanceVTable,
@@ -219,7 +218,6 @@ impl Instance {
 ///
 /// This type is like a smart version of a [`PhysicalDeviceHandle`](crate::PhysicalDeviceHandle): it
 /// knows how to call every physical device function.
-#[derive(Clone)]
 pub struct PhysicalDevice {
     pub(crate) handle: crate::PhysicalDeviceHandle,
     pub(crate) vtable: *const InstanceVTable,
@@ -286,7 +284,6 @@ impl PhysicalDevice {
 ///
 /// Child handles of this instance carry a reference to the same vtable, but calling any
 /// function on them _after_ this device is destroyed is an use-after-free (UB).
-#[derive(Clone)]
 pub struct Device {
     pub(crate) handle: crate::DeviceHandle,
     pub(crate) vtable: *const DeviceVTable,
@@ -384,7 +381,6 @@ impl Device {
 ///
 /// This type is like a smart version of a [`QueueHandle`](crate::QueueHandle): it knows how
 /// to call every queue function.
-#[derive(Clone)]
 pub struct Queue {
     pub(crate) handle: crate::QueueHandle,
     pub(crate) vtable: *const DeviceVTable,
@@ -413,7 +409,6 @@ impl Queue {
 ///
 /// This type is like a smart version of a [`CommandBufferHandle`](crate::CommandBufferHandle): it
 /// knows how to call every command buffer function.
-#[derive(Clone)]
 pub struct CommandBuffer {
     pub(crate) handle: crate::CommandBufferHandle,
     pub(crate) vtable: *const DeviceVTable,
