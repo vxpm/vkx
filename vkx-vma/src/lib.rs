@@ -5,6 +5,12 @@
 //! [the official docs](https://gpuopen-librariesandsdks.github.io/VulkanMemoryAllocator/html/index.html).
 //!
 //! Documentation of items in this crate comes straight from the library.
+//!
+//! # Convenience methods
+//! Handles in this crate (e.g. [`Allocator`]) contain some convenience methods wrapping the free
+//! functions. It's recommended you use them as they remove some of the boilerplate of the library.
+//!
+//! Not all functions have convenience methods yet.
 
 mod sys;
 
