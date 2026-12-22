@@ -310,13 +310,6 @@ impl Allocator {
         statistics
     }
 
-    /// Wrapper around [`get_heap_budgets`] provided by `vkx-vma`.
-    pub unsafe fn get_heap_budgets(&self) -> Budget {
-        let mut budget = Budget::default();
-        unsafe { get_heap_budgets(self.clone(), &mut budget) };
-        budget
-    }
-
     /// Wrapper around [`build_stats_string`] and [`free_stats_string`] provided by `vkx-vma`.
     pub unsafe fn build_stats_string(&self, detailed: bool) -> String {
         let mut cstr_ptr = Default::default();
