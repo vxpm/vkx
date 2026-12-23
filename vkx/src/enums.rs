@@ -306,6 +306,14 @@ pub enum ErrorCode {
     COMPRESSION_EXHAUSTED_EXT = -1000338000,
     /// # Requirements
     /// This requires _at least_ one of the following:
+    /// - Extension [`NV_ApplicationDriverState`](Extension::NV_ApplicationDriverState)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_ERROR_INCOMPATIBLE_APPLICATION_DRIVER_STATE_NV")]
+    INCOMPATIBLE_APPLICATION_DRIVER_STATE_NV = -1000432000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PipelineBinary`](Extension::KHR_PipelineBinary)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -387,6 +395,9 @@ impl ResultCode {
                 Err(ErrorCode::INVALID_VIDEO_STD_PARAMETERS_KHR)
             }
             Self::ERROR_COMPRESSION_EXHAUSTED_EXT => Err(ErrorCode::COMPRESSION_EXHAUSTED_EXT),
+            Self::ERROR_INCOMPATIBLE_APPLICATION_DRIVER_STATE_NV => {
+                Err(ErrorCode::INCOMPATIBLE_APPLICATION_DRIVER_STATE_NV)
+            }
             Self::INCOMPATIBLE_SHADER_BINARY_EXT => Ok(SuccessCode::INCOMPATIBLE_SHADER_BINARY_EXT),
             Self::PIPELINE_BINARY_MISSING_KHR => Ok(SuccessCode::PIPELINE_BINARY_MISSING_KHR),
             Self::ERROR_NOT_ENOUGH_SPACE_KHR => Err(ErrorCode::NOT_ENOUGH_SPACE_KHR),
@@ -942,17 +953,6 @@ pub enum Extension {
     /// Promoted to core in version 1.1.
     #[doc(alias = "VK_KHR_bind_memory2")]
     KHR_BindMemory2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_portability_subset.html>
-    ///
-    /// # About
-    /// Device level.
-    ///
-    /// # Requirements
-    /// This extension requires at least one of the following:
-    /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
-    /// - Version 1.1 with appropriate features
-    #[doc(alias = "VK_KHR_portability_subset")]
-    KHR_PortabilitySubset,
     /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance3.html>
     ///
     /// # About
@@ -1909,6 +1909,17 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_extended_flags")]
     KHR_ExtendedFlags,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance12.html>
+    ///
+    /// # About
+    /// Device level.
+    ///
+    /// # Requirements
+    /// This extension requires at least one of the following:
+    /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
+    /// - Version 1.1 with appropriate features
+    #[doc(alias = "VK_KHR_maintenance12")]
+    KHR_Maintenance12,
     /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_debug_report.html>
     ///
     /// # About
@@ -4149,6 +4160,18 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_linear_color_attachment")]
     NV_LinearColorAttachment,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_application_driver_state.html>
+    ///
+    /// # About
+    /// Instance level.
+    /// Intended for development tooling.
+    ///
+    /// # Requirements
+    /// This extension requires all of the following:
+    /// - Version 1.2 with appropriate features
+    /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
+    #[doc(alias = "VK_NV_application_driver_state")]
+    NV_ApplicationDriverState,
     /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_surfaceless_query.html>
     ///
     /// # About
@@ -4398,6 +4421,7 @@ pub enum Extension {
     ///
     /// # About
     /// Device level.
+    /// Promoted to [`Self::EXT_CooperativeVector`].
     ///
     /// # Requirements
     /// This extension requires at least one of the following:
@@ -5044,6 +5068,17 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_compute_occupancy_priority")]
     NV_ComputeOccupancyPriority,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMDX_multi_level_acceleration_structure.html>
+    ///
+    /// # About
+    /// Device level.
+    ///
+    /// # Requirements
+    /// This extension requires all of the following:
+    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
+    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5) OR Version 1.4 with appropriate features
+    #[doc(alias = "VK_AMDX_multi_level_acceleration_structure")]
+    AMDX_MultiLevelAccelerationStructure,
     /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_cooperative_matrix_maintenance1.html>
     ///
     /// # About
@@ -5073,6 +5108,23 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_SEC_ubm_surface")]
     SEC_UbmSurface,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_internal_handle.html>
+    ///
+    /// # About
+    /// Device level.
+    ///
+    /// # Requirements
+    /// This extension requires at least one of the following:
+    /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
+    /// - Version 1.1 with appropriate features
+    #[doc(alias = "VK_NV_internal_handle")]
+    NV_InternalHandle,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_cooperative_matrix_layouts.html>
+    ///
+    /// # About
+    /// Device level.
+    #[doc(alias = "VK_ARM_cooperative_matrix_layouts")]
+    ARM_CooperativeMatrixLayouts,
     /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_ocp_microscaling_types.html>
     ///
     /// # About
@@ -5112,6 +5164,17 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_data_graph_neural_accelerator_statistics")]
     ARM_DataGraphNeuralAcceleratorStatistics,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_external_semaphore_drm_syncobj.html>
+    ///
+    /// # About
+    /// Device level.
+    ///
+    /// # Requirements
+    /// This extension requires at least one of the following:
+    /// - Version 1.2 with appropriate features
+    /// - Extension [`KHR_TimelineSemaphore`](Extension::KHR_TimelineSemaphore)
+    #[doc(alias = "VK_EXT_external_semaphore_drm_syncobj")]
+    EXT_ExternalSemaphoreDrmSyncobj,
     /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_primitive_restart_index.html>
     ///
     /// # About
@@ -5124,6 +5187,15 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_primitive_restart_index")]
     EXT_PrimitiveRestartIndex,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_vertex_address_binding_unrestricted.html>
+    ///
+    /// # About
+    /// Device level.
+    ///
+    /// # Requirements
+    /// This extension requires extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands).
+    #[doc(alias = "VK_EXT_vertex_address_binding_unrestricted")]
+    EXT_VertexAddressBindingUnrestricted,
     /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_tiling_control.html>
     ///
     /// # About
@@ -5144,6 +5216,28 @@ pub enum Extension {
     /// This extension requires extension [`NV_CooperativeMatrix2`](Extension::NV_CooperativeMatrix2).
     #[doc(alias = "VK_NV_cooperative_matrix_decode_vector")]
     NV_CooperativeMatrixDecodeVector,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_cooperative_vector.html>
+    ///
+    /// # About
+    /// Device level.
+    ///
+    /// # Requirements
+    /// This extension requires at least one of the following:
+    /// - Version 1.1 with appropriate features AND Extension [`KHR_VulkanMemoryModel`](Extension::KHR_VulkanMemoryModel)
+    /// - Version 1.2 with appropriate features
+    #[doc(alias = "VK_EXT_cooperative_vector")]
+    EXT_CooperativeVector,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_early_and_late_fragment_tests.html>
+    ///
+    /// # About
+    /// Device level.
+    ///
+    /// # Requirements
+    /// This extension requires at least one of the following:
+    /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
+    /// - Version 1.1 with appropriate features
+    #[doc(alias = "VK_EXT_shader_early_and_late_fragment_tests")]
+    EXT_ShaderEarlyAndLateFragmentTests,
     /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_private_data_base_handle.html>
     ///
     /// # About
@@ -5155,6 +5249,17 @@ pub enum Extension {
     /// - Extension [`EXT_PrivateData`](Extension::EXT_PrivateData)
     #[doc(alias = "VK_NV_private_data_base_handle")]
     NV_PrivateDataBaseHandle,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_INTEL_device_info.html>
+    ///
+    /// # About
+    /// Device level.
+    ///
+    /// # Requirements
+    /// This extension requires at least one of the following:
+    /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2)
+    /// - Version 1.1 with appropriate features
+    #[doc(alias = "VK_INTEL_device_info")]
+    INTEL_DeviceInfo,
     /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_buffer_device_address_allocation_alignment.html>
     ///
     /// # About
@@ -5167,6 +5272,48 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_VALVE_buffer_device_address_allocation_alignment")]
     VALVE_BufferDeviceAddressAllocationAlignment,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ycbcr_image_mipmaps.html>
+    ///
+    /// # About
+    /// Device level.
+    ///
+    /// # Requirements
+    /// This extension requires at least one of the following:
+    /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
+    /// - Version 1.1 with appropriate features
+    #[doc(alias = "VK_NV_ycbcr_image_mipmaps")]
+    NV_YcbcrImageMipmaps,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_video_encode_downsampled_pictures.html>
+    ///
+    /// # About
+    /// Device level.
+    ///
+    /// # Requirements
+    /// This extension requires extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue).
+    #[doc(alias = "VK_NV_video_encode_downsampled_pictures")]
+    NV_VideoEncodeDownsampledPictures,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_video_encode_rate_limited_quantization_map.html>
+    ///
+    /// # About
+    /// Device level.
+    ///
+    /// # Requirements
+    /// This extension requires extension [`KHR_VideoEncodeQuantizationMap`](Extension::KHR_VideoEncodeQuantizationMap).
+    #[doc(alias = "VK_NV_video_encode_rate_limited_quantization_map")]
+    NV_VideoEncodeRateLimitedQuantizationMap,
+    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_hdr_smpte_st_209450_metadata.html>
+    ///
+    /// # About
+    /// Device level.
+    ///
+    /// # Requirements
+    /// This extension requires all of the following:
+    /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
+    /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
+    /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
+    /// - Extension [`EXT_HdrMetadata`](Extension::EXT_HdrMetadata)
+    #[doc(alias = "VK_GOOGLE_hdr_smpte_st_209450_metadata")]
+    GOOGLE_HdrSmpteSt209450Metadata,
     /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_acceleration_structure.html>
     ///
     /// # About
@@ -5271,7 +5418,6 @@ impl Extension {
             Self::KHR_ImageFormatList => c"VK_KHR_image_format_list",
             Self::KHR_SamplerYcbcrConversion => c"VK_KHR_sampler_ycbcr_conversion",
             Self::KHR_BindMemory2 => c"VK_KHR_bind_memory2",
-            Self::KHR_PortabilitySubset => c"VK_KHR_portability_subset",
             Self::KHR_Maintenance3 => c"VK_KHR_maintenance3",
             Self::KHR_DrawIndirectCount => c"VK_KHR_draw_indirect_count",
             Self::KHR_ShaderSubgroupExtendedTypes => c"VK_KHR_shader_subgroup_extended_types",
@@ -5366,6 +5512,7 @@ impl Extension {
             Self::KHR_PipelineLibraryGroupHandles => c"VK_KHR_pipeline_library_group_handles",
             Self::KHR_Maintenance11 => c"VK_KHR_maintenance11",
             Self::KHR_ExtendedFlags => c"VK_KHR_extended_flags",
+            Self::KHR_Maintenance12 => c"VK_KHR_maintenance12",
             Self::EXT_DebugReport => c"VK_EXT_debug_report",
             Self::NV_GlslShader => c"VK_NV_glsl_shader",
             Self::EXT_DepthRangeUnrestricted => c"VK_EXT_depth_range_unrestricted",
@@ -5606,6 +5753,7 @@ impl Extension {
             Self::NV_DeviceGeneratedCommandsCompute => c"VK_NV_device_generated_commands_compute",
             Self::NV_RayTracingLinearSweptSpheres => c"VK_NV_ray_tracing_linear_swept_spheres",
             Self::NV_LinearColorAttachment => c"VK_NV_linear_color_attachment",
+            Self::NV_ApplicationDriverState => c"VK_NV_application_driver_state",
             Self::GOOGLE_SurfacelessQuery => c"VK_GOOGLE_surfaceless_query",
             Self::EXT_ImageCompressionControlSwapchain => {
                 c"VK_EXT_image_compression_control_swapchain"
@@ -5705,22 +5853,42 @@ impl Extension {
                 c"VK_EXT_shader_uniform_buffer_unsized_array"
             }
             Self::NV_ComputeOccupancyPriority => c"VK_NV_compute_occupancy_priority",
+            Self::AMDX_MultiLevelAccelerationStructure => {
+                c"VK_AMDX_multi_level_acceleration_structure"
+            }
             Self::EXT_CooperativeMatrixMaintenance1 => c"VK_EXT_cooperative_matrix_maintenance1",
             Self::EXT_ShaderSubgroupPartitioned => c"VK_EXT_shader_subgroup_partitioned",
             Self::SEC_UbmSurface => c"VK_SEC_ubm_surface",
+            Self::NV_InternalHandle => c"VK_NV_internal_handle",
+            Self::ARM_CooperativeMatrixLayouts => c"VK_ARM_cooperative_matrix_layouts",
             Self::EXT_ShaderOcpMicroscalingTypes => c"VK_EXT_shader_ocp_microscaling_types",
             Self::VALVE_ShaderMixedFloatDotProduct => c"VK_VALVE_shader_mixed_float_dot_product",
             Self::SEC_ThrottleHint => c"VK_SEC_throttle_hint",
             Self::ARM_DataGraphNeuralAcceleratorStatistics => {
                 c"VK_ARM_data_graph_neural_accelerator_statistics"
             }
+            Self::EXT_ExternalSemaphoreDrmSyncobj => c"VK_EXT_external_semaphore_drm_syncobj",
             Self::EXT_PrimitiveRestartIndex => c"VK_EXT_primitive_restart_index",
+            Self::EXT_VertexAddressBindingUnrestricted => {
+                c"VK_EXT_vertex_address_binding_unrestricted"
+            }
             Self::EXT_ImageTilingControl => c"VK_EXT_image_tiling_control",
             Self::NV_CooperativeMatrixDecodeVector => c"VK_NV_cooperative_matrix_decode_vector",
+            Self::EXT_CooperativeVector => c"VK_EXT_cooperative_vector",
+            Self::EXT_ShaderEarlyAndLateFragmentTests => {
+                c"VK_EXT_shader_early_and_late_fragment_tests"
+            }
             Self::NV_PrivateDataBaseHandle => c"VK_NV_private_data_base_handle",
+            Self::INTEL_DeviceInfo => c"VK_INTEL_device_info",
             Self::VALVE_BufferDeviceAddressAllocationAlignment => {
                 c"VK_VALVE_buffer_device_address_allocation_alignment"
             }
+            Self::NV_YcbcrImageMipmaps => c"VK_NV_ycbcr_image_mipmaps",
+            Self::NV_VideoEncodeDownsampledPictures => c"VK_NV_video_encode_downsampled_pictures",
+            Self::NV_VideoEncodeRateLimitedQuantizationMap => {
+                c"VK_NV_video_encode_rate_limited_quantization_map"
+            }
+            Self::GOOGLE_HdrSmpteSt209450Metadata => c"VK_GOOGLE_hdr_smpte_st_209450_metadata",
             Self::KHR_AccelerationStructure => c"VK_KHR_acceleration_structure",
             Self::KHR_RayTracingPipeline => c"VK_KHR_ray_tracing_pipeline",
             Self::KHR_RayQuery => c"VK_KHR_ray_query",
@@ -5801,7 +5969,6 @@ impl Extension {
             x if x == c"VK_KHR_image_format_list" => Some(Self::KHR_ImageFormatList),
             x if x == c"VK_KHR_sampler_ycbcr_conversion" => Some(Self::KHR_SamplerYcbcrConversion),
             x if x == c"VK_KHR_bind_memory2" => Some(Self::KHR_BindMemory2),
-            x if x == c"VK_KHR_portability_subset" => Some(Self::KHR_PortabilitySubset),
             x if x == c"VK_KHR_maintenance3" => Some(Self::KHR_Maintenance3),
             x if x == c"VK_KHR_draw_indirect_count" => Some(Self::KHR_DrawIndirectCount),
             x if x == c"VK_KHR_shader_subgroup_extended_types" => {
@@ -5934,6 +6101,7 @@ impl Extension {
             }
             x if x == c"VK_KHR_maintenance11" => Some(Self::KHR_Maintenance11),
             x if x == c"VK_KHR_extended_flags" => Some(Self::KHR_ExtendedFlags),
+            x if x == c"VK_KHR_maintenance12" => Some(Self::KHR_Maintenance12),
             x if x == c"VK_EXT_debug_report" => Some(Self::EXT_DebugReport),
             x if x == c"VK_NV_glsl_shader" => Some(Self::NV_GlslShader),
             x if x == c"VK_EXT_depth_range_unrestricted" => Some(Self::EXT_DepthRangeUnrestricted),
@@ -6262,6 +6430,7 @@ impl Extension {
                 Some(Self::NV_RayTracingLinearSweptSpheres)
             }
             x if x == c"VK_NV_linear_color_attachment" => Some(Self::NV_LinearColorAttachment),
+            x if x == c"VK_NV_application_driver_state" => Some(Self::NV_ApplicationDriverState),
             x if x == c"VK_GOOGLE_surfaceless_query" => Some(Self::GOOGLE_SurfacelessQuery),
             x if x == c"VK_EXT_image_compression_control_swapchain" => {
                 Some(Self::EXT_ImageCompressionControlSwapchain)
@@ -6411,6 +6580,9 @@ impl Extension {
             x if x == c"VK_NV_compute_occupancy_priority" => {
                 Some(Self::NV_ComputeOccupancyPriority)
             }
+            x if x == c"VK_AMDX_multi_level_acceleration_structure" => {
+                Some(Self::AMDX_MultiLevelAccelerationStructure)
+            }
             x if x == c"VK_EXT_cooperative_matrix_maintenance1" => {
                 Some(Self::EXT_CooperativeMatrixMaintenance1)
             }
@@ -6418,6 +6590,10 @@ impl Extension {
                 Some(Self::EXT_ShaderSubgroupPartitioned)
             }
             x if x == c"VK_SEC_ubm_surface" => Some(Self::SEC_UbmSurface),
+            x if x == c"VK_NV_internal_handle" => Some(Self::NV_InternalHandle),
+            x if x == c"VK_ARM_cooperative_matrix_layouts" => {
+                Some(Self::ARM_CooperativeMatrixLayouts)
+            }
             x if x == c"VK_EXT_shader_ocp_microscaling_types" => {
                 Some(Self::EXT_ShaderOcpMicroscalingTypes)
             }
@@ -6428,14 +6604,35 @@ impl Extension {
             x if x == c"VK_ARM_data_graph_neural_accelerator_statistics" => {
                 Some(Self::ARM_DataGraphNeuralAcceleratorStatistics)
             }
+            x if x == c"VK_EXT_external_semaphore_drm_syncobj" => {
+                Some(Self::EXT_ExternalSemaphoreDrmSyncobj)
+            }
             x if x == c"VK_EXT_primitive_restart_index" => Some(Self::EXT_PrimitiveRestartIndex),
+            x if x == c"VK_EXT_vertex_address_binding_unrestricted" => {
+                Some(Self::EXT_VertexAddressBindingUnrestricted)
+            }
             x if x == c"VK_EXT_image_tiling_control" => Some(Self::EXT_ImageTilingControl),
             x if x == c"VK_NV_cooperative_matrix_decode_vector" => {
                 Some(Self::NV_CooperativeMatrixDecodeVector)
             }
+            x if x == c"VK_EXT_cooperative_vector" => Some(Self::EXT_CooperativeVector),
+            x if x == c"VK_EXT_shader_early_and_late_fragment_tests" => {
+                Some(Self::EXT_ShaderEarlyAndLateFragmentTests)
+            }
             x if x == c"VK_NV_private_data_base_handle" => Some(Self::NV_PrivateDataBaseHandle),
+            x if x == c"VK_INTEL_device_info" => Some(Self::INTEL_DeviceInfo),
             x if x == c"VK_VALVE_buffer_device_address_allocation_alignment" => {
                 Some(Self::VALVE_BufferDeviceAddressAllocationAlignment)
+            }
+            x if x == c"VK_NV_ycbcr_image_mipmaps" => Some(Self::NV_YcbcrImageMipmaps),
+            x if x == c"VK_NV_video_encode_downsampled_pictures" => {
+                Some(Self::NV_VideoEncodeDownsampledPictures)
+            }
+            x if x == c"VK_NV_video_encode_rate_limited_quantization_map" => {
+                Some(Self::NV_VideoEncodeRateLimitedQuantizationMap)
+            }
+            x if x == c"VK_GOOGLE_hdr_smpte_st_209450_metadata" => {
+                Some(Self::GOOGLE_HdrSmpteSt209450Metadata)
             }
             x if x == c"VK_KHR_acceleration_structure" => Some(Self::KHR_AccelerationStructure),
             x if x == c"VK_KHR_ray_tracing_pipeline" => Some(Self::KHR_RayTracingPipeline),
@@ -6448,6 +6645,7 @@ impl Extension {
 
 /// Enumeration of all global commands.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
+#[non_exhaustive]
 pub enum GlobalCommand {
     vkCreateInstance,
     vkEnumerateInstanceExtensionProperties,
@@ -6479,6 +6677,7 @@ impl GlobalCommand {
 
 /// Enumeration of all instance-level dispatchable commands.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
+#[non_exhaustive]
 pub enum InstanceCommand {
     vkDestroyInstance,
     vkEnumeratePhysicalDevices,
@@ -6585,8 +6784,11 @@ pub enum InstanceCommand {
     vkGetPhysicalDeviceDirectFBPresentationSupportEXT,
     vkCreateScreenSurfaceQNX,
     vkGetPhysicalDeviceScreenPresentationSupportQNX,
+    vkGetApplicationDriverStateDataNV,
+    vkRestoreApplicationDriverStateNV,
     vkGetPhysicalDeviceExternalTensorPropertiesARM,
     vkGetPhysicalDeviceOpticalFlowImageFormatsNV,
+    vkGetPhysicalDeviceCooperativeVectorPropertiesEXT,
     vkGetPhysicalDeviceCooperativeVectorPropertiesNV,
     vkGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM,
     vkGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM,
@@ -6599,9 +6801,10 @@ pub enum InstanceCommand {
     vkGetPhysicalDeviceCooperativeMatrixProperties2EXT,
     vkCreateUbmSurfaceSEC,
     vkGetPhysicalDeviceUbmPresentationSupportSEC,
+    vkGetPhysicalDeviceInternalHandleNV,
 }
 impl InstanceCommand {
-    pub const VARIANTS: &[Self; 119] = &[
+    pub const VARIANTS: &[Self; 123] = &[
         Self::vkDestroyInstance,
         Self::vkEnumeratePhysicalDevices,
         Self::vkGetPhysicalDeviceFeatures,
@@ -6707,8 +6910,11 @@ impl InstanceCommand {
         Self::vkGetPhysicalDeviceDirectFBPresentationSupportEXT,
         Self::vkCreateScreenSurfaceQNX,
         Self::vkGetPhysicalDeviceScreenPresentationSupportQNX,
+        Self::vkGetApplicationDriverStateDataNV,
+        Self::vkRestoreApplicationDriverStateNV,
         Self::vkGetPhysicalDeviceExternalTensorPropertiesARM,
         Self::vkGetPhysicalDeviceOpticalFlowImageFormatsNV,
+        Self::vkGetPhysicalDeviceCooperativeVectorPropertiesEXT,
         Self::vkGetPhysicalDeviceCooperativeVectorPropertiesNV,
         Self::vkGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM,
         Self::vkGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM,
@@ -6721,6 +6927,7 @@ impl InstanceCommand {
         Self::vkGetPhysicalDeviceCooperativeMatrixProperties2EXT,
         Self::vkCreateUbmSurfaceSEC,
         Self::vkGetPhysicalDeviceUbmPresentationSupportSEC,
+        Self::vkGetPhysicalDeviceInternalHandleNV,
     ];
     /// The name of this command as a C string.
     pub fn name(self) -> &'static std::ffi::CStr {
@@ -6922,11 +7129,16 @@ impl InstanceCommand {
             Self::vkGetPhysicalDeviceScreenPresentationSupportQNX => {
                 c"vkGetPhysicalDeviceScreenPresentationSupportQNX"
             }
+            Self::vkGetApplicationDriverStateDataNV => c"vkGetApplicationDriverStateDataNV",
+            Self::vkRestoreApplicationDriverStateNV => c"vkRestoreApplicationDriverStateNV",
             Self::vkGetPhysicalDeviceExternalTensorPropertiesARM => {
                 c"vkGetPhysicalDeviceExternalTensorPropertiesARM"
             }
             Self::vkGetPhysicalDeviceOpticalFlowImageFormatsNV => {
                 c"vkGetPhysicalDeviceOpticalFlowImageFormatsNV"
+            }
+            Self::vkGetPhysicalDeviceCooperativeVectorPropertiesEXT => {
+                c"vkGetPhysicalDeviceCooperativeVectorPropertiesEXT"
             }
             Self::vkGetPhysicalDeviceCooperativeVectorPropertiesNV => {
                 c"vkGetPhysicalDeviceCooperativeVectorPropertiesNV"
@@ -6960,12 +7172,14 @@ impl InstanceCommand {
             Self::vkGetPhysicalDeviceUbmPresentationSupportSEC => {
                 c"vkGetPhysicalDeviceUbmPresentationSupportSEC"
             }
+            Self::vkGetPhysicalDeviceInternalHandleNV => c"vkGetPhysicalDeviceInternalHandleNV",
         }
     }
 }
 
 /// Enumeration of all device-level dispatchable commands.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
+#[non_exhaustive]
 pub enum DeviceCommand {
     vkGetDeviceProcAddr,
     vkDestroyDevice,
@@ -7612,7 +7826,9 @@ pub enum DeviceCommand {
     vkCmdSetDepthClampRangeEXT,
     vkGetFramebufferTilePropertiesQCOM,
     vkGetDynamicRenderingTilePropertiesQCOM,
+    vkConvertCooperativeVectorMatrixEXT,
     vkConvertCooperativeVectorMatrixNV,
+    vkCmdConvertCooperativeVectorMatrixEXT,
     vkCmdConvertCooperativeVectorMatrixNV,
     vkSetLatencySleepModeNV,
     vkLatencySleepNV,
@@ -7659,6 +7875,9 @@ pub enum DeviceCommand {
     vkCmdEndRendering2EXT,
     vkCmdBeginCustomResolveEXT,
     vkCmdSetComputeOccupancyPriorityNV,
+    vkGetDeviceInternalHandleNV,
+    vkGetQueueInternalHandleNV,
+    vkGetCommandBufferInternalHandleNV,
     vkCmdSetPrimitiveRestartIndexEXT,
     vkCreateAccelerationStructureKHR,
     vkDestroyAccelerationStructureKHR,
@@ -7687,7 +7906,7 @@ pub enum DeviceCommand {
     vkCmdDrawMeshTasksIndirectCountEXT,
 }
 impl DeviceCommand {
-    pub const VARIANTS: &[Self; 718] = &[
+    pub const VARIANTS: &[Self; 723] = &[
         Self::vkGetDeviceProcAddr,
         Self::vkDestroyDevice,
         Self::vkGetDeviceQueue,
@@ -8333,7 +8552,9 @@ impl DeviceCommand {
         Self::vkCmdSetDepthClampRangeEXT,
         Self::vkGetFramebufferTilePropertiesQCOM,
         Self::vkGetDynamicRenderingTilePropertiesQCOM,
+        Self::vkConvertCooperativeVectorMatrixEXT,
         Self::vkConvertCooperativeVectorMatrixNV,
+        Self::vkCmdConvertCooperativeVectorMatrixEXT,
         Self::vkCmdConvertCooperativeVectorMatrixNV,
         Self::vkSetLatencySleepModeNV,
         Self::vkLatencySleepNV,
@@ -8380,6 +8601,9 @@ impl DeviceCommand {
         Self::vkCmdEndRendering2EXT,
         Self::vkCmdBeginCustomResolveEXT,
         Self::vkCmdSetComputeOccupancyPriorityNV,
+        Self::vkGetDeviceInternalHandleNV,
+        Self::vkGetQueueInternalHandleNV,
+        Self::vkGetCommandBufferInternalHandleNV,
         Self::vkCmdSetPrimitiveRestartIndexEXT,
         Self::vkCreateAccelerationStructureKHR,
         Self::vkDestroyAccelerationStructureKHR,
@@ -9159,7 +9383,11 @@ impl DeviceCommand {
             Self::vkGetDynamicRenderingTilePropertiesQCOM => {
                 c"vkGetDynamicRenderingTilePropertiesQCOM"
             }
+            Self::vkConvertCooperativeVectorMatrixEXT => c"vkConvertCooperativeVectorMatrixEXT",
             Self::vkConvertCooperativeVectorMatrixNV => c"vkConvertCooperativeVectorMatrixNV",
+            Self::vkCmdConvertCooperativeVectorMatrixEXT => {
+                c"vkCmdConvertCooperativeVectorMatrixEXT"
+            }
             Self::vkCmdConvertCooperativeVectorMatrixNV => c"vkCmdConvertCooperativeVectorMatrixNV",
             Self::vkSetLatencySleepModeNV => c"vkSetLatencySleepModeNV",
             Self::vkLatencySleepNV => c"vkLatencySleepNV",
@@ -9230,6 +9458,9 @@ impl DeviceCommand {
             Self::vkCmdEndRendering2EXT => c"vkCmdEndRendering2EXT",
             Self::vkCmdBeginCustomResolveEXT => c"vkCmdBeginCustomResolveEXT",
             Self::vkCmdSetComputeOccupancyPriorityNV => c"vkCmdSetComputeOccupancyPriorityNV",
+            Self::vkGetDeviceInternalHandleNV => c"vkGetDeviceInternalHandleNV",
+            Self::vkGetQueueInternalHandleNV => c"vkGetQueueInternalHandleNV",
+            Self::vkGetCommandBufferInternalHandleNV => c"vkGetCommandBufferInternalHandleNV",
             Self::vkCmdSetPrimitiveRestartIndexEXT => c"vkCmdSetPrimitiveRestartIndexEXT",
             Self::vkCreateAccelerationStructureKHR => c"vkCreateAccelerationStructureKHR",
             Self::vkDestroyAccelerationStructureKHR => c"vkDestroyAccelerationStructureKHR",
@@ -9565,6 +9796,14 @@ pub enum ResultCode {
     ///
     #[doc(alias = "VK_ERROR_COMPRESSION_EXHAUSTED_EXT")]
     ERROR_COMPRESSION_EXHAUSTED_EXT = -1000338000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_ApplicationDriverState`](Extension::NV_ApplicationDriverState)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_ERROR_INCOMPATIBLE_APPLICATION_DRIVER_STATE_NV")]
+    ERROR_INCOMPATIBLE_APPLICATION_DRIVER_STATE_NV = -1000432000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ShaderObject`](Extension::EXT_ShaderObject)
@@ -13544,22 +13783,6 @@ pub enum StructureType {
     SHADER_MODULE_VALIDATION_CACHE_CREATE_INFO_EXT = 1000160001,
     /// # Requirements
     /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PortabilitySubset`](Extension::KHR_PortabilitySubset)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
-    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PORTABILITY_SUBSET_FEATURES_KHR")]
-    PHYSICAL_DEVICE_PORTABILITY_SUBSET_FEATURES_KHR = 1000163000,
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PortabilitySubset`](Extension::KHR_PortabilitySubset)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
-    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PORTABILITY_SUBSET_PROPERTIES_KHR")]
-    PHYSICAL_DEVICE_PORTABILITY_SUBSET_PROPERTIES_KHR = 1000163001,
-    /// # Requirements
-    /// This requires _at least_ one of the following:
     /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -16455,6 +16678,30 @@ pub enum StructureType {
     PHYSICAL_DEVICE_LINEAR_COLOR_ATTACHMENT_FEATURES_NV = 1000430000,
     /// # Requirements
     /// This requires _at least_ one of the following:
+    /// - Extension [`NV_ApplicationDriverState`](Extension::NV_ApplicationDriverState)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_APPLICATION_DRIVER_STATE_FEATURES_NV")]
+    PHYSICAL_DEVICE_APPLICATION_DRIVER_STATE_FEATURES_NV = 1000432000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_ApplicationDriverState`](Extension::NV_ApplicationDriverState)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_APPLICATION_DRIVER_STATE_PROPERTIES_NV")]
+    PHYSICAL_DEVICE_APPLICATION_DRIVER_STATE_PROPERTIES_NV = 1000432001,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_ApplicationDriverState`](Extension::NV_ApplicationDriverState)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_APPLICATION_DRIVER_STATE_RESTORE_INFO_NV")]
+    APPLICATION_DRIVER_STATE_RESTORE_INFO_NV = 1000432002,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
     /// - Extension [`KHR_ShaderMaximalReconvergence`](Extension::KHR_ShaderMaximalReconvergence)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -17298,35 +17545,12 @@ pub enum StructureType {
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_COOPERATIVE_VECTOR_FEATURES_NV")]
     PHYSICAL_DEVICE_COOPERATIVE_VECTOR_FEATURES_NV = 1000491000,
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
-    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_COOPERATIVE_VECTOR_PROPERTIES_NV")]
-    PHYSICAL_DEVICE_COOPERATIVE_VECTOR_PROPERTIES_NV = 1000491001,
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
-    #[doc(alias = "VK_STRUCTURE_TYPE_COOPERATIVE_VECTOR_PROPERTIES_NV")]
-    COOPERATIVE_VECTOR_PROPERTIES_NV = 1000491002,
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
-    #[doc(alias = "VK_STRUCTURE_TYPE_CONVERT_COOPERATIVE_VECTOR_MATRIX_INFO_NV")]
-    CONVERT_COOPERATIVE_VECTOR_MATRIX_INFO_NV = 1000491004,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_ExtendedSparseAddressSpace`](Extension::NV_ExtendedSparseAddressSpace)
@@ -19470,6 +19694,16 @@ pub enum StructureType {
     PHYSICAL_DEVICE_COMPUTE_OCCUPANCY_PRIORITY_FEATURES_NV = 1000645001,
     /// # Requirements
     /// This requires _at least_ one of the following:
+    /// - Extension [`AMDX_MultiLevelAccelerationStructure`](Extension::AMDX_MultiLevelAccelerationStructure)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(
+        alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_MULTI_LEVEL_ACCELERATION_STRUCTURE_FEATURES_AMDX"
+    )]
+    PHYSICAL_DEVICE_MULTI_LEVEL_ACCELERATION_STRUCTURE_FEATURES_AMDX = 1000648000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
     /// - Extension [`KHR_PipelineLibraryGroupHandles`](Extension::KHR_PipelineLibraryGroupHandles)
     /// - Extension [`EXT_PipelineLibraryGroupHandles`](Extension::EXT_PipelineLibraryGroupHandles)
     ///
@@ -19595,6 +19829,14 @@ pub enum StructureType {
     SHARED_PRESENT_SURFACE_CAPABILITIES_2_KHR = 1000668006,
     /// # Requirements
     /// This requires _at least_ one of the following:
+    /// - Extension [`ARM_CooperativeMatrixLayouts`](Extension::ARM_CooperativeMatrixLayouts)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_COOPERATIVE_MATRIX_LAYOUTS_FEATURES_ARM")]
+    PHYSICAL_DEVICE_COOPERATIVE_MATRIX_LAYOUTS_FEATURES_ARM = 1000670000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ShaderOcpMicroscalingTypes`](Extension::EXT_ShaderOcpMicroscalingTypes)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -19657,12 +19899,46 @@ pub enum StructureType {
     PHYSICAL_DEVICE_DATA_GRAPH_NEURAL_ACCELERATOR_STATISTICS_FEATURES_ARM = 1000676002,
     /// # Requirements
     /// This requires _at least_ one of the following:
+    /// - Extension [`EXT_ExternalSemaphoreDrmSyncobj`](Extension::EXT_ExternalSemaphoreDrmSyncobj)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_EXTERNAL_SEMAPHORE_DRM_SYNCOBJ_FEATURES_EXT")]
+    PHYSICAL_DEVICE_EXTERNAL_SEMAPHORE_DRM_SYNCOBJ_FEATURES_EXT = 1000677000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
     /// - Extension [`EXT_PrimitiveRestartIndex`](Extension::EXT_PrimitiveRestartIndex)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PRIMITIVE_RESTART_INDEX_FEATURES_EXT")]
     PHYSICAL_DEVICE_PRIMITIVE_RESTART_INDEX_FEATURES_EXT = 1000678000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`EXT_VertexAddressBindingUnrestricted`](Extension::EXT_VertexAddressBindingUnrestricted)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(
+        alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_VERTEX_ADDRESS_BINDING_UNRESTRICTED_FEATURES_EXT"
+    )]
+    PHYSICAL_DEVICE_VERTEX_ADDRESS_BINDING_UNRESTRICTED_FEATURES_EXT = 1000679000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`KHR_Maintenance12`](Extension::KHR_Maintenance12)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_MAINTENANCE_12_FEATURES_KHR")]
+    PHYSICAL_DEVICE_MAINTENANCE_12_FEATURES_KHR = 1000680000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`KHR_Maintenance12`](Extension::KHR_Maintenance12)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_MAINTENANCE_12_PROPERTIES_KHR")]
+    PHYSICAL_DEVICE_MAINTENANCE_12_PROPERTIES_KHR = 1000680001,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`EXT_ImageTilingControl`](Extension::EXT_ImageTilingControl)
@@ -19689,12 +19965,65 @@ pub enum StructureType {
     PHYSICAL_DEVICE_COOPERATIVE_MATRIX_DECODE_VECTOR_FEATURES_NV = 1000689000,
     /// # Requirements
     /// This requires _at least_ one of the following:
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_COOPERATIVE_VECTOR_FEATURES_EXT")]
+    PHYSICAL_DEVICE_COOPERATIVE_VECTOR_FEATURES_EXT = 1000699000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_COOPERATIVE_VECTOR_PROPERTIES_EXT")]
+    PHYSICAL_DEVICE_COOPERATIVE_VECTOR_PROPERTIES_EXT = 1000491001,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_COOPERATIVE_VECTOR_PROPERTIES_EXT")]
+    COOPERATIVE_VECTOR_PROPERTIES_EXT = 1000491002,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_CONVERT_COOPERATIVE_VECTOR_MATRIX_INFO_EXT")]
+    CONVERT_COOPERATIVE_VECTOR_MATRIX_INFO_EXT = 1000491004,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`EXT_ShaderEarlyAndLateFragmentTests`](Extension::EXT_ShaderEarlyAndLateFragmentTests)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(
+        alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_SHADER_EARLY_AND_LATE_FRAGMENT_TESTS_FEATURES_EXT"
+    )]
+    PHYSICAL_DEVICE_SHADER_EARLY_AND_LATE_FRAGMENT_TESTS_FEATURES_EXT = 1000705000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
     /// - Extension [`NV_PrivateDataBaseHandle`](Extension::NV_PrivateDataBaseHandle)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PRIVATE_DATA_BASE_HANDLE_FEATURES_NV")]
     PHYSICAL_DEVICE_PRIVATE_DATA_BASE_HANDLE_FEATURES_NV = 1000707000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`INTEL_DeviceInfo`](Extension::INTEL_DeviceInfo)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_INFO_PROPERTIES_INTEL")]
+    PHYSICAL_DEVICE_INFO_PROPERTIES_INTEL = 1000708000,
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`VALVE_BufferDeviceAddressAllocationAlignment`](Extension::VALVE_BufferDeviceAddressAllocationAlignment)
@@ -19723,6 +20052,124 @@ pub enum StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_BUFFER_DEVICE_ADDRESS_ALIGNMENT_ALLOCATE_INFO_VALVE")]
     BUFFER_DEVICE_ADDRESS_ALIGNMENT_ALLOCATE_INFO_VALVE = 1000709002,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_YcbcrImageMipmaps`](Extension::NV_YcbcrImageMipmaps)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_YCBCR_IMAGE_MIPMAPS_FEATURES_NV")]
+    PHYSICAL_DEVICE_YCBCR_IMAGE_MIPMAPS_FEATURES_NV = 1000714000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_YcbcrImageMipmaps`](Extension::NV_YcbcrImageMipmaps)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_YCBCR_IMAGE_MIPMAPS_IMAGE_FORMAT_PROPERTIES_NV")]
+    YCBCR_IMAGE_MIPMAPS_IMAGE_FORMAT_PROPERTIES_NV = 1000714001,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(
+        alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_FEATURES_NV"
+    )]
+    PHYSICAL_DEVICE_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_FEATURES_NV = 1000715000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_CAPABILITIES_NV")]
+    VIDEO_ENCODE_DOWNSAMPLED_PICTURES_CAPABILITIES_NV = 1000715001,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(
+        alias = "VK_STRUCTURE_TYPE_VIDEO_ENCODE_QUALITY_LEVEL_DOWNSAMPLED_PICTURES_PROPERTIES_NV"
+    )]
+    VIDEO_ENCODE_QUALITY_LEVEL_DOWNSAMPLED_PICTURES_PROPERTIES_NV = 1000715002,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_INFO_NV")]
+    VIDEO_ENCODE_DOWNSAMPLED_PICTURES_INFO_NV = 1000715003,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_SESSION_CREATE_INFO_NV")]
+    VIDEO_ENCODE_DOWNSAMPLED_PICTURES_SESSION_CREATE_INFO_NV = 1000715005,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_VIDEO_ENCODE_DOWNSAMPLED_PICTURE_IMAGE_CREATE_INFO_NV")]
+    VIDEO_ENCODE_DOWNSAMPLED_PICTURE_IMAGE_CREATE_INFO_NV = 1000715006,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeRateLimitedQuantizationMap`](Extension::NV_VideoEncodeRateLimitedQuantizationMap)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(
+        alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_FEATURES_NV"
+    )]
+    PHYSICAL_DEVICE_VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_FEATURES_NV = 1000717000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeRateLimitedQuantizationMap`](Extension::NV_VideoEncodeRateLimitedQuantizationMap)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_CAPABILITIES_NV")]
+    VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_CAPABILITIES_NV = 1000717001,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeRateLimitedQuantizationMap`](Extension::NV_VideoEncodeRateLimitedQuantizationMap)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_INFO_NV")]
+    VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_INFO_NV = 1000717002,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`GOOGLE_HdrSmpteSt209450Metadata`](Extension::GOOGLE_HdrSmpteSt209450Metadata)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_HDR_SMPTE_ST_209450_FEATURES_GOOGLE")]
+    PHYSICAL_DEVICE_HDR_SMPTE_ST_209450_FEATURES_GOOGLE = 1000718000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`GOOGLE_HdrSmpteSt209450Metadata`](Extension::GOOGLE_HdrSmpteSt209450Metadata)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_HDR_SMPTE_ST_209450_GOOGLE")]
+    HDR_SMPTE_ST_209450_GOOGLE = 1000718001,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`GOOGLE_HdrSmpteSt209450Metadata`](Extension::GOOGLE_HdrSmpteSt209450Metadata)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_STRUCTURE_TYPE_SURFACE_CAPABILITIES_HDR_SMPTE_ST_209450_GOOGLE")]
+    SURFACE_CAPABILITIES_HDR_SMPTE_ST_209450_GOOGLE = 1000718002,
 }
 impl StructureType {
     #[doc(alias = "VK_STRUCTURE_TYPE_BIND_BUFFER_MEMORY_INFO_KHR")]
@@ -20382,6 +20829,14 @@ impl StructureType {
     #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PIPELINE_LIBRARY_GROUP_HANDLES_FEATURES_EXT")]
     pub const PHYSICAL_DEVICE_PIPELINE_LIBRARY_GROUP_HANDLES_FEATURES_EXT: Self =
         Self::PHYSICAL_DEVICE_PIPELINE_LIBRARY_GROUP_HANDLES_FEATURES_KHR;
+    #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_COOPERATIVE_VECTOR_PROPERTIES_NV")]
+    pub const PHYSICAL_DEVICE_COOPERATIVE_VECTOR_PROPERTIES_NV: Self =
+        Self::PHYSICAL_DEVICE_COOPERATIVE_VECTOR_PROPERTIES_EXT;
+    #[doc(alias = "VK_STRUCTURE_TYPE_COOPERATIVE_VECTOR_PROPERTIES_NV")]
+    pub const COOPERATIVE_VECTOR_PROPERTIES_NV: Self = Self::COOPERATIVE_VECTOR_PROPERTIES_EXT;
+    #[doc(alias = "VK_STRUCTURE_TYPE_CONVERT_COOPERATIVE_VECTOR_MATRIX_INFO_NV")]
+    pub const CONVERT_COOPERATIVE_VECTOR_MATRIX_INFO_NV: Self =
+        Self::CONVERT_COOPERATIVE_VECTOR_MATRIX_INFO_EXT;
 }
 
 /// [`VkObjectType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkObjectType.html)
@@ -20760,6 +21215,8 @@ pub enum VendorId {
     MOBILEYE = 65543,
     #[doc(alias = "VK_VENDOR_ID_APE")]
     APE = 65544,
+    #[doc(alias = "VK_VENDOR_ID_APEX")]
+    APEX = 65545,
 }
 
 /// [`VkSystemAllocationScope`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSystemAllocationScope.html)
@@ -24893,6 +25350,18 @@ pub enum DriverId {
     APE_SOFT = 30,
     #[doc(alias = "VK_DRIVER_ID_RESERVED_31")]
     RESERVED_31 = 31,
+    #[doc(alias = "VK_DRIVER_ID_APEX")]
+    APEX = 32,
+    #[doc(alias = "VK_DRIVER_ID_NIKKI")]
+    NIKKI = 33,
+    #[doc(alias = "VK_DRIVER_ID_MOMOTEN")]
+    MOMOTEN = 34,
+    #[doc(alias = "VK_DRIVER_ID_AURORA_BOREALIS")]
+    AURORA_BOREALIS = 35,
+    #[doc(alias = "VK_DRIVER_ID_MESA_DORAJI")]
+    MESA_DORAJI = 36,
+    #[doc(alias = "VK_DRIVER_ID_MESA_ETNAVK")]
+    MESA_ETNAVK = 37,
 }
 /// [`VkDriverIdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDriverIdKHR.html)
 ///
@@ -26107,6 +26576,14 @@ pub enum AccelerationStructureTypeKHR {
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_OPACITY_MICROMAP_KHR")]
     OPACITY_MICROMAP_KHR = 1000623000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`AMDX_MultiLevelAccelerationStructure`](Extension::AMDX_MultiLevelAccelerationStructure)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_MID_LEVEL_AMDX")]
+    MID_LEVEL_AMDX = 1000648000,
 }
 /// [`VkAccelerationStructureTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTypeNV.html)
 ///
@@ -26126,6 +26603,7 @@ impl AccelerationStructureTypeKHR {
 /// - Extension [`KHR_CooperativeMatrix`](Extension::KHR_CooperativeMatrix)
 /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
 /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+/// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
@@ -26139,6 +26617,7 @@ pub enum ComponentTypeKHR {
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -26148,6 +26627,7 @@ pub enum ComponentTypeKHR {
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -26157,6 +26637,7 @@ pub enum ComponentTypeKHR {
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -26166,6 +26647,7 @@ pub enum ComponentTypeKHR {
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -26175,6 +26657,7 @@ pub enum ComponentTypeKHR {
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -26184,6 +26667,7 @@ pub enum ComponentTypeKHR {
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -26193,6 +26677,7 @@ pub enum ComponentTypeKHR {
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -26202,6 +26687,7 @@ pub enum ComponentTypeKHR {
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -26211,6 +26697,7 @@ pub enum ComponentTypeKHR {
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -26220,6 +26707,7 @@ pub enum ComponentTypeKHR {
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -26229,6 +26717,7 @@ pub enum ComponentTypeKHR {
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -26245,22 +26734,7 @@ pub enum ComponentTypeKHR {
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
-    #[doc(alias = "VK_COMPONENT_TYPE_SINT8_PACKED_NV")]
-    SINT8_PACKED_NV = 1000491000,
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
-    #[doc(alias = "VK_COMPONENT_TYPE_UINT8_PACKED_NV")]
-    UINT8_PACKED_NV = 1000491001,
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     /// - Extension [`EXT_ShaderFloat8`](Extension::EXT_ShaderFloat8)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -26270,6 +26744,7 @@ pub enum ComponentTypeKHR {
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     /// - Extension [`EXT_ShaderFloat8`](Extension::EXT_ShaderFloat8)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -26316,6 +26791,24 @@ pub enum ComponentTypeKHR {
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_MXINT8_EXT")]
     MXINT8_EXT = 1000672004,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_COMPONENT_TYPE_SINT8_PACKED_EXT")]
+    SINT8_PACKED_EXT = 1000491000,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_COMPONENT_TYPE_UINT8_PACKED_EXT")]
+    UINT8_PACKED_EXT = 1000491001,
 }
 /// [`VkComponentTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComponentTypeNV.html)
 ///
@@ -26348,6 +26841,10 @@ impl ComponentTypeKHR {
     pub const FLOAT_E4M3_NV: Self = Self::FLOAT8_E4M3_EXT;
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT_E5M2_NV")]
     pub const FLOAT_E5M2_NV: Self = Self::FLOAT8_E5M2_EXT;
+    #[doc(alias = "VK_COMPONENT_TYPE_SINT8_PACKED_NV")]
+    pub const SINT8_PACKED_NV: Self = Self::SINT8_PACKED_EXT;
+    #[doc(alias = "VK_COMPONENT_TYPE_UINT8_PACKED_NV")]
+    pub const UINT8_PACKED_NV: Self = Self::UINT8_PACKED_EXT;
 }
 
 /// [`VkScopeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScopeKHR.html)
@@ -30767,52 +31264,71 @@ impl RayTracingInvocationReorderModeEXT {
     pub const REORDER_NV: Self = Self::REORDER_EXT;
 }
 
-/// [`VkCooperativeVectorMatrixLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorMatrixLayoutNV.html)
+/// [`VkCooperativeVectorMatrixLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorMatrixLayoutEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+/// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-#[doc(alias = "VkCooperativeVectorMatrixLayoutNV")]
+#[doc(alias = "VkCooperativeVectorMatrixLayoutEXT")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
 #[non_exhaustive]
 #[repr(i32)]
-pub enum CooperativeVectorMatrixLayoutNV {
+pub enum CooperativeVectorMatrixLayoutEXT {
     #[default]
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
+    #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_ROW_MAJOR_EXT")]
+    ROW_MAJOR_EXT = 0,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_COLUMN_MAJOR_EXT")]
+    COLUMN_MAJOR_EXT = 1,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_INFERENCING_OPTIMAL_EXT")]
+    INFERENCING_OPTIMAL_EXT = 2,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_TRAINING_OPTIMAL_EXT")]
+    TRAINING_OPTIMAL_EXT = 3,
+}
+/// [`VkCooperativeVectorMatrixLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorMatrixLayoutNV.html)
+///
+#[doc(alias = "VkCooperativeVectorMatrixLayoutNV")]
+pub type CooperativeVectorMatrixLayoutNV = CooperativeVectorMatrixLayoutEXT;
+impl CooperativeVectorMatrixLayoutEXT {
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_ROW_MAJOR_NV")]
-    ROW_MAJOR_NV = 0,
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
+    pub const ROW_MAJOR_NV: Self = Self::ROW_MAJOR_EXT;
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_COLUMN_MAJOR_NV")]
-    COLUMN_MAJOR_NV = 1,
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
+    pub const COLUMN_MAJOR_NV: Self = Self::COLUMN_MAJOR_EXT;
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_INFERENCING_OPTIMAL_NV")]
-    INFERENCING_OPTIMAL_NV = 2,
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
+    pub const INFERENCING_OPTIMAL_NV: Self = Self::INFERENCING_OPTIMAL_EXT;
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_TRAINING_OPTIMAL_NV")]
-    TRAINING_OPTIMAL_NV = 3,
+    pub const TRAINING_OPTIMAL_NV: Self = Self::TRAINING_OPTIMAL_EXT;
 }
 
 /// [`VkLayerSettingTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayerSettingTypeEXT.html)
@@ -32077,6 +32593,70 @@ pub enum ImageTilingControlEXT {
     ///
     #[doc(alias = "VK_IMAGE_TILING_CONTROL_MAX_PERFORMANCE_EXT")]
     MAX_PERFORMANCE_EXT = 2,
+}
+
+/// [`VkVideoEncodeDownsamplingFilterClassNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsamplingFilterClassNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+#[doc(alias = "VkVideoEncodeDownsamplingFilterClassNV")]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
+#[non_exhaustive]
+#[repr(i32)]
+pub enum VideoEncodeDownsamplingFilterClassNV {
+    #[default]
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLING_FILTER_CLASS_LOW_PASS_NV")]
+    LOW_PASS_NV = 0,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLING_FILTER_CLASS_POINT_SAMPLED_NV")]
+    POINT_SAMPLED_NV = 1,
+}
+
+/// [`VkHdrSmpteSt209450PowerPreferenceGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHdrSmpteSt209450PowerPreferenceGOOGLE.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`GOOGLE_HdrSmpteSt209450Metadata`](Extension::GOOGLE_HdrSmpteSt209450Metadata)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+#[doc(alias = "VkHdrSmpteSt209450PowerPreferenceGOOGLE")]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
+#[non_exhaustive]
+#[repr(i32)]
+pub enum HdrSmpteSt209450PowerPreferenceGOOGLE {
+    #[default]
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`GOOGLE_HdrSmpteSt209450Metadata`](Extension::GOOGLE_HdrSmpteSt209450Metadata)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_HDR_SMPTE_ST_209450_POWER_PREFERENCE_COLOR_ACCURACY_GOOGLE")]
+    COLOR_ACCURACY_GOOGLE = 0,
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`GOOGLE_HdrSmpteSt209450Metadata`](Extension::GOOGLE_HdrSmpteSt209450Metadata)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VK_HDR_SMPTE_ST_209450_POWER_PREFERENCE_LOW_POWER_GOOGLE")]
+    LOW_POWER_GOOGLE = 1,
 }
 
 /// [`VkBuildAccelerationStructureModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildAccelerationStructureModeKHR.html)

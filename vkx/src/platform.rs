@@ -71,3 +71,4 @@ pub type ANativeWindow = c_void;
 
 // Nvidia
 pub type RemoteAddressNV = *const c_void;
+pub type InternalHandleNV = *const c_void;

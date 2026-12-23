@@ -3984,6 +3984,14 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_ZIRCON_EVENT_BIT_FUCHSIA")]
         ZIRCON_EVENT_FUCHSIA = 128,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`EXT_ExternalSemaphoreDrmSyncobj`](Extension::EXT_ExternalSemaphoreDrmSyncobj)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_DRM_SYNCOBJ_BIT_EXT")]
+        DRM_SYNCOBJ_EXT = 256,
     }
 }
 /// [`VkExternalSemaphoreHandleTypeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphoreHandleTypeFlagBitsKHR.html)
@@ -4876,14 +4884,6 @@ crate::__vkx_internal_flags! {
         OPTICAL_FLOW_NV = 536870912,
         /// # Requirements
         /// This requires _at least_ one of the following:
-        /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
-        #[doc(alias = "VK_PIPELINE_STAGE_2_CONVERT_COOPERATIVE_VECTOR_MATRIX_BIT_NV")]
-        CONVERT_COOPERATIVE_VECTOR_MATRIX_NV = 17592186044416,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
         /// - Extension [`ARM_DataGraph`](Extension::ARM_DataGraph)
         ///
         /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -4906,6 +4906,15 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_MEMORY_DECOMPRESSION_BIT_EXT")]
         MEMORY_DECOMPRESSION_EXT = 35184372088832,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+        /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_PIPELINE_STAGE_2_CONVERT_COOPERATIVE_VECTOR_MATRIX_BIT_EXT")]
+        CONVERT_COOPERATIVE_VECTOR_MATRIX_EXT = 17592186044416,
     }
 }
 /// [`VkPipelineStageFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineStageFlagBits2KHR.html)
@@ -5049,6 +5058,11 @@ impl PipelineStageFlag2 {
     ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_SUBPASS_SHADING_BIT_HUAWEI")]
     pub const SUBPASS_SHADING_HUAWEI: Self = Self::SUBPASS_SHADER_HUAWEI;
+    /// [`VK_PIPELINE_STAGE_2_CONVERT_COOPERATIVE_VECTOR_MATRIX_BIT_NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VK_PIPELINE_STAGE_2_CONVERT_COOPERATIVE_VECTOR_MATRIX_BIT_NV.html)
+    ///
+    #[doc(alias = "VK_PIPELINE_STAGE_2_CONVERT_COOPERATIVE_VECTOR_MATRIX_BIT_NV")]
+    pub const CONVERT_COOPERATIVE_VECTOR_MATRIX_NV: Self =
+        Self::CONVERT_COOPERATIVE_VECTOR_MATRIX_EXT;
 }
 /// [`VkPipelineStageFlags2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineStageFlags2.html)
 ///
@@ -7425,6 +7439,14 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_64_BIT_INDEXING_BIT_EXT")]
         _64_INDEXING_EXT = 8796093022208,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`AMDX_MultiLevelAccelerationStructure`](Extension::AMDX_MultiLevelAccelerationStructure)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_PIPELINE_CREATE_2_RAY_TRACING_ALLOW_MULTI_LEVEL_ACCELERATION_STRUCTURES_BIT_AMDX")]
+        RAY_TRACING_ALLOW_MULTI_LEVEL_ACCELERATION_STRUCTURES_AMDX = 140737488355328,
     }
 }
 /// [`VkPipelineCreateFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateFlagBits2KHR.html)
@@ -8219,6 +8241,14 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_VIDEO_SESSION_CREATE_INLINE_SESSION_PARAMETERS_BIT_KHR")]
         INLINE_SESSION_PARAMETERS_KHR = 32,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_SESSION_CREATE_ALLOW_ENCODE_DOWNSAMPLED_PICTURES_BIT_NV")]
+        ALLOW_ENCODE_DOWNSAMPLED_PICTURES_NV = 128,
     }
 }
 /// [`VkVideoSessionCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionCreateFlagsKHR.html)
@@ -14837,6 +14867,267 @@ crate::__vkx_internal_flags! {
 ///
 #[doc(alias = "VkCooperativeMatrixFlagsEXT")]
 pub type CooperativeMatrixFlagsEXT = FlagSet<CooperativeMatrixFlagEXT>;
+
+crate::__vkx_internal_flags! {
+    /// [`VkVideoEncodeDownsampledPicturesCapabilityFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesCapabilityFlagBitsNV.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    /// # Returned only
+    /// This type is only returned by Vulkan, never constructed by the API user.
+    #[doc(alias = "VkVideoEncodeDownsampledPicturesCapabilityFlagBitsNV")]
+    #[derive(Default)]
+    #[non_exhaustive]
+    pub enum VideoEncodeDownsampledPicturesCapabilityFlagNV: u32 {
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_CAPABILITY_DOWNSAMPLED_INPUT_BIT_NV")]
+        #[default]
+        DOWNSAMPLED_INPUT_NV = 1,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_CAPABILITY_IMPLEMENTATION_DOWNSAMPLING_BIT_NV")]
+        IMPLEMENTATION_DOWNSAMPLING_NV = 2,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_CAPABILITY_ENCODE_INPUT_MARGIN_READ_BIT_NV")]
+        ENCODE_INPUT_MARGIN_READ_NV = 4,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_CAPABILITY_DOWNSAMPLED_MARGIN_READ_BIT_NV")]
+        DOWNSAMPLED_MARGIN_READ_NV = 8,
+    }
+}
+/// [`VkVideoEncodeDownsampledPicturesCapabilityFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesCapabilityFlagsNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
+#[doc(alias = "VkVideoEncodeDownsampledPicturesCapabilityFlagsNV")]
+pub type VideoEncodeDownsampledPicturesCapabilityFlagsNV =
+    FlagSet<VideoEncodeDownsampledPicturesCapabilityFlagNV>;
+
+crate::__vkx_internal_flags! {
+    /// [`VkVideoEncodeDownsampledReferenceSourceFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledReferenceSourceFlagBitsNV.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VkVideoEncodeDownsampledReferenceSourceFlagBitsNV")]
+    #[derive(Default)]
+    #[non_exhaustive]
+    pub enum VideoEncodeDownsampledReferenceSourceFlagNV: u32 {
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_REFERENCE_SOURCE_NONE_NV")]
+        #[default]
+        NONE_NV = 0,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_REFERENCE_SOURCE_IMPLEMENTATION_BIT_NV")]
+        IMPLEMENTATION_NV = 4,
+    }
+}
+/// [`VkVideoEncodeDownsampledReferenceSourceFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledReferenceSourceFlagsNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
+#[doc(alias = "VkVideoEncodeDownsampledReferenceSourceFlagsNV")]
+pub type VideoEncodeDownsampledReferenceSourceFlagsNV =
+    FlagSet<VideoEncodeDownsampledReferenceSourceFlagNV>;
+
+crate::__vkx_internal_flags! {
+    /// [`VkVideoEncodeDownsampleFactorFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampleFactorFlagBitsNV.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VkVideoEncodeDownsampleFactorFlagBitsNV")]
+    #[derive(Default)]
+    #[non_exhaustive]
+    pub enum VideoEncodeDownsampleFactorFlagNV: u32 {
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLE_FACTOR_2X2_BIT_NV")]
+        #[default]
+        _2X2_NV = 1,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLE_FACTOR_4X4_BIT_NV")]
+        _4X4_NV = 2,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLE_FACTOR_8X8_BIT_NV")]
+        _8X8_NV = 4,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLE_FACTOR_16X16_BIT_NV")]
+        _16X16_NV = 8,
+    }
+}
+/// [`VkVideoEncodeDownsampleFactorFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampleFactorFlagsNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+#[doc(alias = "VkVideoEncodeDownsampleFactorFlagsNV")]
+pub type VideoEncodeDownsampleFactorFlagsNV = FlagSet<VideoEncodeDownsampleFactorFlagNV>;
+
+crate::__vkx_internal_flags! {
+    /// [`VkVideoEncodeDownsampledPictureComponentFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPictureComponentFlagBitsNV.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "VkVideoEncodeDownsampledPictureComponentFlagBitsNV")]
+    #[derive(Default)]
+    #[non_exhaustive]
+    pub enum VideoEncodeDownsampledPictureComponentFlagNV: u32 {
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_PICTURE_COMPONENT_LUMA_BIT_NV")]
+        #[default]
+        LUMA_NV = 1,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_PICTURE_COMPONENT_CHROMA_BIT_NV")]
+        CHROMA_NV = 2,
+    }
+}
+/// [`VkVideoEncodeDownsampledPictureComponentFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPictureComponentFlagsNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+#[doc(alias = "VkVideoEncodeDownsampledPictureComponentFlagsNV")]
+pub type VideoEncodeDownsampledPictureComponentFlagsNV =
+    FlagSet<VideoEncodeDownsampledPictureComponentFlagNV>;
+
+crate::__vkx_internal_flags! {
+    /// [`VkVideoEncodeRateLimitedQuantizationMapFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateLimitedQuantizationMapFlagBitsNV.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_VideoEncodeRateLimitedQuantizationMap`](Extension::NV_VideoEncodeRateLimitedQuantizationMap)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    /// # Returned only
+    /// This type is only returned by Vulkan, never constructed by the API user.
+    #[doc(alias = "VkVideoEncodeRateLimitedQuantizationMapFlagBitsNV")]
+    #[derive(Default)]
+    #[non_exhaustive]
+    pub enum VideoEncodeRateLimitedQuantizationMapFlagNV: u32 {
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeRateLimitedQuantizationMap`](Extension::NV_VideoEncodeRateLimitedQuantizationMap)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_LIMIT_NEGATIVE_DELTAS_BIT_NV")]
+        #[default]
+        LIMIT_NEGATIVE_DELTAS_NV = 1,
+        /// # Requirements
+        /// This requires _at least_ one of the following:
+        /// - Extension [`NV_VideoEncodeRateLimitedQuantizationMap`](Extension::NV_VideoEncodeRateLimitedQuantizationMap)
+        ///
+        /// Note this list might not be exhaustive. For more information check vulkan documentation.
+        ///
+        #[doc(alias = "VK_VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_LIMIT_POSITIVE_DELTAS_BIT_NV")]
+        LIMIT_POSITIVE_DELTAS_NV = 2,
+    }
+}
+/// [`VkVideoEncodeRateLimitedQuantizationMapFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateLimitedQuantizationMapFlagsNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeRateLimitedQuantizationMap`](Extension::NV_VideoEncodeRateLimitedQuantizationMap)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
+#[doc(alias = "VkVideoEncodeRateLimitedQuantizationMapFlagsNV")]
+pub type VideoEncodeRateLimitedQuantizationMapFlagsNV =
+    FlagSet<VideoEncodeRateLimitedQuantizationMapFlagNV>;
 
 /// [`VkDeviceCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceCreateFlags.html)
 ///

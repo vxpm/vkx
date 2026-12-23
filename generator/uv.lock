@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.13"
 
 [[package]]
@@ -21,11 +21,11 @@ requires-dist = [
 
 [[package]]
 name = "pyparsing"
-version = "3.3.2"
+version = "3.3.4"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/f3/91/9c6ee907786a473bf81c5f53cf703ba0957b23ab84c264080fb5a450416f/pyparsing-3.3.2.tar.gz", hash = "sha256:c777f4d763f140633dcb6d8a3eda953bf7a214dc4eff598413c070bcdc117cbc", size = 6851574, upload-time = "2026-01-21T03:57:59.36Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c7/e0/19c8f1e51bdf2c0d288cf7a626aaec489fe1f523510b9a2844bbbc36b74e/pyparsing-3.3.4.tar.gz", hash = "sha256:dc235457bb2f8ec8dd7c902195634c4287a65c7a8cd616570a530538299fc260", size = 1058047, upload-time = "2026-12-16T03:21:24.356Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/10/bd/c038d7cc38edc1aa5bf91ab8068b63d4308c66c4c8bb3cbba7dfbc049f9c/pyparsing-3.3.2-py3-none-any.whl", hash = "sha256:850ba148bd908d7e2411587e247a1e4f0327839c40e2e5e6d05a007ecc69911d", size = 122781, upload-time = "2026-01-21T03:57:55.912Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/8b/ce4d6756098c77d74e9a6d7c9c3f705d72c66f9e05f4af7a0305c6a2dbb3/pyparsing-3.3.4-py3-none-any.whl", hash = "sha256:908d480b884e4c8418067f47abf4c4a90ac920b2b4e9436d6ca18080337b2dac", size = 124815, upload-time = "2026-12-16T03:21:23.247Z" },
 ]
 
 [[package]]
@@ -39,21 +39,21 @@ wheels = [
 
 [[package]]
 name = "tomlkit"
-version = "0.15.1"
+version = "0.15.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/94/96/e07752635b98536177fa1f37671c8f3cdde2e724c6bcf6034b2cfb571565/tomlkit-0.15.1.tar.gz", hash = "sha256:e25bbf38843005246210a12982776f27f99cb9be67160e14434d0c0d21ee1e97", size = 180129, upload-time = "2026-07-17T01:48:04.562Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c9/85/4a7c68111c057a6498f5bc721ef93b388b420bb31d7020759f18a5f0c2ec/tomlkit-0.15.3.tar.gz", hash = "sha256:b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81", size = 204435, upload-time = "2026-11-24T07:21:10.422Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/13/bc/8c13eb66537dce1d2bd3a57132902f38d0e7f5bb46fa9f4daed9fe9d76ee/tomlkit-0.15.1-py3-none-any.whl", hash = "sha256:177a05aece5a8ca5266fd3c448abb47b8d352f09d477d3ca8332db4d89b24304", size = 49449, upload-time = "2026-07-17T01:48:05.728Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/49/6b0a22e69c844c0b18cb66c206bdd791693d0cf845badc5f84e6448f2192/tomlkit-0.15.3-py3-none-any.whl", hash = "sha256:a83ce6de3b648e68dd9b50aabadad749ba823eb58b1d026f3c0a283c4767a9c1", size = 55467, upload-time = "2026-11-24T07:21:11.239Z" },
 ]
 
 [[package]]
 name = "vulkan-object"
-version = "1.4.362"
+version = "1.4.372"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyparsing" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a1/b9/3452e373c44451121c88d81ae35f55c41a244a402ef6fd35c432bec05119/vulkan_object-1.4.362.tar.gz", hash = "sha256:9bf2a1eb2aac68be11eea6c03b9f38676e85b7484bf244eb6e23806f34fb48a6", size = 414050, upload-time = "2026-09-04T14:31:54.53Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0e/78/5caadb7b01e2c4df0f06b74d8985e659be97e8c7f404efe737547e437868/vulkan_object-1.4.372.tar.gz", hash = "sha256:05887e7d2ac66bf0bbb56cccd552125cd7b39998378599f67e102052881655ea", size = 432616, upload-time = "2026-12-21T00:02:55.629Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/07/29/a3db92fb48a3bc38893c27883ba8bcaf1377c3291bd8e9d37d5f55266964/vulkan_object-1.4.362-py3-none-any.whl", hash = "sha256:28ed7e273c5cd53895ddb71433726a5d3fac63fc95571c86220d6291044ea969", size = 423663, upload-time = "2026-09-04T14:31:53.122Z" },
+    { url = "https://files.pythonhosted.org/packages/10/e4/985cea333deb81ab00ccd4fc1ab5898892f86ccab609aea64c71f0a4b637/vulkan_object-1.4.372-py3-none-any.whl", hash = "sha256:d74c6c883c863580fe6fc1647f848a3e4a87b6bfd6a21d49a2be481c97afbbee", size = 434883, upload-time = "2026-12-21T00:02:54.14Z" },
 ]

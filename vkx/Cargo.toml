@@ -1,7 +1,15 @@
 [package]
 name = "vkx"
-version = "0.1.0+1.4.362"
+version = "0.1.0+1.4.372"
 edition = "2024"
+
+[package.metadata.cargo-semver-checks.lints]
+# reason: variants are often renamed when an extension is superseded but their old name remains as
+# an associated constant
+enum_variant_missing = { level = "deny", required-update = "minor" }
+# reason: some enum variants have no intrinsic ordering and might change completely with the
+# introduction or removal of other variants (or even with the day of the week!)
+enum_no_repr_variant_discriminant_changed = { level = "deny", required-update = "minor" }
 
 [dependencies]
 libloading = { version = "0.9.0", default-features = false }

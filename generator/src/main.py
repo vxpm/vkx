@@ -1277,6 +1277,7 @@ class Context:
 
         out.writeln(f"/// {desc}")
         out.writeln("#[derive(Debug, Clone, Copy, PartialEq, Eq)]")
+        out.writeln("#[non_exhaustive]")
         out.writeln(f"pub enum {name} {{")
         out.indent()
 
@@ -1447,7 +1448,7 @@ class Context:
         # increment crate version if not the same vulkan version
         if vk_version.split(".") != self.vk.headerVersionComplete.split("."):
             crate_version = list(map(int, crate_version.split(".")))
-            crate_version[-1] += 1
+            crate_version[1] += 1
             crate_version = ".".join(map(str, crate_version))
             manifest["package"]["version"] = (
                 f"{crate_version}+{self.vk.headerVersionComplete}"

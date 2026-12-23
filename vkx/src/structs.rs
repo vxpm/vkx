@@ -900,6 +900,7 @@ pub struct DeviceQueueCreateInfo {
     pub flags: DeviceQueueCreateFlags,
     pub queue_family_index: u32,
     pub queue_count: u32,
+    /// Optional
     pub p_queue_priorities: *const f32,
 }
 unsafe impl Send for DeviceQueueCreateInfo {}
@@ -940,6 +941,7 @@ unsafe impl Extendable for DeviceQueueCreateInfo {
 /// - [`PhysicalDeviceAddressBindingReportFeaturesEXT`]
 /// - [`PhysicalDeviceAmigoProfilingFeaturesSEC`]
 /// - [`PhysicalDeviceAntiLagFeaturesAMD`]
+/// - [`PhysicalDeviceApplicationDriverStateFeaturesNV`]
 /// - [`PhysicalDeviceAttachmentFeedbackLoopDynamicStateFeaturesEXT`]
 /// - [`PhysicalDeviceAttachmentFeedbackLoopLayoutFeaturesEXT`]
 /// - [`PhysicalDeviceBlendOperationAdvancedFeaturesEXT`]
@@ -960,7 +962,9 @@ unsafe impl Extendable for DeviceQueueCreateInfo {
 /// - [`PhysicalDeviceCooperativeMatrixDecodeVectorFeaturesNV`]
 /// - [`PhysicalDeviceCooperativeMatrixFeaturesKHR`]
 /// - [`PhysicalDeviceCooperativeMatrixFeaturesNV`]
+/// - [`PhysicalDeviceCooperativeMatrixLayoutsFeaturesARM`]
 /// - [`PhysicalDeviceCooperativeMatrixMaintenance1FeaturesEXT`]
+/// - [`PhysicalDeviceCooperativeVectorFeaturesEXT`]
 /// - [`PhysicalDeviceCooperativeVectorFeaturesNV`]
 /// - [`PhysicalDeviceCopyMemoryIndirectFeaturesKHR`]
 /// - [`PhysicalDeviceCopyMemoryIndirectFeaturesNV`]
@@ -1008,6 +1012,7 @@ unsafe impl Extendable for DeviceQueueCreateInfo {
 /// - [`PhysicalDeviceExternalFormatResolveFeaturesANDROID`]
 /// - [`PhysicalDeviceExternalMemoryRDMAFeaturesNV`]
 /// - [`PhysicalDeviceExternalMemoryScreenBufferFeaturesQNX`]
+/// - [`PhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT`]
 /// - [`PhysicalDeviceFaultFeaturesEXT`]
 /// - [`PhysicalDeviceFaultFeaturesKHR`]
 /// - [`PhysicalDeviceFeatures2`]
@@ -1024,6 +1029,7 @@ unsafe impl Extendable for DeviceQueueCreateInfo {
 /// - [`PhysicalDeviceGlobalPriorityQueryFeatures`]
 /// - [`PhysicalDeviceGpaFeaturesAMD`]
 /// - [`PhysicalDeviceGraphicsPipelineLibraryFeaturesEXT`]
+/// - [`PhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE`]
 /// - [`PhysicalDeviceHdrVividFeaturesHUAWEI`]
 /// - [`PhysicalDeviceHostImageCopyFeatures`]
 /// - [`PhysicalDeviceHostQueryResetFeatures`]
@@ -1050,6 +1056,7 @@ unsafe impl Extendable for DeviceQueueCreateInfo {
 /// - [`PhysicalDeviceLinearColorAttachmentFeaturesNV`]
 /// - [`PhysicalDeviceMaintenance10FeaturesKHR`]
 /// - [`PhysicalDeviceMaintenance11FeaturesKHR`]
+/// - [`PhysicalDeviceMaintenance12FeaturesKHR`]
 /// - [`PhysicalDeviceMaintenance4Features`]
 /// - [`PhysicalDeviceMaintenance5Features`]
 /// - [`PhysicalDeviceMaintenance6Features`]
@@ -1062,6 +1069,7 @@ unsafe impl Extendable for DeviceQueueCreateInfo {
 /// - [`PhysicalDeviceMeshShaderFeaturesEXT`]
 /// - [`PhysicalDeviceMeshShaderFeaturesNV`]
 /// - [`PhysicalDeviceMultiDrawFeaturesEXT`]
+/// - [`PhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX`]
 /// - [`PhysicalDeviceMultisampledRenderToSingleSampledFeaturesEXT`]
 /// - [`PhysicalDeviceMultisampledRenderToSwapchainFeaturesEXT`]
 /// - [`PhysicalDeviceMultiviewFeatures`]
@@ -1087,7 +1095,6 @@ unsafe impl Extendable for DeviceQueueCreateInfo {
 /// - [`PhysicalDevicePipelinePropertiesFeaturesEXT`]
 /// - [`PhysicalDevicePipelineProtectedAccessFeatures`]
 /// - [`PhysicalDevicePipelineRobustnessFeatures`]
-/// - [`PhysicalDevicePortabilitySubsetFeaturesKHR`]
 /// - [`PhysicalDevicePresentBarrierFeaturesNV`]
 /// - [`PhysicalDevicePresentId2FeaturesKHR`]
 /// - [`PhysicalDevicePresentIdFeaturesKHR`]
@@ -1138,6 +1145,7 @@ unsafe impl Extendable for DeviceQueueCreateInfo {
 /// - [`PhysicalDeviceShaderDemoteToHelperInvocationFeatures`]
 /// - [`PhysicalDeviceShaderDrawParametersFeatures`]
 /// - [`PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesAMD`]
+/// - [`PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT`]
 /// - [`PhysicalDeviceShaderEnqueueFeaturesAMDX`]
 /// - [`PhysicalDeviceShaderExpectAssumeFeatures`]
 /// - [`PhysicalDeviceShaderFloat16Int8Features`]
@@ -1188,14 +1196,17 @@ unsafe impl Extendable for DeviceQueueCreateInfo {
 /// - [`PhysicalDeviceUnifiedImageLayoutsFeaturesKHR`]
 /// - [`PhysicalDeviceUniformBufferStandardLayoutFeatures`]
 /// - [`PhysicalDeviceVariablePointersFeatures`]
+/// - [`PhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT`]
 /// - [`PhysicalDeviceVertexAttributeDivisorFeatures`]
 /// - [`PhysicalDeviceVertexAttributeRobustnessFeaturesEXT`]
 /// - [`PhysicalDeviceVertexInputDynamicStateFeaturesEXT`]
 /// - [`PhysicalDeviceVideoDecodeVP9FeaturesKHR`]
 /// - [`PhysicalDeviceVideoEncodeAV1FeaturesKHR`]
+/// - [`PhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV`]
 /// - [`PhysicalDeviceVideoEncodeFeedback2FeaturesKHR`]
 /// - [`PhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR`]
 /// - [`PhysicalDeviceVideoEncodeQuantizationMapFeaturesKHR`]
+/// - [`PhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV`]
 /// - [`PhysicalDeviceVideoEncodeRgbConversionFeaturesVALVE`]
 /// - [`PhysicalDeviceVideoMaintenance1FeaturesKHR`]
 /// - [`PhysicalDeviceVideoMaintenance2FeaturesKHR`]
@@ -1208,6 +1219,7 @@ unsafe impl Extendable for DeviceQueueCreateInfo {
 /// - [`PhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT`]
 /// - [`PhysicalDeviceYcbcrDegammaFeaturesQCOM`]
 /// - [`PhysicalDeviceYcbcrImageArraysFeaturesEXT`]
+/// - [`PhysicalDeviceYcbcrImageMipmapsFeaturesNV`]
 /// - [`PhysicalDeviceZeroInitializeDeviceMemoryFeaturesEXT`]
 /// - [`PhysicalDeviceZeroInitializeWorkgroupMemoryFeatures`]
 #[doc(alias = "VkDeviceCreateInfo")]
@@ -1929,6 +1941,7 @@ unsafe impl Extendable for BufferCreateInfo {
 /// - [`OpaqueCaptureDataCreateInfoEXT`]
 /// - [`OpaqueCaptureDescriptorDataCreateInfoEXT`]
 /// - [`OpticalFlowImageFormatInfoNV`]
+/// - [`VideoEncodeDownsampledPictureImageCreateInfoNV`]
 /// - [`VideoProfileListInfoKHR`]
 #[doc(alias = "VkImageCreateInfo")]
 #[repr(C)]
@@ -2774,6 +2787,8 @@ unsafe impl Extendable for PipelineShaderStageCreateInfo {
 
 /// [`VkComputePipelineCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComputePipelineCreateInfo.html)
 ///
+/// # Extends
+/// - [`PipelineCreateInfoKHR`]
 /// # Extended by
 /// - [`ComputePipelineIndirectBufferInfoNV`]
 /// - [`PipelineBinaryInfoKHR`]
@@ -2818,6 +2833,7 @@ impl Default for ComputePipelineCreateInfo {
 unsafe impl Extendable for ComputePipelineCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::COMPUTE_PIPELINE_CREATE_INFO;
 }
+unsafe impl Extends<PipelineCreateInfoKHR> for ComputePipelineCreateInfo {}
 
 /// [`VkPushConstantRange`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushConstantRange.html)
 ///
@@ -3852,6 +3868,8 @@ unsafe impl Extendable for PipelineViewportStateCreateInfo {
 
 /// [`VkGraphicsPipelineCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGraphicsPipelineCreateInfo.html)
 ///
+/// # Extends
+/// - [`PipelineCreateInfoKHR`]
 /// # Extended by
 /// - [`AttachmentSampleCountInfoAMD`]
 /// - [`CustomResolveCreateInfoEXT`]
@@ -3946,6 +3964,7 @@ impl Default for GraphicsPipelineCreateInfo {
 unsafe impl Extendable for GraphicsPipelineCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::GRAPHICS_PIPELINE_CREATE_INFO;
 }
+unsafe impl Extends<PipelineCreateInfoKHR> for GraphicsPipelineCreateInfo {}
 
 /// [`VkAttachmentDescription`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescription.html)
 ///
@@ -5129,6 +5148,7 @@ pub type SparseImageMemoryRequirements2KHR = SparseImageMemoryRequirements2;
 /// - [`PhysicalDeviceAddressBindingReportFeaturesEXT`]
 /// - [`PhysicalDeviceAmigoProfilingFeaturesSEC`]
 /// - [`PhysicalDeviceAntiLagFeaturesAMD`]
+/// - [`PhysicalDeviceApplicationDriverStateFeaturesNV`]
 /// - [`PhysicalDeviceAttachmentFeedbackLoopDynamicStateFeaturesEXT`]
 /// - [`PhysicalDeviceAttachmentFeedbackLoopLayoutFeaturesEXT`]
 /// - [`PhysicalDeviceBlendOperationAdvancedFeaturesEXT`]
@@ -5149,7 +5169,9 @@ pub type SparseImageMemoryRequirements2KHR = SparseImageMemoryRequirements2;
 /// - [`PhysicalDeviceCooperativeMatrixDecodeVectorFeaturesNV`]
 /// - [`PhysicalDeviceCooperativeMatrixFeaturesKHR`]
 /// - [`PhysicalDeviceCooperativeMatrixFeaturesNV`]
+/// - [`PhysicalDeviceCooperativeMatrixLayoutsFeaturesARM`]
 /// - [`PhysicalDeviceCooperativeMatrixMaintenance1FeaturesEXT`]
+/// - [`PhysicalDeviceCooperativeVectorFeaturesEXT`]
 /// - [`PhysicalDeviceCooperativeVectorFeaturesNV`]
 /// - [`PhysicalDeviceCopyMemoryIndirectFeaturesKHR`]
 /// - [`PhysicalDeviceCopyMemoryIndirectFeaturesNV`]
@@ -5197,6 +5219,7 @@ pub type SparseImageMemoryRequirements2KHR = SparseImageMemoryRequirements2;
 /// - [`PhysicalDeviceExternalFormatResolveFeaturesANDROID`]
 /// - [`PhysicalDeviceExternalMemoryRDMAFeaturesNV`]
 /// - [`PhysicalDeviceExternalMemoryScreenBufferFeaturesQNX`]
+/// - [`PhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT`]
 /// - [`PhysicalDeviceFaultFeaturesEXT`]
 /// - [`PhysicalDeviceFaultFeaturesKHR`]
 /// - [`PhysicalDeviceFormatPackFeaturesARM`]
@@ -5212,6 +5235,7 @@ pub type SparseImageMemoryRequirements2KHR = SparseImageMemoryRequirements2;
 /// - [`PhysicalDeviceGlobalPriorityQueryFeatures`]
 /// - [`PhysicalDeviceGpaFeaturesAMD`]
 /// - [`PhysicalDeviceGraphicsPipelineLibraryFeaturesEXT`]
+/// - [`PhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE`]
 /// - [`PhysicalDeviceHdrVividFeaturesHUAWEI`]
 /// - [`PhysicalDeviceHostImageCopyFeatures`]
 /// - [`PhysicalDeviceHostQueryResetFeatures`]
@@ -5238,6 +5262,7 @@ pub type SparseImageMemoryRequirements2KHR = SparseImageMemoryRequirements2;
 /// - [`PhysicalDeviceLinearColorAttachmentFeaturesNV`]
 /// - [`PhysicalDeviceMaintenance10FeaturesKHR`]
 /// - [`PhysicalDeviceMaintenance11FeaturesKHR`]
+/// - [`PhysicalDeviceMaintenance12FeaturesKHR`]
 /// - [`PhysicalDeviceMaintenance4Features`]
 /// - [`PhysicalDeviceMaintenance5Features`]
 /// - [`PhysicalDeviceMaintenance6Features`]
@@ -5250,6 +5275,7 @@ pub type SparseImageMemoryRequirements2KHR = SparseImageMemoryRequirements2;
 /// - [`PhysicalDeviceMeshShaderFeaturesEXT`]
 /// - [`PhysicalDeviceMeshShaderFeaturesNV`]
 /// - [`PhysicalDeviceMultiDrawFeaturesEXT`]
+/// - [`PhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX`]
 /// - [`PhysicalDeviceMultisampledRenderToSingleSampledFeaturesEXT`]
 /// - [`PhysicalDeviceMultisampledRenderToSwapchainFeaturesEXT`]
 /// - [`PhysicalDeviceMultiviewFeatures`]
@@ -5275,7 +5301,6 @@ pub type SparseImageMemoryRequirements2KHR = SparseImageMemoryRequirements2;
 /// - [`PhysicalDevicePipelinePropertiesFeaturesEXT`]
 /// - [`PhysicalDevicePipelineProtectedAccessFeatures`]
 /// - [`PhysicalDevicePipelineRobustnessFeatures`]
-/// - [`PhysicalDevicePortabilitySubsetFeaturesKHR`]
 /// - [`PhysicalDevicePresentBarrierFeaturesNV`]
 /// - [`PhysicalDevicePresentId2FeaturesKHR`]
 /// - [`PhysicalDevicePresentIdFeaturesKHR`]
@@ -5326,6 +5351,7 @@ pub type SparseImageMemoryRequirements2KHR = SparseImageMemoryRequirements2;
 /// - [`PhysicalDeviceShaderDemoteToHelperInvocationFeatures`]
 /// - [`PhysicalDeviceShaderDrawParametersFeatures`]
 /// - [`PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesAMD`]
+/// - [`PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT`]
 /// - [`PhysicalDeviceShaderEnqueueFeaturesAMDX`]
 /// - [`PhysicalDeviceShaderExpectAssumeFeatures`]
 /// - [`PhysicalDeviceShaderFloat16Int8Features`]
@@ -5376,14 +5402,17 @@ pub type SparseImageMemoryRequirements2KHR = SparseImageMemoryRequirements2;
 /// - [`PhysicalDeviceUnifiedImageLayoutsFeaturesKHR`]
 /// - [`PhysicalDeviceUniformBufferStandardLayoutFeatures`]
 /// - [`PhysicalDeviceVariablePointersFeatures`]
+/// - [`PhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT`]
 /// - [`PhysicalDeviceVertexAttributeDivisorFeatures`]
 /// - [`PhysicalDeviceVertexAttributeRobustnessFeaturesEXT`]
 /// - [`PhysicalDeviceVertexInputDynamicStateFeaturesEXT`]
 /// - [`PhysicalDeviceVideoDecodeVP9FeaturesKHR`]
 /// - [`PhysicalDeviceVideoEncodeAV1FeaturesKHR`]
+/// - [`PhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV`]
 /// - [`PhysicalDeviceVideoEncodeFeedback2FeaturesKHR`]
 /// - [`PhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR`]
 /// - [`PhysicalDeviceVideoEncodeQuantizationMapFeaturesKHR`]
+/// - [`PhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV`]
 /// - [`PhysicalDeviceVideoEncodeRgbConversionFeaturesVALVE`]
 /// - [`PhysicalDeviceVideoMaintenance1FeaturesKHR`]
 /// - [`PhysicalDeviceVideoMaintenance2FeaturesKHR`]
@@ -5396,6 +5425,7 @@ pub type SparseImageMemoryRequirements2KHR = SparseImageMemoryRequirements2;
 /// - [`PhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT`]
 /// - [`PhysicalDeviceYcbcrDegammaFeaturesQCOM`]
 /// - [`PhysicalDeviceYcbcrImageArraysFeaturesEXT`]
+/// - [`PhysicalDeviceYcbcrImageMipmapsFeaturesNV`]
 /// - [`PhysicalDeviceZeroInitializeDeviceMemoryFeaturesEXT`]
 /// - [`PhysicalDeviceZeroInitializeWorkgroupMemoryFeatures`]
 #[doc(alias = "VkPhysicalDeviceFeatures2")]
@@ -5441,6 +5471,7 @@ pub type PhysicalDeviceFeatures2KHR = PhysicalDeviceFeatures2;
 /// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`PhysicalDeviceAccelerationStructurePropertiesKHR`]
+/// - [`PhysicalDeviceApplicationDriverStatePropertiesNV`]
 /// - [`PhysicalDeviceBlendOperationAdvancedPropertiesEXT`]
 /// - [`PhysicalDeviceBufferDeviceAddressAllocationAlignmentPropertiesVALVE`]
 /// - [`PhysicalDeviceClusterAccelerationStructurePropertiesNV`]
@@ -5450,7 +5481,7 @@ pub type PhysicalDeviceFeatures2KHR = PhysicalDeviceFeatures2;
 /// - [`PhysicalDeviceCooperativeMatrix2PropertiesNV`]
 /// - [`PhysicalDeviceCooperativeMatrixPropertiesKHR`]
 /// - [`PhysicalDeviceCooperativeMatrixPropertiesNV`]
-/// - [`PhysicalDeviceCooperativeVectorPropertiesNV`]
+/// - [`PhysicalDeviceCooperativeVectorPropertiesEXT`]
 /// - [`PhysicalDeviceCopyMemoryIndirectPropertiesKHR`]
 /// - [`PhysicalDeviceCudaKernelLaunchPropertiesNV`]
 /// - [`PhysicalDeviceCustomBorderColorPropertiesEXT`]
@@ -5489,12 +5520,14 @@ pub type PhysicalDeviceFeatures2KHR = PhysicalDeviceFeatures2;
 /// - [`PhysicalDeviceImageAlignmentControlPropertiesMESA`]
 /// - [`PhysicalDeviceImageProcessing2PropertiesQCOM`]
 /// - [`PhysicalDeviceImageProcessingPropertiesQCOM`]
+/// - [`PhysicalDeviceInfoPropertiesINTEL`]
 /// - [`PhysicalDeviceInlineUniformBlockProperties`]
 /// - [`PhysicalDeviceLayeredApiPropertiesListKHR`]
 /// - [`PhysicalDeviceLayeredDriverPropertiesMSFT`]
 /// - [`PhysicalDeviceLegacyVertexAttributesPropertiesEXT`]
 /// - [`PhysicalDeviceLineRasterizationProperties`]
 /// - [`PhysicalDeviceMaintenance10PropertiesKHR`]
+/// - [`PhysicalDeviceMaintenance12PropertiesKHR`]
 /// - [`PhysicalDeviceMaintenance3Properties`]
 /// - [`PhysicalDeviceMaintenance4Properties`]
 /// - [`PhysicalDeviceMaintenance5Properties`]
@@ -5519,7 +5552,6 @@ pub type PhysicalDeviceFeatures2KHR = PhysicalDeviceFeatures2;
 /// - [`PhysicalDevicePipelineBinaryPropertiesKHR`]
 /// - [`PhysicalDevicePipelineRobustnessProperties`]
 /// - [`PhysicalDevicePointClippingProperties`]
-/// - [`PhysicalDevicePortabilitySubsetPropertiesKHR`]
 /// - [`PhysicalDeviceProtectedMemoryProperties`]
 /// - [`PhysicalDeviceProvokingVertexPropertiesEXT`]
 /// - [`PhysicalDevicePushConstantBankPropertiesNV`]
@@ -5664,6 +5696,7 @@ pub type FormatProperties2KHR = FormatProperties2;
 /// - [`SamplerYcbcrConversionImageFormatProperties`]
 /// - [`SubsampledImageFormatPropertiesEXT`]
 /// - [`TextureLODGatherFormatPropertiesAMD`]
+/// - [`YcbcrImageMipmapsImageFormatPropertiesNV`]
 #[doc(alias = "VkImageFormatProperties2")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -5714,6 +5747,7 @@ pub type ImageFormatProperties2KHR = ImageFormatProperties2;
 /// - [`PhysicalDeviceExternalImageFormatInfo`]
 /// - [`PhysicalDeviceImageDrmFormatModifierInfoEXT`]
 /// - [`PhysicalDeviceImageViewImageFormatInfoEXT`]
+/// - [`VideoEncodeDownsampledPictureImageCreateInfoNV`]
 /// - [`VideoProfileListInfoKHR`]
 #[doc(alias = "VkPhysicalDeviceImageFormatInfo2")]
 #[repr(C)]
@@ -8543,11 +8577,9 @@ pub struct TimelineSemaphoreSubmitInfo {
     pub p_next: *const c_void,
     /// Optional
     pub wait_semaphore_value_count: u32,
-    /// Optional
     pub p_wait_semaphore_values: *const u64,
     /// Optional
     pub signal_semaphore_value_count: u32,
-    /// Optional
     pub p_signal_semaphore_values: *const u64,
 }
 unsafe impl Send for TimelineSemaphoreSubmitInfo {}
@@ -10835,6 +10867,8 @@ pub type PrivateDataSlotCreateInfoEXT = PrivateDataSlotCreateInfo;
 ///
 /// # Extends
 /// - [`SubpassDependency2`]
+/// # Extended by
+/// - [`MemoryBarrierAccessFlags3KHR`]
 #[doc(alias = "VkMemoryBarrier2")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -14743,7 +14777,6 @@ pub struct BindDescriptorSetsInfo {
     pub p_descriptor_sets: *const DescriptorSet,
     /// Optional
     pub dynamic_offset_count: u32,
-    /// Optional
     pub p_dynamic_offsets: *const u32,
 }
 unsafe impl Send for BindDescriptorSetsInfo {}
@@ -16796,6 +16829,7 @@ unsafe impl Extends<BufferCreateInfo> for VideoProfileListInfoKHR {}
 /// - [`VideoEncodeAV1CapabilitiesKHR`]
 /// - [`VideoEncodeAV1QuantizationMapCapabilitiesKHR`]
 /// - [`VideoEncodeCapabilitiesKHR`]
+/// - [`VideoEncodeDownsampledPicturesCapabilitiesNV`]
 /// - [`VideoEncodeFeedback2CapabilitiesKHR`]
 /// - [`VideoEncodeH264CapabilitiesKHR`]
 /// - [`VideoEncodeH264QuantizationMapCapabilitiesKHR`]
@@ -16803,6 +16837,7 @@ unsafe impl Extends<BufferCreateInfo> for VideoProfileListInfoKHR {}
 /// - [`VideoEncodeH265QuantizationMapCapabilitiesKHR`]
 /// - [`VideoEncodeIntraRefreshCapabilitiesKHR`]
 /// - [`VideoEncodeQuantizationMapCapabilitiesKHR`]
+/// - [`VideoEncodeRateLimitedQuantizationMapCapabilitiesNV`]
 /// - [`VideoEncodeRgbConversionCapabilitiesVALVE`]
 #[doc(alias = "VkVideoCapabilitiesKHR")]
 #[repr(C)]
@@ -17101,6 +17136,7 @@ unsafe impl Extendable for BindVideoSessionMemoryInfoKHR {
 ///
 /// # Extended by
 /// - [`VideoEncodeAV1SessionCreateInfoKHR`]
+/// - [`VideoEncodeDownsampledPicturesSessionCreateInfoNV`]
 /// - [`VideoEncodeH264SessionCreateInfoKHR`]
 /// - [`VideoEncodeH265SessionCreateInfoKHR`]
 /// - [`VideoEncodeSessionIntraRefreshCreateInfoKHR`]
@@ -20396,6 +20432,7 @@ unsafe impl Extendable for PhysicalDeviceSurfaceInfo2KHR {
 /// - [`SharedPresentSurfaceCapabilities2KHR`]
 /// - [`SharedPresentSurfaceCapabilitiesKHR`]
 /// - [`SurfaceCapabilitiesFullScreenExclusiveEXT`]
+/// - [`SurfaceCapabilitiesHdrSmpteSt209450GOOGLE`]
 /// - [`SurfaceCapabilitiesPresentBarrierNV`]
 /// - [`SurfaceCapabilitiesPresentId2KHR`]
 /// - [`SurfaceCapabilitiesPresentWait2KHR`]
@@ -20684,112 +20721,6 @@ unsafe impl Extendable for PhysicalDeviceShaderBfloat16FeaturesKHR {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderBfloat16FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderBfloat16FeaturesKHR {}
-
-/// [`VkPhysicalDevicePortabilitySubsetFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePortabilitySubsetFeaturesKHR.html)
-///
-/// # Requirements
-/// This requires _at least_ one of the following:
-/// - Extension [`KHR_PortabilitySubset`](Extension::KHR_PortabilitySubset)
-///
-/// Note this list might not be exhaustive. For more information check vulkan documentation.
-///
-/// # Extends
-/// - [`PhysicalDeviceFeatures2`]
-/// - [`DeviceCreateInfo`]
-#[doc(alias = "VkPhysicalDevicePortabilitySubsetFeaturesKHR")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
-pub struct PhysicalDevicePortabilitySubsetFeaturesKHR {
-    pub s_type: StructureType,
-    /// Optional
-    pub p_next: *mut c_void,
-    pub constant_alpha_color_blend_factors: Bool32,
-    pub events: Bool32,
-    pub image_view_format_reinterpretation: Bool32,
-    pub image_view_format_swizzle: Bool32,
-    pub image_view_2_d_on_3_d_image: Bool32,
-    pub multisample_array_image: Bool32,
-    pub mutable_comparison_samplers: Bool32,
-    pub point_polygons: Bool32,
-    pub sampler_mip_lod_bias: Bool32,
-    pub separate_stencil_mask_ref: Bool32,
-    pub shader_sample_rate_interpolation_functions: Bool32,
-    pub tessellation_isolines: Bool32,
-    pub tessellation_point_mode: Bool32,
-    pub triangle_fans: Bool32,
-    pub vertex_attribute_access_beyond_stride: Bool32,
-}
-unsafe impl Send for PhysicalDevicePortabilitySubsetFeaturesKHR {}
-unsafe impl Sync for PhysicalDevicePortabilitySubsetFeaturesKHR {}
-impl Default for PhysicalDevicePortabilitySubsetFeaturesKHR {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            s_type: StructureType::PHYSICAL_DEVICE_PORTABILITY_SUBSET_FEATURES_KHR,
-            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
-            constant_alpha_color_blend_factors: Default::default(),
-            events: Default::default(),
-            image_view_format_reinterpretation: Default::default(),
-            image_view_format_swizzle: Default::default(),
-            image_view_2_d_on_3_d_image: Default::default(),
-            multisample_array_image: Default::default(),
-            mutable_comparison_samplers: Default::default(),
-            point_polygons: Default::default(),
-            sampler_mip_lod_bias: Default::default(),
-            separate_stencil_mask_ref: Default::default(),
-            shader_sample_rate_interpolation_functions: Default::default(),
-            tessellation_isolines: Default::default(),
-            tessellation_point_mode: Default::default(),
-            triangle_fans: Default::default(),
-            vertex_attribute_access_beyond_stride: Default::default(),
-        }
-    }
-}
-unsafe impl Extendable for PhysicalDevicePortabilitySubsetFeaturesKHR {
-    const STRUCTURE_TYPE: StructureType =
-        StructureType::PHYSICAL_DEVICE_PORTABILITY_SUBSET_FEATURES_KHR;
-}
-unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePortabilitySubsetFeaturesKHR {}
-unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePortabilitySubsetFeaturesKHR {}
-
-/// [`VkPhysicalDevicePortabilitySubsetPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePortabilitySubsetPropertiesKHR.html)
-///
-/// # Requirements
-/// This requires _at least_ one of the following:
-/// - Extension [`KHR_PortabilitySubset`](Extension::KHR_PortabilitySubset)
-///
-/// Note this list might not be exhaustive. For more information check vulkan documentation.
-///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
-/// # Extends
-/// - [`PhysicalDeviceProperties2`]
-#[doc(alias = "VkPhysicalDevicePortabilitySubsetPropertiesKHR")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
-pub struct PhysicalDevicePortabilitySubsetPropertiesKHR {
-    pub s_type: StructureType,
-    /// Optional
-    pub p_next: *mut c_void,
-    pub min_vertex_input_binding_stride_alignment: u32,
-}
-unsafe impl Send for PhysicalDevicePortabilitySubsetPropertiesKHR {}
-unsafe impl Sync for PhysicalDevicePortabilitySubsetPropertiesKHR {}
-impl Default for PhysicalDevicePortabilitySubsetPropertiesKHR {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            s_type: StructureType::PHYSICAL_DEVICE_PORTABILITY_SUBSET_PROPERTIES_KHR,
-            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
-            min_vertex_input_binding_stride_alignment: Default::default(),
-        }
-    }
-}
-unsafe impl Extendable for PhysicalDevicePortabilitySubsetPropertiesKHR {
-    const STRUCTURE_TYPE: StructureType =
-        StructureType::PHYSICAL_DEVICE_PORTABILITY_SUBSET_PROPERTIES_KHR;
-}
-unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDevicePortabilitySubsetPropertiesKHR {}
 
 /// [`VkPhysicalDeviceShaderClockFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderClockFeaturesKHR.html)
 ///
@@ -22035,10 +21966,12 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePresentIdFeaturesKHR {}
 ///
 /// # Extended by
 /// - [`VideoEncodeAV1PictureInfoKHR`]
+/// - [`VideoEncodeDownsampledPicturesInfoNV`]
 /// - [`VideoEncodeH264PictureInfoKHR`]
 /// - [`VideoEncodeH265PictureInfoKHR`]
 /// - [`VideoEncodeIntraRefreshInfoKHR`]
 /// - [`VideoEncodeQuantizationMapInfoKHR`]
+/// - [`VideoEncodeRateLimitedQuantizationMapInfoNV`]
 /// - [`VideoInlineQueryInfoKHR`]
 #[doc(alias = "VkVideoEncodeInfoKHR")]
 #[repr(C)]
@@ -22360,6 +22293,7 @@ unsafe impl Extendable for PhysicalDeviceVideoEncodeQualityLevelInfoKHR {
 /// - [`VideoEncodeAV1QualityLevelPropertiesKHR`]
 /// - [`VideoEncodeH264QualityLevelPropertiesKHR`]
 /// - [`VideoEncodeH265QualityLevelPropertiesKHR`]
+/// - [`VideoEncodeQualityLevelDownsampledPicturesPropertiesNV`]
 #[doc(alias = "VkVideoEncodeQualityLevelPropertiesKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -22736,6 +22670,8 @@ unsafe impl Extendable for CopyDeviceMemoryImageInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
+/// # Extended by
+/// - [`MemoryBarrierAccessFlags3KHR`]
 #[doc(alias = "VkMemoryRangeBarrierKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -22790,8 +22726,6 @@ unsafe impl Extendable for MemoryRangeBarrierKHR {
 ///
 /// # Extends
 /// - [`DependencyInfo`]
-/// # Extended by
-/// - [`MemoryBarrierAccessFlags3KHR`]
 #[doc(alias = "VkMemoryRangeBarriersInfoKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -24052,12 +23986,16 @@ impl Default for PipelineBinaryKeysAndDataKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
+/// # Extended by
+/// - [`ComputePipelineCreateInfo`]
+/// - [`ExecutionGraphPipelineCreateInfoAMDX`]
+/// - [`GraphicsPipelineCreateInfo`]
+/// - [`RayTracingPipelineCreateInfoKHR`]
 #[doc(alias = "VkPipelineCreateInfoKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
 pub struct PipelineCreateInfoKHR {
     pub s_type: StructureType,
-    /// Optional
     pub p_next: *mut c_void,
 }
 unsafe impl Send for PipelineCreateInfoKHR {}
@@ -27174,6 +27112,7 @@ pub struct PhysicalDeviceLayeredApiPropertiesKHR {
     pub vendor_id: u32,
     pub device_id: u32,
     pub layered_api: PhysicalDeviceLayeredApiKHR,
+    /// Null terminated
     pub device_name: [c_char; VK_MAX_PHYSICAL_DEVICE_NAME_SIZE as usize],
 }
 unsafe impl Send for PhysicalDeviceLayeredApiPropertiesKHR {}
@@ -27584,7 +27523,8 @@ pub type DeviceFaultVendorBinaryHeaderVersionOneEXT = DeviceFaultVendorBinaryHea
 /// - [`SubpassDependency2`]
 /// - [`BufferMemoryBarrier2`]
 /// - [`ImageMemoryBarrier2`]
-/// - [`MemoryRangeBarriersInfoKHR`]
+/// - [`MemoryBarrier2`]
+/// - [`MemoryRangeBarrierKHR`]
 #[doc(alias = "VkMemoryBarrierAccessFlags3KHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -27616,7 +27556,8 @@ unsafe impl Extendable for MemoryBarrierAccessFlags3KHR {
 unsafe impl Extends<SubpassDependency2> for MemoryBarrierAccessFlags3KHR {}
 unsafe impl Extends<BufferMemoryBarrier2> for MemoryBarrierAccessFlags3KHR {}
 unsafe impl Extends<ImageMemoryBarrier2> for MemoryBarrierAccessFlags3KHR {}
-unsafe impl Extends<MemoryRangeBarriersInfoKHR> for MemoryBarrierAccessFlags3KHR {}
+unsafe impl Extends<MemoryBarrier2> for MemoryBarrierAccessFlags3KHR {}
+unsafe impl Extends<MemoryRangeBarrierKHR> for MemoryBarrierAccessFlags3KHR {}
 
 /// [`VkPhysicalDeviceMaintenance8FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance8FeaturesKHR.html)
 ///
@@ -28981,6 +28922,7 @@ pub struct ImageCreateFlags2CreateInfoKHR {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *mut c_void,
+    /// Optional
     pub flags: ImageCreateFlags2KHR,
 }
 unsafe impl Send for ImageCreateFlags2CreateInfoKHR {}
@@ -29154,6 +29096,84 @@ unsafe impl Extendable for SharedPresentSurfaceCapabilities2KHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SHARED_PRESENT_SURFACE_CAPABILITIES_2_KHR;
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for SharedPresentSurfaceCapabilities2KHR {}
+
+/// [`VkPhysicalDeviceMaintenance12FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance12FeaturesKHR.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`KHR_Maintenance12`](Extension::KHR_Maintenance12)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`PhysicalDeviceFeatures2`]
+/// - [`DeviceCreateInfo`]
+#[doc(alias = "VkPhysicalDeviceMaintenance12FeaturesKHR")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceMaintenance12FeaturesKHR {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub maintenance_12: Bool32,
+}
+unsafe impl Send for PhysicalDeviceMaintenance12FeaturesKHR {}
+unsafe impl Sync for PhysicalDeviceMaintenance12FeaturesKHR {}
+impl Default for PhysicalDeviceMaintenance12FeaturesKHR {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_MAINTENANCE_12_FEATURES_KHR,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            maintenance_12: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceMaintenance12FeaturesKHR {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_MAINTENANCE_12_FEATURES_KHR;
+}
+unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMaintenance12FeaturesKHR {}
+unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance12FeaturesKHR {}
+
+/// [`VkPhysicalDeviceMaintenance12PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance12PropertiesKHR.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`KHR_Maintenance12`](Extension::KHR_Maintenance12)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
+/// # Extends
+/// - [`PhysicalDeviceProperties2`]
+#[doc(alias = "VkPhysicalDeviceMaintenance12PropertiesKHR")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceMaintenance12PropertiesKHR {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub max_input_attachment_index: u32,
+}
+unsafe impl Send for PhysicalDeviceMaintenance12PropertiesKHR {}
+unsafe impl Sync for PhysicalDeviceMaintenance12PropertiesKHR {}
+impl Default for PhysicalDeviceMaintenance12PropertiesKHR {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_MAINTENANCE_12_PROPERTIES_KHR,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            max_input_attachment_index: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceMaintenance12PropertiesKHR {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_MAINTENANCE_12_PROPERTIES_KHR;
+}
+unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMaintenance12PropertiesKHR {}
 
 /// [`VkDebugReportCallbackCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugReportCallbackCreateInfoEXT.html)
 ///
@@ -31409,6 +31429,7 @@ impl Default for XYColorEXT {
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 /// # Extended by
+/// - [`HdrSmpteSt209450GOOGLE`]
 /// - [`HdrVividDynamicMetadataHUAWEI`]
 #[doc(alias = "VkHdrMetadataEXT")]
 #[repr(C)]
@@ -32400,6 +32421,8 @@ unsafe impl Extendable for GpaDeviceClockModeInfoAMD {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkGpaDeviceGetClockInfoAMD")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -32602,6 +32625,8 @@ unsafe impl Extendable for ExecutionGraphPipelineScratchSizeAMDX {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
+/// # Extends
+/// - [`PipelineCreateInfoKHR`]
 /// # Extended by
 /// - [`PipelineCompilerControlCreateInfoAMD`]
 /// - [`PipelineCreationFeedbackCreateInfo`]
@@ -32647,6 +32672,7 @@ impl Default for ExecutionGraphPipelineCreateInfoAMDX {
 unsafe impl Extendable for ExecutionGraphPipelineCreateInfoAMDX {
     const STRUCTURE_TYPE: StructureType = StructureType::EXECUTION_GRAPH_PIPELINE_CREATE_INFO_AMDX;
 }
+unsafe impl Extends<PipelineCreateInfoKHR> for ExecutionGraphPipelineCreateInfoAMDX {}
 
 /// [`VkDeviceOrHostAddressConstAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceOrHostAddressConstAMDX.html)
 ///
@@ -37730,7 +37756,7 @@ pub struct MetalSurfaceCreateInfoEXT {
     pub p_next: *const c_void,
     /// Optional
     pub flags: MetalSurfaceCreateFlagsEXT,
-    pub p_layer: *const CAMetalLayer,
+    pub p_layer: *mut CAMetalLayer,
 }
 unsafe impl Send for MetalSurfaceCreateInfoEXT {}
 unsafe impl Sync for MetalSurfaceCreateInfoEXT {}
@@ -48257,6 +48283,123 @@ unsafe impl Extendable for PhysicalDeviceLinearColorAttachmentFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceLinearColorAttachmentFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceLinearColorAttachmentFeaturesNV {}
 
+/// [`VkPhysicalDeviceApplicationDriverStateFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceApplicationDriverStateFeaturesNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_ApplicationDriverState`](Extension::NV_ApplicationDriverState)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`PhysicalDeviceFeatures2`]
+/// - [`DeviceCreateInfo`]
+#[doc(alias = "VkPhysicalDeviceApplicationDriverStateFeaturesNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceApplicationDriverStateFeaturesNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub application_driver_state: Bool32,
+}
+unsafe impl Send for PhysicalDeviceApplicationDriverStateFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceApplicationDriverStateFeaturesNV {}
+impl Default for PhysicalDeviceApplicationDriverStateFeaturesNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_APPLICATION_DRIVER_STATE_FEATURES_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            application_driver_state: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceApplicationDriverStateFeaturesNV {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_APPLICATION_DRIVER_STATE_FEATURES_NV;
+}
+unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceApplicationDriverStateFeaturesNV {}
+unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceApplicationDriverStateFeaturesNV {}
+
+/// [`VkPhysicalDeviceApplicationDriverStatePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceApplicationDriverStatePropertiesNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_ApplicationDriverState`](Extension::NV_ApplicationDriverState)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
+/// # Extends
+/// - [`PhysicalDeviceProperties2`]
+#[doc(alias = "VkPhysicalDeviceApplicationDriverStatePropertiesNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceApplicationDriverStatePropertiesNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub driver_state_compat_uuid: [u8; VK_UUID_SIZE as usize],
+}
+unsafe impl Send for PhysicalDeviceApplicationDriverStatePropertiesNV {}
+unsafe impl Sync for PhysicalDeviceApplicationDriverStatePropertiesNV {}
+impl Default for PhysicalDeviceApplicationDriverStatePropertiesNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_APPLICATION_DRIVER_STATE_PROPERTIES_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            driver_state_compat_uuid: [Default::default(); _],
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceApplicationDriverStatePropertiesNV {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_APPLICATION_DRIVER_STATE_PROPERTIES_NV;
+}
+unsafe impl Extends<PhysicalDeviceProperties2>
+    for PhysicalDeviceApplicationDriverStatePropertiesNV
+{
+}
+
+/// [`VkApplicationDriverStateRestoreInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkApplicationDriverStateRestoreInfoNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_ApplicationDriverState`](Extension::NV_ApplicationDriverState)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+#[doc(alias = "VkApplicationDriverStateRestoreInfoNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct ApplicationDriverStateRestoreInfoNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *const c_void,
+    pub restore_data_size: usize,
+    /// Optional
+    pub p_restore_data: *const c_void,
+}
+unsafe impl Send for ApplicationDriverStateRestoreInfoNV {}
+unsafe impl Sync for ApplicationDriverStateRestoreInfoNV {}
+impl Default for ApplicationDriverStateRestoreInfoNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::APPLICATION_DRIVER_STATE_RESTORE_INFO_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            restore_data_size: Default::default(),
+            p_restore_data: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+        }
+    }
+}
+unsafe impl Extendable for ApplicationDriverStateRestoreInfoNV {
+    const STRUCTURE_TYPE: StructureType = StructureType::APPLICATION_DRIVER_STATE_RESTORE_INFO_NV;
+}
+
 /// [`VkPhysicalDeviceImageCompressionControlSwapchainFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageCompressionControlSwapchainFeaturesEXT.html)
 ///
 /// # Requirements
@@ -51182,11 +51325,9 @@ pub struct ShaderCreateInfoEXT {
     pub p_name: *const c_char,
     /// Optional
     pub set_layout_count: u32,
-    /// Optional
     pub p_set_layouts: *const DescriptorSetLayout,
     /// Optional
     pub push_constant_range_count: u32,
-    /// Optional
     pub p_push_constant_ranges: *const PushConstantRange,
     /// Optional
     pub p_specialization_info: *const SpecializationInfo,
@@ -51527,11 +51668,12 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayTracingInvocationReorderFeaturesNV {}
 
-/// [`VkPhysicalDeviceCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorPropertiesNV.html)
+/// [`VkPhysicalDeviceCooperativeVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+/// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
@@ -51539,10 +51681,10 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayTracingInvocationReor
 /// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
-#[doc(alias = "VkPhysicalDeviceCooperativeVectorPropertiesNV")]
+#[doc(alias = "VkPhysicalDeviceCooperativeVectorPropertiesEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
-pub struct PhysicalDeviceCooperativeVectorPropertiesNV {
+pub struct PhysicalDeviceCooperativeVectorPropertiesEXT {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *mut c_void,
@@ -51551,13 +51693,13 @@ pub struct PhysicalDeviceCooperativeVectorPropertiesNV {
     pub cooperative_vector_training_float_32_accumulation: Bool32,
     pub max_cooperative_vector_components: u32,
 }
-unsafe impl Send for PhysicalDeviceCooperativeVectorPropertiesNV {}
-unsafe impl Sync for PhysicalDeviceCooperativeVectorPropertiesNV {}
-impl Default for PhysicalDeviceCooperativeVectorPropertiesNV {
+unsafe impl Send for PhysicalDeviceCooperativeVectorPropertiesEXT {}
+unsafe impl Sync for PhysicalDeviceCooperativeVectorPropertiesEXT {}
+impl Default for PhysicalDeviceCooperativeVectorPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
         Self {
-            s_type: StructureType::PHYSICAL_DEVICE_COOPERATIVE_VECTOR_PROPERTIES_NV,
+            s_type: StructureType::PHYSICAL_DEVICE_COOPERATIVE_VECTOR_PROPERTIES_EXT,
             p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
             cooperative_vector_supported_stages: Default::default(),
             cooperative_vector_training_float_16_accumulation: Default::default(),
@@ -51566,17 +51708,22 @@ impl Default for PhysicalDeviceCooperativeVectorPropertiesNV {
         }
     }
 }
-unsafe impl Extendable for PhysicalDeviceCooperativeVectorPropertiesNV {
+unsafe impl Extendable for PhysicalDeviceCooperativeVectorPropertiesEXT {
     const STRUCTURE_TYPE: StructureType =
-        StructureType::PHYSICAL_DEVICE_COOPERATIVE_VECTOR_PROPERTIES_NV;
+        StructureType::PHYSICAL_DEVICE_COOPERATIVE_VECTOR_PROPERTIES_EXT;
 }
-unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceCooperativeVectorPropertiesNV {}
+unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceCooperativeVectorPropertiesEXT {}
+/// [`VkPhysicalDeviceCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorPropertiesNV.html)
+///
+#[doc(alias = "VkPhysicalDeviceCooperativeVectorPropertiesNV")]
+pub type PhysicalDeviceCooperativeVectorPropertiesNV = PhysicalDeviceCooperativeVectorPropertiesEXT;
 
 /// [`VkPhysicalDeviceCooperativeVectorFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+/// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
@@ -51613,18 +51760,19 @@ unsafe impl Extendable for PhysicalDeviceCooperativeVectorFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCooperativeVectorFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeVectorFeaturesNV {}
 
-/// [`VkCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorPropertiesNV.html)
+/// [`VkCooperativeVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+/// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-#[doc(alias = "VkCooperativeVectorPropertiesNV")]
+#[doc(alias = "VkCooperativeVectorPropertiesEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
-pub struct CooperativeVectorPropertiesNV {
+pub struct CooperativeVectorPropertiesEXT {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *mut c_void,
@@ -51635,13 +51783,13 @@ pub struct CooperativeVectorPropertiesNV {
     pub result_type: ComponentTypeKHR,
     pub transpose: Bool32,
 }
-unsafe impl Send for CooperativeVectorPropertiesNV {}
-unsafe impl Sync for CooperativeVectorPropertiesNV {}
-impl Default for CooperativeVectorPropertiesNV {
+unsafe impl Send for CooperativeVectorPropertiesEXT {}
+unsafe impl Sync for CooperativeVectorPropertiesEXT {}
+impl Default for CooperativeVectorPropertiesEXT {
     #[inline(always)]
     fn default() -> Self {
         Self {
-            s_type: StructureType::COOPERATIVE_VECTOR_PROPERTIES_NV,
+            s_type: StructureType::COOPERATIVE_VECTOR_PROPERTIES_EXT,
             p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
             input_type: Default::default(),
             input_interpretation: Default::default(),
@@ -51652,22 +51800,27 @@ impl Default for CooperativeVectorPropertiesNV {
         }
     }
 }
-unsafe impl Extendable for CooperativeVectorPropertiesNV {
-    const STRUCTURE_TYPE: StructureType = StructureType::COOPERATIVE_VECTOR_PROPERTIES_NV;
+unsafe impl Extendable for CooperativeVectorPropertiesEXT {
+    const STRUCTURE_TYPE: StructureType = StructureType::COOPERATIVE_VECTOR_PROPERTIES_EXT;
 }
+/// [`VkCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorPropertiesNV.html)
+///
+#[doc(alias = "VkCooperativeVectorPropertiesNV")]
+pub type CooperativeVectorPropertiesNV = CooperativeVectorPropertiesEXT;
 
-/// [`VkConvertCooperativeVectorMatrixInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConvertCooperativeVectorMatrixInfoNV.html)
+/// [`VkConvertCooperativeVectorMatrixInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConvertCooperativeVectorMatrixInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+/// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-#[doc(alias = "VkConvertCooperativeVectorMatrixInfoNV")]
+#[doc(alias = "VkConvertCooperativeVectorMatrixInfoEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
-pub struct ConvertCooperativeVectorMatrixInfoNV {
+pub struct ConvertCooperativeVectorMatrixInfoEXT {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
@@ -51679,18 +51832,18 @@ pub struct ConvertCooperativeVectorMatrixInfoNV {
     pub dst_component_type: ComponentTypeKHR,
     pub num_rows: u32,
     pub num_columns: u32,
-    pub src_layout: CooperativeVectorMatrixLayoutNV,
+    pub src_layout: CooperativeVectorMatrixLayoutEXT,
     pub src_stride: usize,
-    pub dst_layout: CooperativeVectorMatrixLayoutNV,
+    pub dst_layout: CooperativeVectorMatrixLayoutEXT,
     pub dst_stride: usize,
 }
-unsafe impl Send for ConvertCooperativeVectorMatrixInfoNV {}
-unsafe impl Sync for ConvertCooperativeVectorMatrixInfoNV {}
-impl Default for ConvertCooperativeVectorMatrixInfoNV {
+unsafe impl Send for ConvertCooperativeVectorMatrixInfoEXT {}
+unsafe impl Sync for ConvertCooperativeVectorMatrixInfoEXT {}
+impl Default for ConvertCooperativeVectorMatrixInfoEXT {
     #[inline(always)]
     fn default() -> Self {
         Self {
-            s_type: StructureType::CONVERT_COOPERATIVE_VECTOR_MATRIX_INFO_NV,
+            s_type: StructureType::CONVERT_COOPERATIVE_VECTOR_MATRIX_INFO_EXT,
             p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
             src_size: Default::default(),
             src_data: Default::default(),
@@ -51707,9 +51860,13 @@ impl Default for ConvertCooperativeVectorMatrixInfoNV {
         }
     }
 }
-unsafe impl Extendable for ConvertCooperativeVectorMatrixInfoNV {
-    const STRUCTURE_TYPE: StructureType = StructureType::CONVERT_COOPERATIVE_VECTOR_MATRIX_INFO_NV;
+unsafe impl Extendable for ConvertCooperativeVectorMatrixInfoEXT {
+    const STRUCTURE_TYPE: StructureType = StructureType::CONVERT_COOPERATIVE_VECTOR_MATRIX_INFO_EXT;
 }
+/// [`VkConvertCooperativeVectorMatrixInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConvertCooperativeVectorMatrixInfoNV.html)
+///
+#[doc(alias = "VkConvertCooperativeVectorMatrixInfoNV")]
+pub type ConvertCooperativeVectorMatrixInfoNV = ConvertCooperativeVectorMatrixInfoEXT;
 
 /// [`VkPhysicalDeviceExtendedSparseAddressSpaceFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedSparseAddressSpaceFeaturesNV.html)
 ///
@@ -53113,8 +53270,6 @@ impl Default for PhysicalDeviceDataGraphOperationSupportARM {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkQueueFamilyDataGraphPropertiesARM")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -59482,6 +59637,51 @@ unsafe impl Extendable for PhysicalDeviceComputeOccupancyPriorityFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceComputeOccupancyPriorityFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceComputeOccupancyPriorityFeaturesNV {}
 
+/// [`VkPhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`AMDX_MultiLevelAccelerationStructure`](Extension::AMDX_MultiLevelAccelerationStructure)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`PhysicalDeviceFeatures2`]
+/// - [`DeviceCreateInfo`]
+#[doc(alias = "VkPhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub multi_level_acceleration_structure: Bool32,
+}
+unsafe impl Send for PhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX {}
+unsafe impl Sync for PhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX {}
+impl Default for PhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_MULTI_LEVEL_ACCELERATION_STRUCTURE_FEATURES_AMDX,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            multi_level_acceleration_structure: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_MULTI_LEVEL_ACCELERATION_STRUCTURE_FEATURES_AMDX;
+}
+unsafe impl Extends<PhysicalDeviceFeatures2>
+    for PhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX
+{
+}
+unsafe impl Extends<DeviceCreateInfo>
+    for PhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX
+{
+}
+
 /// [`VkCooperativeMatrixProperties2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeMatrixProperties2EXT.html)
 ///
 /// # Requirements
@@ -59701,6 +59901,45 @@ impl Default for UbmSurfaceCreateInfoSEC {
 unsafe impl Extendable for UbmSurfaceCreateInfoSEC {
     const STRUCTURE_TYPE: StructureType = StructureType::UBM_SURFACE_CREATE_INFO_SEC;
 }
+
+/// [`VkPhysicalDeviceCooperativeMatrixLayoutsFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixLayoutsFeaturesARM.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`ARM_CooperativeMatrixLayouts`](Extension::ARM_CooperativeMatrixLayouts)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`PhysicalDeviceFeatures2`]
+/// - [`DeviceCreateInfo`]
+#[doc(alias = "VkPhysicalDeviceCooperativeMatrixLayoutsFeaturesARM")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceCooperativeMatrixLayoutsFeaturesARM {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub cooperative_matrix_arm_layouts: Bool32,
+}
+unsafe impl Send for PhysicalDeviceCooperativeMatrixLayoutsFeaturesARM {}
+unsafe impl Sync for PhysicalDeviceCooperativeMatrixLayoutsFeaturesARM {}
+impl Default for PhysicalDeviceCooperativeMatrixLayoutsFeaturesARM {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_COOPERATIVE_MATRIX_LAYOUTS_FEATURES_ARM,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            cooperative_matrix_arm_layouts: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceCooperativeMatrixLayoutsFeaturesARM {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_COOPERATIVE_MATRIX_LAYOUTS_FEATURES_ARM;
+}
+unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCooperativeMatrixLayoutsFeaturesARM {}
+unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeMatrixLayoutsFeaturesARM {}
 
 /// [`VkPhysicalDeviceShaderOCPMicroscalingTypesFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderOCPMicroscalingTypesFeaturesEXT.html)
 ///
@@ -59998,6 +60237,48 @@ unsafe impl Extends<DataGraphPipelineSessionCreateInfoARM>
 {
 }
 
+/// [`VkPhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`EXT_ExternalSemaphoreDrmSyncobj`](Extension::EXT_ExternalSemaphoreDrmSyncobj)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`PhysicalDeviceFeatures2`]
+/// - [`DeviceCreateInfo`]
+#[doc(alias = "VkPhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub external_semaphore_drm_syncobj: Bool32,
+}
+unsafe impl Send for PhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT {}
+impl Default for PhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_EXTERNAL_SEMAPHORE_DRM_SYNCOBJ_FEATURES_EXT,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            external_semaphore_drm_syncobj: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_EXTERNAL_SEMAPHORE_DRM_SYNCOBJ_FEATURES_EXT;
+}
+unsafe impl Extends<PhysicalDeviceFeatures2>
+    for PhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT
+{
+}
+unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT {}
+
 /// [`VkPhysicalDevicePrimitiveRestartIndexFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrimitiveRestartIndexFeaturesEXT.html)
 ///
 /// # Requirements
@@ -60036,6 +60317,51 @@ unsafe impl Extendable for PhysicalDevicePrimitiveRestartIndexFeaturesEXT {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePrimitiveRestartIndexFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePrimitiveRestartIndexFeaturesEXT {}
+
+/// [`VkPhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`EXT_VertexAddressBindingUnrestricted`](Extension::EXT_VertexAddressBindingUnrestricted)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`PhysicalDeviceFeatures2`]
+/// - [`DeviceCreateInfo`]
+#[doc(alias = "VkPhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub vertex_address_binding_unrestricted: Bool32,
+}
+unsafe impl Send for PhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT {}
+impl Default for PhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_VERTEX_ADDRESS_BINDING_UNRESTRICTED_FEATURES_EXT,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            vertex_address_binding_unrestricted: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_VERTEX_ADDRESS_BINDING_UNRESTRICTED_FEATURES_EXT;
+}
+unsafe impl Extends<PhysicalDeviceFeatures2>
+    for PhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT
+{
+}
+unsafe impl Extends<DeviceCreateInfo>
+    for PhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT
+{
+}
 
 /// [`VkPhysicalDeviceImageTilingControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageTilingControlFeaturesEXT.html)
 ///
@@ -60154,6 +60480,92 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeMatrixDecodeVectorFeaturesNV {}
 
+/// [`VkPhysicalDeviceCooperativeVectorFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorFeaturesEXT.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`PhysicalDeviceFeatures2`]
+/// - [`DeviceCreateInfo`]
+#[doc(alias = "VkPhysicalDeviceCooperativeVectorFeaturesEXT")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceCooperativeVectorFeaturesEXT {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub cooperative_vector: Bool32,
+    pub cooperative_vector_training: Bool32,
+    pub cooperative_vector_robust_buffer_access: Bool32,
+}
+unsafe impl Send for PhysicalDeviceCooperativeVectorFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceCooperativeVectorFeaturesEXT {}
+impl Default for PhysicalDeviceCooperativeVectorFeaturesEXT {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_COOPERATIVE_VECTOR_FEATURES_EXT,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            cooperative_vector: Default::default(),
+            cooperative_vector_training: Default::default(),
+            cooperative_vector_robust_buffer_access: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceCooperativeVectorFeaturesEXT {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_COOPERATIVE_VECTOR_FEATURES_EXT;
+}
+unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCooperativeVectorFeaturesEXT {}
+unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeVectorFeaturesEXT {}
+
+/// [`VkPhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`EXT_ShaderEarlyAndLateFragmentTests`](Extension::EXT_ShaderEarlyAndLateFragmentTests)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`PhysicalDeviceFeatures2`]
+/// - [`DeviceCreateInfo`]
+#[doc(alias = "VkPhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub shader_early_and_late_fragment_tests: Bool32,
+}
+unsafe impl Send for PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT {}
+unsafe impl Sync for PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT {}
+impl Default for PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type:
+                StructureType::PHYSICAL_DEVICE_SHADER_EARLY_AND_LATE_FRAGMENT_TESTS_FEATURES_EXT,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            shader_early_and_late_fragment_tests: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_SHADER_EARLY_AND_LATE_FRAGMENT_TESTS_FEATURES_EXT;
+}
+unsafe impl Extends<PhysicalDeviceFeatures2>
+    for PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT
+{
+}
+unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT {}
+
 /// [`VkPhysicalDevicePrivateDataBaseHandleFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrivateDataBaseHandleFeaturesNV.html)
 ///
 /// # Requirements
@@ -60192,6 +60604,48 @@ unsafe impl Extendable for PhysicalDevicePrivateDataBaseHandleFeaturesNV {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePrivateDataBaseHandleFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePrivateDataBaseHandleFeaturesNV {}
+
+/// [`VkPhysicalDeviceInfoPropertiesINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInfoPropertiesINTEL.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`INTEL_DeviceInfo`](Extension::INTEL_DeviceInfo)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
+/// # Extends
+/// - [`PhysicalDeviceProperties2`]
+#[doc(alias = "VkPhysicalDeviceInfoPropertiesINTEL")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceInfoPropertiesINTEL {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub device_ip_version_arch: u32,
+    pub device_ip_version_release: u32,
+    pub device_ip_version_revision: u32,
+}
+unsafe impl Send for PhysicalDeviceInfoPropertiesINTEL {}
+unsafe impl Sync for PhysicalDeviceInfoPropertiesINTEL {}
+impl Default for PhysicalDeviceInfoPropertiesINTEL {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_INFO_PROPERTIES_INTEL,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            device_ip_version_arch: Default::default(),
+            device_ip_version_release: Default::default(),
+            device_ip_version_revision: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceInfoPropertiesINTEL {
+    const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_INFO_PROPERTIES_INTEL;
+}
+unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceInfoPropertiesINTEL {}
 
 /// [`VkPhysicalDeviceBufferDeviceAddressAllocationAlignmentFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferDeviceAddressAllocationAlignmentFeaturesVALVE.html)
 ///
@@ -60316,6 +60770,600 @@ unsafe impl Extendable for BufferDeviceAddressAlignmentAllocateInfoVALVE {
 }
 unsafe impl Extends<BufferCreateInfo> for BufferDeviceAddressAlignmentAllocateInfoVALVE {}
 unsafe impl Extends<MemoryAllocateInfo> for BufferDeviceAddressAlignmentAllocateInfoVALVE {}
+
+/// [`VkPhysicalDeviceYcbcrImageMipmapsFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceYcbcrImageMipmapsFeaturesNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_YcbcrImageMipmaps`](Extension::NV_YcbcrImageMipmaps)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`PhysicalDeviceFeatures2`]
+/// - [`DeviceCreateInfo`]
+#[doc(alias = "VkPhysicalDeviceYcbcrImageMipmapsFeaturesNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceYcbcrImageMipmapsFeaturesNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub ycbcr_image_mipmaps: Bool32,
+}
+unsafe impl Send for PhysicalDeviceYcbcrImageMipmapsFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceYcbcrImageMipmapsFeaturesNV {}
+impl Default for PhysicalDeviceYcbcrImageMipmapsFeaturesNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_YCBCR_IMAGE_MIPMAPS_FEATURES_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            ycbcr_image_mipmaps: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceYcbcrImageMipmapsFeaturesNV {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_YCBCR_IMAGE_MIPMAPS_FEATURES_NV;
+}
+unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceYcbcrImageMipmapsFeaturesNV {}
+unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceYcbcrImageMipmapsFeaturesNV {}
+
+/// [`VkYcbcrImageMipmapsImageFormatPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkYcbcrImageMipmapsImageFormatPropertiesNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_YcbcrImageMipmaps`](Extension::NV_YcbcrImageMipmaps)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
+/// # Extends
+/// - [`ImageFormatProperties2`]
+#[doc(alias = "VkYcbcrImageMipmapsImageFormatPropertiesNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct YcbcrImageMipmapsImageFormatPropertiesNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub multi_level_views: Bool32,
+    pub multi_level_ycbcr_conversion: Bool32,
+    pub precise_level_dimensions: Bool32,
+}
+unsafe impl Send for YcbcrImageMipmapsImageFormatPropertiesNV {}
+unsafe impl Sync for YcbcrImageMipmapsImageFormatPropertiesNV {}
+impl Default for YcbcrImageMipmapsImageFormatPropertiesNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::YCBCR_IMAGE_MIPMAPS_IMAGE_FORMAT_PROPERTIES_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            multi_level_views: Default::default(),
+            multi_level_ycbcr_conversion: Default::default(),
+            precise_level_dimensions: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for YcbcrImageMipmapsImageFormatPropertiesNV {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::YCBCR_IMAGE_MIPMAPS_IMAGE_FORMAT_PROPERTIES_NV;
+}
+unsafe impl Extends<ImageFormatProperties2> for YcbcrImageMipmapsImageFormatPropertiesNV {}
+
+/// [`VkPhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`PhysicalDeviceFeatures2`]
+/// - [`DeviceCreateInfo`]
+#[doc(alias = "VkPhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub video_encode_downsampled_pictures: Bool32,
+}
+unsafe impl Send for PhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV {}
+impl Default for PhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_FEATURES_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            video_encode_downsampled_pictures: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_FEATURES_NV;
+}
+unsafe impl Extends<PhysicalDeviceFeatures2>
+    for PhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV
+{
+}
+unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV {}
+
+/// [`VkVideoEncodeDownsampledPicturesCapabilitiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesCapabilitiesNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
+/// # Extends
+/// - [`VideoCapabilitiesKHR`]
+#[doc(alias = "VkVideoEncodeDownsampledPicturesCapabilitiesNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct VideoEncodeDownsampledPicturesCapabilitiesNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    /// Optional
+    pub flags: VideoEncodeDownsampledPicturesCapabilityFlagsNV,
+    /// Optional
+    pub supported_reference_sources: VideoEncodeDownsampledReferenceSourceFlagsNV,
+    pub min_encode_input_coded_extent: Extent2D,
+    /// Optional
+    pub supported_downsample_factors: VideoEncodeDownsampleFactorFlagsNV,
+    /// Optional
+    pub required_components: VideoEncodeDownsampledPictureComponentFlagsNV,
+    pub downsampled_picture_granularity: Extent2D,
+}
+unsafe impl Send for VideoEncodeDownsampledPicturesCapabilitiesNV {}
+unsafe impl Sync for VideoEncodeDownsampledPicturesCapabilitiesNV {}
+impl Default for VideoEncodeDownsampledPicturesCapabilitiesNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::VIDEO_ENCODE_DOWNSAMPLED_PICTURES_CAPABILITIES_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            flags: Default::default(),
+            supported_reference_sources: Default::default(),
+            min_encode_input_coded_extent: Default::default(),
+            supported_downsample_factors: Default::default(),
+            required_components: Default::default(),
+            downsampled_picture_granularity: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for VideoEncodeDownsampledPicturesCapabilitiesNV {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::VIDEO_ENCODE_DOWNSAMPLED_PICTURES_CAPABILITIES_NV;
+}
+unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeDownsampledPicturesCapabilitiesNV {}
+
+/// [`VkVideoEncodeQualityLevelDownsampledPicturesPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQualityLevelDownsampledPicturesPropertiesNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
+/// # Extends
+/// - [`VideoEncodeQualityLevelPropertiesKHR`]
+#[doc(alias = "VkVideoEncodeQualityLevelDownsampledPicturesPropertiesNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct VideoEncodeQualityLevelDownsampledPicturesPropertiesNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub prefers_downsampled_pictures: Bool32,
+    /// Optional
+    pub preferred_reference_source: VideoEncodeDownsampledReferenceSourceFlagNV,
+    /// Optional
+    pub used_downsample_factors: VideoEncodeDownsampleFactorFlagsNV,
+}
+unsafe impl Send for VideoEncodeQualityLevelDownsampledPicturesPropertiesNV {}
+unsafe impl Sync for VideoEncodeQualityLevelDownsampledPicturesPropertiesNV {}
+impl Default for VideoEncodeQualityLevelDownsampledPicturesPropertiesNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::VIDEO_ENCODE_QUALITY_LEVEL_DOWNSAMPLED_PICTURES_PROPERTIES_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            prefers_downsampled_pictures: Default::default(),
+            preferred_reference_source: Default::default(),
+            used_downsample_factors: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for VideoEncodeQualityLevelDownsampledPicturesPropertiesNV {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::VIDEO_ENCODE_QUALITY_LEVEL_DOWNSAMPLED_PICTURES_PROPERTIES_NV;
+}
+unsafe impl Extends<VideoEncodeQualityLevelPropertiesKHR>
+    for VideoEncodeQualityLevelDownsampledPicturesPropertiesNV
+{
+}
+
+/// [`VkVideoEncodeDownsampledPicturesInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesInfoNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`VideoEncodeInfoKHR`]
+#[doc(alias = "VkVideoEncodeDownsampledPicturesInfoNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct VideoEncodeDownsampledPicturesInfoNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *const c_void,
+    pub downsample_factors: VideoEncodeDownsampleFactorFlagsNV,
+    pub downsampled_input_picture_count: u32,
+    pub p_downsampled_input_pictures: *const VideoPictureResourceInfoKHR,
+    pub filter_class: VideoEncodeDownsamplingFilterClassNV,
+    /// Optional
+    pub reference_source: VideoEncodeDownsampledReferenceSourceFlagNV,
+    pub components: VideoEncodeDownsampledPictureComponentFlagsNV,
+}
+unsafe impl Send for VideoEncodeDownsampledPicturesInfoNV {}
+unsafe impl Sync for VideoEncodeDownsampledPicturesInfoNV {}
+impl Default for VideoEncodeDownsampledPicturesInfoNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::VIDEO_ENCODE_DOWNSAMPLED_PICTURES_INFO_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            downsample_factors: Default::default(),
+            downsampled_input_picture_count: Default::default(),
+            p_downsampled_input_pictures: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            filter_class: Default::default(),
+            reference_source: Default::default(),
+            components: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for VideoEncodeDownsampledPicturesInfoNV {
+    const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_ENCODE_DOWNSAMPLED_PICTURES_INFO_NV;
+}
+unsafe impl Extends<VideoEncodeInfoKHR> for VideoEncodeDownsampledPicturesInfoNV {}
+
+/// [`VkVideoEncodeDownsampledPicturesSessionCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesSessionCreateInfoNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`VideoSessionCreateInfoKHR`]
+#[doc(alias = "VkVideoEncodeDownsampledPicturesSessionCreateInfoNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct VideoEncodeDownsampledPicturesSessionCreateInfoNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *const c_void,
+    pub downsample_factors: VideoEncodeDownsampleFactorFlagsNV,
+}
+unsafe impl Send for VideoEncodeDownsampledPicturesSessionCreateInfoNV {}
+unsafe impl Sync for VideoEncodeDownsampledPicturesSessionCreateInfoNV {}
+impl Default for VideoEncodeDownsampledPicturesSessionCreateInfoNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::VIDEO_ENCODE_DOWNSAMPLED_PICTURES_SESSION_CREATE_INFO_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            downsample_factors: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for VideoEncodeDownsampledPicturesSessionCreateInfoNV {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::VIDEO_ENCODE_DOWNSAMPLED_PICTURES_SESSION_CREATE_INFO_NV;
+}
+unsafe impl Extends<VideoSessionCreateInfoKHR>
+    for VideoEncodeDownsampledPicturesSessionCreateInfoNV
+{
+}
+
+/// [`VkVideoEncodeDownsampledPictureImageCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPictureImageCreateInfoNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`ImageCreateInfo`]
+/// - [`PhysicalDeviceImageFormatInfo2`]
+#[doc(alias = "VkVideoEncodeDownsampledPictureImageCreateInfoNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct VideoEncodeDownsampledPictureImageCreateInfoNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *const c_void,
+    pub downsample_factors: VideoEncodeDownsampleFactorFlagsNV,
+}
+unsafe impl Send for VideoEncodeDownsampledPictureImageCreateInfoNV {}
+unsafe impl Sync for VideoEncodeDownsampledPictureImageCreateInfoNV {}
+impl Default for VideoEncodeDownsampledPictureImageCreateInfoNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::VIDEO_ENCODE_DOWNSAMPLED_PICTURE_IMAGE_CREATE_INFO_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            downsample_factors: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for VideoEncodeDownsampledPictureImageCreateInfoNV {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::VIDEO_ENCODE_DOWNSAMPLED_PICTURE_IMAGE_CREATE_INFO_NV;
+}
+unsafe impl Extends<ImageCreateInfo> for VideoEncodeDownsampledPictureImageCreateInfoNV {}
+unsafe impl Extends<PhysicalDeviceImageFormatInfo2>
+    for VideoEncodeDownsampledPictureImageCreateInfoNV
+{
+}
+
+/// [`VkPhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeRateLimitedQuantizationMap`](Extension::NV_VideoEncodeRateLimitedQuantizationMap)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`PhysicalDeviceFeatures2`]
+/// - [`DeviceCreateInfo`]
+#[doc(alias = "VkPhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub video_encode_rate_limited_quantization_map: Bool32,
+}
+unsafe impl Send for PhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV {}
+unsafe impl Sync for PhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV {}
+impl Default for PhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_FEATURES_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            video_encode_rate_limited_quantization_map: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_FEATURES_NV;
+}
+unsafe impl Extends<PhysicalDeviceFeatures2>
+    for PhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV
+{
+}
+unsafe impl Extends<DeviceCreateInfo>
+    for PhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV
+{
+}
+
+/// [`VkVideoEncodeRateLimitedQuantizationMapCapabilitiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateLimitedQuantizationMapCapabilitiesNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeRateLimitedQuantizationMap`](Extension::NV_VideoEncodeRateLimitedQuantizationMap)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
+/// # Extends
+/// - [`VideoCapabilitiesKHR`]
+#[doc(alias = "VkVideoEncodeRateLimitedQuantizationMapCapabilitiesNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct VideoEncodeRateLimitedQuantizationMapCapabilitiesNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    /// Optional
+    pub rate_limited_delta_flags: VideoEncodeRateLimitedQuantizationMapFlagsNV,
+}
+unsafe impl Send for VideoEncodeRateLimitedQuantizationMapCapabilitiesNV {}
+unsafe impl Sync for VideoEncodeRateLimitedQuantizationMapCapabilitiesNV {}
+impl Default for VideoEncodeRateLimitedQuantizationMapCapabilitiesNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_CAPABILITIES_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            rate_limited_delta_flags: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for VideoEncodeRateLimitedQuantizationMapCapabilitiesNV {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_CAPABILITIES_NV;
+}
+unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeRateLimitedQuantizationMapCapabilitiesNV {}
+
+/// [`VkVideoEncodeRateLimitedQuantizationMapInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateLimitedQuantizationMapInfoNV.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_VideoEncodeRateLimitedQuantizationMap`](Extension::NV_VideoEncodeRateLimitedQuantizationMap)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`VideoEncodeInfoKHR`]
+#[doc(alias = "VkVideoEncodeRateLimitedQuantizationMapInfoNV")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct VideoEncodeRateLimitedQuantizationMapInfoNV {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *const c_void,
+    pub rate_limited: Bool32,
+}
+unsafe impl Send for VideoEncodeRateLimitedQuantizationMapInfoNV {}
+unsafe impl Sync for VideoEncodeRateLimitedQuantizationMapInfoNV {}
+impl Default for VideoEncodeRateLimitedQuantizationMapInfoNV {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_INFO_NV,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            rate_limited: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for VideoEncodeRateLimitedQuantizationMapInfoNV {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_INFO_NV;
+}
+unsafe impl Extends<VideoEncodeInfoKHR> for VideoEncodeRateLimitedQuantizationMapInfoNV {}
+
+/// [`VkPhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`GOOGLE_HdrSmpteSt209450Metadata`](Extension::GOOGLE_HdrSmpteSt209450Metadata)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`PhysicalDeviceFeatures2`]
+/// - [`DeviceCreateInfo`]
+#[doc(alias = "VkPhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct PhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub hdr_smpte_st_209450: Bool32,
+}
+unsafe impl Send for PhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE {}
+unsafe impl Sync for PhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE {}
+impl Default for PhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::PHYSICAL_DEVICE_HDR_SMPTE_ST_209450_FEATURES_GOOGLE,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            hdr_smpte_st_209450: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for PhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::PHYSICAL_DEVICE_HDR_SMPTE_ST_209450_FEATURES_GOOGLE;
+}
+unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE {}
+unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE {}
+
+/// [`VkHdrSmpteSt209450GOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHdrSmpteSt209450GOOGLE.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`GOOGLE_HdrSmpteSt209450Metadata`](Extension::GOOGLE_HdrSmpteSt209450Metadata)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Extends
+/// - [`HdrMetadataEXT`]
+#[doc(alias = "VkHdrSmpteSt209450GOOGLE")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct HdrSmpteSt209450GOOGLE {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *const c_void,
+    pub metadata_size: usize,
+    pub p_metadata: *const c_void,
+    pub power_preference: HdrSmpteSt209450PowerPreferenceGOOGLE,
+}
+unsafe impl Send for HdrSmpteSt209450GOOGLE {}
+unsafe impl Sync for HdrSmpteSt209450GOOGLE {}
+impl Default for HdrSmpteSt209450GOOGLE {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::HDR_SMPTE_ST_209450_GOOGLE,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            metadata_size: Default::default(),
+            p_metadata: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            power_preference: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for HdrSmpteSt209450GOOGLE {
+    const STRUCTURE_TYPE: StructureType = StructureType::HDR_SMPTE_ST_209450_GOOGLE;
+}
+unsafe impl Extends<HdrMetadataEXT> for HdrSmpteSt209450GOOGLE {}
+
+/// [`VkSurfaceCapabilitiesHdrSmpteSt209450GOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesHdrSmpteSt209450GOOGLE.html)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`GOOGLE_HdrSmpteSt209450Metadata`](Extension::GOOGLE_HdrSmpteSt209450Metadata)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
+/// # Extends
+/// - [`SurfaceCapabilities2KHR`]
+#[doc(alias = "VkSurfaceCapabilitiesHdrSmpteSt209450GOOGLE")]
+#[repr(C)]
+#[derive(Debug, Clone, Copy)]
+pub struct SurfaceCapabilitiesHdrSmpteSt209450GOOGLE {
+    pub s_type: StructureType,
+    /// Optional
+    pub p_next: *mut c_void,
+    pub hdr_smpte_st_209450_supported: Bool32,
+}
+unsafe impl Send for SurfaceCapabilitiesHdrSmpteSt209450GOOGLE {}
+unsafe impl Sync for SurfaceCapabilitiesHdrSmpteSt209450GOOGLE {}
+impl Default for SurfaceCapabilitiesHdrSmpteSt209450GOOGLE {
+    #[inline(always)]
+    fn default() -> Self {
+        Self {
+            s_type: StructureType::SURFACE_CAPABILITIES_HDR_SMPTE_ST_209450_GOOGLE,
+            p_next: unsafe { std::mem::transmute(std::ptr::null::<()>()) },
+            hdr_smpte_st_209450_supported: Default::default(),
+        }
+    }
+}
+unsafe impl Extendable for SurfaceCapabilitiesHdrSmpteSt209450GOOGLE {
+    const STRUCTURE_TYPE: StructureType =
+        StructureType::SURFACE_CAPABILITIES_HDR_SMPTE_ST_209450_GOOGLE;
+}
+unsafe impl Extends<SurfaceCapabilities2KHR> for SurfaceCapabilitiesHdrSmpteSt209450GOOGLE {}
 
 /// [`VkAccelerationStructureBuildRangeInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureBuildRangeInfoKHR.html)
 ///
@@ -61061,6 +62109,8 @@ unsafe impl Extendable for RayTracingPipelineInterfaceCreateInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
+/// # Extends
+/// - [`PipelineCreateInfoKHR`]
 /// # Extended by
 /// - [`PipelineBinaryInfoKHR`]
 /// - [`PipelineCreateFlags2CreateInfo`]
@@ -61122,6 +62172,7 @@ impl Default for RayTracingPipelineCreateInfoKHR {
 unsafe impl Extendable for RayTracingPipelineCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::RAY_TRACING_PIPELINE_CREATE_INFO_KHR;
 }
+unsafe impl Extends<PipelineCreateInfoKHR> for RayTracingPipelineCreateInfoKHR {}
 
 /// [`VkPhysicalDeviceRayTracingPipelineFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingPipelineFeaturesKHR.html)
 ///

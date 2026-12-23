@@ -15219,7 +15219,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlag::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyQueryPoolResultsToMemoryKHR")]
     #[inline(always)]
@@ -15391,6 +15392,10 @@ impl CommandBuffer {
     /// # Allowed queues
     /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
     ///
+    /// # Legacy API (`legacy-transform-feedback`)
+    /// This command is legacy when any of the following extensions are enabled:
+    /// - Extension [`EXT_TransformFeedback`](Extension::EXT_TransformFeedback)
+    ///
     #[doc(alias = "vkCmdBindTransformFeedbackBuffers2EXT")]
     #[inline(always)]
     pub unsafe fn cmd_bind_transform_feedback_buffers_2_ext(
@@ -15441,6 +15446,10 @@ impl CommandBuffer {
     /// # Allowed queues
     /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
     ///
+    /// # Legacy API (`legacy-transform-feedback`)
+    /// This command is legacy when any of the following extensions are enabled:
+    /// - Extension [`EXT_TransformFeedback`](Extension::EXT_TransformFeedback)
+    ///
     #[doc(alias = "vkCmdBeginTransformFeedback2EXT")]
     #[inline(always)]
     pub unsafe fn cmd_begin_transform_feedback_2_ext(
@@ -15488,6 +15497,10 @@ impl CommandBuffer {
     ///
     /// # Allowed queues
     /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    ///
+    /// # Legacy API (`legacy-transform-feedback`)
+    /// This command is legacy when any of the following extensions are enabled:
+    /// - Extension [`EXT_TransformFeedback`](Extension::EXT_TransformFeedback)
     ///
     #[doc(alias = "vkCmdEndTransformFeedback2EXT")]
     #[inline(always)]
@@ -15542,6 +15555,10 @@ impl CommandBuffer {
     ///
     /// # Allowed queues
     /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    ///
+    /// # Legacy API (`legacy-transform-feedback`)
+    /// This command is legacy when any of the following extensions are enabled:
+    /// - Extension [`EXT_TransformFeedback`](Extension::EXT_TransformFeedback)
     ///
     #[doc(alias = "vkCmdDrawIndirectByteCount2EXT")]
     #[inline(always)]
@@ -17602,11 +17619,9 @@ impl CommandBuffer {
     /// # Allowed queues
     /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
     ///
-    /// # Legacy API (`legacy-buffer-commands`)
+    /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
-    /// - Extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands)
-    ///
-    /// It has been superseded by [`vkCmdBindTransformFeedbackBuffers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTransformFeedbackBuffers2EXT.html).
+    /// - Extension [`EXT_TransformFeedback`](Extension::EXT_TransformFeedback)
     ///
     #[doc(alias = "vkCmdBindTransformFeedbackBuffersEXT")]
     #[inline(always)]
@@ -17660,11 +17675,9 @@ impl CommandBuffer {
     /// # Allowed queues
     /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
     ///
-    /// # Legacy API (`legacy-buffer-commands`)
+    /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
-    /// - Extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands)
-    ///
-    /// It has been superseded by [`vkCmdBeginTransformFeedback2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginTransformFeedback2EXT.html).
+    /// - Extension [`EXT_TransformFeedback`](Extension::EXT_TransformFeedback)
     ///
     #[doc(alias = "vkCmdBeginTransformFeedbackEXT")]
     #[inline(always)]
@@ -17716,11 +17729,9 @@ impl CommandBuffer {
     /// # Allowed queues
     /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
     ///
-    /// # Legacy API (`legacy-buffer-commands`)
+    /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
-    /// - Extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands)
-    ///
-    /// It has been superseded by [`vkCmdEndTransformFeedback2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndTransformFeedback2EXT.html).
+    /// - Extension [`EXT_TransformFeedback`](Extension::EXT_TransformFeedback)
     ///
     #[doc(alias = "vkCmdEndTransformFeedbackEXT")]
     #[inline(always)]
@@ -17865,11 +17876,9 @@ impl CommandBuffer {
     /// # Allowed queues
     /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
     ///
-    /// # Legacy API (`legacy-buffer-commands`)
+    /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
-    /// - Extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands)
-    ///
-    /// It has been superseded by [`vkCmdDrawIndirectByteCount2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectByteCount2EXT.html).
+    /// - Extension [`EXT_TransformFeedback`](Extension::EXT_TransformFeedback)
     ///
     #[doc(alias = "vkCmdDrawIndirectByteCountEXT")]
     #[inline(always)]
@@ -28708,6 +28717,88 @@ impl Device {
     }
 }
 
+/// [`vkGetApplicationDriverStateDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetApplicationDriverStateDataNV.html)
+///
+pub type FnGetApplicationDriverStateDataNV =
+    unsafe extern "C" fn(PhysicalDeviceHandle, *mut usize, *mut c_void) -> ResultCode;
+impl PhysicalDevice {
+    /// [`vkGetApplicationDriverStateDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetApplicationDriverStateDataNV.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_ApplicationDriverState`](Extension::NV_ApplicationDriverState)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    /// # Result codes
+    /// ## Success
+    /// - [`SUCCESS`](ResultCode::SUCCESS)
+    /// - [`INCOMPLETE`](ResultCode::INCOMPLETE)
+    /// ## Error
+    /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
+    /// - [`OUT_OF_DEVICE_MEMORY`](ResultCode::ERROR_OUT_OF_DEVICE_MEMORY)
+    /// - [`FEATURE_NOT_PRESENT`](ResultCode::ERROR_FEATURE_NOT_PRESENT)
+    /// - [`NOT_ENOUGH_SPACE_KHR`](ResultCode::ERROR_NOT_ENOUGH_SPACE_KHR)
+    /// - [`UNKNOWN`](ResultCode::ERROR_UNKNOWN)
+    /// - [`VALIDATION_FAILED`](ResultCode::ERROR_VALIDATION_FAILED)
+    ///
+    #[doc(alias = "vkGetApplicationDriverStateDataNV")]
+    #[inline(always)]
+    pub unsafe fn get_application_driver_state_data_nv(
+        &self,
+        p_data_size: *mut usize,
+        p_data: Option<*mut c_void>,
+    ) -> Result<SuccessCode, ErrorCode> {
+        let command = unsafe {
+            std::mem::transmute::<FnVoidFunction, FnGetApplicationDriverStateDataNV>(vtable_get(
+                self.vtable(),
+                InstanceCommand::vkGetApplicationDriverStateDataNV as usize,
+            ))
+        };
+        unsafe { (command)(self.handle, p_data_size, p_data.unwrap_or_default()) }.split()
+    }
+}
+
+/// [`vkRestoreApplicationDriverStateNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRestoreApplicationDriverStateNV.html)
+///
+pub type FnRestoreApplicationDriverStateNV = unsafe extern "C" fn(
+    PhysicalDeviceHandle,
+    *const ApplicationDriverStateRestoreInfoNV,
+) -> ResultCode;
+impl PhysicalDevice {
+    /// [`vkRestoreApplicationDriverStateNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRestoreApplicationDriverStateNV.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_ApplicationDriverState`](Extension::NV_ApplicationDriverState)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    /// # Errors
+    /// - [`INCOMPATIBLE_APPLICATION_DRIVER_STATE_NV`](ResultCode::ERROR_INCOMPATIBLE_APPLICATION_DRIVER_STATE_NV)
+    /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
+    /// - [`OUT_OF_DEVICE_MEMORY`](ResultCode::ERROR_OUT_OF_DEVICE_MEMORY)
+    /// - [`FEATURE_NOT_PRESENT`](ResultCode::ERROR_FEATURE_NOT_PRESENT)
+    /// - [`INITIALIZATION_FAILED`](ResultCode::ERROR_INITIALIZATION_FAILED)
+    /// - [`UNKNOWN`](ResultCode::ERROR_UNKNOWN)
+    /// - [`VALIDATION_FAILED`](ResultCode::ERROR_VALIDATION_FAILED)
+    ///
+    #[doc(alias = "vkRestoreApplicationDriverStateNV")]
+    #[inline(always)]
+    pub unsafe fn restore_application_driver_state_nv(
+        &self,
+        p_restore_info: *const ApplicationDriverStateRestoreInfoNV,
+    ) -> Result<(), ErrorCode> {
+        let command = unsafe {
+            std::mem::transmute::<FnVoidFunction, FnRestoreApplicationDriverStateNV>(vtable_get(
+                self.vtable(),
+                InstanceCommand::vkRestoreApplicationDriverStateNV as usize,
+            ))
+        };
+        unsafe { (command)(self.handle, p_restore_info) }.success()
+    }
+}
+
 /// [`vkGetNativeBufferPropertiesOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetNativeBufferPropertiesOHOS.html)
 ///
 pub type FnGetNativeBufferPropertiesOHOS = unsafe extern "C" fn(
@@ -29252,6 +29343,10 @@ impl CommandBuffer {
     ///
     /// # Allowed queues
     /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    ///
+    /// # Legacy API (`legacy-transform-feedback`)
+    /// This command is legacy when any of the following extensions are enabled:
+    /// - Extension [`EXT_TransformFeedback`](Extension::EXT_TransformFeedback)
     ///
     #[doc(alias = "vkCmdSetRasterizationStreamEXT")]
     #[inline(always)]
@@ -31098,12 +31193,64 @@ impl Device {
     }
 }
 
+/// [`vkGetPhysicalDeviceCooperativeVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeVectorPropertiesEXT.html)
+///
+pub type FnGetPhysicalDeviceCooperativeVectorPropertiesEXT = unsafe extern "C" fn(
+    PhysicalDeviceHandle,
+    *mut u32,
+    *mut CooperativeVectorPropertiesEXT,
+) -> ResultCode;
+impl PhysicalDevice {
+    /// [`vkGetPhysicalDeviceCooperativeVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeVectorPropertiesEXT.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    /// # Result codes
+    /// ## Success
+    /// - [`SUCCESS`](ResultCode::SUCCESS)
+    /// - [`INCOMPLETE`](ResultCode::INCOMPLETE)
+    /// ## Error
+    /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
+    /// - [`OUT_OF_DEVICE_MEMORY`](ResultCode::ERROR_OUT_OF_DEVICE_MEMORY)
+    /// - [`UNKNOWN`](ResultCode::ERROR_UNKNOWN)
+    /// - [`VALIDATION_FAILED`](ResultCode::ERROR_VALIDATION_FAILED)
+    ///
+    #[doc(alias = "vkGetPhysicalDeviceCooperativeVectorPropertiesEXT")]
+    #[inline(always)]
+    pub unsafe fn get_cooperative_vector_properties_ext(
+        &self,
+        p_property_count: *mut u32,
+        p_properties: Option<*mut CooperativeVectorPropertiesEXT>,
+    ) -> Result<SuccessCode, ErrorCode> {
+        let command = unsafe {
+            std::mem::transmute::<FnVoidFunction, FnGetPhysicalDeviceCooperativeVectorPropertiesEXT>(
+                vtable_get(
+                    self.vtable(),
+                    InstanceCommand::vkGetPhysicalDeviceCooperativeVectorPropertiesEXT as usize,
+                ),
+            )
+        };
+        unsafe {
+            (command)(
+                self.handle,
+                p_property_count,
+                p_properties.unwrap_or_default(),
+            )
+        }
+        .split()
+    }
+}
+
 /// [`vkGetPhysicalDeviceCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeVectorPropertiesNV.html)
 ///
 pub type FnGetPhysicalDeviceCooperativeVectorPropertiesNV = unsafe extern "C" fn(
     PhysicalDeviceHandle,
     *mut u32,
-    *mut CooperativeVectorPropertiesNV,
+    *mut CooperativeVectorPropertiesEXT,
 ) -> ResultCode;
 impl PhysicalDevice {
     /// [`vkGetPhysicalDeviceCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeVectorPropertiesNV.html)
@@ -31111,6 +31258,7 @@ impl PhysicalDevice {
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -31129,7 +31277,7 @@ impl PhysicalDevice {
     pub unsafe fn get_cooperative_vector_properties_nv(
         &self,
         p_property_count: *mut u32,
-        p_properties: Option<*mut CooperativeVectorPropertiesNV>,
+        p_properties: Option<*mut CooperativeVectorPropertiesEXT>,
     ) -> Result<SuccessCode, ErrorCode> {
         let command = unsafe {
             std::mem::transmute::<FnVoidFunction, FnGetPhysicalDeviceCooperativeVectorPropertiesNV>(
@@ -31150,24 +31298,55 @@ impl PhysicalDevice {
     }
 }
 
+/// [`vkConvertCooperativeVectorMatrixEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkConvertCooperativeVectorMatrixEXT.html)
+///
+pub type FnConvertCooperativeVectorMatrixEXT =
+    unsafe extern "C" fn(DeviceHandle, *const ConvertCooperativeVectorMatrixInfoEXT) -> ResultCode;
+impl Device {
+    /// [`vkConvertCooperativeVectorMatrixEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkConvertCooperativeVectorMatrixEXT.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    /// # Errors
+    /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
+    /// - [`UNKNOWN`](ResultCode::ERROR_UNKNOWN)
+    /// - [`VALIDATION_FAILED`](ResultCode::ERROR_VALIDATION_FAILED)
+    ///
+    #[doc(alias = "vkConvertCooperativeVectorMatrixEXT")]
+    #[inline(always)]
+    pub unsafe fn convert_cooperative_vector_matrix_ext(
+        &self,
+        p_info: *const ConvertCooperativeVectorMatrixInfoEXT,
+    ) -> Result<(), ErrorCode> {
+        let command = unsafe {
+            std::mem::transmute::<FnVoidFunction, FnConvertCooperativeVectorMatrixEXT>(vtable_get(
+                self.vtable(),
+                DeviceCommand::vkConvertCooperativeVectorMatrixEXT as usize,
+            ))
+        };
+        unsafe { (command)(self.handle, p_info) }.success()
+    }
+}
+
 /// [`vkConvertCooperativeVectorMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkConvertCooperativeVectorMatrixNV.html)
 ///
 pub type FnConvertCooperativeVectorMatrixNV =
-    unsafe extern "C" fn(DeviceHandle, *const ConvertCooperativeVectorMatrixInfoNV) -> ResultCode;
+    unsafe extern "C" fn(DeviceHandle, *const ConvertCooperativeVectorMatrixInfoEXT) -> ResultCode;
 impl Device {
     /// [`vkConvertCooperativeVectorMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkConvertCooperativeVectorMatrixNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Result codes
-    /// ## Success
-    /// - [`SUCCESS`](ResultCode::SUCCESS)
-    /// - [`INCOMPLETE`](ResultCode::INCOMPLETE)
-    /// ## Error
+    /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
     /// - [`UNKNOWN`](ResultCode::ERROR_UNKNOWN)
     /// - [`VALIDATION_FAILED`](ResultCode::ERROR_VALIDATION_FAILED)
@@ -31176,28 +31355,72 @@ impl Device {
     #[inline(always)]
     pub unsafe fn convert_cooperative_vector_matrix_nv(
         &self,
-        p_info: *const ConvertCooperativeVectorMatrixInfoNV,
-    ) -> Result<SuccessCode, ErrorCode> {
+        p_info: *const ConvertCooperativeVectorMatrixInfoEXT,
+    ) -> Result<(), ErrorCode> {
         let command = unsafe {
             std::mem::transmute::<FnVoidFunction, FnConvertCooperativeVectorMatrixNV>(vtable_get(
                 self.vtable(),
                 DeviceCommand::vkConvertCooperativeVectorMatrixNV as usize,
             ))
         };
-        unsafe { (command)(self.handle, p_info) }.split()
+        unsafe { (command)(self.handle, p_info) }.success()
+    }
+}
+
+/// [`vkCmdConvertCooperativeVectorMatrixEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdConvertCooperativeVectorMatrixEXT.html)
+///
+pub type FnCmdConvertCooperativeVectorMatrixEXT =
+    unsafe extern "C" fn(CommandBufferHandle, u32, *const ConvertCooperativeVectorMatrixInfoEXT);
+impl CommandBuffer {
+    /// [`vkCmdConvertCooperativeVectorMatrixEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdConvertCooperativeVectorMatrixEXT.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    /// # Performed tasks
+    /// - `action`
+    ///
+    /// # Allowed command buffers
+    /// - Primary
+    /// - Secondary
+    ///
+    /// # Allowed queues
+    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    ///
+    #[doc(alias = "vkCmdConvertCooperativeVectorMatrixEXT")]
+    #[inline(always)]
+    pub unsafe fn cmd_convert_cooperative_vector_matrix_ext(
+        &self,
+        info_count: u32,
+        p_infos: *const ConvertCooperativeVectorMatrixInfoEXT,
+    ) {
+        let command = unsafe {
+            std::mem::transmute::<FnVoidFunction, FnCmdConvertCooperativeVectorMatrixEXT>(
+                vtable_get(
+                    self.vtable(),
+                    DeviceCommand::vkCmdConvertCooperativeVectorMatrixEXT as usize,
+                ),
+            )
+        };
+        unsafe { (command)(self.handle, info_count, p_infos) }
     }
 }
 
 /// [`vkCmdConvertCooperativeVectorMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdConvertCooperativeVectorMatrixNV.html)
 ///
 pub type FnCmdConvertCooperativeVectorMatrixNV =
-    unsafe extern "C" fn(CommandBufferHandle, u32, *const ConvertCooperativeVectorMatrixInfoNV);
+    unsafe extern "C" fn(CommandBufferHandle, u32, *const ConvertCooperativeVectorMatrixInfoEXT);
 impl CommandBuffer {
     /// [`vkCmdConvertCooperativeVectorMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdConvertCooperativeVectorMatrixNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -31217,7 +31440,7 @@ impl CommandBuffer {
     pub unsafe fn cmd_convert_cooperative_vector_matrix_nv(
         &self,
         info_count: u32,
-        p_infos: *const ConvertCooperativeVectorMatrixInfoNV,
+        p_infos: *const ConvertCooperativeVectorMatrixInfoEXT,
     ) {
         let command = unsafe {
             std::mem::transmute::<FnVoidFunction, FnCmdConvertCooperativeVectorMatrixNV>(
@@ -33686,6 +33909,108 @@ impl PhysicalDevice {
             )
         };
         unsafe { (command)(self.handle, queue_family_index, device) }
+    }
+}
+
+/// [`vkGetPhysicalDeviceInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceInternalHandleNV.html)
+///
+pub type FnGetPhysicalDeviceInternalHandleNV =
+    unsafe extern "C" fn(PhysicalDeviceHandle, *mut InternalHandleNV);
+impl PhysicalDevice {
+    /// [`vkGetPhysicalDeviceInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceInternalHandleNV.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_InternalHandle`](Extension::NV_InternalHandle)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "vkGetPhysicalDeviceInternalHandleNV")]
+    #[inline(always)]
+    pub unsafe fn get_internal_handle_nv(&self, p_handle: *mut InternalHandleNV) {
+        let command = unsafe {
+            std::mem::transmute::<FnVoidFunction, FnGetPhysicalDeviceInternalHandleNV>(vtable_get(
+                self.vtable(),
+                InstanceCommand::vkGetPhysicalDeviceInternalHandleNV as usize,
+            ))
+        };
+        unsafe { (command)(self.handle, p_handle) }
+    }
+}
+
+/// [`vkGetDeviceInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceInternalHandleNV.html)
+///
+pub type FnGetDeviceInternalHandleNV = unsafe extern "C" fn(DeviceHandle, *mut InternalHandleNV);
+impl Device {
+    /// [`vkGetDeviceInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceInternalHandleNV.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_InternalHandle`](Extension::NV_InternalHandle)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "vkGetDeviceInternalHandleNV")]
+    #[inline(always)]
+    pub unsafe fn get_device_internal_handle_nv(&self, p_handle: *mut InternalHandleNV) {
+        let command = unsafe {
+            std::mem::transmute::<FnVoidFunction, FnGetDeviceInternalHandleNV>(vtable_get(
+                self.vtable(),
+                DeviceCommand::vkGetDeviceInternalHandleNV as usize,
+            ))
+        };
+        unsafe { (command)(self.handle, p_handle) }
+    }
+}
+
+/// [`vkGetQueueInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueInternalHandleNV.html)
+///
+pub type FnGetQueueInternalHandleNV = unsafe extern "C" fn(QueueHandle, *mut InternalHandleNV);
+impl Queue {
+    /// [`vkGetQueueInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueInternalHandleNV.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_InternalHandle`](Extension::NV_InternalHandle)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "vkGetQueueInternalHandleNV")]
+    #[inline(always)]
+    pub unsafe fn get_internal_handle_nv(&self, p_handle: *mut InternalHandleNV) {
+        let command = unsafe {
+            std::mem::transmute::<FnVoidFunction, FnGetQueueInternalHandleNV>(vtable_get(
+                self.vtable(),
+                DeviceCommand::vkGetQueueInternalHandleNV as usize,
+            ))
+        };
+        unsafe { (command)(self.handle, p_handle) }
+    }
+}
+
+/// [`vkGetCommandBufferInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCommandBufferInternalHandleNV.html)
+///
+pub type FnGetCommandBufferInternalHandleNV =
+    unsafe extern "C" fn(CommandBufferHandle, *mut InternalHandleNV);
+impl CommandBuffer {
+    /// [`vkGetCommandBufferInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCommandBufferInternalHandleNV.html)
+    ///
+    /// # Requirements
+    /// This requires _at least_ one of the following:
+    /// - Extension [`NV_InternalHandle`](Extension::NV_InternalHandle)
+    ///
+    /// Note this list might not be exhaustive. For more information check vulkan documentation.
+    ///
+    #[doc(alias = "vkGetCommandBufferInternalHandleNV")]
+    #[inline(always)]
+    pub unsafe fn get_internal_handle_nv(&self, p_handle: *mut InternalHandleNV) {
+        let command = unsafe {
+            std::mem::transmute::<FnVoidFunction, FnGetCommandBufferInternalHandleNV>(vtable_get(
+                self.vtable(),
+                DeviceCommand::vkGetCommandBufferInternalHandleNV as usize,
+            ))
+        };
+        unsafe { (command)(self.handle, p_handle) }
     }
 }
 
