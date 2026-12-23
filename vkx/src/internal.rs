@@ -286,15 +286,24 @@ macro_rules! auto_count {
 }
 
 mod sealed {
-    pub trait Sealed {}
-    impl Sealed for u8 {}
-    impl Sealed for u16 {}
-    impl Sealed for u32 {}
-    impl Sealed for u64 {}
-    impl Sealed for i8 {}
-    impl Sealed for i16 {}
-    impl Sealed for i32 {}
-    impl Sealed for i64 {}
+    pub trait Sealed {
+        fn count_ones(self) -> u8;
+    }
+
+    macro_rules! impl_sealed {
+        ($($ty:ty),*) => {
+            $(
+                impl Sealed for $ty {
+                    #[inline(always)]
+                    fn count_ones(self) -> u8 {
+                        self.count_ones() as u8
+                    }
+                }
+            )*
+        };
+    }
+
+    impl_sealed!(u8, u16, u32, u64, i8, i16, i32, i64);
 }
 
 /// A flag-like type.
@@ -354,11 +363,16 @@ impl<F: Flag> FlagSet<F> {
         Self(Default::default())
     }
 
-    /// Returns a full set. This returns a set with every possible flag set, not just known ones. If
-    /// you need a set with known ones only, use [`Self::truncated`] afterwards.
+    /// Returns a set with every known flag set.
     #[inline(always)]
-    pub fn full() -> Self {
-        !Self::empty()
+    pub fn all() -> Self {
+        let mut result = Default::default();
+        for variant in F::VARIANTS {
+            let inner = variant.to_inner();
+            result |= inner;
+        }
+
+        Self(result)
     }
 
     /// Truncates this set, keeping only known flags of `F`.
@@ -372,6 +386,19 @@ impl<F: Flag> FlagSet<F> {
         }
 
         Self(result)
+    }
+
+    /// Returns the size of this set, i.e. how many flags it contains. This method counts _all_
+    /// flags, not just known ones.
+    #[inline(always)]
+    pub fn size(self) -> u8 {
+        sealed::Sealed::count_ones(self.0)
+    }
+
+    /// Returns whether this set is empty, i.e. contains no flags. This method considers _all_
+    /// flags, not just known ones.
+    pub fn is_empty(self) -> bool {
+        self.size() == 0
     }
 
     /// Returns whether this set is a superset of `other`, i.e. it contains every flag in `other`
