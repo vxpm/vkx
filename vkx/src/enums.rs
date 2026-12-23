@@ -409,13 +409,13 @@ impl ResultCode {
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 #[non_exhaustive]
 pub enum Extension {
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_surface.html>
+    /// [`VK_KHR_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_surface.html>)
     ///
     /// # About
     /// Instance level.
     #[doc(alias = "VK_KHR_surface")]
     KHR_Surface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_swapchain.html>
+    /// [`VK_KHR_swapchain`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_swapchain.html>)
     ///
     /// # About
     /// Device level.
@@ -424,7 +424,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_KHR_swapchain")]
     KHR_Swapchain,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_display.html>
+    /// [`VK_KHR_display`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_display.html>)
     ///
     /// # About
     /// Instance level.
@@ -433,7 +433,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_KHR_display")]
     KHR_Display,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_display_swapchain.html>
+    /// [`VK_KHR_display_swapchain`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_display_swapchain.html>)
     ///
     /// # About
     /// Device level.
@@ -444,7 +444,7 @@ pub enum Extension {
     /// - Extension [`KHR_Display`](Extension::KHR_Display)
     #[doc(alias = "VK_KHR_display_swapchain")]
     KHR_DisplaySwapchain,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_xlib_surface.html>
+    /// [`VK_KHR_xlib_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_xlib_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -453,7 +453,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_KHR_xlib_surface")]
     KHR_XlibSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_xcb_surface.html>
+    /// [`VK_KHR_xcb_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_xcb_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -462,7 +462,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_KHR_xcb_surface")]
     KHR_XcbSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_wayland_surface.html>
+    /// [`VK_KHR_wayland_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_wayland_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -471,7 +471,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_KHR_wayland_surface")]
     KHR_WaylandSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_android_surface.html>
+    /// [`VK_KHR_android_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_android_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -480,7 +480,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_KHR_android_surface")]
     KHR_AndroidSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_win32_surface.html>
+    /// [`VK_KHR_win32_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_win32_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -489,14 +489,14 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_KHR_win32_surface")]
     KHR_Win32Surface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_sampler_mirror_clamp_to_edge.html>
+    /// [`VK_KHR_sampler_mirror_clamp_to_edge`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_sampler_mirror_clamp_to_edge.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.2.
     #[doc(alias = "VK_KHR_sampler_mirror_clamp_to_edge")]
     KHR_SamplerMirrorClampToEdge,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_queue.html>
+    /// [`VK_KHR_video_queue`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_queue.html>)
     ///
     /// # About
     /// Device level.
@@ -507,7 +507,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_video_queue")]
     KHR_VideoQueue,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_decode_queue.html>
+    /// [`VK_KHR_video_decode_queue`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_decode_queue.html>)
     ///
     /// # About
     /// Device level.
@@ -518,7 +518,7 @@ pub enum Extension {
     /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2) OR Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_video_decode_queue")]
     KHR_VideoDecodeQueue,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_h264.html>
+    /// [`VK_KHR_video_encode_h264`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_h264.html>)
     ///
     /// # About
     /// Device level.
@@ -527,7 +527,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue).
     #[doc(alias = "VK_KHR_video_encode_h264")]
     KHR_VideoEncodeH264,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_h265.html>
+    /// [`VK_KHR_video_encode_h265`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_h265.html>)
     ///
     /// # About
     /// Device level.
@@ -536,7 +536,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue).
     #[doc(alias = "VK_KHR_video_encode_h265")]
     KHR_VideoEncodeH265,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_decode_h264.html>
+    /// [`VK_KHR_video_decode_h264`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_decode_h264.html>)
     ///
     /// # About
     /// Device level.
@@ -545,7 +545,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoDecodeQueue`](Extension::KHR_VideoDecodeQueue).
     #[doc(alias = "VK_KHR_video_decode_h264")]
     KHR_VideoDecodeH264,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_dynamic_rendering.html>
+    /// [`VK_KHR_dynamic_rendering`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_dynamic_rendering.html>)
     ///
     /// # About
     /// Device level.
@@ -557,7 +557,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_dynamic_rendering")]
     KHR_DynamicRendering,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_multiview.html>
+    /// [`VK_KHR_multiview`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_multiview.html>)
     ///
     /// # About
     /// Device level.
@@ -569,14 +569,14 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_multiview")]
     KHR_Multiview,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_get_physical_device_properties2.html>
+    /// [`VK_KHR_get_physical_device_properties2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_get_physical_device_properties2.html>)
     ///
     /// # About
     /// Instance level.
     /// Promoted to core in version 1.1.
     #[doc(alias = "VK_KHR_get_physical_device_properties2")]
     KHR_GetPhysicalDeviceProperties2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_device_group.html>
+    /// [`VK_KHR_device_group`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_device_group.html>)
     ///
     /// # About
     /// Device level.
@@ -586,28 +586,28 @@ pub enum Extension {
     /// This extension requires extension [`KHR_DeviceGroupCreation`](Extension::KHR_DeviceGroupCreation).
     #[doc(alias = "VK_KHR_device_group")]
     KHR_DeviceGroup,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_draw_parameters.html>
+    /// [`VK_KHR_shader_draw_parameters`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_draw_parameters.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.1.
     #[doc(alias = "VK_KHR_shader_draw_parameters")]
     KHR_ShaderDrawParameters,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance1.html>
+    /// [`VK_KHR_maintenance1`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance1.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.1.
     #[doc(alias = "VK_KHR_maintenance1")]
     KHR_Maintenance1,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_device_group_creation.html>
+    /// [`VK_KHR_device_group_creation`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_device_group_creation.html>)
     ///
     /// # About
     /// Instance level.
     /// Promoted to core in version 1.1.
     #[doc(alias = "VK_KHR_device_group_creation")]
     KHR_DeviceGroupCreation,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_memory_capabilities.html>
+    /// [`VK_KHR_external_memory_capabilities`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_memory_capabilities.html>)
     ///
     /// # About
     /// Instance level.
@@ -619,7 +619,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_memory_capabilities")]
     KHR_ExternalMemoryCapabilities,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_memory.html>
+    /// [`VK_KHR_external_memory`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_memory.html>)
     ///
     /// # About
     /// Device level.
@@ -631,7 +631,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_memory")]
     KHR_ExternalMemory,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_memory_win32.html>
+    /// [`VK_KHR_external_memory_win32`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_memory_win32.html>)
     ///
     /// # About
     /// Device level.
@@ -642,7 +642,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_memory_win32")]
     KHR_ExternalMemoryWin32,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_memory_fd.html>
+    /// [`VK_KHR_external_memory_fd`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_memory_fd.html>)
     ///
     /// # About
     /// Device level.
@@ -653,7 +653,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_memory_fd")]
     KHR_ExternalMemoryFd,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_win32_keyed_mutex.html>
+    /// [`VK_KHR_win32_keyed_mutex`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_win32_keyed_mutex.html>)
     ///
     /// # About
     /// Device level.
@@ -662,7 +662,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_ExternalMemoryWin32`](Extension::KHR_ExternalMemoryWin32).
     #[doc(alias = "VK_KHR_win32_keyed_mutex")]
     KHR_Win32KeyedMutex,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_semaphore_capabilities.html>
+    /// [`VK_KHR_external_semaphore_capabilities`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_semaphore_capabilities.html>)
     ///
     /// # About
     /// Instance level.
@@ -674,7 +674,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_semaphore_capabilities")]
     KHR_ExternalSemaphoreCapabilities,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_semaphore.html>
+    /// [`VK_KHR_external_semaphore`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_semaphore.html>)
     ///
     /// # About
     /// Device level.
@@ -684,7 +684,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities).
     #[doc(alias = "VK_KHR_external_semaphore")]
     KHR_ExternalSemaphore,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_semaphore_win32.html>
+    /// [`VK_KHR_external_semaphore_win32`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_semaphore_win32.html>)
     ///
     /// # About
     /// Device level.
@@ -693,7 +693,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_ExternalSemaphore`](Extension::KHR_ExternalSemaphore).
     #[doc(alias = "VK_KHR_external_semaphore_win32")]
     KHR_ExternalSemaphoreWin32,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_semaphore_fd.html>
+    /// [`VK_KHR_external_semaphore_fd`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_semaphore_fd.html>)
     ///
     /// # About
     /// Device level.
@@ -704,7 +704,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_semaphore_fd")]
     KHR_ExternalSemaphoreFd,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_push_descriptor.html>
+    /// [`VK_KHR_push_descriptor`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_push_descriptor.html>)
     ///
     /// # About
     /// Device level.
@@ -716,7 +716,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_push_descriptor")]
     KHR_PushDescriptor,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_float16_int8.html>
+    /// [`VK_KHR_shader_float16_int8`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_float16_int8.html>)
     ///
     /// # About
     /// Device level.
@@ -728,7 +728,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_float16_int8")]
     KHR_ShaderFloat16Int8,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_16bit_storage.html>
+    /// [`VK_KHR_16bit_storage`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_16bit_storage.html>)
     ///
     /// # About
     /// Device level.
@@ -740,7 +740,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_16bit_storage")]
     KHR_16BitStorage,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_incremental_present.html>
+    /// [`VK_KHR_incremental_present`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_incremental_present.html>)
     ///
     /// # About
     /// Device level.
@@ -749,14 +749,14 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Swapchain`](Extension::KHR_Swapchain).
     #[doc(alias = "VK_KHR_incremental_present")]
     KHR_IncrementalPresent,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_descriptor_update_template.html>
+    /// [`VK_KHR_descriptor_update_template`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_descriptor_update_template.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.1.
     #[doc(alias = "VK_KHR_descriptor_update_template")]
     KHR_DescriptorUpdateTemplate,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_imageless_framebuffer.html>
+    /// [`VK_KHR_imageless_framebuffer`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_imageless_framebuffer.html>)
     ///
     /// # About
     /// Device level.
@@ -768,7 +768,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_imageless_framebuffer")]
     KHR_ImagelessFramebuffer,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_create_renderpass2.html>
+    /// [`VK_KHR_create_renderpass2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_create_renderpass2.html>)
     ///
     /// # About
     /// Device level.
@@ -780,7 +780,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_create_renderpass2")]
     KHR_CreateRenderpass2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shared_presentable_image.html>
+    /// [`VK_KHR_shared_presentable_image`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shared_presentable_image.html>)
     ///
     /// # About
     /// Device level.
@@ -792,7 +792,7 @@ pub enum Extension {
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shared_presentable_image")]
     KHR_SharedPresentableImage,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_fence_capabilities.html>
+    /// [`VK_KHR_external_fence_capabilities`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_fence_capabilities.html>)
     ///
     /// # About
     /// Instance level.
@@ -804,7 +804,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_fence_capabilities")]
     KHR_ExternalFenceCapabilities,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_fence.html>
+    /// [`VK_KHR_external_fence`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_fence.html>)
     ///
     /// # About
     /// Device level.
@@ -814,7 +814,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities).
     #[doc(alias = "VK_KHR_external_fence")]
     KHR_ExternalFence,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_fence_win32.html>
+    /// [`VK_KHR_external_fence_win32`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_fence_win32.html>)
     ///
     /// # About
     /// Device level.
@@ -823,7 +823,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_ExternalFence`](Extension::KHR_ExternalFence).
     #[doc(alias = "VK_KHR_external_fence_win32")]
     KHR_ExternalFenceWin32,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_fence_fd.html>
+    /// [`VK_KHR_external_fence_fd`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_external_fence_fd.html>)
     ///
     /// # About
     /// Device level.
@@ -834,7 +834,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_external_fence_fd")]
     KHR_ExternalFenceFd,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_performance_query.html>
+    /// [`VK_KHR_performance_query`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_performance_query.html>)
     ///
     /// # About
     /// Device level.
@@ -846,14 +846,14 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_performance_query")]
     KHR_PerformanceQuery,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance2.html>
+    /// [`VK_KHR_maintenance2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance2.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.1.
     #[doc(alias = "VK_KHR_maintenance2")]
     KHR_Maintenance2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_get_surface_capabilities2.html>
+    /// [`VK_KHR_get_surface_capabilities2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_get_surface_capabilities2.html>)
     ///
     /// # About
     /// Instance level.
@@ -862,7 +862,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_KHR_get_surface_capabilities2")]
     KHR_GetSurfaceCapabilities2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_variable_pointers.html>
+    /// [`VK_KHR_variable_pointers`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_variable_pointers.html>)
     ///
     /// # About
     /// Device level.
@@ -874,7 +874,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_variable_pointers")]
     KHR_VariablePointers,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_get_display_properties2.html>
+    /// [`VK_KHR_get_display_properties2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_get_display_properties2.html>)
     ///
     /// # About
     /// Instance level.
@@ -883,7 +883,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Display`](Extension::KHR_Display).
     #[doc(alias = "VK_KHR_get_display_properties2")]
     KHR_GetDisplayProperties2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_dedicated_allocation.html>
+    /// [`VK_KHR_dedicated_allocation`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_dedicated_allocation.html>)
     ///
     /// # About
     /// Device level.
@@ -895,14 +895,14 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_dedicated_allocation")]
     KHR_DedicatedAllocation,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_storage_buffer_storage_class.html>
+    /// [`VK_KHR_storage_buffer_storage_class`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_storage_buffer_storage_class.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.1.
     #[doc(alias = "VK_KHR_storage_buffer_storage_class")]
     KHR_StorageBufferStorageClass,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_bfloat16.html>
+    /// [`VK_KHR_shader_bfloat16`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_bfloat16.html>)
     ///
     /// # About
     /// Device level.
@@ -913,28 +913,28 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_bfloat16")]
     KHR_ShaderBfloat16,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_relaxed_block_layout.html>
+    /// [`VK_KHR_relaxed_block_layout`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_relaxed_block_layout.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.1.
     #[doc(alias = "VK_KHR_relaxed_block_layout")]
     KHR_RelaxedBlockLayout,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_get_memory_requirements2.html>
+    /// [`VK_KHR_get_memory_requirements2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_get_memory_requirements2.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.1.
     #[doc(alias = "VK_KHR_get_memory_requirements2")]
     KHR_GetMemoryRequirements2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_image_format_list.html>
+    /// [`VK_KHR_image_format_list`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_image_format_list.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.2.
     #[doc(alias = "VK_KHR_image_format_list")]
     KHR_ImageFormatList,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_sampler_ycbcr_conversion.html>
+    /// [`VK_KHR_sampler_ycbcr_conversion`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_sampler_ycbcr_conversion.html>)
     ///
     /// # About
     /// Device level.
@@ -946,14 +946,14 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_sampler_ycbcr_conversion")]
     KHR_SamplerYcbcrConversion,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_bind_memory2.html>
+    /// [`VK_KHR_bind_memory2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_bind_memory2.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.1.
     #[doc(alias = "VK_KHR_bind_memory2")]
     KHR_BindMemory2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance3.html>
+    /// [`VK_KHR_maintenance3`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance3.html>)
     ///
     /// # About
     /// Device level.
@@ -965,14 +965,14 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_maintenance3")]
     KHR_Maintenance3,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_draw_indirect_count.html>
+    /// [`VK_KHR_draw_indirect_count`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_draw_indirect_count.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.2.
     #[doc(alias = "VK_KHR_draw_indirect_count")]
     KHR_DrawIndirectCount,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_subgroup_extended_types.html>
+    /// [`VK_KHR_shader_subgroup_extended_types`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_subgroup_extended_types.html>)
     ///
     /// # About
     /// Device level.
@@ -982,7 +982,7 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_KHR_shader_subgroup_extended_types")]
     KHR_ShaderSubgroupExtendedTypes,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_8bit_storage.html>
+    /// [`VK_KHR_8bit_storage`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_8bit_storage.html>)
     ///
     /// # About
     /// Device level.
@@ -994,7 +994,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_8bit_storage")]
     KHR_8BitStorage,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_atomic_int64.html>
+    /// [`VK_KHR_shader_atomic_int64`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_atomic_int64.html>)
     ///
     /// # About
     /// Device level.
@@ -1006,7 +1006,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_atomic_int64")]
     KHR_ShaderAtomicInt64,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_clock.html>
+    /// [`VK_KHR_shader_clock`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_clock.html>)
     ///
     /// # About
     /// Device level.
@@ -1017,7 +1017,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_clock")]
     KHR_ShaderClock,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_decode_h265.html>
+    /// [`VK_KHR_video_decode_h265`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_decode_h265.html>)
     ///
     /// # About
     /// Device level.
@@ -1026,7 +1026,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoDecodeQueue`](Extension::KHR_VideoDecodeQueue).
     #[doc(alias = "VK_KHR_video_decode_h265")]
     KHR_VideoDecodeH265,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_global_priority.html>
+    /// [`VK_KHR_global_priority`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_global_priority.html>)
     ///
     /// # About
     /// Device level.
@@ -1038,7 +1038,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_global_priority")]
     KHR_GlobalPriority,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_driver_properties.html>
+    /// [`VK_KHR_driver_properties`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_driver_properties.html>)
     ///
     /// # About
     /// Device level.
@@ -1050,7 +1050,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_driver_properties")]
     KHR_DriverProperties,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_float_controls.html>
+    /// [`VK_KHR_shader_float_controls`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_float_controls.html>)
     ///
     /// # About
     /// Device level.
@@ -1062,7 +1062,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_float_controls")]
     KHR_ShaderFloatControls,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_depth_stencil_resolve.html>
+    /// [`VK_KHR_depth_stencil_resolve`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_depth_stencil_resolve.html>)
     ///
     /// # About
     /// Device level.
@@ -1074,7 +1074,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_depth_stencil_resolve")]
     KHR_DepthStencilResolve,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_swapchain_mutable_format.html>
+    /// [`VK_KHR_swapchain_mutable_format`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_swapchain_mutable_format.html>)
     ///
     /// # About
     /// Device level.
@@ -1086,7 +1086,7 @@ pub enum Extension {
     /// - Extension [`KHR_ImageFormatList`](Extension::KHR_ImageFormatList) OR Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_swapchain_mutable_format")]
     KHR_SwapchainMutableFormat,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_timeline_semaphore.html>
+    /// [`VK_KHR_timeline_semaphore`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_timeline_semaphore.html>)
     ///
     /// # About
     /// Device level.
@@ -1098,7 +1098,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_timeline_semaphore")]
     KHR_TimelineSemaphore,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_vulkan_memory_model.html>
+    /// [`VK_KHR_vulkan_memory_model`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_vulkan_memory_model.html>)
     ///
     /// # About
     /// Device level.
@@ -1110,7 +1110,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_vulkan_memory_model")]
     KHR_VulkanMemoryModel,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_terminate_invocation.html>
+    /// [`VK_KHR_shader_terminate_invocation`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_terminate_invocation.html>)
     ///
     /// # About
     /// Device level.
@@ -1122,7 +1122,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_terminate_invocation")]
     KHR_ShaderTerminateInvocation,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_fragment_shading_rate.html>
+    /// [`VK_KHR_fragment_shading_rate`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_fragment_shading_rate.html>)
     ///
     /// # About
     /// Device level.
@@ -1133,7 +1133,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_fragment_shading_rate")]
     KHR_FragmentShadingRate,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_constant_data.html>
+    /// [`VK_KHR_shader_constant_data`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_constant_data.html>)
     ///
     /// # About
     /// Device level.
@@ -1144,7 +1144,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_constant_data")]
     KHR_ShaderConstantData,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_dynamic_rendering_local_read.html>
+    /// [`VK_KHR_dynamic_rendering_local_read`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_dynamic_rendering_local_read.html>)
     ///
     /// # About
     /// Device level.
@@ -1156,7 +1156,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_dynamic_rendering_local_read")]
     KHR_DynamicRenderingLocalRead,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_abort.html>
+    /// [`VK_KHR_shader_abort`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_abort.html>)
     ///
     /// # About
     /// Device level.
@@ -1167,7 +1167,7 @@ pub enum Extension {
     /// - Extension [`KHR_ShaderConstantData`](Extension::KHR_ShaderConstantData)
     #[doc(alias = "VK_KHR_shader_abort")]
     KHR_ShaderAbort,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_quad_control.html>
+    /// [`VK_KHR_shader_quad_control`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_quad_control.html>)
     ///
     /// # About
     /// Device level.
@@ -1178,7 +1178,7 @@ pub enum Extension {
     /// - Extension [`KHR_ShaderMaximalReconvergence`](Extension::KHR_ShaderMaximalReconvergence)
     #[doc(alias = "VK_KHR_shader_quad_control")]
     KHR_ShaderQuadControl,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_spirv_1_4.html>
+    /// [`VK_KHR_spirv_1_4`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_spirv_1_4.html>)
     ///
     /// # About
     /// Device level.
@@ -1190,7 +1190,7 @@ pub enum Extension {
     /// - Extension [`KHR_ShaderFloatControls`](Extension::KHR_ShaderFloatControls)
     #[doc(alias = "VK_KHR_spirv_1_4")]
     KHR_Spirv14,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_surface_protected_capabilities.html>
+    /// [`VK_KHR_surface_protected_capabilities`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_surface_protected_capabilities.html>)
     ///
     /// # About
     /// Instance level.
@@ -1201,7 +1201,7 @@ pub enum Extension {
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
     #[doc(alias = "VK_KHR_surface_protected_capabilities")]
     KHR_SurfaceProtectedCapabilities,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_separate_depth_stencil_layouts.html>
+    /// [`VK_KHR_separate_depth_stencil_layouts`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_separate_depth_stencil_layouts.html>)
     ///
     /// # About
     /// Device level.
@@ -1213,7 +1213,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_separate_depth_stencil_layouts")]
     KHR_SeparateDepthStencilLayouts,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_present_wait.html>
+    /// [`VK_KHR_present_wait`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_present_wait.html>)
     ///
     /// # About
     /// Device level.
@@ -1224,7 +1224,7 @@ pub enum Extension {
     /// - Extension [`KHR_PresentId`](Extension::KHR_PresentId)
     #[doc(alias = "VK_KHR_present_wait")]
     KHR_PresentWait,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_uniform_buffer_standard_layout.html>
+    /// [`VK_KHR_uniform_buffer_standard_layout`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_uniform_buffer_standard_layout.html>)
     ///
     /// # About
     /// Device level.
@@ -1236,7 +1236,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_uniform_buffer_standard_layout")]
     KHR_UniformBufferStandardLayout,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_buffer_device_address.html>
+    /// [`VK_KHR_buffer_device_address`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_buffer_device_address.html>)
     ///
     /// # About
     /// Device level.
@@ -1248,13 +1248,13 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_buffer_device_address")]
     KHR_BufferDeviceAddress,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_deferred_host_operations.html>
+    /// [`VK_KHR_deferred_host_operations`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_deferred_host_operations.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_KHR_deferred_host_operations")]
     KHR_DeferredHostOperations,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_pipeline_executable_properties.html>
+    /// [`VK_KHR_pipeline_executable_properties`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_pipeline_executable_properties.html>)
     ///
     /// # About
     /// Device level.
@@ -1266,14 +1266,14 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_pipeline_executable_properties")]
     KHR_PipelineExecutableProperties,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_map_memory2.html>
+    /// [`VK_KHR_map_memory2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_map_memory2.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.4.
     #[doc(alias = "VK_KHR_map_memory2")]
     KHR_MapMemory2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_integer_dot_product.html>
+    /// [`VK_KHR_shader_integer_dot_product`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_integer_dot_product.html>)
     ///
     /// # About
     /// Device level.
@@ -1285,20 +1285,20 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_integer_dot_product")]
     KHR_ShaderIntegerDotProduct,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_pipeline_library.html>
+    /// [`VK_KHR_pipeline_library`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_pipeline_library.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_KHR_pipeline_library")]
     KHR_PipelineLibrary,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_non_semantic_info.html>
+    /// [`VK_KHR_shader_non_semantic_info`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_non_semantic_info.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.3.
     #[doc(alias = "VK_KHR_shader_non_semantic_info")]
     KHR_ShaderNonSemanticInfo,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_present_id.html>
+    /// [`VK_KHR_present_id`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_present_id.html>)
     ///
     /// # About
     /// Device level.
@@ -1309,7 +1309,7 @@ pub enum Extension {
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_present_id")]
     KHR_PresentId,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_queue.html>
+    /// [`VK_KHR_video_encode_queue`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_queue.html>)
     ///
     /// # About
     /// Device level.
@@ -1320,7 +1320,7 @@ pub enum Extension {
     /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2) OR Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_video_encode_queue")]
     KHR_VideoEncodeQueue,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_synchronization2.html>
+    /// [`VK_KHR_synchronization2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_synchronization2.html>)
     ///
     /// # About
     /// Device level.
@@ -1332,7 +1332,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_synchronization2")]
     KHR_Synchronization2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_device_address_commands.html>
+    /// [`VK_KHR_device_address_commands`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_device_address_commands.html>)
     ///
     /// # About
     /// Device level.
@@ -1343,7 +1343,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_device_address_commands")]
     KHR_DeviceAddressCommands,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_fragment_shader_barycentric.html>
+    /// [`VK_KHR_fragment_shader_barycentric`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_fragment_shader_barycentric.html>)
     ///
     /// # About
     /// Device level.
@@ -1354,7 +1354,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_fragment_shader_barycentric")]
     KHR_FragmentShaderBarycentric,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_subgroup_uniform_control_flow.html>
+    /// [`VK_KHR_shader_subgroup_uniform_control_flow`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_subgroup_uniform_control_flow.html>)
     ///
     /// # About
     /// Device level.
@@ -1363,7 +1363,7 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_KHR_shader_subgroup_uniform_control_flow")]
     KHR_ShaderSubgroupUniformControlFlow,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_zero_initialize_workgroup_memory.html>
+    /// [`VK_KHR_zero_initialize_workgroup_memory`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_zero_initialize_workgroup_memory.html>)
     ///
     /// # About
     /// Device level.
@@ -1375,7 +1375,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_zero_initialize_workgroup_memory")]
     KHR_ZeroInitializeWorkgroupMemory,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_workgroup_memory_explicit_layout.html>
+    /// [`VK_KHR_workgroup_memory_explicit_layout`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_workgroup_memory_explicit_layout.html>)
     ///
     /// # About
     /// Device level.
@@ -1386,7 +1386,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_workgroup_memory_explicit_layout")]
     KHR_WorkgroupMemoryExplicitLayout,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_copy_commands2.html>
+    /// [`VK_KHR_copy_commands2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_copy_commands2.html>)
     ///
     /// # About
     /// Device level.
@@ -1398,7 +1398,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_copy_commands2")]
     KHR_CopyCommands2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_format_feature_flags2.html>
+    /// [`VK_KHR_format_feature_flags2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_format_feature_flags2.html>)
     ///
     /// # About
     /// Device level.
@@ -1410,7 +1410,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_format_feature_flags2")]
     KHR_FormatFeatureFlags2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_ray_tracing_maintenance1.html>
+    /// [`VK_KHR_ray_tracing_maintenance1`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_ray_tracing_maintenance1.html>)
     ///
     /// # About
     /// Device level.
@@ -1419,7 +1419,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure).
     #[doc(alias = "VK_KHR_ray_tracing_maintenance1")]
     KHR_RayTracingMaintenance1,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_untyped_pointers.html>
+    /// [`VK_KHR_shader_untyped_pointers`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_untyped_pointers.html>)
     ///
     /// # About
     /// Device level.
@@ -1428,13 +1428,13 @@ pub enum Extension {
     /// This extension requires extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2).
     #[doc(alias = "VK_KHR_shader_untyped_pointers")]
     KHR_ShaderUntypedPointers,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_portability_enumeration.html>
+    /// [`VK_KHR_portability_enumeration`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_portability_enumeration.html>)
     ///
     /// # About
     /// Instance level.
     #[doc(alias = "VK_KHR_portability_enumeration")]
     KHR_PortabilityEnumeration,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance4.html>
+    /// [`VK_KHR_maintenance4`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance4.html>)
     ///
     /// # About
     /// Device level.
@@ -1444,7 +1444,7 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_KHR_maintenance4")]
     KHR_Maintenance4,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_subgroup_rotate.html>
+    /// [`VK_KHR_shader_subgroup_rotate`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_subgroup_rotate.html>)
     ///
     /// # About
     /// Device level.
@@ -1456,7 +1456,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_subgroup_rotate")]
     KHR_ShaderSubgroupRotate,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_maximal_reconvergence.html>
+    /// [`VK_KHR_shader_maximal_reconvergence`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_maximal_reconvergence.html>)
     ///
     /// # About
     /// Device level.
@@ -1465,7 +1465,7 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_KHR_shader_maximal_reconvergence")]
     KHR_ShaderMaximalReconvergence,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance5.html>
+    /// [`VK_KHR_maintenance5`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance5.html>)
     ///
     /// # About
     /// Device level.
@@ -1477,7 +1477,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_maintenance5")]
     KHR_Maintenance5,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_present_id2.html>
+    /// [`VK_KHR_present_id2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_present_id2.html>)
     ///
     /// # About
     /// Device level.
@@ -1489,7 +1489,7 @@ pub enum Extension {
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     #[doc(alias = "VK_KHR_present_id2")]
     KHR_PresentId2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_present_wait2.html>
+    /// [`VK_KHR_present_wait2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_present_wait2.html>)
     ///
     /// # About
     /// Device level.
@@ -1502,7 +1502,7 @@ pub enum Extension {
     /// - Extension [`KHR_PresentId2`](Extension::KHR_PresentId2)
     #[doc(alias = "VK_KHR_present_wait2")]
     KHR_PresentWait2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_ray_tracing_position_fetch.html>
+    /// [`VK_KHR_ray_tracing_position_fetch`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_ray_tracing_position_fetch.html>)
     ///
     /// # About
     /// Device level.
@@ -1511,7 +1511,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure).
     #[doc(alias = "VK_KHR_ray_tracing_position_fetch")]
     KHR_RayTracingPositionFetch,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_pipeline_binary.html>
+    /// [`VK_KHR_pipeline_binary`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_pipeline_binary.html>)
     ///
     /// # About
     /// Device level.
@@ -1523,7 +1523,7 @@ pub enum Extension {
     /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
     #[doc(alias = "VK_KHR_pipeline_binary")]
     KHR_PipelineBinary,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_surface_maintenance1.html>
+    /// [`VK_KHR_surface_maintenance1`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_surface_maintenance1.html>)
     ///
     /// # About
     /// Instance level.
@@ -1534,7 +1534,7 @@ pub enum Extension {
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
     #[doc(alias = "VK_KHR_surface_maintenance1")]
     KHR_SurfaceMaintenance1,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_swapchain_maintenance1.html>
+    /// [`VK_KHR_swapchain_maintenance1`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_swapchain_maintenance1.html>)
     ///
     /// # About
     /// Device level.
@@ -1546,7 +1546,7 @@ pub enum Extension {
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_swapchain_maintenance1")]
     KHR_SwapchainMaintenance1,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_internally_synchronized_queues.html>
+    /// [`VK_KHR_internally_synchronized_queues`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_internally_synchronized_queues.html>)
     ///
     /// # About
     /// Device level.
@@ -1555,7 +1555,7 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_KHR_internally_synchronized_queues")]
     KHR_InternallySynchronizedQueues,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_cooperative_matrix.html>
+    /// [`VK_KHR_cooperative_matrix`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_cooperative_matrix.html>)
     ///
     /// # About
     /// Device level.
@@ -1566,7 +1566,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_cooperative_matrix")]
     KHR_CooperativeMatrix,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_compute_shader_derivatives.html>
+    /// [`VK_KHR_compute_shader_derivatives`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_compute_shader_derivatives.html>)
     ///
     /// # About
     /// Device level.
@@ -1577,7 +1577,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_compute_shader_derivatives")]
     KHR_ComputeShaderDerivatives,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_decode_av1.html>
+    /// [`VK_KHR_video_decode_av1`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_decode_av1.html>)
     ///
     /// # About
     /// Device level.
@@ -1586,7 +1586,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoDecodeQueue`](Extension::KHR_VideoDecodeQueue).
     #[doc(alias = "VK_KHR_video_decode_av1")]
     KHR_VideoDecodeAv1,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_av1.html>
+    /// [`VK_KHR_video_encode_av1`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_av1.html>)
     ///
     /// # About
     /// Device level.
@@ -1595,7 +1595,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue).
     #[doc(alias = "VK_KHR_video_encode_av1")]
     KHR_VideoEncodeAv1,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_decode_vp9.html>
+    /// [`VK_KHR_video_decode_vp9`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_decode_vp9.html>)
     ///
     /// # About
     /// Device level.
@@ -1604,7 +1604,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoDecodeQueue`](Extension::KHR_VideoDecodeQueue).
     #[doc(alias = "VK_KHR_video_decode_vp9")]
     KHR_VideoDecodeVp9,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_maintenance1.html>
+    /// [`VK_KHR_video_maintenance1`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_maintenance1.html>)
     ///
     /// # About
     /// Device level.
@@ -1613,7 +1613,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue).
     #[doc(alias = "VK_KHR_video_maintenance1")]
     KHR_VideoMaintenance1,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_vertex_attribute_divisor.html>
+    /// [`VK_KHR_vertex_attribute_divisor`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_vertex_attribute_divisor.html>)
     ///
     /// # About
     /// Device level.
@@ -1625,14 +1625,14 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_vertex_attribute_divisor")]
     KHR_VertexAttributeDivisor,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_load_store_op_none.html>
+    /// [`VK_KHR_load_store_op_none`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_load_store_op_none.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.4.
     #[doc(alias = "VK_KHR_load_store_op_none")]
     KHR_LoadStoreOpNone,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_unified_image_layouts.html>
+    /// [`VK_KHR_unified_image_layouts`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_unified_image_layouts.html>)
     ///
     /// # About
     /// Device level.
@@ -1643,7 +1643,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_unified_image_layouts")]
     KHR_UnifiedImageLayouts,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_float_controls2.html>
+    /// [`VK_KHR_shader_float_controls2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_float_controls2.html>)
     ///
     /// # About
     /// Device level.
@@ -1655,7 +1655,7 @@ pub enum Extension {
     /// - Extension [`KHR_ShaderFloatControls`](Extension::KHR_ShaderFloatControls)
     #[doc(alias = "VK_KHR_shader_float_controls2")]
     KHR_ShaderFloatControls2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_index_type_uint8.html>
+    /// [`VK_KHR_index_type_uint8`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_index_type_uint8.html>)
     ///
     /// # About
     /// Device level.
@@ -1667,7 +1667,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_index_type_uint8")]
     KHR_IndexTypeUint8,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_line_rasterization.html>
+    /// [`VK_KHR_line_rasterization`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_line_rasterization.html>)
     ///
     /// # About
     /// Device level.
@@ -1679,7 +1679,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_line_rasterization")]
     KHR_LineRasterization,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_calibrated_timestamps.html>
+    /// [`VK_KHR_calibrated_timestamps`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_calibrated_timestamps.html>)
     ///
     /// # About
     /// Device level.
@@ -1690,7 +1690,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_calibrated_timestamps")]
     KHR_CalibratedTimestamps,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_expect_assume.html>
+    /// [`VK_KHR_shader_expect_assume`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_expect_assume.html>)
     ///
     /// # About
     /// Device level.
@@ -1702,7 +1702,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_expect_assume")]
     KHR_ShaderExpectAssume,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance6.html>
+    /// [`VK_KHR_maintenance6`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance6.html>)
     ///
     /// # About
     /// Device level.
@@ -1712,7 +1712,7 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_KHR_maintenance6")]
     KHR_Maintenance6,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_copy_memory_indirect.html>
+    /// [`VK_KHR_copy_memory_indirect`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_copy_memory_indirect.html>)
     ///
     /// # About
     /// Device level.
@@ -1723,7 +1723,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_KHR_copy_memory_indirect")]
     KHR_CopyMemoryIndirect,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_intra_refresh.html>
+    /// [`VK_KHR_video_encode_intra_refresh`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_intra_refresh.html>)
     ///
     /// # About
     /// Device level.
@@ -1732,7 +1732,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue).
     #[doc(alias = "VK_KHR_video_encode_intra_refresh")]
     KHR_VideoEncodeIntraRefresh,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_quantization_map.html>
+    /// [`VK_KHR_video_encode_quantization_map`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_quantization_map.html>)
     ///
     /// # About
     /// Device level.
@@ -1743,7 +1743,7 @@ pub enum Extension {
     /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2) OR Version 1.3 with appropriate features
     #[doc(alias = "VK_KHR_video_encode_quantization_map")]
     KHR_VideoEncodeQuantizationMap,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_relaxed_extended_instruction.html>
+    /// [`VK_KHR_shader_relaxed_extended_instruction`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_relaxed_extended_instruction.html>)
     ///
     /// # About
     /// Device level.
@@ -1754,7 +1754,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_relaxed_extended_instruction")]
     KHR_ShaderRelaxedExtendedInstruction,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance7.html>
+    /// [`VK_KHR_maintenance7`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance7.html>)
     ///
     /// # About
     /// Device level.
@@ -1763,7 +1763,7 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_KHR_maintenance7")]
     KHR_Maintenance7,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_device_fault.html>
+    /// [`VK_KHR_device_fault`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_device_fault.html>)
     ///
     /// # About
     /// Device level.
@@ -1774,7 +1774,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_device_fault")]
     KHR_DeviceFault,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance8.html>
+    /// [`VK_KHR_maintenance8`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance8.html>)
     ///
     /// # About
     /// Device level.
@@ -1783,7 +1783,7 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_KHR_maintenance8")]
     KHR_Maintenance8,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_fma.html>
+    /// [`VK_KHR_shader_fma`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_shader_fma.html>)
     ///
     /// # About
     /// Device level.
@@ -1794,7 +1794,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_shader_fma")]
     KHR_ShaderFma,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance9.html>
+    /// [`VK_KHR_maintenance9`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance9.html>)
     ///
     /// # About
     /// Device level.
@@ -1805,7 +1805,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_maintenance9")]
     KHR_Maintenance9,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_maintenance2.html>
+    /// [`VK_KHR_video_maintenance2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_maintenance2.html>)
     ///
     /// # About
     /// Device level.
@@ -1814,7 +1814,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue).
     #[doc(alias = "VK_KHR_video_maintenance2")]
     KHR_VideoMaintenance2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_feedback2.html>
+    /// [`VK_KHR_video_encode_feedback2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_video_encode_feedback2.html>)
     ///
     /// # About
     /// Device level.
@@ -1823,7 +1823,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue).
     #[doc(alias = "VK_KHR_video_encode_feedback2")]
     KHR_VideoEncodeFeedback2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_depth_clamp_zero_one.html>
+    /// [`VK_KHR_depth_clamp_zero_one`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_depth_clamp_zero_one.html>)
     ///
     /// # About
     /// Device level.
@@ -1834,7 +1834,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_depth_clamp_zero_one")]
     KHR_DepthClampZeroOne,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_robustness2.html>
+    /// [`VK_KHR_robustness2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_robustness2.html>)
     ///
     /// # About
     /// Device level.
@@ -1845,7 +1845,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_robustness2")]
     KHR_Robustness2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_present_mode_fifo_latest_ready.html>
+    /// [`VK_KHR_present_mode_fifo_latest_ready`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_present_mode_fifo_latest_ready.html>)
     ///
     /// # About
     /// Device level.
@@ -1854,7 +1854,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Swapchain`](Extension::KHR_Swapchain).
     #[doc(alias = "VK_KHR_present_mode_fifo_latest_ready")]
     KHR_PresentModeFifoLatestReady,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_opacity_micromap.html>
+    /// [`VK_KHR_opacity_micromap`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_opacity_micromap.html>)
     ///
     /// # About
     /// Device level.
@@ -1865,7 +1865,7 @@ pub enum Extension {
     /// - Extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands)
     #[doc(alias = "VK_KHR_opacity_micromap")]
     KHR_OpacityMicromap,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance10.html>
+    /// [`VK_KHR_maintenance10`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance10.html>)
     ///
     /// # About
     /// Device level.
@@ -1876,7 +1876,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_maintenance10")]
     KHR_Maintenance10,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_pipeline_library_group_handles.html>
+    /// [`VK_KHR_pipeline_library_group_handles`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_pipeline_library_group_handles.html>)
     ///
     /// # About
     /// Device level.
@@ -1887,7 +1887,7 @@ pub enum Extension {
     /// - Extension [`KHR_PipelineLibrary`](Extension::KHR_PipelineLibrary)
     #[doc(alias = "VK_KHR_pipeline_library_group_handles")]
     KHR_PipelineLibraryGroupHandles,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance11.html>
+    /// [`VK_KHR_maintenance11`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance11.html>)
     ///
     /// # About
     /// Device level.
@@ -1898,7 +1898,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_maintenance11")]
     KHR_Maintenance11,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_extended_flags.html>
+    /// [`VK_KHR_extended_flags`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_extended_flags.html>)
     ///
     /// # About
     /// Device level.
@@ -1909,7 +1909,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_extended_flags")]
     KHR_ExtendedFlags,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance12.html>
+    /// [`VK_KHR_maintenance12`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_maintenance12.html>)
     ///
     /// # About
     /// Device level.
@@ -1920,7 +1920,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_KHR_maintenance12")]
     KHR_Maintenance12,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_debug_report.html>
+    /// [`VK_EXT_debug_report`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_debug_report.html>)
     ///
     /// # About
     /// Instance level.
@@ -1928,43 +1928,43 @@ pub enum Extension {
     /// Intended for debugging.
     #[doc(alias = "VK_EXT_debug_report")]
     EXT_DebugReport,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_glsl_shader.html>
+    /// [`VK_NV_glsl_shader`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_glsl_shader.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NV_glsl_shader")]
     NV_GlslShader,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_depth_range_unrestricted.html>
+    /// [`VK_EXT_depth_range_unrestricted`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_depth_range_unrestricted.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_EXT_depth_range_unrestricted")]
     EXT_DepthRangeUnrestricted,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_IMG_filter_cubic.html>
+    /// [`VK_IMG_filter_cubic`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_IMG_filter_cubic.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_IMG_filter_cubic")]
     IMG_FilterCubic,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_rasterization_order.html>
+    /// [`VK_AMD_rasterization_order`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_rasterization_order.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_AMD_rasterization_order")]
     AMD_RasterizationOrder,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_trinary_minmax.html>
+    /// [`VK_AMD_shader_trinary_minmax`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_trinary_minmax.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_AMD_shader_trinary_minmax")]
     AMD_ShaderTrinaryMinmax,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_explicit_vertex_parameter.html>
+    /// [`VK_AMD_shader_explicit_vertex_parameter`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_explicit_vertex_parameter.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_AMD_shader_explicit_vertex_parameter")]
     AMD_ShaderExplicitVertexParameter,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_debug_marker.html>
+    /// [`VK_EXT_debug_marker`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_debug_marker.html>)
     ///
     /// # About
     /// Device level.
@@ -1975,20 +1975,20 @@ pub enum Extension {
     /// This extension requires extension [`EXT_DebugReport`](Extension::EXT_DebugReport).
     #[doc(alias = "VK_EXT_debug_marker")]
     EXT_DebugMarker,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_gcn_shader.html>
+    /// [`VK_AMD_gcn_shader`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_gcn_shader.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_AMD_gcn_shader")]
     AMD_GcnShader,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_dedicated_allocation.html>
+    /// [`VK_NV_dedicated_allocation`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_dedicated_allocation.html>)
     ///
     /// # About
     /// Device level.
     /// Deprecated by [`Self::KHR_DedicatedAllocation`].
     #[doc(alias = "VK_NV_dedicated_allocation")]
     NV_DedicatedAllocation,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_transform_feedback.html>
+    /// [`VK_EXT_transform_feedback`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_transform_feedback.html>)
     ///
     /// # About
     /// Device level.
@@ -2000,45 +2000,45 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_transform_feedback")]
     EXT_TransformFeedback,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NVX_binary_import.html>
+    /// [`VK_NVX_binary_import`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NVX_binary_import.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NVX_binary_import")]
     NVX_BinaryImport,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NVX_image_view_handle.html>
+    /// [`VK_NVX_image_view_handle`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NVX_image_view_handle.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NVX_image_view_handle")]
     NVX_ImageViewHandle,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_draw_indirect_count.html>
+    /// [`VK_AMD_draw_indirect_count`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_draw_indirect_count.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to [`Self::KHR_DrawIndirectCount`].
     #[doc(alias = "VK_AMD_draw_indirect_count")]
     AMD_DrawIndirectCount,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_negative_viewport_height.html>
+    /// [`VK_AMD_negative_viewport_height`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_negative_viewport_height.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_AMD_negative_viewport_height")]
     AMD_NegativeViewportHeight,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_gpu_shader_half_float.html>
+    /// [`VK_AMD_gpu_shader_half_float`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_gpu_shader_half_float.html>)
     ///
     /// # About
     /// Device level.
     /// Deprecated by [`Self::KHR_ShaderFloat16Int8`].
     #[doc(alias = "VK_AMD_gpu_shader_half_float")]
     AMD_GpuShaderHalfFloat,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_ballot.html>
+    /// [`VK_AMD_shader_ballot`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_ballot.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_AMD_shader_ballot")]
     AMD_ShaderBallot,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_texture_gather_bias_lod.html>
+    /// [`VK_AMD_texture_gather_bias_lod`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_texture_gather_bias_lod.html>)
     ///
     /// # About
     /// Device level.
@@ -2049,20 +2049,20 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_AMD_texture_gather_bias_lod")]
     AMD_TextureGatherBiasLod,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_info.html>
+    /// [`VK_AMD_shader_info`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_info.html>)
     ///
     /// # About
     /// Device level.
     /// Intended for development tooling.
     #[doc(alias = "VK_AMD_shader_info")]
     AMD_ShaderInfo,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_image_load_store_lod.html>
+    /// [`VK_AMD_shader_image_load_store_lod`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_image_load_store_lod.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_AMD_shader_image_load_store_lod")]
     AMD_ShaderImageLoadStoreLod,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_GGP_stream_descriptor_surface.html>
+    /// [`VK_GGP_stream_descriptor_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_GGP_stream_descriptor_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -2071,7 +2071,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_GGP_stream_descriptor_surface")]
     GGP_StreamDescriptorSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_corner_sampled_image.html>
+    /// [`VK_NV_corner_sampled_image`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_corner_sampled_image.html>)
     ///
     /// # About
     /// Device level.
@@ -2082,20 +2082,20 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_corner_sampled_image")]
     NV_CornerSampledImage,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_IMG_format_pvrtc.html>
+    /// [`VK_IMG_format_pvrtc`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_IMG_format_pvrtc.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_IMG_format_pvrtc")]
     IMG_FormatPvrtc,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_external_memory_capabilities.html>
+    /// [`VK_NV_external_memory_capabilities`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_external_memory_capabilities.html>)
     ///
     /// # About
     /// Instance level.
     /// Deprecated by [`Self::KHR_ExternalMemoryCapabilities`].
     #[doc(alias = "VK_NV_external_memory_capabilities")]
     NV_ExternalMemoryCapabilities,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_external_memory.html>
+    /// [`VK_NV_external_memory`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_external_memory.html>)
     ///
     /// # About
     /// Device level.
@@ -2105,7 +2105,7 @@ pub enum Extension {
     /// This extension requires extension [`NV_ExternalMemoryCapabilities`](Extension::NV_ExternalMemoryCapabilities).
     #[doc(alias = "VK_NV_external_memory")]
     NV_ExternalMemory,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_external_memory_win32.html>
+    /// [`VK_NV_external_memory_win32`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_external_memory_win32.html>)
     ///
     /// # About
     /// Device level.
@@ -2115,7 +2115,7 @@ pub enum Extension {
     /// This extension requires extension [`NV_ExternalMemory`](Extension::NV_ExternalMemory).
     #[doc(alias = "VK_NV_external_memory_win32")]
     NV_ExternalMemoryWin32,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_win32_keyed_mutex.html>
+    /// [`VK_NV_win32_keyed_mutex`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_win32_keyed_mutex.html>)
     ///
     /// # About
     /// Device level.
@@ -2125,7 +2125,7 @@ pub enum Extension {
     /// This extension requires extension [`NV_ExternalMemoryWin32`](Extension::NV_ExternalMemoryWin32).
     #[doc(alias = "VK_NV_win32_keyed_mutex")]
     NV_Win32KeyedMutex,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_validation_flags.html>
+    /// [`VK_EXT_validation_flags`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_validation_flags.html>)
     ///
     /// # About
     /// Instance level.
@@ -2133,7 +2133,7 @@ pub enum Extension {
     /// Intended for debugging.
     #[doc(alias = "VK_EXT_validation_flags")]
     EXT_ValidationFlags,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NN_vi_surface.html>
+    /// [`VK_NN_vi_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NN_vi_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -2142,21 +2142,21 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_NN_vi_surface")]
     NN_ViSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_subgroup_ballot.html>
+    /// [`VK_EXT_shader_subgroup_ballot`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_subgroup_ballot.html>)
     ///
     /// # About
     /// Device level.
     /// Deprecated by version 1.2.
     #[doc(alias = "VK_EXT_shader_subgroup_ballot")]
     EXT_ShaderSubgroupBallot,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_subgroup_vote.html>
+    /// [`VK_EXT_shader_subgroup_vote`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_subgroup_vote.html>)
     ///
     /// # About
     /// Device level.
     /// Deprecated by version 1.1.
     #[doc(alias = "VK_EXT_shader_subgroup_vote")]
     EXT_ShaderSubgroupVote,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_texture_compression_astc_hdr.html>
+    /// [`VK_EXT_texture_compression_astc_hdr`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_texture_compression_astc_hdr.html>)
     ///
     /// # About
     /// Device level.
@@ -2168,7 +2168,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_texture_compression_astc_hdr")]
     EXT_TextureCompressionAstcHdr,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_astc_decode_mode.html>
+    /// [`VK_EXT_astc_decode_mode`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_astc_decode_mode.html>)
     ///
     /// # About
     /// Device level.
@@ -2179,7 +2179,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_astc_decode_mode")]
     EXT_AstcDecodeMode,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pipeline_robustness.html>
+    /// [`VK_EXT_pipeline_robustness`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pipeline_robustness.html>)
     ///
     /// # About
     /// Device level.
@@ -2191,7 +2191,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_pipeline_robustness")]
     EXT_PipelineRobustness,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_conditional_rendering.html>
+    /// [`VK_EXT_conditional_rendering`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_conditional_rendering.html>)
     ///
     /// # About
     /// Device level.
@@ -2202,13 +2202,13 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_conditional_rendering")]
     EXT_ConditionalRendering,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_clip_space_w_scaling.html>
+    /// [`VK_NV_clip_space_w_scaling`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_clip_space_w_scaling.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NV_clip_space_w_scaling")]
     NV_ClipSpaceWScaling,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_direct_mode_display.html>
+    /// [`VK_EXT_direct_mode_display`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_direct_mode_display.html>)
     ///
     /// # About
     /// Instance level.
@@ -2217,7 +2217,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Display`](Extension::KHR_Display).
     #[doc(alias = "VK_EXT_direct_mode_display")]
     EXT_DirectModeDisplay,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_acquire_xlib_display.html>
+    /// [`VK_EXT_acquire_xlib_display`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_acquire_xlib_display.html>)
     ///
     /// # About
     /// Instance level.
@@ -2226,7 +2226,7 @@ pub enum Extension {
     /// This extension requires extension [`EXT_DirectModeDisplay`](Extension::EXT_DirectModeDisplay).
     #[doc(alias = "VK_EXT_acquire_xlib_display")]
     EXT_AcquireXlibDisplay,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_display_surface_counter.html>
+    /// [`VK_EXT_display_surface_counter`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_display_surface_counter.html>)
     ///
     /// # About
     /// Instance level.
@@ -2235,7 +2235,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Display`](Extension::KHR_Display).
     #[doc(alias = "VK_EXT_display_surface_counter")]
     EXT_DisplaySurfaceCounter,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_display_control.html>
+    /// [`VK_EXT_display_control`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_display_control.html>)
     ///
     /// # About
     /// Device level.
@@ -2246,7 +2246,7 @@ pub enum Extension {
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     #[doc(alias = "VK_EXT_display_control")]
     EXT_DisplayControl,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_display_timing.html>
+    /// [`VK_GOOGLE_display_timing`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_display_timing.html>)
     ///
     /// # About
     /// Device level.
@@ -2255,25 +2255,25 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Swapchain`](Extension::KHR_Swapchain).
     #[doc(alias = "VK_GOOGLE_display_timing")]
     GOOGLE_DisplayTiming,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_sample_mask_override_coverage.html>
+    /// [`VK_NV_sample_mask_override_coverage`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_sample_mask_override_coverage.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NV_sample_mask_override_coverage")]
     NV_SampleMaskOverrideCoverage,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_geometry_shader_passthrough.html>
+    /// [`VK_NV_geometry_shader_passthrough`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_geometry_shader_passthrough.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NV_geometry_shader_passthrough")]
     NV_GeometryShaderPassthrough,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_viewport_array2.html>
+    /// [`VK_NV_viewport_array2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_viewport_array2.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NV_viewport_array2")]
     NV_ViewportArray2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NVX_multiview_per_view_attributes.html>
+    /// [`VK_NVX_multiview_per_view_attributes`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NVX_multiview_per_view_attributes.html>)
     ///
     /// # About
     /// Device level.
@@ -2284,13 +2284,13 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NVX_multiview_per_view_attributes")]
     NVX_MultiviewPerViewAttributes,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_viewport_swizzle.html>
+    /// [`VK_NV_viewport_swizzle`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_viewport_swizzle.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NV_viewport_swizzle")]
     NV_ViewportSwizzle,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_discard_rectangles.html>
+    /// [`VK_EXT_discard_rectangles`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_discard_rectangles.html>)
     ///
     /// # About
     /// Device level.
@@ -2301,7 +2301,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_discard_rectangles")]
     EXT_DiscardRectangles,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_conservative_rasterization.html>
+    /// [`VK_EXT_conservative_rasterization`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_conservative_rasterization.html>)
     ///
     /// # About
     /// Device level.
@@ -2312,7 +2312,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_conservative_rasterization")]
     EXT_ConservativeRasterization,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_depth_clip_enable.html>
+    /// [`VK_EXT_depth_clip_enable`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_depth_clip_enable.html>)
     ///
     /// # About
     /// Device level.
@@ -2324,7 +2324,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_depth_clip_enable")]
     EXT_DepthClipEnable,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_swapchain_colorspace.html>
+    /// [`VK_EXT_swapchain_colorspace`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_swapchain_colorspace.html>)
     ///
     /// # About
     /// Instance level.
@@ -2333,7 +2333,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_EXT_swapchain_colorspace")]
     EXT_SwapchainColorspace,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_hdr_metadata.html>
+    /// [`VK_EXT_hdr_metadata`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_hdr_metadata.html>)
     ///
     /// # About
     /// Device level.
@@ -2342,7 +2342,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Swapchain`](Extension::KHR_Swapchain).
     #[doc(alias = "VK_EXT_hdr_metadata")]
     EXT_HdrMetadata,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_IMG_relaxed_line_rasterization.html>
+    /// [`VK_IMG_relaxed_line_rasterization`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_IMG_relaxed_line_rasterization.html>)
     ///
     /// # About
     /// Device level.
@@ -2354,7 +2354,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_IMG_relaxed_line_rasterization")]
     IMG_RelaxedLineRasterization,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_MVK_ios_surface.html>
+    /// [`VK_MVK_ios_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_MVK_ios_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -2364,7 +2364,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_MVK_ios_surface")]
     MVK_IosSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_MVK_macos_surface.html>
+    /// [`VK_MVK_macos_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_MVK_macos_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -2374,7 +2374,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_MVK_macos_surface")]
     MVK_MacosSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_external_memory_dma_buf.html>
+    /// [`VK_EXT_external_memory_dma_buf`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_external_memory_dma_buf.html>)
     ///
     /// # About
     /// Device level.
@@ -2383,7 +2383,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_ExternalMemoryFd`](Extension::KHR_ExternalMemoryFd).
     #[doc(alias = "VK_EXT_external_memory_dma_buf")]
     EXT_ExternalMemoryDmaBuf,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_queue_family_foreign.html>
+    /// [`VK_EXT_queue_family_foreign`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_queue_family_foreign.html>)
     ///
     /// # About
     /// Device level.
@@ -2394,14 +2394,14 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_queue_family_foreign")]
     EXT_QueueFamilyForeign,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_debug_utils.html>
+    /// [`VK_EXT_debug_utils`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_debug_utils.html>)
     ///
     /// # About
     /// Instance level.
     /// Intended for debugging.
     #[doc(alias = "VK_EXT_debug_utils")]
     EXT_DebugUtils,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ANDROID_external_memory_android_hardware_buffer.html>
+    /// [`VK_ANDROID_external_memory_android_hardware_buffer`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ANDROID_external_memory_android_hardware_buffer.html>)
     ///
     /// # About
     /// Device level.
@@ -2412,7 +2412,7 @@ pub enum Extension {
     /// - Extension [`EXT_QueueFamilyForeign`](Extension::EXT_QueueFamilyForeign)
     #[doc(alias = "VK_ANDROID_external_memory_android_hardware_buffer")]
     ANDROID_ExternalMemoryAndroidHardwareBuffer,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_sampler_filter_minmax.html>
+    /// [`VK_EXT_sampler_filter_minmax`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_sampler_filter_minmax.html>)
     ///
     /// # About
     /// Device level.
@@ -2424,14 +2424,14 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_sampler_filter_minmax")]
     EXT_SamplerFilterMinmax,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_gpu_shader_int16.html>
+    /// [`VK_AMD_gpu_shader_int16`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_gpu_shader_int16.html>)
     ///
     /// # About
     /// Device level.
     /// Deprecated by [`Self::KHR_ShaderFloat16Int8`].
     #[doc(alias = "VK_AMD_gpu_shader_int16")]
     AMD_GpuShaderInt16,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_gpa_interface.html>
+    /// [`VK_AMD_gpa_interface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_gpa_interface.html>)
     ///
     /// # About
     /// Device level.
@@ -2442,7 +2442,9 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_AMD_gpa_interface")]
     AMD_GpaInterface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMDX_shader_enqueue.html>
+    /// [`VK_AMDX_shader_enqueue`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMDX_shader_enqueue.html>)
+    ///
+    /// > **WARNING**: This is a provisional (_beta_) extension in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
     /// # About
     /// Device level.
@@ -2454,7 +2456,7 @@ pub enum Extension {
     /// - Extension [`KHR_PipelineLibrary`](Extension::KHR_PipelineLibrary)
     #[doc(alias = "VK_AMDX_shader_enqueue")]
     AMDX_ShaderEnqueue,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_descriptor_heap.html>
+    /// [`VK_EXT_descriptor_heap`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_descriptor_heap.html>)
     ///
     /// # About
     /// Device level.
@@ -2465,19 +2467,19 @@ pub enum Extension {
     /// - Version 1.4 with appropriate features
     #[doc(alias = "VK_EXT_descriptor_heap")]
     EXT_DescriptorHeap,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_mixed_attachment_samples.html>
+    /// [`VK_AMD_mixed_attachment_samples`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_mixed_attachment_samples.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_AMD_mixed_attachment_samples")]
     AMD_MixedAttachmentSamples,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_fragment_mask.html>
+    /// [`VK_AMD_shader_fragment_mask`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_fragment_mask.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_AMD_shader_fragment_mask")]
     AMD_ShaderFragmentMask,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_inline_uniform_block.html>
+    /// [`VK_EXT_inline_uniform_block`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_inline_uniform_block.html>)
     ///
     /// # About
     /// Device level.
@@ -2489,13 +2491,13 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_inline_uniform_block")]
     EXT_InlineUniformBlock,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_stencil_export.html>
+    /// [`VK_EXT_shader_stencil_export`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_stencil_export.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_EXT_shader_stencil_export")]
     EXT_ShaderStencilExport,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_sample_locations.html>
+    /// [`VK_EXT_sample_locations`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_sample_locations.html>)
     ///
     /// # About
     /// Device level.
@@ -2506,7 +2508,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_sample_locations")]
     EXT_SampleLocations,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_blend_operation_advanced.html>
+    /// [`VK_EXT_blend_operation_advanced`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_blend_operation_advanced.html>)
     ///
     /// # About
     /// Device level.
@@ -2517,25 +2519,25 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_blend_operation_advanced")]
     EXT_BlendOperationAdvanced,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_fragment_coverage_to_color.html>
+    /// [`VK_NV_fragment_coverage_to_color`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_fragment_coverage_to_color.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NV_fragment_coverage_to_color")]
     NV_FragmentCoverageToColor,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_framebuffer_mixed_samples.html>
+    /// [`VK_NV_framebuffer_mixed_samples`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_framebuffer_mixed_samples.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NV_framebuffer_mixed_samples")]
     NV_FramebufferMixedSamples,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_fill_rectangle.html>
+    /// [`VK_NV_fill_rectangle`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_fill_rectangle.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NV_fill_rectangle")]
     NV_FillRectangle,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_shader_sm_builtins.html>
+    /// [`VK_NV_shader_sm_builtins`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_shader_sm_builtins.html>)
     ///
     /// # About
     /// Device level.
@@ -2544,13 +2546,13 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_NV_shader_sm_builtins")]
     NV_ShaderSmBuiltins,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_post_depth_coverage.html>
+    /// [`VK_EXT_post_depth_coverage`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_post_depth_coverage.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_EXT_post_depth_coverage")]
     EXT_PostDepthCoverage,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_drm_format_modifier.html>
+    /// [`VK_EXT_image_drm_format_modifier`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_drm_format_modifier.html>)
     ///
     /// # About
     /// Device level.
@@ -2561,13 +2563,13 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_EXT_image_drm_format_modifier")]
     EXT_ImageDrmFormatModifier,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_validation_cache.html>
+    /// [`VK_EXT_validation_cache`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_validation_cache.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_EXT_validation_cache")]
     EXT_ValidationCache,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_descriptor_indexing.html>
+    /// [`VK_EXT_descriptor_indexing`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_descriptor_indexing.html>)
     ///
     /// # About
     /// Device level.
@@ -2579,14 +2581,14 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_descriptor_indexing")]
     EXT_DescriptorIndexing,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_viewport_index_layer.html>
+    /// [`VK_EXT_shader_viewport_index_layer`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_viewport_index_layer.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.2.
     #[doc(alias = "VK_EXT_shader_viewport_index_layer")]
     EXT_ShaderViewportIndexLayer,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_shading_rate_image.html>
+    /// [`VK_NV_shading_rate_image`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_shading_rate_image.html>)
     ///
     /// # About
     /// Device level.
@@ -2597,7 +2599,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_shading_rate_image")]
     NV_ShadingRateImage,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ray_tracing.html>
+    /// [`VK_NV_ray_tracing`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ray_tracing.html>)
     ///
     /// # About
     /// Device level.
@@ -2609,7 +2611,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_ray_tracing")]
     NV_RayTracing,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_representative_fragment_test.html>
+    /// [`VK_NV_representative_fragment_test`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_representative_fragment_test.html>)
     ///
     /// # About
     /// Device level.
@@ -2620,20 +2622,20 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_representative_fragment_test")]
     NV_RepresentativeFragmentTest,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_filter_cubic.html>
+    /// [`VK_EXT_filter_cubic`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_filter_cubic.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_EXT_filter_cubic")]
     EXT_FilterCubic,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_render_pass_shader_resolve.html>
+    /// [`VK_QCOM_render_pass_shader_resolve`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_render_pass_shader_resolve.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to [`Self::EXT_CustomResolve`].
     #[doc(alias = "VK_QCOM_render_pass_shader_resolve")]
     QCOM_RenderPassShaderResolve,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_cooperative_matrix_conversion.html>
+    /// [`VK_QCOM_cooperative_matrix_conversion`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_cooperative_matrix_conversion.html>)
     ///
     /// # About
     /// Device level.
@@ -2642,7 +2644,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_CooperativeMatrix`](Extension::KHR_CooperativeMatrix).
     #[doc(alias = "VK_QCOM_cooperative_matrix_conversion")]
     QCOM_CooperativeMatrixConversion,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_elapsed_timer_query.html>
+    /// [`VK_QCOM_elapsed_timer_query`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_elapsed_timer_query.html>)
     ///
     /// # About
     /// Device level.
@@ -2653,14 +2655,14 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_elapsed_timer_query")]
     QCOM_ElapsedTimerQuery,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_global_priority.html>
+    /// [`VK_EXT_global_priority`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_global_priority.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to [`Self::KHR_GlobalPriority`].
     #[doc(alias = "VK_EXT_global_priority")]
     EXT_GlobalPriority,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_external_memory_host.html>
+    /// [`VK_EXT_external_memory_host`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_external_memory_host.html>)
     ///
     /// # About
     /// Device level.
@@ -2671,20 +2673,20 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_external_memory_host")]
     EXT_ExternalMemoryHost,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_buffer_marker.html>
+    /// [`VK_AMD_buffer_marker`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_buffer_marker.html>)
     ///
     /// # About
     /// Device level.
     /// Intended for development tooling.
     #[doc(alias = "VK_AMD_buffer_marker")]
     AMD_BufferMarker,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_pipeline_compiler_control.html>
+    /// [`VK_AMD_pipeline_compiler_control`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_pipeline_compiler_control.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_AMD_pipeline_compiler_control")]
     AMD_PipelineCompilerControl,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_calibrated_timestamps.html>
+    /// [`VK_EXT_calibrated_timestamps`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_calibrated_timestamps.html>)
     ///
     /// # About
     /// Device level.
@@ -2696,7 +2698,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_calibrated_timestamps")]
     EXT_CalibratedTimestamps,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_core_properties.html>
+    /// [`VK_AMD_shader_core_properties`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_core_properties.html>)
     ///
     /// # About
     /// Device level.
@@ -2707,13 +2709,13 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_AMD_shader_core_properties")]
     AMD_ShaderCoreProperties,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_memory_overallocation_behavior.html>
+    /// [`VK_AMD_memory_overallocation_behavior`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_memory_overallocation_behavior.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_AMD_memory_overallocation_behavior")]
     AMD_MemoryOverallocationBehavior,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_vertex_attribute_divisor.html>
+    /// [`VK_EXT_vertex_attribute_divisor`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_vertex_attribute_divisor.html>)
     ///
     /// # About
     /// Device level.
@@ -2725,7 +2727,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_vertex_attribute_divisor")]
     EXT_VertexAttributeDivisor,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_GGP_frame_token.html>
+    /// [`VK_GGP_frame_token`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_GGP_frame_token.html>)
     ///
     /// # About
     /// Device level.
@@ -2736,7 +2738,7 @@ pub enum Extension {
     /// - Extension [`GGP_StreamDescriptorSurface`](Extension::GGP_StreamDescriptorSurface)
     #[doc(alias = "VK_GGP_frame_token")]
     GGP_FrameToken,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pipeline_creation_feedback.html>
+    /// [`VK_EXT_pipeline_creation_feedback`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pipeline_creation_feedback.html>)
     ///
     /// # About
     /// Device level.
@@ -2744,7 +2746,7 @@ pub enum Extension {
     /// Intended for development tooling.
     #[doc(alias = "VK_EXT_pipeline_creation_feedback")]
     EXT_PipelineCreationFeedback,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_shader_subgroup_partitioned.html>
+    /// [`VK_NV_shader_subgroup_partitioned`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_shader_subgroup_partitioned.html>)
     ///
     /// # About
     /// Device level.
@@ -2754,7 +2756,7 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_NV_shader_subgroup_partitioned")]
     NV_ShaderSubgroupPartitioned,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_compute_shader_derivatives.html>
+    /// [`VK_NV_compute_shader_derivatives`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_compute_shader_derivatives.html>)
     ///
     /// # About
     /// Device level.
@@ -2766,7 +2768,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_compute_shader_derivatives")]
     NV_ComputeShaderDerivatives,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_mesh_shader.html>
+    /// [`VK_NV_mesh_shader`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_mesh_shader.html>)
     ///
     /// # About
     /// Device level.
@@ -2777,7 +2779,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_mesh_shader")]
     NV_MeshShader,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_fragment_shader_barycentric.html>
+    /// [`VK_NV_fragment_shader_barycentric`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_fragment_shader_barycentric.html>)
     ///
     /// # About
     /// Device level.
@@ -2789,7 +2791,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_fragment_shader_barycentric")]
     NV_FragmentShaderBarycentric,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_shader_image_footprint.html>
+    /// [`VK_NV_shader_image_footprint`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_shader_image_footprint.html>)
     ///
     /// # About
     /// Device level.
@@ -2800,7 +2802,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_shader_image_footprint")]
     NV_ShaderImageFootprint,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_scissor_exclusive.html>
+    /// [`VK_NV_scissor_exclusive`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_scissor_exclusive.html>)
     ///
     /// # About
     /// Device level.
@@ -2811,7 +2813,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_scissor_exclusive")]
     NV_ScissorExclusive,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_device_diagnostic_checkpoints.html>
+    /// [`VK_NV_device_diagnostic_checkpoints`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_device_diagnostic_checkpoints.html>)
     ///
     /// # About
     /// Device level.
@@ -2822,7 +2824,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_device_diagnostic_checkpoints")]
     NV_DeviceDiagnosticCheckpoints,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_present_timing.html>
+    /// [`VK_EXT_present_timing`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_present_timing.html>)
     ///
     /// # About
     /// Device level.
@@ -2835,7 +2837,7 @@ pub enum Extension {
     /// - Extension [`KHR_CalibratedTimestamps`](Extension::KHR_CalibratedTimestamps)
     #[doc(alias = "VK_EXT_present_timing")]
     EXT_PresentTiming,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_INTEL_shader_integer_functions2.html>
+    /// [`VK_INTEL_shader_integer_functions2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_INTEL_shader_integer_functions2.html>)
     ///
     /// # About
     /// Device level.
@@ -2846,14 +2848,14 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_INTEL_shader_integer_functions2")]
     INTEL_ShaderIntegerFunctions2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_INTEL_performance_query.html>
+    /// [`VK_INTEL_performance_query`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_INTEL_performance_query.html>)
     ///
     /// # About
     /// Device level.
     /// Intended for development tooling.
     #[doc(alias = "VK_INTEL_performance_query")]
     INTEL_PerformanceQuery,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pci_bus_info.html>
+    /// [`VK_EXT_pci_bus_info`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pci_bus_info.html>)
     ///
     /// # About
     /// Device level.
@@ -2864,7 +2866,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_pci_bus_info")]
     EXT_PciBusInfo,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_display_native_hdr.html>
+    /// [`VK_AMD_display_native_hdr`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_display_native_hdr.html>)
     ///
     /// # About
     /// Device level.
@@ -2876,7 +2878,7 @@ pub enum Extension {
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     #[doc(alias = "VK_AMD_display_native_hdr")]
     AMD_DisplayNativeHdr,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_FUCHSIA_imagepipe_surface.html>
+    /// [`VK_FUCHSIA_imagepipe_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_FUCHSIA_imagepipe_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -2885,7 +2887,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_FUCHSIA_imagepipe_surface")]
     FUCHSIA_ImagepipeSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_metal_surface.html>
+    /// [`VK_EXT_metal_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_metal_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -2894,7 +2896,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_EXT_metal_surface")]
     EXT_MetalSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_fragment_density_map.html>
+    /// [`VK_EXT_fragment_density_map`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_fragment_density_map.html>)
     ///
     /// # About
     /// Device level.
@@ -2905,7 +2907,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_fragment_density_map")]
     EXT_FragmentDensityMap,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_scalar_block_layout.html>
+    /// [`VK_EXT_scalar_block_layout`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_scalar_block_layout.html>)
     ///
     /// # About
     /// Device level.
@@ -2917,19 +2919,19 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_scalar_block_layout")]
     EXT_ScalarBlockLayout,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_hlsl_functionality1.html>
+    /// [`VK_GOOGLE_hlsl_functionality1`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_hlsl_functionality1.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_GOOGLE_hlsl_functionality1")]
     GOOGLE_HlslFunctionality1,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_decorate_string.html>
+    /// [`VK_GOOGLE_decorate_string`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_decorate_string.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_GOOGLE_decorate_string")]
     GOOGLE_DecorateString,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_subgroup_size_control.html>
+    /// [`VK_EXT_subgroup_size_control`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_subgroup_size_control.html>)
     ///
     /// # About
     /// Device level.
@@ -2939,7 +2941,7 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_EXT_subgroup_size_control")]
     EXT_SubgroupSizeControl,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_core_properties2.html>
+    /// [`VK_AMD_shader_core_properties2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_core_properties2.html>)
     ///
     /// # About
     /// Device level.
@@ -2948,7 +2950,7 @@ pub enum Extension {
     /// This extension requires extension [`AMD_ShaderCoreProperties`](Extension::AMD_ShaderCoreProperties).
     #[doc(alias = "VK_AMD_shader_core_properties2")]
     AMD_ShaderCoreProperties2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_device_coherent_memory.html>
+    /// [`VK_AMD_device_coherent_memory`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_device_coherent_memory.html>)
     ///
     /// # About
     /// Device level.
@@ -2959,7 +2961,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_AMD_device_coherent_memory")]
     AMD_DeviceCoherentMemory,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_image_atomic_int64.html>
+    /// [`VK_EXT_shader_image_atomic_int64`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_image_atomic_int64.html>)
     ///
     /// # About
     /// Device level.
@@ -2970,7 +2972,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_image_atomic_int64")]
     EXT_ShaderImageAtomicInt64,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_memory_budget.html>
+    /// [`VK_EXT_memory_budget`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_memory_budget.html>)
     ///
     /// # About
     /// Device level.
@@ -2981,7 +2983,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_memory_budget")]
     EXT_MemoryBudget,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_memory_priority.html>
+    /// [`VK_EXT_memory_priority`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_memory_priority.html>)
     ///
     /// # About
     /// Device level.
@@ -2992,7 +2994,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_memory_priority")]
     EXT_MemoryPriority,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_dedicated_allocation_image_aliasing.html>
+    /// [`VK_NV_dedicated_allocation_image_aliasing`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_dedicated_allocation_image_aliasing.html>)
     ///
     /// # About
     /// Device level.
@@ -3003,7 +3005,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_dedicated_allocation_image_aliasing")]
     NV_DedicatedAllocationImageAliasing,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_buffer_device_address.html>
+    /// [`VK_EXT_buffer_device_address`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_buffer_device_address.html>)
     ///
     /// # About
     /// Device level.
@@ -3015,21 +3017,21 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_buffer_device_address")]
     EXT_BufferDeviceAddress,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_tooling_info.html>
+    /// [`VK_EXT_tooling_info`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_tooling_info.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.3.
     #[doc(alias = "VK_EXT_tooling_info")]
     EXT_ToolingInfo,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_separate_stencil_usage.html>
+    /// [`VK_EXT_separate_stencil_usage`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_separate_stencil_usage.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to core in version 1.2.
     #[doc(alias = "VK_EXT_separate_stencil_usage")]
     EXT_SeparateStencilUsage,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_validation_features.html>
+    /// [`VK_EXT_validation_features`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_validation_features.html>)
     ///
     /// # About
     /// Instance level.
@@ -3037,7 +3039,7 @@ pub enum Extension {
     /// Intended for debugging.
     #[doc(alias = "VK_EXT_validation_features")]
     EXT_ValidationFeatures,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_cooperative_matrix.html>
+    /// [`VK_NV_cooperative_matrix`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_cooperative_matrix.html>)
     ///
     /// # About
     /// Device level.
@@ -3048,7 +3050,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_cooperative_matrix")]
     NV_CooperativeMatrix,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_coverage_reduction_mode.html>
+    /// [`VK_NV_coverage_reduction_mode`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_coverage_reduction_mode.html>)
     ///
     /// # About
     /// Device level.
@@ -3059,7 +3061,7 @@ pub enum Extension {
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_coverage_reduction_mode")]
     NV_CoverageReductionMode,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_fragment_shader_interlock.html>
+    /// [`VK_EXT_fragment_shader_interlock`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_fragment_shader_interlock.html>)
     ///
     /// # About
     /// Device level.
@@ -3070,7 +3072,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_fragment_shader_interlock")]
     EXT_FragmentShaderInterlock,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_ycbcr_image_arrays.html>
+    /// [`VK_EXT_ycbcr_image_arrays`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_ycbcr_image_arrays.html>)
     ///
     /// # About
     /// Device level.
@@ -3081,7 +3083,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_ycbcr_image_arrays")]
     EXT_YcbcrImageArrays,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_provoking_vertex.html>
+    /// [`VK_EXT_provoking_vertex`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_provoking_vertex.html>)
     ///
     /// # About
     /// Device level.
@@ -3093,7 +3095,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_provoking_vertex")]
     EXT_ProvokingVertex,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_full_screen_exclusive.html>
+    /// [`VK_EXT_full_screen_exclusive`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_full_screen_exclusive.html>)
     ///
     /// # About
     /// Device level.
@@ -3106,7 +3108,7 @@ pub enum Extension {
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     #[doc(alias = "VK_EXT_full_screen_exclusive")]
     EXT_FullScreenExclusive,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_headless_surface.html>
+    /// [`VK_EXT_headless_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_headless_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -3115,7 +3117,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_EXT_headless_surface")]
     EXT_HeadlessSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_line_rasterization.html>
+    /// [`VK_EXT_line_rasterization`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_line_rasterization.html>)
     ///
     /// # About
     /// Device level.
@@ -3128,7 +3130,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_line_rasterization")]
     EXT_LineRasterization,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_atomic_float.html>
+    /// [`VK_EXT_shader_atomic_float`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_atomic_float.html>)
     ///
     /// # About
     /// Device level.
@@ -3139,7 +3141,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_atomic_float")]
     EXT_ShaderAtomicFloat,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_host_query_reset.html>
+    /// [`VK_EXT_host_query_reset`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_host_query_reset.html>)
     ///
     /// # About
     /// Device level.
@@ -3151,7 +3153,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_host_query_reset")]
     EXT_HostQueryReset,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_index_type_uint8.html>
+    /// [`VK_EXT_index_type_uint8`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_index_type_uint8.html>)
     ///
     /// # About
     /// Device level.
@@ -3163,7 +3165,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_index_type_uint8")]
     EXT_IndexTypeUint8,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_extended_dynamic_state.html>
+    /// [`VK_EXT_extended_dynamic_state`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_extended_dynamic_state.html>)
     ///
     /// # About
     /// Device level.
@@ -3175,7 +3177,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_extended_dynamic_state")]
     EXT_ExtendedDynamicState,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_host_image_copy.html>
+    /// [`VK_EXT_host_image_copy`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_host_image_copy.html>)
     ///
     /// # About
     /// Device level.
@@ -3187,7 +3189,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_host_image_copy")]
     EXT_HostImageCopy,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_map_memory_placed.html>
+    /// [`VK_EXT_map_memory_placed`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_map_memory_placed.html>)
     ///
     /// # About
     /// Device level.
@@ -3198,7 +3200,7 @@ pub enum Extension {
     /// - Version 1.4 with appropriate features
     #[doc(alias = "VK_EXT_map_memory_placed")]
     EXT_MapMemoryPlaced,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_atomic_float2.html>
+    /// [`VK_EXT_shader_atomic_float2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_atomic_float2.html>)
     ///
     /// # About
     /// Device level.
@@ -3207,7 +3209,7 @@ pub enum Extension {
     /// This extension requires extension [`EXT_ShaderAtomicFloat`](Extension::EXT_ShaderAtomicFloat).
     #[doc(alias = "VK_EXT_shader_atomic_float2")]
     EXT_ShaderAtomicFloat2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_surface_maintenance1.html>
+    /// [`VK_EXT_surface_maintenance1`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_surface_maintenance1.html>)
     ///
     /// # About
     /// Instance level.
@@ -3219,7 +3221,7 @@ pub enum Extension {
     /// - Extension [`KHR_GetSurfaceCapabilities2`](Extension::KHR_GetSurfaceCapabilities2)
     #[doc(alias = "VK_EXT_surface_maintenance1")]
     EXT_SurfaceMaintenance1,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_swapchain_maintenance1.html>
+    /// [`VK_EXT_swapchain_maintenance1`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_swapchain_maintenance1.html>)
     ///
     /// # About
     /// Device level.
@@ -3232,7 +3234,7 @@ pub enum Extension {
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_swapchain_maintenance1")]
     EXT_SwapchainMaintenance1,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_demote_to_helper_invocation.html>
+    /// [`VK_EXT_shader_demote_to_helper_invocation`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_demote_to_helper_invocation.html>)
     ///
     /// # About
     /// Device level.
@@ -3244,7 +3246,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_demote_to_helper_invocation")]
     EXT_ShaderDemoteToHelperInvocation,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_device_generated_commands.html>
+    /// [`VK_NV_device_generated_commands`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_device_generated_commands.html>)
     ///
     /// # About
     /// Device level.
@@ -3255,7 +3257,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_NV_device_generated_commands")]
     NV_DeviceGeneratedCommands,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_inherited_viewport_scissor.html>
+    /// [`VK_NV_inherited_viewport_scissor`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_inherited_viewport_scissor.html>)
     ///
     /// # About
     /// Device level.
@@ -3266,7 +3268,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_inherited_viewport_scissor")]
     NV_InheritedViewportScissor,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_texel_buffer_alignment.html>
+    /// [`VK_EXT_texel_buffer_alignment`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_texel_buffer_alignment.html>)
     ///
     /// # About
     /// Device level.
@@ -3278,13 +3280,13 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_texel_buffer_alignment")]
     EXT_TexelBufferAlignment,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_render_pass_transform.html>
+    /// [`VK_QCOM_render_pass_transform`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_render_pass_transform.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_QCOM_render_pass_transform")]
     QCOM_RenderPassTransform,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_depth_bias_control.html>
+    /// [`VK_EXT_depth_bias_control`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_depth_bias_control.html>)
     ///
     /// # About
     /// Device level.
@@ -3296,7 +3298,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_depth_bias_control")]
     EXT_DepthBiasControl,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_device_memory_report.html>
+    /// [`VK_EXT_device_memory_report`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_device_memory_report.html>)
     ///
     /// # About
     /// Device level.
@@ -3308,7 +3310,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_device_memory_report")]
     EXT_DeviceMemoryReport,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_acquire_drm_display.html>
+    /// [`VK_EXT_acquire_drm_display`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_acquire_drm_display.html>)
     ///
     /// # About
     /// Instance level.
@@ -3317,7 +3319,7 @@ pub enum Extension {
     /// This extension requires extension [`EXT_DirectModeDisplay`](Extension::EXT_DirectModeDisplay).
     #[doc(alias = "VK_EXT_acquire_drm_display")]
     EXT_AcquireDrmDisplay,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_robustness2.html>
+    /// [`VK_EXT_robustness2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_robustness2.html>)
     ///
     /// # About
     /// Device level.
@@ -3329,7 +3331,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_robustness2")]
     EXT_Robustness2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_custom_border_color.html>
+    /// [`VK_EXT_custom_border_color`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_custom_border_color.html>)
     ///
     /// # About
     /// Device level.
@@ -3341,7 +3343,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_custom_border_color")]
     EXT_CustomBorderColor,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_texture_compression_astc_3d.html>
+    /// [`VK_EXT_texture_compression_astc_3d`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_texture_compression_astc_3d.html>)
     ///
     /// # About
     /// Device level.
@@ -3352,13 +3354,13 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_texture_compression_astc_3d")]
     EXT_TextureCompressionAstc3D,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_user_type.html>
+    /// [`VK_GOOGLE_user_type`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_user_type.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_GOOGLE_user_type")]
     GOOGLE_UserType,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_present_barrier.html>
+    /// [`VK_NV_present_barrier`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_present_barrier.html>)
     ///
     /// # About
     /// Device level.
@@ -3371,7 +3373,7 @@ pub enum Extension {
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     #[doc(alias = "VK_NV_present_barrier")]
     NV_PresentBarrier,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_private_data.html>
+    /// [`VK_EXT_private_data`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_private_data.html>)
     ///
     /// # About
     /// Device level.
@@ -3383,7 +3385,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_private_data")]
     EXT_PrivateData,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pipeline_creation_cache_control.html>
+    /// [`VK_EXT_pipeline_creation_cache_control`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pipeline_creation_cache_control.html>)
     ///
     /// # About
     /// Device level.
@@ -3395,7 +3397,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_pipeline_creation_cache_control")]
     EXT_PipelineCreationCacheControl,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_device_diagnostics_config.html>
+    /// [`VK_NV_device_diagnostics_config`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_device_diagnostics_config.html>)
     ///
     /// # About
     /// Device level.
@@ -3406,13 +3408,13 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_device_diagnostics_config")]
     NV_DeviceDiagnosticsConfig,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_render_pass_store_ops.html>
+    /// [`VK_QCOM_render_pass_store_ops`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_render_pass_store_ops.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_QCOM_render_pass_store_ops")]
     QCOM_RenderPassStoreOps,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_queue_perf_hint.html>
+    /// [`VK_QCOM_queue_perf_hint`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_queue_perf_hint.html>)
     ///
     /// # About
     /// Device level.
@@ -3423,7 +3425,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_queue_perf_hint")]
     QCOM_QueuePerfHint,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_image_processing3.html>
+    /// [`VK_QCOM_image_processing3`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_image_processing3.html>)
     ///
     /// # About
     /// Device level.
@@ -3434,7 +3436,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_image_processing3")]
     QCOM_ImageProcessing3,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_shader_multiple_wait_queues.html>
+    /// [`VK_QCOM_shader_multiple_wait_queues`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_shader_multiple_wait_queues.html>)
     ///
     /// # About
     /// Device level.
@@ -3445,7 +3447,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_shader_multiple_wait_queues")]
     QCOM_ShaderMultipleWaitQueues,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_split_barrier.html>
+    /// [`VK_EXT_shader_split_barrier`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_split_barrier.html>)
     ///
     /// # About
     /// Device level.
@@ -3456,7 +3458,9 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_split_barrier")]
     EXT_ShaderSplitBarrier,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_cuda_kernel_launch.html>
+    /// [`VK_NV_cuda_kernel_launch`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_cuda_kernel_launch.html>)
+    ///
+    /// > **WARNING**: This is a provisional (_beta_) extension in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
     /// # About
     /// Device level.
@@ -3467,7 +3471,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_cuda_kernel_launch")]
     NV_CudaKernelLaunch,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_tile_shading.html>
+    /// [`VK_QCOM_tile_shading`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_tile_shading.html>)
     ///
     /// # About
     /// Device level.
@@ -3476,20 +3480,20 @@ pub enum Extension {
     /// This extension requires extension [`QCOM_TileProperties`](Extension::QCOM_TileProperties).
     #[doc(alias = "VK_QCOM_tile_shading")]
     QCOM_TileShading,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_low_latency.html>
+    /// [`VK_NV_low_latency`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_low_latency.html>)
     ///
     /// # About
     /// Device level.
     /// Deprecated by [`Self::NV_LowLatency2`].
     #[doc(alias = "VK_NV_low_latency")]
     NV_LowLatency,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_metal_objects.html>
+    /// [`VK_EXT_metal_objects`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_metal_objects.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_EXT_metal_objects")]
     EXT_MetalObjects,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_descriptor_buffer.html>
+    /// [`VK_EXT_descriptor_buffer`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_descriptor_buffer.html>)
     ///
     /// # About
     /// Device level.
@@ -3501,7 +3505,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_descriptor_buffer")]
     EXT_DescriptorBuffer,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_graphics_pipeline_library.html>
+    /// [`VK_EXT_graphics_pipeline_library`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_graphics_pipeline_library.html>)
     ///
     /// # About
     /// Device level.
@@ -3512,7 +3516,7 @@ pub enum Extension {
     /// - Extension [`KHR_PipelineLibrary`](Extension::KHR_PipelineLibrary)
     #[doc(alias = "VK_EXT_graphics_pipeline_library")]
     EXT_GraphicsPipelineLibrary,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_early_and_late_fragment_tests.html>
+    /// [`VK_AMD_shader_early_and_late_fragment_tests`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_shader_early_and_late_fragment_tests.html>)
     ///
     /// # About
     /// Device level.
@@ -3523,7 +3527,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_AMD_shader_early_and_late_fragment_tests")]
     AMD_ShaderEarlyAndLateFragmentTests,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_fragment_shading_rate_enums.html>
+    /// [`VK_NV_fragment_shading_rate_enums`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_fragment_shading_rate_enums.html>)
     ///
     /// # About
     /// Device level.
@@ -3532,7 +3536,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_FragmentShadingRate`](Extension::KHR_FragmentShadingRate).
     #[doc(alias = "VK_NV_fragment_shading_rate_enums")]
     NV_FragmentShadingRateEnums,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ray_tracing_motion_blur.html>
+    /// [`VK_NV_ray_tracing_motion_blur`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ray_tracing_motion_blur.html>)
     ///
     /// # About
     /// Device level.
@@ -3541,7 +3545,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline).
     #[doc(alias = "VK_NV_ray_tracing_motion_blur")]
     NV_RayTracingMotionBlur,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_ycbcr_2plane_444_formats.html>
+    /// [`VK_EXT_ycbcr_2plane_444_formats`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_ycbcr_2plane_444_formats.html>)
     ///
     /// # About
     /// Device level.
@@ -3553,7 +3557,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_ycbcr_2plane_444_formats")]
     EXT_Ycbcr2Plane444Formats,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_fragment_density_map2.html>
+    /// [`VK_EXT_fragment_density_map2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_fragment_density_map2.html>)
     ///
     /// # About
     /// Device level.
@@ -3562,7 +3566,7 @@ pub enum Extension {
     /// This extension requires extension [`EXT_FragmentDensityMap`](Extension::EXT_FragmentDensityMap).
     #[doc(alias = "VK_EXT_fragment_density_map2")]
     EXT_FragmentDensityMap2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_rotated_copy_commands.html>
+    /// [`VK_QCOM_rotated_copy_commands`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_rotated_copy_commands.html>)
     ///
     /// # About
     /// Device level.
@@ -3573,7 +3577,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_QCOM_rotated_copy_commands")]
     QCOM_RotatedCopyCommands,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_robustness.html>
+    /// [`VK_EXT_image_robustness`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_robustness.html>)
     ///
     /// # About
     /// Device level.
@@ -3585,7 +3589,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_image_robustness")]
     EXT_ImageRobustness,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_compression_control.html>
+    /// [`VK_EXT_image_compression_control`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_compression_control.html>)
     ///
     /// # About
     /// Device level.
@@ -3596,7 +3600,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_image_compression_control")]
     EXT_ImageCompressionControl,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_attachment_feedback_loop_layout.html>
+    /// [`VK_EXT_attachment_feedback_loop_layout`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_attachment_feedback_loop_layout.html>)
     ///
     /// # About
     /// Device level.
@@ -3608,7 +3612,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_attachment_feedback_loop_layout")]
     EXT_AttachmentFeedbackLoopLayout,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_4444_formats.html>
+    /// [`VK_EXT_4444_formats`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_4444_formats.html>)
     ///
     /// # About
     /// Device level.
@@ -3620,7 +3624,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_4444_formats")]
     EXT_4444Formats,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_device_fault.html>
+    /// [`VK_EXT_device_fault`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_device_fault.html>)
     ///
     /// # About
     /// Device level.
@@ -3632,7 +3636,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_device_fault")]
     EXT_DeviceFault,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_rasterization_order_attachment_access.html>
+    /// [`VK_ARM_rasterization_order_attachment_access`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_rasterization_order_attachment_access.html>)
     ///
     /// # About
     /// Device level.
@@ -3644,7 +3648,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_rasterization_order_attachment_access")]
     ARM_RasterizationOrderAttachmentAccess,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_rgba10x6_formats.html>
+    /// [`VK_EXT_rgba10x6_formats`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_rgba10x6_formats.html>)
     ///
     /// # About
     /// Device level.
@@ -3655,7 +3659,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_rgba10x6_formats")]
     EXT_Rgba10X6Formats,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_acquire_winrt_display.html>
+    /// [`VK_NV_acquire_winrt_display`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_acquire_winrt_display.html>)
     ///
     /// # About
     /// Device level.
@@ -3664,7 +3668,7 @@ pub enum Extension {
     /// This extension requires extension [`EXT_DirectModeDisplay`](Extension::EXT_DirectModeDisplay).
     #[doc(alias = "VK_NV_acquire_winrt_display")]
     NV_AcquireWinrtDisplay,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_directfb_surface.html>
+    /// [`VK_EXT_directfb_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_directfb_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -3673,7 +3677,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_EXT_directfb_surface")]
     EXT_DirectfbSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_mutable_descriptor_type.html>
+    /// [`VK_VALVE_mutable_descriptor_type`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_mutable_descriptor_type.html>)
     ///
     /// # About
     /// Device level.
@@ -3684,7 +3688,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Maintenance3`](Extension::KHR_Maintenance3).
     #[doc(alias = "VK_VALVE_mutable_descriptor_type")]
     VALVE_MutableDescriptorType,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_vertex_input_dynamic_state.html>
+    /// [`VK_EXT_vertex_input_dynamic_state`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_vertex_input_dynamic_state.html>)
     ///
     /// # About
     /// Device level.
@@ -3695,7 +3699,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_vertex_input_dynamic_state")]
     EXT_VertexInputDynamicState,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_physical_device_drm.html>
+    /// [`VK_EXT_physical_device_drm`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_physical_device_drm.html>)
     ///
     /// # About
     /// Device level.
@@ -3706,7 +3710,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_physical_device_drm")]
     EXT_PhysicalDeviceDrm,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_device_address_binding_report.html>
+    /// [`VK_EXT_device_address_binding_report`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_device_address_binding_report.html>)
     ///
     /// # About
     /// Device level.
@@ -3718,7 +3722,7 @@ pub enum Extension {
     /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
     #[doc(alias = "VK_EXT_device_address_binding_report")]
     EXT_DeviceAddressBindingReport,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_depth_clip_control.html>
+    /// [`VK_EXT_depth_clip_control`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_depth_clip_control.html>)
     ///
     /// # About
     /// Device level.
@@ -3730,7 +3734,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_depth_clip_control")]
     EXT_DepthClipControl,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_primitive_topology_list_restart.html>
+    /// [`VK_EXT_primitive_topology_list_restart`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_primitive_topology_list_restart.html>)
     ///
     /// # About
     /// Device level.
@@ -3742,7 +3746,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_primitive_topology_list_restart")]
     EXT_PrimitiveTopologyListRestart,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_present_mode_fifo_latest_ready.html>
+    /// [`VK_EXT_present_mode_fifo_latest_ready`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_present_mode_fifo_latest_ready.html>)
     ///
     /// # About
     /// Device level.
@@ -3752,7 +3756,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Swapchain`](Extension::KHR_Swapchain).
     #[doc(alias = "VK_EXT_present_mode_fifo_latest_ready")]
     EXT_PresentModeFifoLatestReady,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_FUCHSIA_external_memory.html>
+    /// [`VK_FUCHSIA_external_memory`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_FUCHSIA_external_memory.html>)
     ///
     /// # About
     /// Device level.
@@ -3763,7 +3767,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_FUCHSIA_external_memory")]
     FUCHSIA_ExternalMemory,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_FUCHSIA_external_semaphore.html>
+    /// [`VK_FUCHSIA_external_semaphore`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_FUCHSIA_external_semaphore.html>)
     ///
     /// # About
     /// Device level.
@@ -3774,7 +3778,7 @@ pub enum Extension {
     /// - Extension [`KHR_ExternalSemaphore`](Extension::KHR_ExternalSemaphore)
     #[doc(alias = "VK_FUCHSIA_external_semaphore")]
     FUCHSIA_ExternalSemaphore,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_FUCHSIA_buffer_collection.html>
+    /// [`VK_FUCHSIA_buffer_collection`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_FUCHSIA_buffer_collection.html>)
     ///
     /// # About
     /// Device level.
@@ -3785,7 +3789,7 @@ pub enum Extension {
     /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_FUCHSIA_buffer_collection")]
     FUCHSIA_BufferCollection,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_HUAWEI_subpass_shading.html>
+    /// [`VK_HUAWEI_subpass_shading`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_HUAWEI_subpass_shading.html>)
     ///
     /// # About
     /// Device level.
@@ -3796,7 +3800,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_HUAWEI_subpass_shading")]
     HUAWEI_SubpassShading,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_HUAWEI_invocation_mask.html>
+    /// [`VK_HUAWEI_invocation_mask`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_HUAWEI_invocation_mask.html>)
     ///
     /// # About
     /// Device level.
@@ -3807,7 +3811,7 @@ pub enum Extension {
     /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2) OR Version 1.3 with appropriate features
     #[doc(alias = "VK_HUAWEI_invocation_mask")]
     HUAWEI_InvocationMask,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_external_memory_rdma.html>
+    /// [`VK_NV_external_memory_rdma`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_external_memory_rdma.html>)
     ///
     /// # About
     /// Device level.
@@ -3818,7 +3822,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_external_memory_rdma")]
     NV_ExternalMemoryRdma,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pipeline_properties.html>
+    /// [`VK_EXT_pipeline_properties`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pipeline_properties.html>)
     ///
     /// # About
     /// Device level.
@@ -3829,7 +3833,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_pipeline_properties")]
     EXT_PipelineProperties,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_frame_boundary.html>
+    /// [`VK_EXT_frame_boundary`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_frame_boundary.html>)
     ///
     /// # About
     /// Device level.
@@ -3840,7 +3844,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_frame_boundary")]
     EXT_FrameBoundary,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_multisampled_render_to_single_sampled.html>
+    /// [`VK_EXT_multisampled_render_to_single_sampled`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_multisampled_render_to_single_sampled.html>)
     ///
     /// # About
     /// Device level.
@@ -3851,7 +3855,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_EXT_multisampled_render_to_single_sampled")]
     EXT_MultisampledRenderToSingleSampled,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_extended_dynamic_state2.html>
+    /// [`VK_EXT_extended_dynamic_state2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_extended_dynamic_state2.html>)
     ///
     /// # About
     /// Device level.
@@ -3863,7 +3867,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_extended_dynamic_state2")]
     EXT_ExtendedDynamicState2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QNX_screen_surface.html>
+    /// [`VK_QNX_screen_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QNX_screen_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -3872,7 +3876,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_QNX_screen_surface")]
     QNX_ScreenSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_color_write_enable.html>
+    /// [`VK_EXT_color_write_enable`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_color_write_enable.html>)
     ///
     /// # About
     /// Device level.
@@ -3883,7 +3887,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_color_write_enable")]
     EXT_ColorWriteEnable,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_primitives_generated_query.html>
+    /// [`VK_EXT_primitives_generated_query`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_primitives_generated_query.html>)
     ///
     /// # About
     /// Device level.
@@ -3893,7 +3897,7 @@ pub enum Extension {
     /// This extension requires extension [`EXT_TransformFeedback`](Extension::EXT_TransformFeedback).
     #[doc(alias = "VK_EXT_primitives_generated_query")]
     EXT_PrimitivesGeneratedQuery,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_global_priority_query.html>
+    /// [`VK_EXT_global_priority_query`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_global_priority_query.html>)
     ///
     /// # About
     /// Device level.
@@ -3905,7 +3909,7 @@ pub enum Extension {
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_global_priority_query")]
     EXT_GlobalPriorityQuery,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_video_encode_rgb_conversion.html>
+    /// [`VK_VALVE_video_encode_rgb_conversion`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_video_encode_rgb_conversion.html>)
     ///
     /// # About
     /// Device level.
@@ -3916,7 +3920,7 @@ pub enum Extension {
     /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_VALVE_video_encode_rgb_conversion")]
     VALVE_VideoEncodeRgbConversion,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_view_min_lod.html>
+    /// [`VK_EXT_image_view_min_lod`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_view_min_lod.html>)
     ///
     /// # About
     /// Device level.
@@ -3927,7 +3931,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_image_view_min_lod")]
     EXT_ImageViewMinLod,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_multi_draw.html>
+    /// [`VK_EXT_multi_draw`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_multi_draw.html>)
     ///
     /// # About
     /// Device level.
@@ -3938,7 +3942,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_multi_draw")]
     EXT_MultiDraw,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_2d_view_of_3d.html>
+    /// [`VK_EXT_image_2d_view_of_3d`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_2d_view_of_3d.html>)
     ///
     /// # About
     /// Device level.
@@ -3950,7 +3954,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_image_2d_view_of_3d")]
     EXT_Image2DViewOf3D,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_tile_image.html>
+    /// [`VK_EXT_shader_tile_image`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_tile_image.html>)
     ///
     /// # About
     /// Device level.
@@ -3959,7 +3963,7 @@ pub enum Extension {
     /// This extension requires at least version 1.3.
     #[doc(alias = "VK_EXT_shader_tile_image")]
     EXT_ShaderTileImage,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_opacity_micromap.html>
+    /// [`VK_EXT_opacity_micromap`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_opacity_micromap.html>)
     ///
     /// # About
     /// Device level.
@@ -3971,7 +3975,9 @@ pub enum Extension {
     /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2) OR Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_opacity_micromap")]
     EXT_OpacityMicromap,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_displacement_micromap.html>
+    /// [`VK_NV_displacement_micromap`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_displacement_micromap.html>)
+    ///
+    /// > **WARNING**: This is a provisional (_beta_) extension in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
     /// # About
     /// Device level.
@@ -3981,14 +3987,14 @@ pub enum Extension {
     /// This extension requires extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap).
     #[doc(alias = "VK_NV_displacement_micromap")]
     NV_DisplacementMicromap,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_load_store_op_none.html>
+    /// [`VK_EXT_load_store_op_none`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_load_store_op_none.html>)
     ///
     /// # About
     /// Device level.
     /// Promoted to [`Self::KHR_LoadStoreOpNone`].
     #[doc(alias = "VK_EXT_load_store_op_none")]
     EXT_LoadStoreOpNone,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_HUAWEI_cluster_culling_shader.html>
+    /// [`VK_HUAWEI_cluster_culling_shader`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_HUAWEI_cluster_culling_shader.html>)
     ///
     /// # About
     /// Device level.
@@ -3999,7 +4005,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_HUAWEI_cluster_culling_shader")]
     HUAWEI_ClusterCullingShader,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_border_color_swizzle.html>
+    /// [`VK_EXT_border_color_swizzle`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_border_color_swizzle.html>)
     ///
     /// # About
     /// Device level.
@@ -4009,7 +4015,7 @@ pub enum Extension {
     /// This extension requires extension [`EXT_CustomBorderColor`](Extension::EXT_CustomBorderColor).
     #[doc(alias = "VK_EXT_border_color_swizzle")]
     EXT_BorderColorSwizzle,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pageable_device_local_memory.html>
+    /// [`VK_EXT_pageable_device_local_memory`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pageable_device_local_memory.html>)
     ///
     /// # About
     /// Device level.
@@ -4018,7 +4024,7 @@ pub enum Extension {
     /// This extension requires extension [`EXT_MemoryPriority`](Extension::EXT_MemoryPriority).
     #[doc(alias = "VK_EXT_pageable_device_local_memory")]
     EXT_PageableDeviceLocalMemory,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_shader_core_properties.html>
+    /// [`VK_ARM_shader_core_properties`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_shader_core_properties.html>)
     ///
     /// # About
     /// Device level.
@@ -4027,7 +4033,7 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_ARM_shader_core_properties")]
     ARM_ShaderCoreProperties,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_scheduling_controls.html>
+    /// [`VK_ARM_scheduling_controls`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_scheduling_controls.html>)
     ///
     /// # About
     /// Device level.
@@ -4036,7 +4042,7 @@ pub enum Extension {
     /// This extension requires extension [`ARM_ShaderCoreBuiltins`](Extension::ARM_ShaderCoreBuiltins).
     #[doc(alias = "VK_ARM_scheduling_controls")]
     ARM_SchedulingControls,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_sliced_view_of_3d.html>
+    /// [`VK_EXT_image_sliced_view_of_3d`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_sliced_view_of_3d.html>)
     ///
     /// # About
     /// Device level.
@@ -4048,7 +4054,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_image_sliced_view_of_3d")]
     EXT_ImageSlicedViewOf3D,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_descriptor_set_host_mapping.html>
+    /// [`VK_VALVE_descriptor_set_host_mapping`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_descriptor_set_host_mapping.html>)
     ///
     /// # About
     /// Device level.
@@ -4060,7 +4066,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_VALVE_descriptor_set_host_mapping")]
     VALVE_DescriptorSetHostMapping,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_depth_clamp_zero_one.html>
+    /// [`VK_EXT_depth_clamp_zero_one`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_depth_clamp_zero_one.html>)
     ///
     /// # About
     /// Device level.
@@ -4072,7 +4078,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_depth_clamp_zero_one")]
     EXT_DepthClampZeroOne,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_non_seamless_cube_map.html>
+    /// [`VK_EXT_non_seamless_cube_map`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_non_seamless_cube_map.html>)
     ///
     /// # About
     /// Device level.
@@ -4084,7 +4090,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_non_seamless_cube_map")]
     EXT_NonSeamlessCubeMap,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_render_pass_striped.html>
+    /// [`VK_ARM_render_pass_striped`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_render_pass_striped.html>)
     ///
     /// # About
     /// Device level.
@@ -4095,7 +4101,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_ARM_render_pass_striped")]
     ARM_RenderPassStriped,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_fragment_density_map_offset.html>
+    /// [`VK_QCOM_fragment_density_map_offset`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_fragment_density_map_offset.html>)
     ///
     /// # About
     /// Device level.
@@ -4107,7 +4113,7 @@ pub enum Extension {
     /// - Extension [`EXT_FragmentDensityMap`](Extension::EXT_FragmentDensityMap)
     #[doc(alias = "VK_QCOM_fragment_density_map_offset")]
     QCOM_FragmentDensityMapOffset,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_copy_memory_indirect.html>
+    /// [`VK_NV_copy_memory_indirect`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_copy_memory_indirect.html>)
     ///
     /// # About
     /// Device level.
@@ -4119,7 +4125,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_NV_copy_memory_indirect")]
     NV_CopyMemoryIndirect,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_memory_decompression.html>
+    /// [`VK_NV_memory_decompression`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_memory_decompression.html>)
     ///
     /// # About
     /// Device level.
@@ -4131,7 +4137,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_NV_memory_decompression")]
     NV_MemoryDecompression,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_device_generated_commands_compute.html>
+    /// [`VK_NV_device_generated_commands_compute`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_device_generated_commands_compute.html>)
     ///
     /// # About
     /// Device level.
@@ -4140,7 +4146,7 @@ pub enum Extension {
     /// This extension requires extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands).
     #[doc(alias = "VK_NV_device_generated_commands_compute")]
     NV_DeviceGeneratedCommandsCompute,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ray_tracing_linear_swept_spheres.html>
+    /// [`VK_NV_ray_tracing_linear_swept_spheres`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ray_tracing_linear_swept_spheres.html>)
     ///
     /// # About
     /// Device level.
@@ -4149,7 +4155,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline).
     #[doc(alias = "VK_NV_ray_tracing_linear_swept_spheres")]
     NV_RayTracingLinearSweptSpheres,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_linear_color_attachment.html>
+    /// [`VK_NV_linear_color_attachment`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_linear_color_attachment.html>)
     ///
     /// # About
     /// Device level.
@@ -4160,7 +4166,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_linear_color_attachment")]
     NV_LinearColorAttachment,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_application_driver_state.html>
+    /// [`VK_NV_application_driver_state`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_application_driver_state.html>)
     ///
     /// # About
     /// Instance level.
@@ -4172,7 +4178,7 @@ pub enum Extension {
     /// - Extension [`KHR_GetPhysicalDeviceProperties2`](Extension::KHR_GetPhysicalDeviceProperties2) OR Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_application_driver_state")]
     NV_ApplicationDriverState,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_surfaceless_query.html>
+    /// [`VK_GOOGLE_surfaceless_query`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_surfaceless_query.html>)
     ///
     /// # About
     /// Instance level.
@@ -4182,7 +4188,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_GOOGLE_surfaceless_query")]
     GOOGLE_SurfacelessQuery,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_compression_control_swapchain.html>
+    /// [`VK_EXT_image_compression_control_swapchain`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_compression_control_swapchain.html>)
     ///
     /// # About
     /// Device level.
@@ -4193,7 +4199,7 @@ pub enum Extension {
     /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
     #[doc(alias = "VK_EXT_image_compression_control_swapchain")]
     EXT_ImageCompressionControlSwapchain,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_image_processing.html>
+    /// [`VK_QCOM_image_processing`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_image_processing.html>)
     ///
     /// # About
     /// Device level.
@@ -4204,7 +4210,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_QCOM_image_processing")]
     QCOM_ImageProcessing,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_nested_command_buffer.html>
+    /// [`VK_EXT_nested_command_buffer`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_nested_command_buffer.html>)
     ///
     /// # About
     /// Device level.
@@ -4215,7 +4221,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_nested_command_buffer")]
     EXT_NestedCommandBuffer,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_OHOS_external_memory.html>
+    /// [`VK_OHOS_external_memory`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_OHOS_external_memory.html>)
     ///
     /// # About
     /// Device level.
@@ -4226,7 +4232,7 @@ pub enum Extension {
     /// - Extension [`EXT_QueueFamilyForeign`](Extension::EXT_QueueFamilyForeign)
     #[doc(alias = "VK_OHOS_external_memory")]
     OHOS_ExternalMemory,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_external_memory_acquire_unmodified.html>
+    /// [`VK_EXT_external_memory_acquire_unmodified`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_external_memory_acquire_unmodified.html>)
     ///
     /// # About
     /// Device level.
@@ -4237,7 +4243,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_external_memory_acquire_unmodified")]
     EXT_ExternalMemoryAcquireUnmodified,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_extended_dynamic_state3.html>
+    /// [`VK_EXT_extended_dynamic_state3`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_extended_dynamic_state3.html>)
     ///
     /// # About
     /// Device level.
@@ -4248,7 +4254,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_extended_dynamic_state3")]
     EXT_ExtendedDynamicState3,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_subpass_merge_feedback.html>
+    /// [`VK_EXT_subpass_merge_feedback`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_subpass_merge_feedback.html>)
     ///
     /// # About
     /// Device level.
@@ -4259,13 +4265,13 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_subpass_merge_feedback")]
     EXT_SubpassMergeFeedback,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_LUNARG_direct_driver_loading.html>
+    /// [`VK_LUNARG_direct_driver_loading`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_LUNARG_direct_driver_loading.html>)
     ///
     /// # About
     /// Instance level.
     #[doc(alias = "VK_LUNARG_direct_driver_loading")]
     LUNARG_DirectDriverLoading,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_tensors.html>
+    /// [`VK_ARM_tensors`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_tensors.html>)
     ///
     /// # About
     /// Device level.
@@ -4274,7 +4280,7 @@ pub enum Extension {
     /// This extension requires at least version 1.3.
     #[doc(alias = "VK_ARM_tensors")]
     ARM_Tensors,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_module_identifier.html>
+    /// [`VK_EXT_shader_module_identifier`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_module_identifier.html>)
     ///
     /// # About
     /// Device level.
@@ -4285,7 +4291,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_shader_module_identifier")]
     EXT_ShaderModuleIdentifier,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_rasterization_order_attachment_access.html>
+    /// [`VK_EXT_rasterization_order_attachment_access`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_rasterization_order_attachment_access.html>)
     ///
     /// # About
     /// Device level.
@@ -4296,7 +4302,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_rasterization_order_attachment_access")]
     EXT_RasterizationOrderAttachmentAccess,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_optical_flow.html>
+    /// [`VK_NV_optical_flow`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_optical_flow.html>)
     ///
     /// # About
     /// Device level.
@@ -4307,7 +4313,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_NV_optical_flow")]
     NV_OpticalFlow,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_legacy_dithering.html>
+    /// [`VK_EXT_legacy_dithering`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_legacy_dithering.html>)
     ///
     /// # About
     /// Device level.
@@ -4319,7 +4325,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_legacy_dithering")]
     EXT_LegacyDithering,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pipeline_protected_access.html>
+    /// [`VK_EXT_pipeline_protected_access`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pipeline_protected_access.html>)
     ///
     /// # About
     /// Device level.
@@ -4331,7 +4337,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_pipeline_protected_access")]
     EXT_PipelineProtectedAccess,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ANDROID_external_format_resolve.html>
+    /// [`VK_ANDROID_external_format_resolve`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ANDROID_external_format_resolve.html>)
     ///
     /// # About
     /// Device level.
@@ -4341,7 +4347,7 @@ pub enum Extension {
     /// This extension requires extension [`ANDROID_ExternalMemoryAndroidHardwareBuffer`](Extension::ANDROID_ExternalMemoryAndroidHardwareBuffer).
     #[doc(alias = "VK_ANDROID_external_format_resolve")]
     ANDROID_ExternalFormatResolve,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_anti_lag.html>
+    /// [`VK_AMD_anti_lag`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMD_anti_lag.html>)
     ///
     /// # About
     /// Device level.
@@ -4352,7 +4358,9 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_AMD_anti_lag")]
     AMD_AntiLag,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMDX_dense_geometry_format.html>
+    /// [`VK_AMDX_dense_geometry_format`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMDX_dense_geometry_format.html>)
+    ///
+    /// > **WARNING**: This is a provisional (_beta_) extension in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
     /// # About
     /// Device level.
@@ -4363,7 +4371,7 @@ pub enum Extension {
     /// - (Version 1.4 with appropriate features OR Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags) OR Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5))
     #[doc(alias = "VK_AMDX_dense_geometry_format")]
     AMDX_DenseGeometryFormat,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_object.html>
+    /// [`VK_EXT_shader_object`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_object.html>)
     ///
     /// # About
     /// Device level.
@@ -4374,7 +4382,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_shader_object")]
     EXT_ShaderObject,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_tile_properties.html>
+    /// [`VK_QCOM_tile_properties`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_tile_properties.html>)
     ///
     /// # About
     /// Device level.
@@ -4385,7 +4393,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_tile_properties")]
     QCOM_TileProperties,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_SEC_amigo_profiling.html>
+    /// [`VK_SEC_amigo_profiling`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_SEC_amigo_profiling.html>)
     ///
     /// # About
     /// Device level.
@@ -4396,7 +4404,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_SEC_amigo_profiling")]
     SEC_AmigoProfiling,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_multiview_per_view_viewports.html>
+    /// [`VK_QCOM_multiview_per_view_viewports`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_multiview_per_view_viewports.html>)
     ///
     /// # About
     /// Device level.
@@ -4407,7 +4415,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_multiview_per_view_viewports")]
     QCOM_MultiviewPerViewViewports,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ray_tracing_invocation_reorder.html>
+    /// [`VK_NV_ray_tracing_invocation_reorder`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ray_tracing_invocation_reorder.html>)
     ///
     /// # About
     /// Device level.
@@ -4417,7 +4425,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline).
     #[doc(alias = "VK_NV_ray_tracing_invocation_reorder")]
     NV_RayTracingInvocationReorder,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_cooperative_vector.html>
+    /// [`VK_NV_cooperative_vector`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_cooperative_vector.html>)
     ///
     /// # About
     /// Device level.
@@ -4429,7 +4437,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_cooperative_vector")]
     NV_CooperativeVector,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_extended_sparse_address_space.html>
+    /// [`VK_NV_extended_sparse_address_space`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_extended_sparse_address_space.html>)
     ///
     /// # About
     /// Device level.
@@ -4440,7 +4448,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_extended_sparse_address_space")]
     NV_ExtendedSparseAddressSpace,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_mutable_descriptor_type.html>
+    /// [`VK_EXT_mutable_descriptor_type`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_mutable_descriptor_type.html>)
     ///
     /// # About
     /// Device level.
@@ -4452,7 +4460,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_mutable_descriptor_type")]
     EXT_MutableDescriptorType,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_legacy_vertex_attributes.html>
+    /// [`VK_EXT_legacy_vertex_attributes`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_legacy_vertex_attributes.html>)
     ///
     /// # About
     /// Device level.
@@ -4462,13 +4470,13 @@ pub enum Extension {
     /// This extension requires extension [`EXT_VertexInputDynamicState`](Extension::EXT_VertexInputDynamicState).
     #[doc(alias = "VK_EXT_legacy_vertex_attributes")]
     EXT_LegacyVertexAttributes,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_layer_settings.html>
+    /// [`VK_EXT_layer_settings`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_layer_settings.html>)
     ///
     /// # About
     /// Instance level.
     #[doc(alias = "VK_EXT_layer_settings")]
     EXT_LayerSettings,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_shader_core_builtins.html>
+    /// [`VK_ARM_shader_core_builtins`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_shader_core_builtins.html>)
     ///
     /// # About
     /// Device level.
@@ -4479,7 +4487,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_shader_core_builtins")]
     ARM_ShaderCoreBuiltins,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pipeline_library_group_handles.html>
+    /// [`VK_EXT_pipeline_library_group_handles`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_pipeline_library_group_handles.html>)
     ///
     /// # About
     /// Device level.
@@ -4491,7 +4499,7 @@ pub enum Extension {
     /// - Extension [`KHR_PipelineLibrary`](Extension::KHR_PipelineLibrary)
     #[doc(alias = "VK_EXT_pipeline_library_group_handles")]
     EXT_PipelineLibraryGroupHandles,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_dynamic_rendering_unused_attachments.html>
+    /// [`VK_EXT_dynamic_rendering_unused_attachments`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_dynamic_rendering_unused_attachments.html>)
     ///
     /// # About
     /// Device level.
@@ -4502,7 +4510,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_dynamic_rendering_unused_attachments")]
     EXT_DynamicRenderingUnusedAttachments,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_low_latency2.html>
+    /// [`VK_NV_low_latency2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_low_latency2.html>)
     ///
     /// # About
     /// Device level.
@@ -4513,7 +4521,7 @@ pub enum Extension {
     /// - Extension [`KHR_PresentId`](Extension::KHR_PresentId) OR Extension [`KHR_PresentId2`](Extension::KHR_PresentId2)
     #[doc(alias = "VK_NV_low_latency2")]
     NV_LowLatency2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_data_graph.html>
+    /// [`VK_ARM_data_graph`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_data_graph.html>)
     ///
     /// # About
     /// Device level.
@@ -4525,7 +4533,7 @@ pub enum Extension {
     /// - Extension [`KHR_DeferredHostOperations`](Extension::KHR_DeferredHostOperations)
     #[doc(alias = "VK_ARM_data_graph")]
     ARM_DataGraph,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_data_graph_instruction_set_tosa.html>
+    /// [`VK_ARM_data_graph_instruction_set_tosa`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_data_graph_instruction_set_tosa.html>)
     ///
     /// # About
     /// Device level.
@@ -4534,7 +4542,7 @@ pub enum Extension {
     /// This extension requires extension [`ARM_DataGraph`](Extension::ARM_DataGraph).
     #[doc(alias = "VK_ARM_data_graph_instruction_set_tosa")]
     ARM_DataGraphInstructionSetTosa,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_multiview_per_view_render_areas.html>
+    /// [`VK_QCOM_multiview_per_view_render_areas`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_multiview_per_view_render_areas.html>)
     ///
     /// # About
     /// Device level.
@@ -4545,7 +4553,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_multiview_per_view_render_areas")]
     QCOM_MultiviewPerViewRenderAreas,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_per_stage_descriptor_set.html>
+    /// [`VK_NV_per_stage_descriptor_set`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_per_stage_descriptor_set.html>)
     ///
     /// # About
     /// Device level.
@@ -4557,7 +4565,7 @@ pub enum Extension {
     /// - Version 1.4 with appropriate features
     #[doc(alias = "VK_NV_per_stage_descriptor_set")]
     NV_PerStageDescriptorSet,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_image_processing2.html>
+    /// [`VK_QCOM_image_processing2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_image_processing2.html>)
     ///
     /// # About
     /// Device level.
@@ -4566,7 +4574,7 @@ pub enum Extension {
     /// This extension requires extension [`QCOM_ImageProcessing`](Extension::QCOM_ImageProcessing).
     #[doc(alias = "VK_QCOM_image_processing2")]
     QCOM_ImageProcessing2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_filter_cubic_weights.html>
+    /// [`VK_QCOM_filter_cubic_weights`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_filter_cubic_weights.html>)
     ///
     /// # About
     /// Device level.
@@ -4575,7 +4583,7 @@ pub enum Extension {
     /// This extension requires extension [`EXT_FilterCubic`](Extension::EXT_FilterCubic).
     #[doc(alias = "VK_QCOM_filter_cubic_weights")]
     QCOM_FilterCubicWeights,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_ycbcr_degamma.html>
+    /// [`VK_QCOM_ycbcr_degamma`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_ycbcr_degamma.html>)
     ///
     /// # About
     /// Device level.
@@ -4586,7 +4594,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_ycbcr_degamma")]
     QCOM_YcbcrDegamma,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_filter_cubic_clamp.html>
+    /// [`VK_QCOM_filter_cubic_clamp`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_filter_cubic_clamp.html>)
     ///
     /// # About
     /// Device level.
@@ -4597,7 +4605,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features OR Extension [`EXT_SamplerFilterMinmax`](Extension::EXT_SamplerFilterMinmax)
     #[doc(alias = "VK_QCOM_filter_cubic_clamp")]
     QCOM_FilterCubicClamp,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_attachment_feedback_loop_dynamic_state.html>
+    /// [`VK_EXT_attachment_feedback_loop_dynamic_state`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_attachment_feedback_loop_dynamic_state.html>)
     ///
     /// # About
     /// Device level.
@@ -4609,7 +4617,7 @@ pub enum Extension {
     /// - Extension [`EXT_AttachmentFeedbackLoopLayout`](Extension::EXT_AttachmentFeedbackLoopLayout)
     #[doc(alias = "VK_EXT_attachment_feedback_loop_dynamic_state")]
     EXT_AttachmentFeedbackLoopDynamicState,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QNX_external_memory_screen_buffer.html>
+    /// [`VK_QNX_external_memory_screen_buffer`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QNX_external_memory_screen_buffer.html>)
     ///
     /// # About
     /// Device level.
@@ -4620,7 +4628,7 @@ pub enum Extension {
     /// - Extension [`EXT_QueueFamilyForeign`](Extension::EXT_QueueFamilyForeign)
     #[doc(alias = "VK_QNX_external_memory_screen_buffer")]
     QNX_ExternalMemoryScreenBuffer,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_MSFT_layered_driver.html>
+    /// [`VK_MSFT_layered_driver`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_MSFT_layered_driver.html>)
     ///
     /// # About
     /// Device level.
@@ -4631,7 +4639,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_MSFT_layered_driver")]
     MSFT_LayeredDriver,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_descriptor_pool_overallocation.html>
+    /// [`VK_NV_descriptor_pool_overallocation`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_descriptor_pool_overallocation.html>)
     ///
     /// # About
     /// Device level.
@@ -4640,7 +4648,7 @@ pub enum Extension {
     /// This extension requires at least version 1.1.
     #[doc(alias = "VK_NV_descriptor_pool_overallocation")]
     NV_DescriptorPoolOverallocation,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_tile_memory_heap.html>
+    /// [`VK_QCOM_tile_memory_heap`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_tile_memory_heap.html>)
     ///
     /// # About
     /// Device level.
@@ -4651,7 +4659,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_QCOM_tile_memory_heap")]
     QCOM_TileMemoryHeap,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_memory_decompression.html>
+    /// [`VK_EXT_memory_decompression`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_memory_decompression.html>)
     ///
     /// # About
     /// Device level.
@@ -4662,7 +4670,7 @@ pub enum Extension {
     /// - Extension [`KHR_BufferDeviceAddress`](Extension::KHR_BufferDeviceAddress)
     #[doc(alias = "VK_EXT_memory_decompression")]
     EXT_MemoryDecompression,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_display_stereo.html>
+    /// [`VK_NV_display_stereo`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_display_stereo.html>)
     ///
     /// # About
     /// Instance level.
@@ -4673,7 +4681,7 @@ pub enum Extension {
     /// - Extension [`KHR_GetDisplayProperties2`](Extension::KHR_GetDisplayProperties2)
     #[doc(alias = "VK_NV_display_stereo")]
     NV_DisplayStereo,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_raw_access_chains.html>
+    /// [`VK_NV_raw_access_chains`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_raw_access_chains.html>)
     ///
     /// # About
     /// Device level.
@@ -4684,13 +4692,13 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_raw_access_chains")]
     NV_RawAccessChains,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_external_compute_queue.html>
+    /// [`VK_NV_external_compute_queue`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_external_compute_queue.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NV_external_compute_queue")]
     NV_ExternalComputeQueue,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_command_buffer_inheritance.html>
+    /// [`VK_NV_command_buffer_inheritance`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_command_buffer_inheritance.html>)
     ///
     /// # About
     /// Device level.
@@ -4701,7 +4709,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_command_buffer_inheritance")]
     NV_CommandBufferInheritance,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_shader_atomic_float16_vector.html>
+    /// [`VK_NV_shader_atomic_float16_vector`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_shader_atomic_float16_vector.html>)
     ///
     /// # About
     /// Device level.
@@ -4712,7 +4720,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_shader_atomic_float16_vector")]
     NV_ShaderAtomicFloat16Vector,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_replicated_composites.html>
+    /// [`VK_EXT_shader_replicated_composites`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_replicated_composites.html>)
     ///
     /// # About
     /// Device level.
@@ -4723,7 +4731,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_replicated_composites")]
     EXT_ShaderReplicatedComposites,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_tensor_controls.html>
+    /// [`VK_ARM_tensor_controls`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_tensor_controls.html>)
     ///
     /// # About
     /// Device level.
@@ -4732,7 +4740,7 @@ pub enum Extension {
     /// This extension requires extension [`ARM_Tensors`](Extension::ARM_Tensors).
     #[doc(alias = "VK_ARM_tensor_controls")]
     ARM_TensorControls,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_float8.html>
+    /// [`VK_EXT_shader_float8`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_float8.html>)
     ///
     /// # About
     /// Device level.
@@ -4743,7 +4751,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_float8")]
     EXT_ShaderFloat8,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ray_tracing_validation.html>
+    /// [`VK_NV_ray_tracing_validation`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ray_tracing_validation.html>)
     ///
     /// # About
     /// Device level.
@@ -4754,7 +4762,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_ray_tracing_validation")]
     NV_RayTracingValidation,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_cluster_acceleration_structure.html>
+    /// [`VK_NV_cluster_acceleration_structure`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_cluster_acceleration_structure.html>)
     ///
     /// # About
     /// Device level.
@@ -4763,7 +4771,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure).
     #[doc(alias = "VK_NV_cluster_acceleration_structure")]
     NV_ClusterAccelerationStructure,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_partitioned_acceleration_structure.html>
+    /// [`VK_NV_partitioned_acceleration_structure`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_partitioned_acceleration_structure.html>)
     ///
     /// # About
     /// Device level.
@@ -4772,7 +4780,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure).
     #[doc(alias = "VK_NV_partitioned_acceleration_structure")]
     NV_PartitionedAccelerationStructure,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_device_generated_commands.html>
+    /// [`VK_EXT_device_generated_commands`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_device_generated_commands.html>)
     ///
     /// # About
     /// Device level.
@@ -4783,7 +4791,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_EXT_device_generated_commands")]
     EXT_DeviceGeneratedCommands,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_MESA_image_alignment_control.html>
+    /// [`VK_MESA_image_alignment_control`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_MESA_image_alignment_control.html>)
     ///
     /// # About
     /// Device level.
@@ -4795,13 +4803,13 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_MESA_image_alignment_control")]
     MESA_ImageAlignmentControl,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_push_constant_bank.html>
+    /// [`VK_NV_push_constant_bank`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_push_constant_bank.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_NV_push_constant_bank")]
     NV_PushConstantBank,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_ray_tracing_invocation_reorder.html>
+    /// [`VK_EXT_ray_tracing_invocation_reorder`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_ray_tracing_invocation_reorder.html>)
     ///
     /// # About
     /// Device level.
@@ -4810,7 +4818,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline).
     #[doc(alias = "VK_EXT_ray_tracing_invocation_reorder")]
     EXT_RayTracingInvocationReorder,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_depth_clamp_control.html>
+    /// [`VK_EXT_depth_clamp_control`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_depth_clamp_control.html>)
     ///
     /// # About
     /// Device level.
@@ -4821,7 +4829,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_depth_clamp_control")]
     EXT_DepthClampControl,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_OHOS_surface.html>
+    /// [`VK_OHOS_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_OHOS_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -4830,7 +4838,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_OHOS_surface")]
     OHOS_Surface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_HUAWEI_hdr_vivid.html>
+    /// [`VK_HUAWEI_hdr_vivid`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_HUAWEI_hdr_vivid.html>)
     ///
     /// # About
     /// Device level.
@@ -4842,7 +4850,7 @@ pub enum Extension {
     /// - Extension [`EXT_HdrMetadata`](Extension::EXT_HdrMetadata)
     #[doc(alias = "VK_HUAWEI_hdr_vivid")]
     HUAWEI_HdrVivid,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_cooperative_matrix2.html>
+    /// [`VK_NV_cooperative_matrix2`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_cooperative_matrix2.html>)
     ///
     /// # About
     /// Device level.
@@ -4851,7 +4859,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_CooperativeMatrix`](Extension::KHR_CooperativeMatrix).
     #[doc(alias = "VK_NV_cooperative_matrix2")]
     NV_CooperativeMatrix2,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_pipeline_opacity_micromap.html>
+    /// [`VK_ARM_pipeline_opacity_micromap`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_pipeline_opacity_micromap.html>)
     ///
     /// # About
     /// Device level.
@@ -4860,7 +4868,7 @@ pub enum Extension {
     /// This extension requires extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap).
     #[doc(alias = "VK_ARM_pipeline_opacity_micromap")]
     ARM_PipelineOpacityMicromap,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_IMG_filter_linear_2d.html>
+    /// [`VK_IMG_filter_linear_2d`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_IMG_filter_linear_2d.html>)
     ///
     /// # About
     /// Device level.
@@ -4871,7 +4879,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features
     #[doc(alias = "VK_IMG_filter_linear_2d")]
     IMG_FilterLinear2D,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_external_memory_metal.html>
+    /// [`VK_EXT_external_memory_metal`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_external_memory_metal.html>)
     ///
     /// # About
     /// Device level.
@@ -4882,7 +4890,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_external_memory_metal")]
     EXT_ExternalMemoryMetal,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_performance_counters_by_region.html>
+    /// [`VK_ARM_performance_counters_by_region`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_performance_counters_by_region.html>)
     ///
     /// # About
     /// Device level.
@@ -4894,7 +4902,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_performance_counters_by_region")]
     ARM_PerformanceCountersByRegion,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_shader_instrumentation.html>
+    /// [`VK_ARM_shader_instrumentation`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_shader_instrumentation.html>)
     ///
     /// # About
     /// Device level.
@@ -4906,7 +4914,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_shader_instrumentation")]
     ARM_ShaderInstrumentation,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_vertex_attribute_robustness.html>
+    /// [`VK_EXT_vertex_attribute_robustness`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_vertex_attribute_robustness.html>)
     ///
     /// # About
     /// Device level.
@@ -4918,7 +4926,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_vertex_attribute_robustness")]
     EXT_VertexAttributeRobustness,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_format_pack.html>
+    /// [`VK_ARM_format_pack`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_format_pack.html>)
     ///
     /// # About
     /// Device level.
@@ -4929,7 +4937,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_format_pack")]
     ARM_FormatPack,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_fragment_density_map_layered.html>
+    /// [`VK_VALVE_fragment_density_map_layered`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_fragment_density_map_layered.html>)
     ///
     /// # About
     /// Device level.
@@ -4940,7 +4948,7 @@ pub enum Extension {
     /// - Extension [`EXT_FragmentDensityMap`](Extension::EXT_FragmentDensityMap)
     #[doc(alias = "VK_VALVE_fragment_density_map_layered")]
     VALVE_FragmentDensityMapLayered,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_present_metering.html>
+    /// [`VK_NV_present_metering`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_present_metering.html>)
     ///
     /// # About
     /// Device level.
@@ -4951,7 +4959,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_present_metering")]
     NV_PresentMetering,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_multisampled_render_to_swapchain.html>
+    /// [`VK_EXT_multisampled_render_to_swapchain`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_multisampled_render_to_swapchain.html>)
     ///
     /// # About
     /// Device level.
@@ -4962,7 +4970,7 @@ pub enum Extension {
     /// - Extension [`EXT_MultisampledRenderToSingleSampled`](Extension::EXT_MultisampledRenderToSingleSampled)
     #[doc(alias = "VK_EXT_multisampled_render_to_swapchain")]
     EXT_MultisampledRenderToSwapchain,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_fragment_density_map_offset.html>
+    /// [`VK_EXT_fragment_density_map_offset`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_fragment_density_map_offset.html>)
     ///
     /// # About
     /// Device level.
@@ -4975,7 +4983,7 @@ pub enum Extension {
     /// - Version 1.3 with appropriate features OR Extension [`KHR_DynamicRendering`](Extension::KHR_DynamicRendering)
     #[doc(alias = "VK_EXT_fragment_density_map_offset")]
     EXT_FragmentDensityMapOffset,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_zero_initialize_device_memory.html>
+    /// [`VK_EXT_zero_initialize_device_memory`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_zero_initialize_device_memory.html>)
     ///
     /// # About
     /// Device level.
@@ -4986,7 +4994,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_zero_initialize_device_memory")]
     EXT_ZeroInitializeDeviceMemory,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_64bit_indexing.html>
+    /// [`VK_EXT_shader_64bit_indexing`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_64bit_indexing.html>)
     ///
     /// # About
     /// Device level.
@@ -4997,7 +5005,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_64bit_indexing")]
     EXT_Shader64BitIndexing,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_custom_resolve.html>
+    /// [`VK_EXT_custom_resolve`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_custom_resolve.html>)
     ///
     /// # About
     /// Device level.
@@ -5008,7 +5016,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_custom_resolve")]
     EXT_CustomResolve,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_data_graph_model.html>
+    /// [`VK_QCOM_data_graph_model`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_data_graph_model.html>)
     ///
     /// # About
     /// Device level.
@@ -5017,7 +5025,7 @@ pub enum Extension {
     /// This extension requires extension [`ARM_DataGraph`](Extension::ARM_DataGraph).
     #[doc(alias = "VK_QCOM_data_graph_model")]
     QCOM_DataGraphModel,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_data_graph_optical_flow.html>
+    /// [`VK_ARM_data_graph_optical_flow`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_data_graph_optical_flow.html>)
     ///
     /// # About
     /// Device level.
@@ -5026,7 +5034,7 @@ pub enum Extension {
     /// This extension requires extension [`ARM_DataGraph`](Extension::ARM_DataGraph).
     #[doc(alias = "VK_ARM_data_graph_optical_flow")]
     ARM_DataGraphOpticalFlow,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_long_vector.html>
+    /// [`VK_EXT_shader_long_vector`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_long_vector.html>)
     ///
     /// # About
     /// Device level.
@@ -5035,7 +5043,7 @@ pub enum Extension {
     /// This extension requires at least version 1.2.
     #[doc(alias = "VK_EXT_shader_long_vector")]
     EXT_ShaderLongVector,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_SEC_pipeline_cache_incremental_mode.html>
+    /// [`VK_SEC_pipeline_cache_incremental_mode`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_SEC_pipeline_cache_incremental_mode.html>)
     ///
     /// # About
     /// Device level.
@@ -5046,7 +5054,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_SEC_pipeline_cache_incremental_mode")]
     SEC_PipelineCacheIncrementalMode,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_uniform_buffer_unsized_array.html>
+    /// [`VK_EXT_shader_uniform_buffer_unsized_array`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_uniform_buffer_unsized_array.html>)
     ///
     /// # About
     /// Device level.
@@ -5057,7 +5065,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_uniform_buffer_unsized_array")]
     EXT_ShaderUniformBufferUnsizedArray,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_compute_occupancy_priority.html>
+    /// [`VK_NV_compute_occupancy_priority`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_compute_occupancy_priority.html>)
     ///
     /// # About
     /// Device level.
@@ -5068,7 +5076,9 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_compute_occupancy_priority")]
     NV_ComputeOccupancyPriority,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMDX_multi_level_acceleration_structure.html>
+    /// [`VK_AMDX_multi_level_acceleration_structure`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_AMDX_multi_level_acceleration_structure.html>)
+    ///
+    /// > **WARNING**: This is a provisional (_beta_) extension in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
     /// # About
     /// Device level.
@@ -5079,7 +5089,7 @@ pub enum Extension {
     /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5) OR Version 1.4 with appropriate features
     #[doc(alias = "VK_AMDX_multi_level_acceleration_structure")]
     AMDX_MultiLevelAccelerationStructure,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_cooperative_matrix_maintenance1.html>
+    /// [`VK_EXT_cooperative_matrix_maintenance1`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_cooperative_matrix_maintenance1.html>)
     ///
     /// # About
     /// Device level.
@@ -5088,7 +5098,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_CooperativeMatrix`](Extension::KHR_CooperativeMatrix).
     #[doc(alias = "VK_EXT_cooperative_matrix_maintenance1")]
     EXT_CooperativeMatrixMaintenance1,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_subgroup_partitioned.html>
+    /// [`VK_EXT_shader_subgroup_partitioned`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_subgroup_partitioned.html>)
     ///
     /// # About
     /// Device level.
@@ -5099,7 +5109,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_subgroup_partitioned")]
     EXT_ShaderSubgroupPartitioned,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_SEC_ubm_surface.html>
+    /// [`VK_SEC_ubm_surface`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_SEC_ubm_surface.html>)
     ///
     /// # About
     /// Instance level.
@@ -5108,7 +5118,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_Surface`](Extension::KHR_Surface).
     #[doc(alias = "VK_SEC_ubm_surface")]
     SEC_UbmSurface,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_internal_handle.html>
+    /// [`VK_NV_internal_handle`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_internal_handle.html>)
     ///
     /// # About
     /// Device level.
@@ -5119,13 +5129,13 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_internal_handle")]
     NV_InternalHandle,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_cooperative_matrix_layouts.html>
+    /// [`VK_ARM_cooperative_matrix_layouts`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_cooperative_matrix_layouts.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_ARM_cooperative_matrix_layouts")]
     ARM_CooperativeMatrixLayouts,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_ocp_microscaling_types.html>
+    /// [`VK_EXT_shader_ocp_microscaling_types`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_ocp_microscaling_types.html>)
     ///
     /// # About
     /// Device level.
@@ -5136,7 +5146,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_ocp_microscaling_types")]
     EXT_ShaderOcpMicroscalingTypes,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_shader_mixed_float_dot_product.html>
+    /// [`VK_VALVE_shader_mixed_float_dot_product`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_shader_mixed_float_dot_product.html>)
     ///
     /// # About
     /// Device level.
@@ -5147,13 +5157,13 @@ pub enum Extension {
     /// - Extension [`KHR_ShaderFloat16Int8`](Extension::KHR_ShaderFloat16Int8) OR Version 1.2 with appropriate features
     #[doc(alias = "VK_VALVE_shader_mixed_float_dot_product")]
     VALVE_ShaderMixedFloatDotProduct,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_SEC_throttle_hint.html>
+    /// [`VK_SEC_throttle_hint`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_SEC_throttle_hint.html>)
     ///
     /// # About
     /// Device level.
     #[doc(alias = "VK_SEC_throttle_hint")]
     SEC_ThrottleHint,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_data_graph_neural_accelerator_statistics.html>
+    /// [`VK_ARM_data_graph_neural_accelerator_statistics`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_ARM_data_graph_neural_accelerator_statistics.html>)
     ///
     /// # About
     /// Device level.
@@ -5164,7 +5174,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_ARM_data_graph_neural_accelerator_statistics")]
     ARM_DataGraphNeuralAcceleratorStatistics,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_external_semaphore_drm_syncobj.html>
+    /// [`VK_EXT_external_semaphore_drm_syncobj`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_external_semaphore_drm_syncobj.html>)
     ///
     /// # About
     /// Device level.
@@ -5175,7 +5185,7 @@ pub enum Extension {
     /// - Extension [`KHR_TimelineSemaphore`](Extension::KHR_TimelineSemaphore)
     #[doc(alias = "VK_EXT_external_semaphore_drm_syncobj")]
     EXT_ExternalSemaphoreDrmSyncobj,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_primitive_restart_index.html>
+    /// [`VK_EXT_primitive_restart_index`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_primitive_restart_index.html>)
     ///
     /// # About
     /// Device level.
@@ -5187,7 +5197,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_primitive_restart_index")]
     EXT_PrimitiveRestartIndex,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_vertex_address_binding_unrestricted.html>
+    /// [`VK_EXT_vertex_address_binding_unrestricted`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_vertex_address_binding_unrestricted.html>)
     ///
     /// # About
     /// Device level.
@@ -5196,7 +5206,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands).
     #[doc(alias = "VK_EXT_vertex_address_binding_unrestricted")]
     EXT_VertexAddressBindingUnrestricted,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_tiling_control.html>
+    /// [`VK_EXT_image_tiling_control`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_tiling_control.html>)
     ///
     /// # About
     /// Device level.
@@ -5207,7 +5217,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_image_tiling_control")]
     EXT_ImageTilingControl,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_cooperative_matrix_decode_vector.html>
+    /// [`VK_NV_cooperative_matrix_decode_vector`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_cooperative_matrix_decode_vector.html>)
     ///
     /// # About
     /// Device level.
@@ -5216,7 +5226,7 @@ pub enum Extension {
     /// This extension requires extension [`NV_CooperativeMatrix2`](Extension::NV_CooperativeMatrix2).
     #[doc(alias = "VK_NV_cooperative_matrix_decode_vector")]
     NV_CooperativeMatrixDecodeVector,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_cooperative_vector.html>
+    /// [`VK_EXT_cooperative_vector`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_cooperative_vector.html>)
     ///
     /// # About
     /// Device level.
@@ -5227,7 +5237,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_EXT_cooperative_vector")]
     EXT_CooperativeVector,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_early_and_late_fragment_tests.html>
+    /// [`VK_EXT_shader_early_and_late_fragment_tests`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_early_and_late_fragment_tests.html>)
     ///
     /// # About
     /// Device level.
@@ -5238,7 +5248,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_EXT_shader_early_and_late_fragment_tests")]
     EXT_ShaderEarlyAndLateFragmentTests,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_private_data_base_handle.html>
+    /// [`VK_NV_private_data_base_handle`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_private_data_base_handle.html>)
     ///
     /// # About
     /// Device level.
@@ -5249,7 +5259,7 @@ pub enum Extension {
     /// - Extension [`EXT_PrivateData`](Extension::EXT_PrivateData)
     #[doc(alias = "VK_NV_private_data_base_handle")]
     NV_PrivateDataBaseHandle,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_INTEL_device_info.html>
+    /// [`VK_INTEL_device_info`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_INTEL_device_info.html>)
     ///
     /// # About
     /// Device level.
@@ -5260,7 +5270,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_INTEL_device_info")]
     INTEL_DeviceInfo,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_buffer_device_address_allocation_alignment.html>
+    /// [`VK_VALVE_buffer_device_address_allocation_alignment`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_VALVE_buffer_device_address_allocation_alignment.html>)
     ///
     /// # About
     /// Device level.
@@ -5272,7 +5282,7 @@ pub enum Extension {
     /// - Version 1.2 with appropriate features
     #[doc(alias = "VK_VALVE_buffer_device_address_allocation_alignment")]
     VALVE_BufferDeviceAddressAllocationAlignment,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ycbcr_image_mipmaps.html>
+    /// [`VK_NV_ycbcr_image_mipmaps`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_ycbcr_image_mipmaps.html>)
     ///
     /// # About
     /// Device level.
@@ -5283,7 +5293,7 @@ pub enum Extension {
     /// - Version 1.1 with appropriate features
     #[doc(alias = "VK_NV_ycbcr_image_mipmaps")]
     NV_YcbcrImageMipmaps,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_video_encode_downsampled_pictures.html>
+    /// [`VK_NV_video_encode_downsampled_pictures`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_video_encode_downsampled_pictures.html>)
     ///
     /// # About
     /// Device level.
@@ -5292,7 +5302,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue).
     #[doc(alias = "VK_NV_video_encode_downsampled_pictures")]
     NV_VideoEncodeDownsampledPictures,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_video_encode_rate_limited_quantization_map.html>
+    /// [`VK_NV_video_encode_rate_limited_quantization_map`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_video_encode_rate_limited_quantization_map.html>)
     ///
     /// # About
     /// Device level.
@@ -5301,7 +5311,7 @@ pub enum Extension {
     /// This extension requires extension [`KHR_VideoEncodeQuantizationMap`](Extension::KHR_VideoEncodeQuantizationMap).
     #[doc(alias = "VK_NV_video_encode_rate_limited_quantization_map")]
     NV_VideoEncodeRateLimitedQuantizationMap,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_hdr_smpte_st_209450_metadata.html>
+    /// [`VK_GOOGLE_hdr_smpte_st_209450_metadata`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_hdr_smpte_st_209450_metadata.html>)
     ///
     /// # About
     /// Device level.
@@ -5314,7 +5324,7 @@ pub enum Extension {
     /// - Extension [`EXT_HdrMetadata`](Extension::EXT_HdrMetadata)
     #[doc(alias = "VK_GOOGLE_hdr_smpte_st_209450_metadata")]
     GOOGLE_HdrSmpteSt209450Metadata,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_acceleration_structure.html>
+    /// [`VK_KHR_acceleration_structure`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_acceleration_structure.html>)
     ///
     /// # About
     /// Device level.
@@ -5325,7 +5335,7 @@ pub enum Extension {
     /// - Extension [`KHR_DeferredHostOperations`](Extension::KHR_DeferredHostOperations)
     #[doc(alias = "VK_KHR_acceleration_structure")]
     KHR_AccelerationStructure,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_ray_tracing_pipeline.html>
+    /// [`VK_KHR_ray_tracing_pipeline`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_ray_tracing_pipeline.html>)
     ///
     /// # About
     /// Device level.
@@ -5336,7 +5346,7 @@ pub enum Extension {
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
     #[doc(alias = "VK_KHR_ray_tracing_pipeline")]
     KHR_RayTracingPipeline,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_ray_query.html>
+    /// [`VK_KHR_ray_query`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_ray_query.html>)
     ///
     /// # About
     /// Device level.
@@ -5347,7 +5357,7 @@ pub enum Extension {
     /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
     #[doc(alias = "VK_KHR_ray_query")]
     KHR_RayQuery,
-    /// <https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_mesh_shader.html>
+    /// [`VK_EXT_mesh_shader`](<https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_mesh_shader.html>)
     ///
     /// # About
     /// Device level.
@@ -30579,6 +30589,8 @@ pub enum AccelerationStructureBuildTypeKHR {
 
 /// [`VkDisplacementMicromapFormatNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplacementMicromapFormatNV.html)
 ///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -30594,6 +30606,8 @@ pub enum AccelerationStructureBuildTypeKHR {
 #[repr(i32)]
 pub enum DisplacementMicromapFormatNV {
     #[default]
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -30603,6 +30617,8 @@ pub enum DisplacementMicromapFormatNV {
     ///
     #[doc(alias = "VK_DISPLACEMENT_MICROMAP_FORMAT_64_TRIANGLES_64_BYTES_NV")]
     _64_TRIANGLES_64_BYTES_NV = 1,
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -30612,6 +30628,8 @@ pub enum DisplacementMicromapFormatNV {
     ///
     #[doc(alias = "VK_DISPLACEMENT_MICROMAP_FORMAT_256_TRIANGLES_128_BYTES_NV")]
     _256_TRIANGLES_128_BYTES_NV = 2,
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -31131,6 +31149,8 @@ pub enum AntiLagStageAMD {
 
 /// [`VkCompressedTriangleFormatAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCompressedTriangleFormatAMDX.html)
 ///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`AMDX_DenseGeometryFormat`](Extension::AMDX_DenseGeometryFormat)
@@ -31143,6 +31163,8 @@ pub enum AntiLagStageAMD {
 #[repr(i32)]
 pub enum CompressedTriangleFormatAMDX {
     #[default]
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_DenseGeometryFormat`](Extension::AMDX_DenseGeometryFormat)

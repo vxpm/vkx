@@ -32490,6 +32490,8 @@ unsafe impl Extendable for GpaSessionCreateInfoAMD {
 
 /// [`VkPhysicalDeviceShaderEnqueueFeaturesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderEnqueueFeaturesAMDX.html)
 ///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -32530,6 +32532,8 @@ unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderEnqueueFeat
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderEnqueueFeaturesAMDX {}
 
 /// [`VkPhysicalDeviceShaderEnqueuePropertiesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderEnqueuePropertiesAMDX.html)
+///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32582,6 +32586,8 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderEnqueuePr
 
 /// [`VkExecutionGraphPipelineScratchSizeAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExecutionGraphPipelineScratchSizeAMDX.html)
 ///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -32618,6 +32624,8 @@ unsafe impl Extendable for ExecutionGraphPipelineScratchSizeAMDX {
 }
 
 /// [`VkExecutionGraphPipelineCreateInfoAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExecutionGraphPipelineCreateInfoAMDX.html)
+///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32676,6 +32684,8 @@ unsafe impl Extends<PipelineCreateInfoKHR> for ExecutionGraphPipelineCreateInfoA
 
 /// [`VkDeviceOrHostAddressConstAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceOrHostAddressConstAMDX.html)
 ///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -32705,6 +32715,8 @@ impl Default for DeviceOrHostAddressConstAMDX {
 }
 
 /// [`VkDispatchGraphInfoAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchGraphInfoAMDX.html)
+///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32738,6 +32750,8 @@ impl Default for DispatchGraphInfoAMDX {
 
 /// [`VkDispatchGraphCountInfoAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchGraphCountInfoAMDX.html)
 ///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -32767,6 +32781,8 @@ impl Default for DispatchGraphCountInfoAMDX {
 }
 
 /// [`VkPipelineShaderStageNodeCreateInfoAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageNodeCreateInfoAMDX.html)
+///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40859,6 +40875,8 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderSplitBarr
 
 /// [`VkCudaModuleCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaModuleCreateInfoNV.html)
 ///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -40893,6 +40911,8 @@ unsafe impl Extendable for CudaModuleCreateInfoNV {
 }
 
 /// [`VkCudaFunctionCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaFunctionCreateInfoNV.html)
+///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40929,6 +40949,8 @@ unsafe impl Extendable for CudaFunctionCreateInfoNV {
 }
 
 /// [`VkCudaLaunchInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaLaunchInfoNV.html)
+///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40987,6 +41009,8 @@ unsafe impl Extendable for CudaLaunchInfoNV {
 
 /// [`VkPhysicalDeviceCudaKernelLaunchFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCudaKernelLaunchFeaturesNV.html)
 ///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -41025,6 +41049,8 @@ unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCudaKernelLaunchF
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCudaKernelLaunchFeaturesNV {}
 
 /// [`VkPhysicalDeviceCudaKernelLaunchPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCudaKernelLaunchPropertiesNV.html)
+///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46561,6 +46587,8 @@ unsafe impl Extends<AccelerationStructureDenseGeometryFormatTrianglesDataAMDX>
 
 /// [`VkPhysicalDeviceDisplacementMicromapFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDisplacementMicromapFeaturesNV.html)
 ///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -46601,6 +46629,8 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDisplacementMicromapFeat
 
 /// [`VkPhysicalDeviceDisplacementMicromapPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDisplacementMicromapPropertiesNV.html)
 ///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -46640,6 +46670,8 @@ unsafe impl Extendable for PhysicalDeviceDisplacementMicromapPropertiesNV {
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceDisplacementMicromapPropertiesNV {}
 
 /// [`VkAccelerationStructureTrianglesDisplacementMicromapNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTrianglesDisplacementMicromapNV.html)
+///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51121,6 +51153,8 @@ unsafe impl Extendable for AntiLagDataAMD {
 
 /// [`VkPhysicalDeviceDenseGeometryFormatFeaturesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDenseGeometryFormatFeaturesAMDX.html)
 ///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`AMDX_DenseGeometryFormat`](Extension::AMDX_DenseGeometryFormat)
@@ -51159,6 +51193,8 @@ unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDenseGeometryForm
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDenseGeometryFormatFeaturesAMDX {}
 
 /// [`VkAccelerationStructureDenseGeometryFormatTrianglesDataAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureDenseGeometryFormatTrianglesDataAMDX.html)
+///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59638,6 +59674,8 @@ unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceComputeOccupancyP
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceComputeOccupancyPriorityFeaturesNV {}
 
 /// [`VkPhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX.html)
+///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:

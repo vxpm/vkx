@@ -1,6 +1,8 @@
 head_rev := `git rev-parse HEAD`
 
-generate: && semver
+update: generate semver
+
+generate: 
     # upgrade vulkan-object
     uv sync --directory generator --upgrade
     # run the generator

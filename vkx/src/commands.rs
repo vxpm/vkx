@@ -20391,6 +20391,8 @@ pub type FnCreateExecutionGraphPipelinesAMDX = unsafe extern "C" fn(
 impl Device {
     /// [`vkCreateExecutionGraphPipelinesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateExecutionGraphPipelinesAMDX.html)
     ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -20447,6 +20449,8 @@ pub type FnGetExecutionGraphPipelineScratchSizeAMDX = unsafe extern "C" fn(
 impl Device {
     /// [`vkGetExecutionGraphPipelineScratchSizeAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExecutionGraphPipelineScratchSizeAMDX.html)
     ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -20488,6 +20492,8 @@ pub type FnGetExecutionGraphPipelineNodeIndexAMDX = unsafe extern "C" fn(
 impl Device {
     /// [`vkGetExecutionGraphPipelineNodeIndexAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExecutionGraphPipelineNodeIndexAMDX.html)
     ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -20525,6 +20531,8 @@ pub type FnCmdInitializeGraphScratchMemoryAMDX =
     unsafe extern "C" fn(CommandBufferHandle, Pipeline, DeviceAddress, DeviceSize);
 impl CommandBuffer {
     /// [`vkCmdInitializeGraphScratchMemoryAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdInitializeGraphScratchMemoryAMDX.html)
+    ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20573,6 +20581,8 @@ pub type FnCmdDispatchGraphAMDX = unsafe extern "C" fn(
 impl CommandBuffer {
     /// [`vkCmdDispatchGraphAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphAMDX.html)
     ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -20618,6 +20628,8 @@ pub type FnCmdDispatchGraphIndirectAMDX = unsafe extern "C" fn(
 impl CommandBuffer {
     /// [`vkCmdDispatchGraphIndirectAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphIndirectAMDX.html)
     ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -20658,6 +20670,8 @@ pub type FnCmdDispatchGraphIndirectCountAMDX =
     unsafe extern "C" fn(CommandBufferHandle, DeviceAddress, DeviceSize, DeviceAddress);
 impl CommandBuffer {
     /// [`vkCmdDispatchGraphIndirectCountAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphIndirectCountAMDX.html)
+    ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25206,6 +25220,8 @@ pub type FnCreateCudaModuleNV = unsafe extern "C" fn(
 impl Device {
     /// [`vkCreateCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCudaModuleNV.html)
     ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -25250,6 +25266,8 @@ pub type FnGetCudaModuleCacheNV =
     unsafe extern "C" fn(DeviceHandle, CudaModuleNV, *mut usize, *mut c_void) -> ResultCode;
 impl Device {
     /// [`vkGetCudaModuleCacheNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCudaModuleCacheNV.html)
+    ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25303,6 +25321,8 @@ pub type FnCreateCudaFunctionNV = unsafe extern "C" fn(
 impl Device {
     /// [`vkCreateCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCudaFunctionNV.html)
     ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -25348,6 +25368,8 @@ pub type FnDestroyCudaModuleNV =
 impl Device {
     /// [`vkDestroyCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCudaModuleNV.html)
     ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -25378,6 +25400,8 @@ pub type FnDestroyCudaFunctionNV =
 impl Device {
     /// [`vkDestroyCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCudaFunctionNV.html)
     ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -25407,6 +25431,8 @@ pub type FnCmdCudaLaunchKernelNV =
     unsafe extern "C" fn(CommandBufferHandle, *const CudaLaunchInfoNV);
 impl CommandBuffer {
     /// [`vkCmdCudaLaunchKernelNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCudaLaunchKernelNV.html)
+    ///
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:

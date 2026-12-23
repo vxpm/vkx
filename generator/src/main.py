@@ -243,8 +243,19 @@ class Context:
         out.writeln("///")
 
     def requirements_doc_header(
-        self, out: CodeWriter, version: vkobj.Version | None, extensions: list[str]
+        self,
+        out: CodeWriter,
+        version: vkobj.Version | None,
+        extensions: list[str],
+        protect: str | None,
     ):
+        if protect == "VK_ENABLE_BETA_EXTENSIONS":
+            out.writeln(
+                "/// > **WARNING**: This is a provisional (_beta_) item in the specification and may "
+                + "change in ways that break backwards compatibility. No semver guarantees are provided."
+            )
+            out.writeln("///")
+
         if len(extensions) > 0 or version is not None:
             out.writeln("/// # Requirements")
             out.writeln("/// This requires _at least_ one of the following:")
@@ -446,7 +457,7 @@ class Context:
 
         # docs
         self.vulkan_doc_header(out, x.name, x.videoStdHeader is not None)
-        self.requirements_doc_header(out, x.version, x.extensions)
+        self.requirements_doc_header(out, x.version, x.extensions, x.protect)
         self.returned_only_doc_header(out, x.returnedOnly)
 
         if not x.union and len(x.extends) > 0:
@@ -593,7 +604,7 @@ class Context:
 
         # docs
         self.vulkan_doc_header(out, x.name)
-        self.requirements_doc_header(out, None, x.extensions)
+        self.requirements_doc_header(out, None, x.extensions, x.protect)
 
         out.writeln("/// # About")
         if x.dispatchable:
@@ -671,7 +682,7 @@ class Context:
 
         # docs
         self.vulkan_doc_header(out, x.name, x.videoStdHeader is not None)
-        self.requirements_doc_header(out, None, x.extensions)
+        self.requirements_doc_header(out, None, x.extensions, x.protect)
         self.returned_only_doc_header(out, x.returnedOnly)
 
         # definition
@@ -694,7 +705,7 @@ class Context:
                 out.writeln("#[default]")
                 first_variant = False
 
-            self.requirements_doc_header(out, None, variant.extensions)
+            self.requirements_doc_header(out, None, variant.extensions, x.protect)
             out.writeln(f'#[doc(alias = "{variant.name}")]')
             out.writeln(f"{name} = {variant.value},")
 
@@ -737,7 +748,7 @@ class Context:
 
         # docs
         self.vulkan_doc_header(out, x.name)
-        self.requirements_doc_header(out, None, x.extensions)
+        self.requirements_doc_header(out, None, x.extensions, x.protect)
         self.returned_only_doc_header(out, x.returnedOnly)
 
         # definition
@@ -760,7 +771,7 @@ class Context:
             for alias in flag.aliases:
                 flag_aliases.append((name, alias))
 
-            self.requirements_doc_header(out, None, flag.extensions)
+            self.requirements_doc_header(out, None, flag.extensions, x.protect)
             out.writeln(f'#[doc(alias = "{flag.name}")]')
 
             if first_flag:
@@ -803,7 +814,7 @@ class Context:
 
             for flag in set_consts:
                 name = names.flag_variant(flag.name, flag_prefix)
-                self.requirements_doc_header(out, None, flag.extensions)
+                self.requirements_doc_header(out, None, flag.extensions, x.protect)
                 out.writeln(f'#[doc(alias = "{flag.name}")]')
                 out.writeln(f"pub const {name}: FlagSet<Self> = FlagSet({flag.value});")
 
@@ -813,7 +824,7 @@ class Context:
         # flag set
         flag_set = self.vk.flags[x.flagName]
         self.vulkan_doc_header(out, flag_set.name)
-        self.requirements_doc_header(out, None, flag_set.extensions)
+        self.requirements_doc_header(out, None, flag_set.extensions, x.protect)
         self.returned_only_doc_header(out, flag_set.returnedOnly)
         out.writeln(f'#[doc(alias = "{x.flagName}")]')
         out.writeln(f"pub type {flag_set_name} = FlagSet<{flag_enum_name}>;")
@@ -835,7 +846,7 @@ class Context:
 
         # docs
         self.vulkan_doc_header(out, x.name)
-        self.requirements_doc_header(out, None, x.extensions)
+        self.requirements_doc_header(out, None, x.extensions, x.protect)
         self.returned_only_doc_header(out, x.returnedOnly)
 
         # definition
@@ -1003,7 +1014,7 @@ class Context:
 
             # docs
             self.vulkan_doc_header(out, x.name)
-            self.requirements_doc_header(out, x.version, x.extensions)
+            self.requirements_doc_header(out, x.version, x.extensions, x.protect)
             self.command_doc_header(out, x)
 
             # definition
@@ -1048,7 +1059,7 @@ class Context:
 
             # docs
             self.vulkan_doc_header(out, x.name)
-            self.requirements_doc_header(out, x.version, x.extensions)
+            self.requirements_doc_header(out, x.version, x.extensions, x.protect)
             self.command_doc_header(out, x)
 
             # definition
@@ -1118,7 +1129,7 @@ class Context:
                 value = f"Ok(SuccessCode::{name})"
                 out = success
 
-            self.requirements_doc_header(out, None, variant.extensions)
+            self.requirements_doc_header(out, None, variant.extensions, variant.protect)
             out.writeln(f'#[doc(alias = "{variant.name}")]')
             out.writeln(f"{name} = {variant.value},")
             split.writeln(f"Self::{result_code_name} => {value},")
@@ -1152,9 +1163,16 @@ class Context:
             name = names.extension(ext.name)
 
             out.writeln(
-                f"/// <https://docs.vulkan.org/refpages/latest/refpages/source/{ext.name}.html>"
+                f"/// [`{ext.name}`](<https://docs.vulkan.org/refpages/latest/refpages/source/{ext.name}.html>)"
             )
             out.writeln("///")
+
+            if ext.protect == "VK_ENABLE_BETA_EXTENSIONS":
+                out.writeln(
+                    "/// > **WARNING**: This is a provisional (_beta_) extension in the specification and may "
+                    + "change in ways that break backwards compatibility. No semver guarantees are provided."
+                )
+                out.writeln("///")
 
             out.writeln("/// # About")
             if ext.instance:

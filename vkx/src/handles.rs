@@ -1175,6 +1175,8 @@ impl std::fmt::Debug for IndirectCommandsLayoutNV {
 
 /// [`VkCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaModuleNV.html)
 ///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+///
 /// # Requirements
 /// This requires _at least_ one of the following:
 /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -1202,6 +1204,8 @@ impl std::fmt::Debug for CudaModuleNV {
 }
 
 /// [`VkCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaFunctionNV.html)
+///
+/// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
