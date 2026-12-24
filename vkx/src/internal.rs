@@ -591,3 +591,17 @@ macro_rules! __vkx_internal_flags {
         }
     };
 }
+
+/// Hacky workaround for comparing two function pointers within an option.
+#[inline(always)]
+pub(crate) fn compare_fn_ptr_hack<T>(
+    a: Option<T>,
+    b: Option<T>,
+    cmp: impl FnOnce(T, T) -> bool,
+) -> bool {
+    match (a, b) {
+        (Some(a), Some(b)) => cmp(a, b),
+        (None, None) => true,
+        _ => false,
+    }
+}

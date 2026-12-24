@@ -524,6 +524,7 @@ class Context:
 
         # default impl
         if x.union:
+            # HACK: always uses the first field
             field_name = names.struct_field(x.members[0].name)
             out.writeln(f"impl Default for {type_name} {{")
             out.indent()
@@ -563,6 +564,51 @@ class Context:
 
             out.deindent()
             out.writeln("}")
+            out.deindent()
+            out.writeln("}")
+            out.deindent()
+            out.writeln("}")
+
+        # partialeq impl
+        if not x.union:
+            out.writeln(f"impl PartialEq for {type_name}")
+            out.writeln("where")
+            out.indent()
+
+            checked_types: set[str] = set()
+            for member in x.members:
+                type = self.ty_parser.parse(member.fullType)
+                type_str = str(type)
+
+                if type_str in checked_types:
+                    continue
+
+                checked_types.add(type_str)
+                out.writeln(f"for <'hack> {type_str}: PartialEq,")
+
+            out.deindent()
+            out.writeln("{")
+            out.indent()
+            out.writeln("fn eq(&self, other: &Self) -> bool {")
+            out.indent()
+
+            first_member = True
+            for member in x.members:
+                field_name = names.struct_field(member.name)
+
+                if first_member:
+                    first_member = False
+                else:
+                    out.write("&& ")
+
+                # HACK: work around function pointer comparisons
+                if field_name.startswith("pfn_"):
+                    out.writeln(
+                        f"crate::internal::compare_fn_ptr_hack(self.{field_name}, other.{field_name}, |a, b| std::ptr::fn_addr_eq(a, b))"
+                    )
+                else:
+                    out.writeln(f"self.{field_name} == other.{field_name}")
+
             out.deindent()
             out.writeln("}")
             out.deindent()
