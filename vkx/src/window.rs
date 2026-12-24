@@ -173,11 +173,8 @@ pub unsafe fn queue_family_supports_presentation(
             let visual_id = cfg_select! {
                 all(unix, not(any(target_os = "macos", target_os = "ios"))) => {{
                     let xlib = get_xlib().ok_or(Error::FailedToLoadXlib)?;
-
                     let visual = (xlib.XDefaultVisual)(dpy.cast(), display.screen);
-                    let visual_id = (xlib.XVisualIDFromVisual)(visual);
-
-                    visual_id
+                    (xlib.XVisualIDFromVisual)(visual)
                 }}
                 _ => 0,
             };

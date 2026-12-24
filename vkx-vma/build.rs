@@ -115,7 +115,7 @@ impl bindgen::callbacks::ParseCallbacks for ParseCallbacks {
     }
 
     fn process_comment(&self, comment: &str) -> Option<String> {
-        let comment = self.doc_link_regex.replace_all(&comment, "[`$item`]");
+        let comment = self.doc_link_regex.replace_all(comment, "[`$item`]");
         let comment = self.doc_variant_regex.replace_all(&comment, "`VMA_$item`");
         let comment = self.doc_code_regex.replace_all(&comment, "```");
         let comment = self.doc_params_regex.replace_all(&comment, "-");
