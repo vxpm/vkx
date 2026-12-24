@@ -264,8 +264,8 @@ impl crate::Extension {
     }
 }
 
-#[inline(always)]
 /// Helper function that creates a [`CStr`] from a slice of [`c_char`](std::ffi::c_char)s.
+#[inline(always)]
 pub fn chars_as_cstr(slice: &[std::ffi::c_char]) -> Option<&CStr> {
     CStr::from_bytes_until_nul(zerocopy::transmute_ref!(slice)).ok()
 }
@@ -590,6 +590,25 @@ macro_rules! __vkx_internal_flags {
             }
         }
     };
+}
+
+/// Component of an image [`Format`](crate::Format).
+#[non_exhaustive]
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum FormatComponent {
+    Red,
+    Green,
+    Blue,
+    Alpha,
+    Depth,
+    Stencil,
+}
+
+impl FormatComponent {
+    pub const R: Self = Self::Red;
+    pub const G: Self = Self::Green;
+    pub const B: Self = Self::Blue;
+    pub const A: Self = Self::Alpha;
 }
 
 /// Hacky workaround for comparing two function pointers within an option.

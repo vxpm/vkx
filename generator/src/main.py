@@ -67,6 +67,10 @@ use crate::internal::*;
 use crate::enums::*;
 """
 
+ENUMS_MODULE_PREFIX: str = """
+use crate::internal::FormatComponent;
+"""
+
 
 @dataclass
 class RequirementVersion:
@@ -714,6 +718,69 @@ class Context:
 
         return out.content
 
+    def generate_format_methods(self) -> str:
+        out = CodeWriter()
+        component_map = {
+            "R": "Red",
+            "G": "Green",
+            "B": "Blue",
+            "A": "Alpha",
+            "D": "Depth",
+            "S": "Stencil",
+        }
+
+        out.writeln("impl Format {")
+        out.indent()
+
+        # components
+        out.writeln("/// Returns the components this format has.")
+        out.writeln("pub fn components(self) -> &'static [FormatComponent] {")
+        out.indent()
+        out.writeln("match self {")
+        out.indent()
+
+        for format in self.vk.formats.values():
+            components = ",".join(
+                [
+                    f"FormatComponent::{component_map[component.type]}"
+                    for component in format.components
+                ]
+            )
+            variant_name = names.enum_variant("FORMAT", format.name)
+            out.writeln(f"Self::{variant_name} => &[{components}],")
+
+        out.writeln("_ => unreachable!()")
+        out.deindent()
+        out.writeln("}")
+        out.deindent()
+        out.writeln("}")
+
+        # planes
+        out.writeln(
+            "/// Returns how many planes this format has if it is multi planar."
+        )
+        out.writeln("pub fn plane_count(self) -> Option<u8> {")
+        out.indent()
+        out.writeln("match self {")
+        out.indent()
+
+        for format in self.vk.formats.values():
+            variant_name = names.enum_variant("FORMAT", format.name)
+            out.writeln(
+                f"Self::{variant_name} => {'None' if len(format.planes) == 0 else f'Some({len(format.planes)})'},"
+            )
+
+        out.writeln("_ => unreachable!()")
+        out.deindent()
+        out.writeln("}")
+        out.deindent()
+        out.writeln("}")
+
+        out.deindent()
+        out.writeln("}")
+
+        return out.content
+
     def generate_enum(self, x: vkobj.Enum) -> str:
         out = CodeWriter()
 
@@ -776,6 +843,10 @@ class Context:
 
             out.deindent()
             out.writeln("}")
+
+        if x.name == "VkFormat":
+            methods = self.generate_format_methods()
+            out.writeln(methods)
 
         return out.content
 
@@ -1531,7 +1602,9 @@ class Context:
         self.write_generated_to_module(
             "consts.rs", CONSTS_MODULE_PREFIX, self.reg.constants
         )
-        self.write_generated_to_module("enums.rs", custom_enums, self.reg.enums)
+        self.write_generated_to_module(
+            "enums.rs", ENUMS_MODULE_PREFIX + custom_enums, self.reg.enums
+        )
         self.write_generated_to_module("flags.rs", FLAGS_MODULE_PREFIX, self.reg.flags)
         self.write_generated_to_module(
             "fn_ptrs.rs", FN_PTRS_MODULE_PREFIX, self.reg.fnptrs
