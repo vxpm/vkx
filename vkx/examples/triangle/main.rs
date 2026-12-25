@@ -472,7 +472,7 @@ impl App {
         // color blend
         let color_blend_attachment = vkx::PipelineColorBlendAttachmentState {
             blend_enable: false.into(),
-            color_write_mask: vkx::ColorComponentFlags::full(),
+            color_write_mask: vkx::ColorComponentFlags::all(),
             ..Default::default()
         };
 

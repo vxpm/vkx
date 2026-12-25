@@ -800,13 +800,16 @@ class Context:
 
         # definition
         out.writeln(f'#[doc(alias = "{x.name}")]')
-        out.writeln("#[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]")
-        out.writeln("#[non_exhaustive]")
-        out.writeln(f"#[repr({repr_type})]")
-        out.writeln(f"pub enum {enum_name} {{")
+        out.writeln("#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]")
+        out.writeln("#[repr(transparent)]")
+        out.writeln(f"pub struct {enum_name}(pub {repr_type});")
+
+        # variants
+        out.writeln(f"impl {enum_name} {{")
         out.indent()
 
         first_variant = True
+        first_variant_name = None
         variant_aliases: list[tuple[str, str]] = []
         for variant in x.fields:
             name = names.enum_variant(variant_prefix, variant.name)
@@ -815,12 +818,12 @@ class Context:
                 variant_aliases.append((name, alias))
 
             if first_variant:
-                out.writeln("#[default]")
                 first_variant = False
+                first_variant_name = name
 
             self.requirements_doc_header(out, None, variant.extensions, x.protect)
             out.writeln(f'#[doc(alias = "{variant.name}")]')
-            out.writeln(f"{name} = {variant.value},")
+            out.writeln(f"pub const {name}: Self = Self({variant.value});")
 
         out.deindent()
         out.writeln("}")
@@ -843,6 +846,17 @@ class Context:
 
             out.deindent()
             out.writeln("}")
+
+        # default impl
+        out.writeln(f"impl Default for {enum_name} {{")
+        out.indent()
+        out.writeln("fn default() -> Self {")
+        out.indent()
+        out.writeln(f"Self::{first_variant_name}")
+        out.deindent()
+        out.writeln("}")
+        out.deindent()
+        out.writeln("}")
 
         if x.name == "VkFormat":
             methods = self.generate_format_methods()
@@ -1257,6 +1271,7 @@ class Context:
         error.deindent()
         error.writeln("}")
 
+        split.writeln("_ => Err(ErrorCode::UNKNOWN)")
         split.deindent()
         split.writeln("}")
         split.deindent()
