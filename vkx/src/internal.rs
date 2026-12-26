@@ -462,7 +462,7 @@ macro_rules! __vkx_internal_flags {
                 let mut set = f.debug_set();
 
                 $(
-                    if self.contains(Self::$variant) {
+                    if Self::$variant.size() == 1 && self.contains(Self::$variant) {
                         set.entry(&stringify!($variant));
                     }
                 )*
