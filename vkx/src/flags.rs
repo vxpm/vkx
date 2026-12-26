@@ -7,7 +7,6 @@ use crate::loader::*;
 use crate::platform::*;
 use std::ffi::{c_char, c_int, c_uint, c_void};
 
-use crate::FlagSet;
 use crate::enums::*;
 
 crate::__vkx_internal_flags! {
@@ -3398,40 +3397,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkPeerMemoryFeatureFlagBits")]
     #[doc(alias = "VkPeerMemoryFeatureFlags")]
     pub flags PeerMemoryFeatureFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PEER_MEMORY_FEATURE_COPY_SRC_BIT")]
         COPY_SRC = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PEER_MEMORY_FEATURE_COPY_DST_BIT")]
         COPY_DST = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PEER_MEMORY_FEATURE_GENERIC_SRC_BIT")]
         GENERIC_SRC = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PEER_MEMORY_FEATURE_GENERIC_DST_BIT")]
         GENERIC_DST = 8,
     }
@@ -3442,40 +3413,12 @@ crate::__vkx_internal_flags! {
 pub type PeerMemoryFeatureFlagsKHR = PeerMemoryFeatureFlags;
 /// Flag aliases.
 impl PeerMemoryFeatureFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PEER_MEMORY_FEATURE_COPY_SRC_BIT_KHR")]
     pub const COPY_SRC_KHR: Self = Self::COPY_SRC;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PEER_MEMORY_FEATURE_COPY_DST_BIT_KHR")]
     pub const COPY_DST_KHR: Self = Self::COPY_DST;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PEER_MEMORY_FEATURE_GENERIC_SRC_BIT_KHR")]
     pub const GENERIC_SRC_KHR: Self = Self::GENERIC_SRC;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PEER_MEMORY_FEATURE_GENERIC_DST_BIT_KHR")]
     pub const GENERIC_DST_KHR: Self = Self::GENERIC_DST;
 }
@@ -3493,13 +3436,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkMemoryAllocateFlagBits")]
     #[doc(alias = "VkMemoryAllocateFlags")]
     pub flags MemoryAllocateFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_MEMORY_ALLOCATE_DEVICE_MASK_BIT")]
         DEVICE_MASK = 1,
         /// # Requirements
@@ -3536,13 +3472,6 @@ crate::__vkx_internal_flags! {
 pub type MemoryAllocateFlagsKHR = MemoryAllocateFlags;
 /// Flag aliases.
 impl MemoryAllocateFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_MEMORY_ALLOCATE_DEVICE_MASK_BIT_KHR")]
     pub const DEVICE_MASK_KHR: Self = Self::DEVICE_MASK;
     /// # Requirements
@@ -3578,67 +3507,18 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkExternalMemoryHandleTypeFlagBits")]
     #[doc(alias = "VkExternalMemoryHandleTypeFlags")]
     pub flags ExternalMemoryHandleTypeFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_FD_BIT")]
         OPAQUE_FD = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_WIN32_BIT")]
         OPAQUE_WIN32 = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_WIN32_KMT_BIT")]
         OPAQUE_WIN32_KMT = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_D3D11_TEXTURE_BIT")]
         D3D11_TEXTURE = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_D3D11_TEXTURE_KMT_BIT")]
         D3D11_TEXTURE_KMT = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_D3D12_HEAP_BIT")]
         D3D12_HEAP = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_D3D12_RESOURCE_BIT")]
         D3D12_RESOURCE = 64,
         /// # Requirements
@@ -3737,67 +3617,18 @@ crate::__vkx_internal_flags! {
 pub type ExternalMemoryHandleTypeFlagsKHR = ExternalMemoryHandleTypeFlags;
 /// Flag aliases.
 impl ExternalMemoryHandleTypeFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_FD_BIT_KHR")]
     pub const OPAQUE_FD_KHR: Self = Self::OPAQUE_FD;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_WIN32_BIT_KHR")]
     pub const OPAQUE_WIN32_KHR: Self = Self::OPAQUE_WIN32;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_WIN32_KMT_BIT_KHR")]
     pub const OPAQUE_WIN32_KMT_KHR: Self = Self::OPAQUE_WIN32_KMT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_D3D11_TEXTURE_BIT_KHR")]
     pub const D3D11_TEXTURE_KHR: Self = Self::D3D11_TEXTURE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_D3D11_TEXTURE_KMT_BIT_KHR")]
     pub const D3D11_TEXTURE_KMT_KHR: Self = Self::D3D11_TEXTURE_KMT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_D3D12_HEAP_BIT_KHR")]
     pub const D3D12_HEAP_KHR: Self = Self::D3D12_HEAP;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_D3D12_RESOURCE_BIT_KHR")]
     pub const D3D12_RESOURCE_KHR: Self = Self::D3D12_RESOURCE;
 }
@@ -3817,31 +3648,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkExternalMemoryFeatureFlagBits")]
     #[doc(alias = "VkExternalMemoryFeatureFlags")]
     pub flags ExternalMemoryFeatureFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_FEATURE_DEDICATED_ONLY_BIT")]
         DEDICATED_ONLY = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_FEATURE_EXPORTABLE_BIT")]
         EXPORTABLE = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_FEATURE_IMPORTABLE_BIT")]
         IMPORTABLE = 4,
     }
@@ -3852,31 +3662,10 @@ crate::__vkx_internal_flags! {
 pub type ExternalMemoryFeatureFlagsKHR = ExternalMemoryFeatureFlags;
 /// Flag aliases.
 impl ExternalMemoryFeatureFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_MEMORY_FEATURE_DEDICATED_ONLY_BIT_KHR")]
     pub const DEDICATED_ONLY_KHR: Self = Self::DEDICATED_ONLY;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_MEMORY_FEATURE_EXPORTABLE_BIT_KHR")]
     pub const EXPORTABLE_KHR: Self = Self::EXPORTABLE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_MEMORY_FEATURE_IMPORTABLE_BIT_KHR")]
     pub const IMPORTABLE_KHR: Self = Self::IMPORTABLE;
 }
@@ -3894,40 +3683,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkExternalFenceHandleTypeFlagBits")]
     #[doc(alias = "VkExternalFenceHandleTypeFlags")]
     pub flags ExternalFenceHandleTypeFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_FENCE_HANDLE_TYPE_OPAQUE_FD_BIT")]
         OPAQUE_FD = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_FENCE_HANDLE_TYPE_OPAQUE_WIN32_BIT")]
         OPAQUE_WIN32 = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_FENCE_HANDLE_TYPE_OPAQUE_WIN32_KMT_BIT")]
         OPAQUE_WIN32_KMT = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_FENCE_HANDLE_TYPE_SYNC_FD_BIT")]
         SYNC_FD = 8,
     }
@@ -3938,40 +3699,12 @@ crate::__vkx_internal_flags! {
 pub type ExternalFenceHandleTypeFlagsKHR = ExternalFenceHandleTypeFlags;
 /// Flag aliases.
 impl ExternalFenceHandleTypeFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_FENCE_HANDLE_TYPE_OPAQUE_FD_BIT_KHR")]
     pub const OPAQUE_FD_KHR: Self = Self::OPAQUE_FD;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_FENCE_HANDLE_TYPE_OPAQUE_WIN32_BIT_KHR")]
     pub const OPAQUE_WIN32_KHR: Self = Self::OPAQUE_WIN32;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_FENCE_HANDLE_TYPE_OPAQUE_WIN32_KMT_BIT_KHR")]
     pub const OPAQUE_WIN32_KMT_KHR: Self = Self::OPAQUE_WIN32_KMT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_FENCE_HANDLE_TYPE_SYNC_FD_BIT_KHR")]
     pub const SYNC_FD_KHR: Self = Self::SYNC_FD;
 }
@@ -3991,22 +3724,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkExternalFenceFeatureFlagBits")]
     #[doc(alias = "VkExternalFenceFeatureFlags")]
     pub flags ExternalFenceFeatureFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_FENCE_FEATURE_EXPORTABLE_BIT")]
         EXPORTABLE = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_FENCE_FEATURE_IMPORTABLE_BIT")]
         IMPORTABLE = 2,
     }
@@ -4017,22 +3736,8 @@ crate::__vkx_internal_flags! {
 pub type ExternalFenceFeatureFlagsKHR = ExternalFenceFeatureFlags;
 /// Flag aliases.
 impl ExternalFenceFeatureFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_FENCE_FEATURE_EXPORTABLE_BIT_KHR")]
     pub const EXPORTABLE_KHR: Self = Self::EXPORTABLE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalFenceCapabilities`](Extension::KHR_ExternalFenceCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_FENCE_FEATURE_IMPORTABLE_BIT_KHR")]
     pub const IMPORTABLE_KHR: Self = Self::IMPORTABLE;
 }
@@ -4050,13 +3755,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkFenceImportFlagBits")]
     #[doc(alias = "VkFenceImportFlags")]
     pub flags FenceImportFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalFence`](Extension::KHR_ExternalFence)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FENCE_IMPORT_TEMPORARY_BIT")]
         TEMPORARY = 1,
     }
@@ -4067,13 +3765,6 @@ crate::__vkx_internal_flags! {
 pub type FenceImportFlagsKHR = FenceImportFlags;
 /// Flag aliases.
 impl FenceImportFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalFence`](Extension::KHR_ExternalFence)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FENCE_IMPORT_TEMPORARY_BIT_KHR")]
     pub const TEMPORARY_KHR: Self = Self::TEMPORARY;
 }
@@ -4091,13 +3782,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkSemaphoreImportFlagBits")]
     #[doc(alias = "VkSemaphoreImportFlags")]
     pub flags SemaphoreImportFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalSemaphore`](Extension::KHR_ExternalSemaphore)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SEMAPHORE_IMPORT_TEMPORARY_BIT")]
         TEMPORARY = 1,
     }
@@ -4108,13 +3792,6 @@ crate::__vkx_internal_flags! {
 pub type SemaphoreImportFlagsKHR = SemaphoreImportFlags;
 /// Flag aliases.
 impl SemaphoreImportFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalSemaphore`](Extension::KHR_ExternalSemaphore)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SEMAPHORE_IMPORT_TEMPORARY_BIT_KHR")]
     pub const TEMPORARY_KHR: Self = Self::TEMPORARY;
 }
@@ -4132,49 +3809,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkExternalSemaphoreHandleTypeFlagBits")]
     #[doc(alias = "VkExternalSemaphoreHandleTypeFlags")]
     pub flags ExternalSemaphoreHandleTypeFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_OPAQUE_FD_BIT")]
         OPAQUE_FD = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_OPAQUE_WIN32_BIT")]
         OPAQUE_WIN32 = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_OPAQUE_WIN32_KMT_BIT")]
         OPAQUE_WIN32_KMT = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_D3D12_FENCE_BIT")]
         D3D12_FENCE = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_SYNC_FD_BIT")]
         SYNC_FD = 16,
         /// # Requirements
@@ -4201,58 +3843,16 @@ crate::__vkx_internal_flags! {
 pub type ExternalSemaphoreHandleTypeFlagsKHR = ExternalSemaphoreHandleTypeFlags;
 /// Flag aliases.
 impl ExternalSemaphoreHandleTypeFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_OPAQUE_FD_BIT_KHR")]
     pub const OPAQUE_FD_KHR: Self = Self::OPAQUE_FD;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_OPAQUE_WIN32_BIT_KHR")]
     pub const OPAQUE_WIN32_KHR: Self = Self::OPAQUE_WIN32;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_OPAQUE_WIN32_KMT_BIT_KHR")]
     pub const OPAQUE_WIN32_KMT_KHR: Self = Self::OPAQUE_WIN32_KMT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_D3D11_FENCE_BIT")]
     pub const D3D11_FENCE: Self = Self::D3D12_FENCE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_D3D12_FENCE_BIT_KHR")]
     pub const D3D12_FENCE_KHR: Self = Self::D3D12_FENCE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_SEMAPHORE_HANDLE_TYPE_SYNC_FD_BIT_KHR")]
     pub const SYNC_FD_KHR: Self = Self::SYNC_FD;
 }
@@ -4272,22 +3872,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkExternalSemaphoreFeatureFlagBits")]
     #[doc(alias = "VkExternalSemaphoreFeatureFlags")]
     pub flags ExternalSemaphoreFeatureFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_SEMAPHORE_FEATURE_EXPORTABLE_BIT")]
         EXPORTABLE = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_SEMAPHORE_FEATURE_IMPORTABLE_BIT")]
         IMPORTABLE = 2,
     }
@@ -4298,22 +3884,8 @@ crate::__vkx_internal_flags! {
 pub type ExternalSemaphoreFeatureFlagsKHR = ExternalSemaphoreFeatureFlags;
 /// Flag aliases.
 impl ExternalSemaphoreFeatureFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_SEMAPHORE_FEATURE_EXPORTABLE_BIT_KHR")]
     pub const EXPORTABLE_KHR: Self = Self::EXPORTABLE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_ExternalSemaphoreCapabilities`](Extension::KHR_ExternalSemaphoreCapabilities)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_EXTERNAL_SEMAPHORE_FEATURE_IMPORTABLE_BIT_KHR")]
     pub const IMPORTABLE_KHR: Self = Self::IMPORTABLE;
 }
@@ -4331,49 +3903,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkResolveModeFlagBits")]
     #[doc(alias = "VkResolveModeFlags")]
     pub flags ResolveModeFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.2 with appropriate features
-        /// - Extension [`KHR_DepthStencilResolve`](Extension::KHR_DepthStencilResolve)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RESOLVE_MODE_NONE")]
         NONE = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.2 with appropriate features
-        /// - Extension [`KHR_DepthStencilResolve`](Extension::KHR_DepthStencilResolve)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RESOLVE_MODE_SAMPLE_ZERO_BIT")]
         SAMPLE_ZERO = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.2 with appropriate features
-        /// - Extension [`KHR_DepthStencilResolve`](Extension::KHR_DepthStencilResolve)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RESOLVE_MODE_AVERAGE_BIT")]
         AVERAGE = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.2 with appropriate features
-        /// - Extension [`KHR_DepthStencilResolve`](Extension::KHR_DepthStencilResolve)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RESOLVE_MODE_MIN_BIT")]
         MIN = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.2 with appropriate features
-        /// - Extension [`KHR_DepthStencilResolve`](Extension::KHR_DepthStencilResolve)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RESOLVE_MODE_MAX_BIT")]
         MAX = 8,
         /// # Requirements
@@ -4400,49 +3937,14 @@ crate::__vkx_internal_flags! {
 pub type ResolveModeFlagsKHR = ResolveModeFlags;
 /// Flag aliases.
 impl ResolveModeFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DepthStencilResolve`](Extension::KHR_DepthStencilResolve)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RESOLVE_MODE_NONE_KHR")]
     pub const NONE_KHR: Self = Self::NONE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DepthStencilResolve`](Extension::KHR_DepthStencilResolve)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RESOLVE_MODE_SAMPLE_ZERO_BIT_KHR")]
     pub const SAMPLE_ZERO_KHR: Self = Self::SAMPLE_ZERO;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DepthStencilResolve`](Extension::KHR_DepthStencilResolve)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RESOLVE_MODE_AVERAGE_BIT_KHR")]
     pub const AVERAGE_KHR: Self = Self::AVERAGE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DepthStencilResolve`](Extension::KHR_DepthStencilResolve)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RESOLVE_MODE_MIN_BIT_KHR")]
     pub const MIN_KHR: Self = Self::MIN;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DepthStencilResolve`](Extension::KHR_DepthStencilResolve)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RESOLVE_MODE_MAX_BIT_KHR")]
     pub const MAX_KHR: Self = Self::MAX;
 }
@@ -4460,13 +3962,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkSemaphoreWaitFlagBits")]
     #[doc(alias = "VkSemaphoreWaitFlags")]
     pub flags SemaphoreWaitFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.2 with appropriate features
-        /// - Extension [`KHR_TimelineSemaphore`](Extension::KHR_TimelineSemaphore)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SEMAPHORE_WAIT_ANY_BIT")]
         ANY = 1,
     }
@@ -4477,13 +3972,6 @@ crate::__vkx_internal_flags! {
 pub type SemaphoreWaitFlagsKHR = SemaphoreWaitFlags;
 /// Flag aliases.
 impl SemaphoreWaitFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_TimelineSemaphore`](Extension::KHR_TimelineSemaphore)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SEMAPHORE_WAIT_ANY_BIT_KHR")]
     pub const ANY_KHR: Self = Self::ANY;
 }
@@ -4501,40 +3989,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDescriptorBindingFlagBits")]
     #[doc(alias = "VkDescriptorBindingFlags")]
     pub flags DescriptorBindingFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.2 with appropriate features
-        /// - Extension [`EXT_DescriptorIndexing`](Extension::EXT_DescriptorIndexing)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DESCRIPTOR_BINDING_UPDATE_AFTER_BIND_BIT")]
         UPDATE_AFTER_BIND = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.2 with appropriate features
-        /// - Extension [`EXT_DescriptorIndexing`](Extension::EXT_DescriptorIndexing)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DESCRIPTOR_BINDING_UPDATE_UNUSED_WHILE_PENDING_BIT")]
         UPDATE_UNUSED_WHILE_PENDING = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.2 with appropriate features
-        /// - Extension [`EXT_DescriptorIndexing`](Extension::EXT_DescriptorIndexing)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DESCRIPTOR_BINDING_PARTIALLY_BOUND_BIT")]
         PARTIALLY_BOUND = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.2 with appropriate features
-        /// - Extension [`EXT_DescriptorIndexing`](Extension::EXT_DescriptorIndexing)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DESCRIPTOR_BINDING_VARIABLE_DESCRIPTOR_COUNT_BIT")]
         VARIABLE_DESCRIPTOR_COUNT = 8,
     }
@@ -4545,40 +4005,12 @@ crate::__vkx_internal_flags! {
 pub type DescriptorBindingFlagsEXT = DescriptorBindingFlags;
 /// Flag aliases.
 impl DescriptorBindingFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`EXT_DescriptorIndexing`](Extension::EXT_DescriptorIndexing)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_BINDING_UPDATE_AFTER_BIND_BIT_EXT")]
     pub const UPDATE_AFTER_BIND_EXT: Self = Self::UPDATE_AFTER_BIND;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`EXT_DescriptorIndexing`](Extension::EXT_DescriptorIndexing)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_BINDING_UPDATE_UNUSED_WHILE_PENDING_BIT_EXT")]
     pub const UPDATE_UNUSED_WHILE_PENDING_EXT: Self = Self::UPDATE_UNUSED_WHILE_PENDING;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`EXT_DescriptorIndexing`](Extension::EXT_DescriptorIndexing)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_BINDING_PARTIALLY_BOUND_BIT_EXT")]
     pub const PARTIALLY_BOUND_EXT: Self = Self::PARTIALLY_BOUND;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`EXT_DescriptorIndexing`](Extension::EXT_DescriptorIndexing)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_BINDING_VARIABLE_DESCRIPTOR_COUNT_BIT_EXT")]
     pub const VARIABLE_DESCRIPTOR_COUNT_EXT: Self = Self::VARIABLE_DESCRIPTOR_COUNT;
 }
@@ -4598,67 +4030,18 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkToolPurposeFlagBits")]
     #[doc(alias = "VkToolPurposeFlags")]
     pub flags ToolPurposeFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`EXT_ToolingInfo`](Extension::EXT_ToolingInfo)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TOOL_PURPOSE_VALIDATION_BIT")]
         VALIDATION = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`EXT_ToolingInfo`](Extension::EXT_ToolingInfo)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TOOL_PURPOSE_PROFILING_BIT")]
         PROFILING = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`EXT_ToolingInfo`](Extension::EXT_ToolingInfo)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TOOL_PURPOSE_TRACING_BIT")]
         TRACING = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`EXT_ToolingInfo`](Extension::EXT_ToolingInfo)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TOOL_PURPOSE_ADDITIONAL_FEATURES_BIT")]
         ADDITIONAL_FEATURES = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`EXT_ToolingInfo`](Extension::EXT_ToolingInfo)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TOOL_PURPOSE_MODIFYING_FEATURES_BIT")]
         MODIFYING_FEATURES = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`EXT_ToolingInfo`](Extension::EXT_ToolingInfo)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TOOL_PURPOSE_DEBUG_REPORTING_BIT_EXT")]
         DEBUG_REPORTING_EXT = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`EXT_ToolingInfo`](Extension::EXT_ToolingInfo)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TOOL_PURPOSE_DEBUG_MARKERS_BIT_EXT")]
         DEBUG_MARKERS_EXT = 64,
     }
@@ -4669,49 +4052,14 @@ crate::__vkx_internal_flags! {
 pub type ToolPurposeFlagsEXT = ToolPurposeFlags;
 /// Flag aliases.
 impl ToolPurposeFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`EXT_ToolingInfo`](Extension::EXT_ToolingInfo)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TOOL_PURPOSE_VALIDATION_BIT_EXT")]
     pub const VALIDATION_EXT: Self = Self::VALIDATION;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`EXT_ToolingInfo`](Extension::EXT_ToolingInfo)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TOOL_PURPOSE_PROFILING_BIT_EXT")]
     pub const PROFILING_EXT: Self = Self::PROFILING;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`EXT_ToolingInfo`](Extension::EXT_ToolingInfo)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TOOL_PURPOSE_TRACING_BIT_EXT")]
     pub const TRACING_EXT: Self = Self::TRACING;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`EXT_ToolingInfo`](Extension::EXT_ToolingInfo)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TOOL_PURPOSE_ADDITIONAL_FEATURES_BIT_EXT")]
     pub const ADDITIONAL_FEATURES_EXT: Self = Self::ADDITIONAL_FEATURES;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`EXT_ToolingInfo`](Extension::EXT_ToolingInfo)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TOOL_PURPOSE_MODIFYING_FEATURES_BIT_EXT")]
     pub const MODIFYING_FEATURES_EXT: Self = Self::MODIFYING_FEATURES;
 }
@@ -4757,229 +4105,54 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkPipelineStageFlagBits2")]
     #[doc(alias = "VkPipelineStageFlags2")]
     pub flags PipelineStageFlags2: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_NONE")]
         NONE = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_TOP_OF_PIPE_BIT")]
         TOP_OF_PIPE = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_DRAW_INDIRECT_BIT")]
         DRAW_INDIRECT = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_VERTEX_INPUT_BIT")]
         VERTEX_INPUT = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_VERTEX_SHADER_BIT")]
         VERTEX_SHADER = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_TESSELLATION_CONTROL_SHADER_BIT")]
         TESSELLATION_CONTROL_SHADER = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_TESSELLATION_EVALUATION_SHADER_BIT")]
         TESSELLATION_EVALUATION_SHADER = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_GEOMETRY_SHADER_BIT")]
         GEOMETRY_SHADER = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_FRAGMENT_SHADER_BIT")]
         FRAGMENT_SHADER = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_EARLY_FRAGMENT_TESTS_BIT")]
         EARLY_FRAGMENT_TESTS = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_LATE_FRAGMENT_TESTS_BIT")]
         LATE_FRAGMENT_TESTS = 512,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_COLOR_ATTACHMENT_OUTPUT_BIT")]
         COLOR_ATTACHMENT_OUTPUT = 1024,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_COMPUTE_SHADER_BIT")]
         COMPUTE_SHADER = 2048,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_ALL_TRANSFER_BIT")]
         ALL_TRANSFER = 4096,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_BOTTOM_OF_PIPE_BIT")]
         BOTTOM_OF_PIPE = 8192,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_HOST_BIT")]
         HOST = 16384,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_ALL_GRAPHICS_BIT")]
         ALL_GRAPHICS = 32768,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_ALL_COMMANDS_BIT")]
         ALL_COMMANDS = 65536,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_COPY_BIT")]
         COPY = 4294967296,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_RESOLVE_BIT")]
         RESOLVE = 8589934592,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_BLIT_BIT")]
         BLIT = 17179869184,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_CLEAR_BIT")]
         CLEAR = 34359738368,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_INDEX_INPUT_BIT")]
         INDEX_INPUT = 68719476736,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_VERTEX_ATTRIBUTE_INPUT_BIT")]
         VERTEX_ATTRIBUTE_INPUT = 137438953472,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_PRE_RASTERIZATION_SHADERS_BIT")]
         PRE_RASTERIZATION_SHADERS = 274877906944,
         /// # Requirements
@@ -4998,85 +4171,22 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_VIDEO_ENCODE_BIT_KHR")]
         VIDEO_ENCODE_KHR = 134217728,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_TRANSFORM_FEEDBACK_BIT_EXT")]
         TRANSFORM_FEEDBACK_EXT = 16777216,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_CONDITIONAL_RENDERING_BIT_EXT")]
         CONDITIONAL_RENDERING_EXT = 262144,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_COMMAND_PREPROCESS_BIT_EXT")]
         COMMAND_PREPROCESS_EXT = 131072,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_FRAGMENT_SHADING_RATE_ATTACHMENT_BIT_KHR")]
         FRAGMENT_SHADING_RATE_ATTACHMENT_KHR = 4194304,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_ACCELERATION_STRUCTURE_BUILD_BIT_KHR")]
         ACCELERATION_STRUCTURE_BUILD_KHR = 33554432,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_RAY_TRACING_SHADER_BIT_KHR")]
         RAY_TRACING_SHADER_KHR = 2097152,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_FRAGMENT_DENSITY_PROCESS_BIT_EXT")]
         FRAGMENT_DENSITY_PROCESS_EXT = 8388608,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_TASK_SHADER_BIT_EXT")]
         TASK_SHADER_EXT = 524288,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_STAGE_2_MESH_SHADER_BIT_EXT")]
         MESH_SHADER_EXT = 1048576,
         /// # Requirements
@@ -5169,301 +4279,70 @@ crate::__vkx_internal_flags! {
 pub type PipelineStageFlags2KHR = PipelineStageFlags2;
 /// Flag aliases.
 impl PipelineStageFlags2 {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_NONE_KHR")]
     pub const NONE_KHR: Self = Self::NONE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_TOP_OF_PIPE_BIT_KHR")]
     pub const TOP_OF_PIPE_KHR: Self = Self::TOP_OF_PIPE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_DRAW_INDIRECT_BIT_KHR")]
     pub const DRAW_INDIRECT_KHR: Self = Self::DRAW_INDIRECT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_VERTEX_INPUT_BIT_KHR")]
     pub const VERTEX_INPUT_KHR: Self = Self::VERTEX_INPUT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_VERTEX_SHADER_BIT_KHR")]
     pub const VERTEX_SHADER_KHR: Self = Self::VERTEX_SHADER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_TESSELLATION_CONTROL_SHADER_BIT_KHR")]
     pub const TESSELLATION_CONTROL_SHADER_KHR: Self = Self::TESSELLATION_CONTROL_SHADER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_TESSELLATION_EVALUATION_SHADER_BIT_KHR")]
     pub const TESSELLATION_EVALUATION_SHADER_KHR: Self = Self::TESSELLATION_EVALUATION_SHADER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_GEOMETRY_SHADER_BIT_KHR")]
     pub const GEOMETRY_SHADER_KHR: Self = Self::GEOMETRY_SHADER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_FRAGMENT_SHADER_BIT_KHR")]
     pub const FRAGMENT_SHADER_KHR: Self = Self::FRAGMENT_SHADER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_EARLY_FRAGMENT_TESTS_BIT_KHR")]
     pub const EARLY_FRAGMENT_TESTS_KHR: Self = Self::EARLY_FRAGMENT_TESTS;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_LATE_FRAGMENT_TESTS_BIT_KHR")]
     pub const LATE_FRAGMENT_TESTS_KHR: Self = Self::LATE_FRAGMENT_TESTS;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_COLOR_ATTACHMENT_OUTPUT_BIT_KHR")]
     pub const COLOR_ATTACHMENT_OUTPUT_KHR: Self = Self::COLOR_ATTACHMENT_OUTPUT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_COMPUTE_SHADER_BIT_KHR")]
     pub const COMPUTE_SHADER_KHR: Self = Self::COMPUTE_SHADER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_TRANSFER_BIT")]
     pub const TRANSFER: Self = Self::ALL_TRANSFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_ALL_TRANSFER_BIT_KHR")]
     pub const ALL_TRANSFER_KHR: Self = Self::ALL_TRANSFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_TRANSFER_BIT_KHR")]
     pub const TRANSFER_KHR: Self = Self::ALL_TRANSFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_BOTTOM_OF_PIPE_BIT_KHR")]
     pub const BOTTOM_OF_PIPE_KHR: Self = Self::BOTTOM_OF_PIPE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_HOST_BIT_KHR")]
     pub const HOST_KHR: Self = Self::HOST;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_ALL_GRAPHICS_BIT_KHR")]
     pub const ALL_GRAPHICS_KHR: Self = Self::ALL_GRAPHICS;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_ALL_COMMANDS_BIT_KHR")]
     pub const ALL_COMMANDS_KHR: Self = Self::ALL_COMMANDS;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_COPY_BIT_KHR")]
     pub const COPY_KHR: Self = Self::COPY;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_RESOLVE_BIT_KHR")]
     pub const RESOLVE_KHR: Self = Self::RESOLVE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_BLIT_BIT_KHR")]
     pub const BLIT_KHR: Self = Self::BLIT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_CLEAR_BIT_KHR")]
     pub const CLEAR_KHR: Self = Self::CLEAR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_INDEX_INPUT_BIT_KHR")]
     pub const INDEX_INPUT_KHR: Self = Self::INDEX_INPUT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_VERTEX_ATTRIBUTE_INPUT_BIT_KHR")]
     pub const VERTEX_ATTRIBUTE_INPUT_KHR: Self = Self::VERTEX_ATTRIBUTE_INPUT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_PRE_RASTERIZATION_SHADERS_BIT_KHR")]
     pub const PRE_RASTERIZATION_SHADERS_KHR: Self = Self::PRE_RASTERIZATION_SHADERS;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_COMMAND_PREPROCESS_BIT_NV")]
     pub const COMMAND_PREPROCESS_NV: Self = Self::COMMAND_PREPROCESS_EXT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_SHADING_RATE_IMAGE_BIT_NV")]
     pub const SHADING_RATE_IMAGE_NV: Self = Self::FRAGMENT_SHADING_RATE_ATTACHMENT_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_ACCELERATION_STRUCTURE_BUILD_BIT_NV")]
     pub const ACCELERATION_STRUCTURE_BUILD_NV: Self = Self::ACCELERATION_STRUCTURE_BUILD_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_RAY_TRACING_SHADER_BIT_NV")]
     pub const RAY_TRACING_SHADER_NV: Self = Self::RAY_TRACING_SHADER_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_TASK_SHADER_BIT_NV")]
     pub const TASK_SHADER_NV: Self = Self::TASK_SHADER_EXT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_STAGE_2_MESH_SHADER_BIT_NV")]
     pub const MESH_SHADER_NV: Self = Self::MESH_SHADER_EXT;
     /// # Requirements
@@ -5499,193 +4378,46 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkAccessFlagBits2")]
     #[doc(alias = "VkAccessFlags2")]
     pub flags AccessFlags2: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_NONE")]
         NONE = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_INDIRECT_COMMAND_READ_BIT")]
         INDIRECT_COMMAND_READ = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_INDEX_READ_BIT")]
         INDEX_READ = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_VERTEX_ATTRIBUTE_READ_BIT")]
         VERTEX_ATTRIBUTE_READ = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_UNIFORM_READ_BIT")]
         UNIFORM_READ = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_INPUT_ATTACHMENT_READ_BIT")]
         INPUT_ATTACHMENT_READ = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_SHADER_READ_BIT")]
         SHADER_READ = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_SHADER_WRITE_BIT")]
         SHADER_WRITE = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_COLOR_ATTACHMENT_READ_BIT")]
         COLOR_ATTACHMENT_READ = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_COLOR_ATTACHMENT_WRITE_BIT")]
         COLOR_ATTACHMENT_WRITE = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_DEPTH_STENCIL_ATTACHMENT_READ_BIT")]
         DEPTH_STENCIL_ATTACHMENT_READ = 512,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_DEPTH_STENCIL_ATTACHMENT_WRITE_BIT")]
         DEPTH_STENCIL_ATTACHMENT_WRITE = 1024,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_TRANSFER_READ_BIT")]
         TRANSFER_READ = 2048,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_TRANSFER_WRITE_BIT")]
         TRANSFER_WRITE = 4096,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_HOST_READ_BIT")]
         HOST_READ = 8192,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_HOST_WRITE_BIT")]
         HOST_WRITE = 16384,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_MEMORY_READ_BIT")]
         MEMORY_READ = 32768,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_MEMORY_WRITE_BIT")]
         MEMORY_WRITE = 65536,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_SHADER_SAMPLED_READ_BIT")]
         SHADER_SAMPLED_READ = 4294967296,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_SHADER_STORAGE_READ_BIT")]
         SHADER_STORAGE_READ = 8589934592,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_SHADER_STORAGE_WRITE_BIT")]
         SHADER_STORAGE_WRITE = 17179869184,
         /// # Requirements
@@ -5752,103 +4484,26 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_ACCESS_2_SHADER_TILE_ATTACHMENT_WRITE_BIT_QCOM")]
         SHADER_TILE_ATTACHMENT_WRITE_QCOM = 4503599627370496,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_TRANSFORM_FEEDBACK_WRITE_BIT_EXT")]
         TRANSFORM_FEEDBACK_WRITE_EXT = 33554432,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_TRANSFORM_FEEDBACK_COUNTER_READ_BIT_EXT")]
         TRANSFORM_FEEDBACK_COUNTER_READ_EXT = 67108864,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_TRANSFORM_FEEDBACK_COUNTER_WRITE_BIT_EXT")]
         TRANSFORM_FEEDBACK_COUNTER_WRITE_EXT = 134217728,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_CONDITIONAL_RENDERING_READ_BIT_EXT")]
         CONDITIONAL_RENDERING_READ_EXT = 1048576,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_COMMAND_PREPROCESS_READ_BIT_EXT")]
         COMMAND_PREPROCESS_READ_EXT = 131072,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_COMMAND_PREPROCESS_WRITE_BIT_EXT")]
         COMMAND_PREPROCESS_WRITE_EXT = 262144,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_FRAGMENT_SHADING_RATE_ATTACHMENT_READ_BIT_KHR")]
         FRAGMENT_SHADING_RATE_ATTACHMENT_READ_KHR = 8388608,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_ACCELERATION_STRUCTURE_READ_BIT_KHR")]
         ACCELERATION_STRUCTURE_READ_KHR = 2097152,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_ACCELERATION_STRUCTURE_WRITE_BIT_KHR")]
         ACCELERATION_STRUCTURE_WRITE_KHR = 4194304,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_FRAGMENT_DENSITY_MAP_READ_BIT_EXT")]
         FRAGMENT_DENSITY_MAP_READ_EXT = 16777216,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_2_COLOR_ATTACHMENT_READ_NONCOHERENT_BIT_EXT")]
         COLOR_ATTACHMENT_READ_NONCOHERENT_EXT = 524288,
         /// # Requirements
@@ -5950,238 +4605,56 @@ crate::__vkx_internal_flags! {
 pub type AccessFlags2KHR = AccessFlags2;
 /// Flag aliases.
 impl AccessFlags2 {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_NONE_KHR")]
     pub const NONE_KHR: Self = Self::NONE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_INDIRECT_COMMAND_READ_BIT_KHR")]
     pub const INDIRECT_COMMAND_READ_KHR: Self = Self::INDIRECT_COMMAND_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_INDEX_READ_BIT_KHR")]
     pub const INDEX_READ_KHR: Self = Self::INDEX_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_VERTEX_ATTRIBUTE_READ_BIT_KHR")]
     pub const VERTEX_ATTRIBUTE_READ_KHR: Self = Self::VERTEX_ATTRIBUTE_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_UNIFORM_READ_BIT_KHR")]
     pub const UNIFORM_READ_KHR: Self = Self::UNIFORM_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_INPUT_ATTACHMENT_READ_BIT_KHR")]
     pub const INPUT_ATTACHMENT_READ_KHR: Self = Self::INPUT_ATTACHMENT_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_SHADER_READ_BIT_KHR")]
     pub const SHADER_READ_KHR: Self = Self::SHADER_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_SHADER_WRITE_BIT_KHR")]
     pub const SHADER_WRITE_KHR: Self = Self::SHADER_WRITE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_COLOR_ATTACHMENT_READ_BIT_KHR")]
     pub const COLOR_ATTACHMENT_READ_KHR: Self = Self::COLOR_ATTACHMENT_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_COLOR_ATTACHMENT_WRITE_BIT_KHR")]
     pub const COLOR_ATTACHMENT_WRITE_KHR: Self = Self::COLOR_ATTACHMENT_WRITE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_DEPTH_STENCIL_ATTACHMENT_READ_BIT_KHR")]
     pub const DEPTH_STENCIL_ATTACHMENT_READ_KHR: Self = Self::DEPTH_STENCIL_ATTACHMENT_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_DEPTH_STENCIL_ATTACHMENT_WRITE_BIT_KHR")]
     pub const DEPTH_STENCIL_ATTACHMENT_WRITE_KHR: Self = Self::DEPTH_STENCIL_ATTACHMENT_WRITE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_TRANSFER_READ_BIT_KHR")]
     pub const TRANSFER_READ_KHR: Self = Self::TRANSFER_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_TRANSFER_WRITE_BIT_KHR")]
     pub const TRANSFER_WRITE_KHR: Self = Self::TRANSFER_WRITE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_HOST_READ_BIT_KHR")]
     pub const HOST_READ_KHR: Self = Self::HOST_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_HOST_WRITE_BIT_KHR")]
     pub const HOST_WRITE_KHR: Self = Self::HOST_WRITE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_MEMORY_READ_BIT_KHR")]
     pub const MEMORY_READ_KHR: Self = Self::MEMORY_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_MEMORY_WRITE_BIT_KHR")]
     pub const MEMORY_WRITE_KHR: Self = Self::MEMORY_WRITE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_SHADER_SAMPLED_READ_BIT_KHR")]
     pub const SHADER_SAMPLED_READ_KHR: Self = Self::SHADER_SAMPLED_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_SHADER_STORAGE_READ_BIT_KHR")]
     pub const SHADER_STORAGE_READ_KHR: Self = Self::SHADER_STORAGE_READ;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_SHADER_STORAGE_WRITE_BIT_KHR")]
     pub const SHADER_STORAGE_WRITE_KHR: Self = Self::SHADER_STORAGE_WRITE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_COMMAND_PREPROCESS_READ_BIT_NV")]
     pub const COMMAND_PREPROCESS_READ_NV: Self = Self::COMMAND_PREPROCESS_READ_EXT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_COMMAND_PREPROCESS_WRITE_BIT_NV")]
     pub const COMMAND_PREPROCESS_WRITE_NV: Self = Self::COMMAND_PREPROCESS_WRITE_EXT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_SHADING_RATE_IMAGE_READ_BIT_NV")]
     pub const SHADING_RATE_IMAGE_READ_NV: Self = Self::FRAGMENT_SHADING_RATE_ATTACHMENT_READ_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_ACCELERATION_STRUCTURE_READ_BIT_NV")]
     pub const ACCELERATION_STRUCTURE_READ_NV: Self = Self::ACCELERATION_STRUCTURE_READ_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCESS_2_ACCELERATION_STRUCTURE_WRITE_BIT_NV")]
     pub const ACCELERATION_STRUCTURE_WRITE_NV: Self = Self::ACCELERATION_STRUCTURE_WRITE_KHR;
 }
@@ -6199,13 +4672,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkSubmitFlagBits")]
     #[doc(alias = "VkSubmitFlags")]
     pub flags SubmitFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SUBMIT_PROTECTED_BIT")]
         PROTECTED = 1,
     }
@@ -6216,13 +4682,6 @@ crate::__vkx_internal_flags! {
 pub type SubmitFlagsKHR = SubmitFlags;
 /// Flag aliases.
 impl SubmitFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_Synchronization2`](Extension::KHR_Synchronization2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBMIT_PROTECTED_BIT_KHR")]
     pub const PROTECTED_KHR: Self = Self::PROTECTED;
 }
@@ -6242,247 +4701,58 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkFormatFeatureFlagBits2")]
     #[doc(alias = "VkFormatFeatureFlags2")]
     pub flags FormatFeatureFlags2: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_BIT")]
         SAMPLED_IMAGE = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_STORAGE_IMAGE_BIT")]
         STORAGE_IMAGE = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_STORAGE_IMAGE_ATOMIC_BIT")]
         STORAGE_IMAGE_ATOMIC = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_UNIFORM_TEXEL_BUFFER_BIT")]
         UNIFORM_TEXEL_BUFFER = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_STORAGE_TEXEL_BUFFER_BIT")]
         STORAGE_TEXEL_BUFFER = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_STORAGE_TEXEL_BUFFER_ATOMIC_BIT")]
         STORAGE_TEXEL_BUFFER_ATOMIC = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_VERTEX_BUFFER_BIT")]
         VERTEX_BUFFER = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_COLOR_ATTACHMENT_BIT")]
         COLOR_ATTACHMENT = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_COLOR_ATTACHMENT_BLEND_BIT")]
         COLOR_ATTACHMENT_BLEND = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_DEPTH_STENCIL_ATTACHMENT_BIT")]
         DEPTH_STENCIL_ATTACHMENT = 512,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_BLIT_SRC_BIT")]
         BLIT_SRC = 1024,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_BLIT_DST_BIT")]
         BLIT_DST = 2048,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_FILTER_LINEAR_BIT")]
         SAMPLED_IMAGE_FILTER_LINEAR = 4096,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_TRANSFER_SRC_BIT")]
         TRANSFER_SRC = 16384,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_TRANSFER_DST_BIT")]
         TRANSFER_DST = 32768,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_FILTER_MINMAX_BIT")]
         SAMPLED_IMAGE_FILTER_MINMAX = 65536,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_MIDPOINT_CHROMA_SAMPLES_BIT")]
         MIDPOINT_CHROMA_SAMPLES = 131072,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_YCBCR_CONVERSION_LINEAR_FILTER_BIT")]
         SAMPLED_IMAGE_YCBCR_CONVERSION_LINEAR_FILTER = 262144,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_YCBCR_CONVERSION_SEPARATE_RECONSTRUCTION_FILTER_BIT")]
         SAMPLED_IMAGE_YCBCR_CONVERSION_SEPARATE_RECONSTRUCTION_FILTER = 524288,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_YCBCR_CONVERSION_CHROMA_RECONSTRUCTION_EXPLICIT_BIT")]
         SAMPLED_IMAGE_YCBCR_CONVERSION_CHROMA_RECONSTRUCTION_EXPLICIT = 1048576,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_YCBCR_CONVERSION_CHROMA_RECONSTRUCTION_EXPLICIT_FORCEABLE_BIT")]
         SAMPLED_IMAGE_YCBCR_CONVERSION_CHROMA_RECONSTRUCTION_EXPLICIT_FORCEABLE = 2097152,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_DISJOINT_BIT")]
         DISJOINT = 4194304,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_COSITED_CHROMA_SAMPLES_BIT")]
         COSITED_CHROMA_SAMPLES = 8388608,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_STORAGE_READ_WITHOUT_FORMAT_BIT")]
         STORAGE_READ_WITHOUT_FORMAT = 2147483648,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_STORAGE_WRITE_WITHOUT_FORMAT_BIT")]
         STORAGE_WRITE_WITHOUT_FORMAT = 4294967296,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_DEPTH_COMPARISON_BIT")]
         SAMPLED_IMAGE_DEPTH_COMPARISON = 8589934592,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_FILTER_CUBIC_BIT")]
         SAMPLED_IMAGE_FILTER_CUBIC = 8192,
         /// # Requirements
@@ -6750,257 +5020,68 @@ crate::__vkx_internal_flags! {
 pub type FormatFeatureFlags2KHR = FormatFeatureFlags2;
 /// Flag aliases.
 impl FormatFeatureFlags2 {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_BIT_KHR")]
     pub const SAMPLED_IMAGE_KHR: Self = Self::SAMPLED_IMAGE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_STORAGE_IMAGE_BIT_KHR")]
     pub const STORAGE_IMAGE_KHR: Self = Self::STORAGE_IMAGE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_STORAGE_IMAGE_ATOMIC_BIT_KHR")]
     pub const STORAGE_IMAGE_ATOMIC_KHR: Self = Self::STORAGE_IMAGE_ATOMIC;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_UNIFORM_TEXEL_BUFFER_BIT_KHR")]
     pub const UNIFORM_TEXEL_BUFFER_KHR: Self = Self::UNIFORM_TEXEL_BUFFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_STORAGE_TEXEL_BUFFER_BIT_KHR")]
     pub const STORAGE_TEXEL_BUFFER_KHR: Self = Self::STORAGE_TEXEL_BUFFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_STORAGE_TEXEL_BUFFER_ATOMIC_BIT_KHR")]
     pub const STORAGE_TEXEL_BUFFER_ATOMIC_KHR: Self = Self::STORAGE_TEXEL_BUFFER_ATOMIC;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_VERTEX_BUFFER_BIT_KHR")]
     pub const VERTEX_BUFFER_KHR: Self = Self::VERTEX_BUFFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_COLOR_ATTACHMENT_BIT_KHR")]
     pub const COLOR_ATTACHMENT_KHR: Self = Self::COLOR_ATTACHMENT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_COLOR_ATTACHMENT_BLEND_BIT_KHR")]
     pub const COLOR_ATTACHMENT_BLEND_KHR: Self = Self::COLOR_ATTACHMENT_BLEND;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_DEPTH_STENCIL_ATTACHMENT_BIT_KHR")]
     pub const DEPTH_STENCIL_ATTACHMENT_KHR: Self = Self::DEPTH_STENCIL_ATTACHMENT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_BLIT_SRC_BIT_KHR")]
     pub const BLIT_SRC_KHR: Self = Self::BLIT_SRC;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_BLIT_DST_BIT_KHR")]
     pub const BLIT_DST_KHR: Self = Self::BLIT_DST;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_FILTER_LINEAR_BIT_KHR")]
     pub const SAMPLED_IMAGE_FILTER_LINEAR_KHR: Self = Self::SAMPLED_IMAGE_FILTER_LINEAR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_TRANSFER_SRC_BIT_KHR")]
     pub const TRANSFER_SRC_KHR: Self = Self::TRANSFER_SRC;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_TRANSFER_DST_BIT_KHR")]
     pub const TRANSFER_DST_KHR: Self = Self::TRANSFER_DST;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_FILTER_MINMAX_BIT_KHR")]
     pub const SAMPLED_IMAGE_FILTER_MINMAX_KHR: Self = Self::SAMPLED_IMAGE_FILTER_MINMAX;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_MIDPOINT_CHROMA_SAMPLES_BIT_KHR")]
     pub const MIDPOINT_CHROMA_SAMPLES_KHR: Self = Self::MIDPOINT_CHROMA_SAMPLES;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_YCBCR_CONVERSION_LINEAR_FILTER_BIT_KHR")]
     pub const SAMPLED_IMAGE_YCBCR_CONVERSION_LINEAR_FILTER_KHR: Self =
         Self::SAMPLED_IMAGE_YCBCR_CONVERSION_LINEAR_FILTER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(
         alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_YCBCR_CONVERSION_SEPARATE_RECONSTRUCTION_FILTER_BIT_KHR"
     )]
     pub const SAMPLED_IMAGE_YCBCR_CONVERSION_SEPARATE_RECONSTRUCTION_FILTER_KHR: Self =
         Self::SAMPLED_IMAGE_YCBCR_CONVERSION_SEPARATE_RECONSTRUCTION_FILTER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(
         alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_YCBCR_CONVERSION_CHROMA_RECONSTRUCTION_EXPLICIT_BIT_KHR"
     )]
     pub const SAMPLED_IMAGE_YCBCR_CONVERSION_CHROMA_RECONSTRUCTION_EXPLICIT_KHR: Self =
         Self::SAMPLED_IMAGE_YCBCR_CONVERSION_CHROMA_RECONSTRUCTION_EXPLICIT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(
         alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_YCBCR_CONVERSION_CHROMA_RECONSTRUCTION_EXPLICIT_FORCEABLE_BIT_KHR"
     )]
     pub const SAMPLED_IMAGE_YCBCR_CONVERSION_CHROMA_RECONSTRUCTION_EXPLICIT_FORCEABLE_KHR: Self =
         Self::SAMPLED_IMAGE_YCBCR_CONVERSION_CHROMA_RECONSTRUCTION_EXPLICIT_FORCEABLE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_DISJOINT_BIT_KHR")]
     pub const DISJOINT_KHR: Self = Self::DISJOINT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_COSITED_CHROMA_SAMPLES_BIT_KHR")]
     pub const COSITED_CHROMA_SAMPLES_KHR: Self = Self::COSITED_CHROMA_SAMPLES;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_STORAGE_READ_WITHOUT_FORMAT_BIT_KHR")]
     pub const STORAGE_READ_WITHOUT_FORMAT_KHR: Self = Self::STORAGE_READ_WITHOUT_FORMAT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_STORAGE_WRITE_WITHOUT_FORMAT_BIT_KHR")]
     pub const STORAGE_WRITE_WITHOUT_FORMAT_KHR: Self = Self::STORAGE_WRITE_WITHOUT_FORMAT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_DEPTH_COMPARISON_BIT_KHR")]
     pub const SAMPLED_IMAGE_DEPTH_COMPARISON_KHR: Self = Self::SAMPLED_IMAGE_DEPTH_COMPARISON;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_FormatFeatureFlags2`](Extension::KHR_FormatFeatureFlags2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FORMAT_FEATURE_2_SAMPLED_IMAGE_FILTER_CUBIC_BIT_EXT")]
     pub const SAMPLED_IMAGE_FILTER_CUBIC_EXT: Self = Self::SAMPLED_IMAGE_FILTER_CUBIC;
     /// # Requirements
@@ -7029,31 +5110,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkPipelineCreationFeedbackFlagBits")]
     #[doc(alias = "VkPipelineCreationFeedbackFlags")]
     pub flags PipelineCreationFeedbackFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`EXT_PipelineCreationFeedback`](Extension::EXT_PipelineCreationFeedback)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATION_FEEDBACK_VALID_BIT")]
         VALID = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`EXT_PipelineCreationFeedback`](Extension::EXT_PipelineCreationFeedback)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATION_FEEDBACK_APPLICATION_PIPELINE_CACHE_HIT_BIT")]
         APPLICATION_PIPELINE_CACHE_HIT = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`EXT_PipelineCreationFeedback`](Extension::EXT_PipelineCreationFeedback)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATION_FEEDBACK_BASE_PIPELINE_ACCELERATION_BIT")]
         BASE_PIPELINE_ACCELERATION = 4,
     }
@@ -7064,31 +5124,10 @@ crate::__vkx_internal_flags! {
 pub type PipelineCreationFeedbackFlagsEXT = PipelineCreationFeedbackFlags;
 /// Flag aliases.
 impl PipelineCreationFeedbackFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`EXT_PipelineCreationFeedback`](Extension::EXT_PipelineCreationFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_CREATION_FEEDBACK_VALID_BIT_EXT")]
     pub const VALID_EXT: Self = Self::VALID;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`EXT_PipelineCreationFeedback`](Extension::EXT_PipelineCreationFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_CREATION_FEEDBACK_APPLICATION_PIPELINE_CACHE_HIT_BIT_EXT")]
     pub const APPLICATION_PIPELINE_CACHE_HIT_EXT: Self = Self::APPLICATION_PIPELINE_CACHE_HIT;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`EXT_PipelineCreationFeedback`](Extension::EXT_PipelineCreationFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_CREATION_FEEDBACK_BASE_PIPELINE_ACCELERATION_BIT_EXT")]
     pub const BASE_PIPELINE_ACCELERATION_EXT: Self = Self::BASE_PIPELINE_ACCELERATION;
 }
@@ -7106,31 +5145,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkRenderingFlagBits")]
     #[doc(alias = "VkRenderingFlags")]
     pub flags RenderingFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_DynamicRendering`](Extension::KHR_DynamicRendering)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RENDERING_CONTENTS_SECONDARY_COMMAND_BUFFERS_BIT")]
         CONTENTS_SECONDARY_COMMAND_BUFFERS = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_DynamicRendering`](Extension::KHR_DynamicRendering)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RENDERING_SUSPENDING_BIT")]
         SUSPENDING = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.3 with appropriate features
-        /// - Extension [`KHR_DynamicRendering`](Extension::KHR_DynamicRendering)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RENDERING_RESUMING_BIT")]
         RESUMING = 4,
         /// # Requirements
@@ -7190,32 +5208,11 @@ crate::__vkx_internal_flags! {
 pub type RenderingFlagsKHR = RenderingFlags;
 /// Flag aliases.
 impl RenderingFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_DynamicRendering`](Extension::KHR_DynamicRendering)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RENDERING_CONTENTS_SECONDARY_COMMAND_BUFFERS_BIT_KHR")]
     pub const CONTENTS_SECONDARY_COMMAND_BUFFERS_KHR: Self =
         Self::CONTENTS_SECONDARY_COMMAND_BUFFERS;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_DynamicRendering`](Extension::KHR_DynamicRendering)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RENDERING_SUSPENDING_BIT_KHR")]
     pub const SUSPENDING_KHR: Self = Self::SUSPENDING;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.3 with appropriate features
-    /// - Extension [`KHR_DynamicRendering`](Extension::KHR_DynamicRendering)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RENDERING_RESUMING_BIT_KHR")]
     pub const RESUMING_KHR: Self = Self::RESUMING;
     /// # Requirements
@@ -7271,104 +5268,24 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkBufferUsageFlagBits2")]
     #[doc(alias = "VkBufferUsageFlags2")]
     pub flags BufferUsageFlags2: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_TRANSFER_SRC_BIT")]
         TRANSFER_SRC = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_TRANSFER_DST_BIT")]
         TRANSFER_DST = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_UNIFORM_TEXEL_BUFFER_BIT")]
         UNIFORM_TEXEL_BUFFER = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_STORAGE_TEXEL_BUFFER_BIT")]
         STORAGE_TEXEL_BUFFER = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_UNIFORM_BUFFER_BIT")]
         UNIFORM_BUFFER = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_STORAGE_BUFFER_BIT")]
         STORAGE_BUFFER = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_INDEX_BUFFER_BIT")]
         INDEX_BUFFER = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_VERTEX_BUFFER_BIT")]
         VERTEX_BUFFER = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_INDIRECT_BUFFER_BIT")]
         INDIRECT_BUFFER = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_SHADER_DEVICE_ADDRESS_BIT")]
         SHADER_DEVICE_ADDRESS = 131072,
         /// # Requirements
@@ -7389,7 +5306,6 @@ crate::__vkx_internal_flags! {
         DESCRIPTOR_HEAP_EXT = 268435456,
         /// # Requirements
         /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
         /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
         /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
         ///
@@ -7399,7 +5315,6 @@ crate::__vkx_internal_flags! {
         MICROMAP_BUILD_INPUT_READ_ONLY_EXT = 8388608,
         /// # Requirements
         /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
         /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
         /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
         ///
@@ -7407,134 +5322,30 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_BUFFER_USAGE_2_MICROMAP_STORAGE_BIT_EXT")]
         MICROMAP_STORAGE_EXT = 16777216,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_CONDITIONAL_RENDERING_BIT_EXT")]
         CONDITIONAL_RENDERING_EXT = 512,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_SHADER_BINDING_TABLE_BIT_KHR")]
         SHADER_BINDING_TABLE_KHR = 1024,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_TRANSFORM_FEEDBACK_BUFFER_BIT_EXT")]
         TRANSFORM_FEEDBACK_BUFFER_EXT = 2048,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_TRANSFORM_FEEDBACK_COUNTER_BUFFER_BIT_EXT")]
         TRANSFORM_FEEDBACK_COUNTER_BUFFER_EXT = 4096,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_VIDEO_DECODE_SRC_BIT_KHR")]
         VIDEO_DECODE_SRC_KHR = 8192,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_VIDEO_DECODE_DST_BIT_KHR")]
         VIDEO_DECODE_DST_KHR = 16384,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_VIDEO_ENCODE_DST_BIT_KHR")]
         VIDEO_ENCODE_DST_KHR = 32768,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_VIDEO_ENCODE_SRC_BIT_KHR")]
         VIDEO_ENCODE_SRC_KHR = 65536,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_ACCELERATION_STRUCTURE_BUILD_INPUT_READ_ONLY_BIT_KHR")]
         ACCELERATION_STRUCTURE_BUILD_INPUT_READ_ONLY_KHR = 524288,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_ACCELERATION_STRUCTURE_STORAGE_BIT_KHR")]
         ACCELERATION_STRUCTURE_STORAGE_KHR = 1048576,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_SAMPLER_DESCRIPTOR_BUFFER_BIT_EXT")]
         SAMPLER_DESCRIPTOR_BUFFER_EXT = 2097152,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_RESOURCE_DESCRIPTOR_BUFFER_BIT_EXT")]
         RESOURCE_DESCRIPTOR_BUFFER_EXT = 4194304,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUFFER_USAGE_2_PUSH_DESCRIPTORS_DESCRIPTOR_BUFFER_BIT_EXT")]
         PUSH_DESCRIPTORS_DESCRIPTOR_BUFFER_EXT = 67108864,
         /// # Requirements
@@ -7585,114 +5396,26 @@ crate::__vkx_internal_flags! {
 pub type BufferUsageFlags2KHR = BufferUsageFlags2;
 /// Flag aliases.
 impl BufferUsageFlags2 {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUFFER_USAGE_2_TRANSFER_SRC_BIT_KHR")]
     pub const TRANSFER_SRC_KHR: Self = Self::TRANSFER_SRC;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUFFER_USAGE_2_TRANSFER_DST_BIT_KHR")]
     pub const TRANSFER_DST_KHR: Self = Self::TRANSFER_DST;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUFFER_USAGE_2_UNIFORM_TEXEL_BUFFER_BIT_KHR")]
     pub const UNIFORM_TEXEL_BUFFER_KHR: Self = Self::UNIFORM_TEXEL_BUFFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUFFER_USAGE_2_STORAGE_TEXEL_BUFFER_BIT_KHR")]
     pub const STORAGE_TEXEL_BUFFER_KHR: Self = Self::STORAGE_TEXEL_BUFFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUFFER_USAGE_2_UNIFORM_BUFFER_BIT_KHR")]
     pub const UNIFORM_BUFFER_KHR: Self = Self::UNIFORM_BUFFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUFFER_USAGE_2_STORAGE_BUFFER_BIT_KHR")]
     pub const STORAGE_BUFFER_KHR: Self = Self::STORAGE_BUFFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUFFER_USAGE_2_INDEX_BUFFER_BIT_KHR")]
     pub const INDEX_BUFFER_KHR: Self = Self::INDEX_BUFFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUFFER_USAGE_2_VERTEX_BUFFER_BIT_KHR")]
     pub const VERTEX_BUFFER_KHR: Self = Self::VERTEX_BUFFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUFFER_USAGE_2_INDIRECT_BUFFER_BIT_KHR")]
     pub const INDIRECT_BUFFER_KHR: Self = Self::INDIRECT_BUFFER;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUFFER_USAGE_2_SHADER_DEVICE_ADDRESS_BIT_KHR")]
     pub const SHADER_DEVICE_ADDRESS_KHR: Self = Self::SHADER_DEVICE_ADDRESS;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUFFER_USAGE_2_RAY_TRACING_BIT_NV")]
     pub const RAY_TRACING_NV: Self = Self::SHADER_BINDING_TABLE_KHR;
 }
@@ -7710,13 +5433,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkHostImageCopyFlagBits")]
     #[doc(alias = "VkHostImageCopyFlags")]
     pub flags HostImageCopyFlags: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`EXT_HostImageCopy`](Extension::EXT_HostImageCopy)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_HOST_IMAGE_COPY_MEMCPY_BIT")]
         MEMCPY = 1,
     }
@@ -7727,13 +5443,6 @@ crate::__vkx_internal_flags! {
 pub type HostImageCopyFlagsEXT = HostImageCopyFlags;
 /// Flag aliases.
 impl HostImageCopyFlags {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`EXT_HostImageCopy`](Extension::EXT_HostImageCopy)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_HOST_IMAGE_COPY_MEMCPY_BIT_EXT")]
     pub const MEMCPY_EXT: Self = Self::MEMCPY;
 }
@@ -7752,92 +5461,22 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkPipelineCreateFlagBits2")]
     #[doc(alias = "VkPipelineCreateFlags2")]
     pub flags PipelineCreateFlags2: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_DISABLE_OPTIMIZATION_BIT")]
         DISABLE_OPTIMIZATION = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_ALLOW_DERIVATIVES_BIT")]
         ALLOW_DERIVATIVES = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_DERIVATIVE_BIT")]
         DERIVATIVE = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_VIEW_INDEX_FROM_DEVICE_INDEX_BIT")]
         VIEW_INDEX_FROM_DEVICE_INDEX = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_DISPATCH_BASE_BIT")]
         DISPATCH_BASE = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_FAIL_ON_PIPELINE_COMPILE_REQUIRED_BIT")]
         FAIL_ON_PIPELINE_COMPILE_REQUIRED = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_EARLY_RETURN_ON_FAILURE_BIT")]
         EARLY_RETURN_ON_FAILURE = 512,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_NO_PROTECTED_ACCESS_BIT")]
         NO_PROTECTED_ACCESS = 134217728,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_PROTECTED_ACCESS_ONLY_BIT")]
         PROTECTED_ACCESS_ONLY = 1073741824,
         /// # Requirements
@@ -7872,222 +5511,56 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_ENABLE_LEGACY_DITHERING_BIT_EXT")]
         ENABLE_LEGACY_DITHERING_EXT = 17179869184,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_DEFER_COMPILE_BIT_NV")]
         DEFER_COMPILE_NV = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_CAPTURE_STATISTICS_BIT_KHR")]
         CAPTURE_STATISTICS_KHR = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_CAPTURE_INTERNAL_REPRESENTATIONS_BIT_KHR")]
         CAPTURE_INTERNAL_REPRESENTATIONS_KHR = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_LINK_TIME_OPTIMIZATION_BIT_EXT")]
         LINK_TIME_OPTIMIZATION_EXT = 1024,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RETAIN_LINK_TIME_OPTIMIZATION_INFO_BIT_EXT")]
         RETAIN_LINK_TIME_OPTIMIZATION_INFO_EXT = 8388608,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_LIBRARY_BIT_KHR")]
         LIBRARY_KHR = 2048,
         /// # Requirements
         /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
         /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
         ///
         /// Note this list might not be exhaustive. For more information check vulkan documentation.
         ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RAY_TRACING_SKIP_TRIANGLES_BIT_KHR")]
         RAY_TRACING_SKIP_TRIANGLES_KHR = 4096,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RAY_TRACING_SKIP_AABBS_BIT_KHR")]
         RAY_TRACING_SKIP_AABBS_KHR = 8192,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RAY_TRACING_NO_NULL_ANY_HIT_SHADERS_BIT_KHR")]
         RAY_TRACING_NO_NULL_ANY_HIT_SHADERS_KHR = 16384,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RAY_TRACING_NO_NULL_CLOSEST_HIT_SHADERS_BIT_KHR")]
         RAY_TRACING_NO_NULL_CLOSEST_HIT_SHADERS_KHR = 32768,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RAY_TRACING_NO_NULL_MISS_SHADERS_BIT_KHR")]
         RAY_TRACING_NO_NULL_MISS_SHADERS_KHR = 65536,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RAY_TRACING_NO_NULL_INTERSECTION_SHADERS_BIT_KHR")]
         RAY_TRACING_NO_NULL_INTERSECTION_SHADERS_KHR = 131072,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RAY_TRACING_SHADER_GROUP_HANDLE_CAPTURE_REPLAY_BIT_KHR")]
         RAY_TRACING_SHADER_GROUP_HANDLE_CAPTURE_REPLAY_KHR = 524288,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_INDIRECT_BINDABLE_BIT_NV")]
         INDIRECT_BINDABLE_NV = 262144,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RAY_TRACING_ALLOW_MOTION_BIT_NV")]
         RAY_TRACING_ALLOW_MOTION_NV = 1048576,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RENDERING_FRAGMENT_SHADING_RATE_ATTACHMENT_BIT_KHR")]
         RENDERING_FRAGMENT_SHADING_RATE_ATTACHMENT_KHR = 2097152,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RENDERING_FRAGMENT_DENSITY_MAP_ATTACHMENT_BIT_EXT")]
         RENDERING_FRAGMENT_DENSITY_MAP_ATTACHMENT_EXT = 4194304,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_COLOR_ATTACHMENT_FEEDBACK_LOOP_BIT_EXT")]
         COLOR_ATTACHMENT_FEEDBACK_LOOP_EXT = 33554432,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_DEPTH_STENCIL_ATTACHMENT_FEEDBACK_LOOP_BIT_EXT")]
         DEPTH_STENCIL_ATTACHMENT_FEEDBACK_LOOP_EXT = 67108864,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RAY_TRACING_DISPLACEMENT_MICROMAP_BIT_NV")]
         RAY_TRACING_DISPLACEMENT_MICROMAP_NV = 268435456,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_DESCRIPTOR_BUFFER_BIT_EXT")]
         DESCRIPTOR_BUFFER_EXT = 536870912,
         /// # Requirements
         /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
         /// - Extension [`ARM_PipelineOpacityMicromap`](Extension::ARM_PipelineOpacityMicromap)
         ///
         /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -8096,8 +5569,6 @@ crate::__vkx_internal_flags! {
         DISALLOW_OPACITY_MICROMAP_ARM = 137438953472,
         /// # Requirements
         /// This requires _at least_ one of the following:
-        /// - Version 1.4 with appropriate features
-        /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
         /// - Extension [`ARM_ShaderInstrumentation`](Extension::ARM_ShaderInstrumentation)
         ///
         /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -8131,7 +5602,6 @@ crate::__vkx_internal_flags! {
         /// # Requirements
         /// This requires _at least_ one of the following:
         /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
         /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
         ///
         /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -8170,99 +5640,26 @@ crate::__vkx_internal_flags! {
 pub type PipelineCreateFlags2KHR = PipelineCreateFlags2;
 /// Flag aliases.
 impl PipelineCreateFlags2 {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_CREATE_2_DISABLE_OPTIMIZATION_BIT_KHR")]
     pub const DISABLE_OPTIMIZATION_KHR: Self = Self::DISABLE_OPTIMIZATION;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_CREATE_2_ALLOW_DERIVATIVES_BIT_KHR")]
     pub const ALLOW_DERIVATIVES_KHR: Self = Self::ALLOW_DERIVATIVES;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_CREATE_2_DERIVATIVE_BIT_KHR")]
     pub const DERIVATIVE_KHR: Self = Self::DERIVATIVE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_CREATE_2_VIEW_INDEX_FROM_DEVICE_INDEX_BIT_KHR")]
     pub const VIEW_INDEX_FROM_DEVICE_INDEX_KHR: Self = Self::VIEW_INDEX_FROM_DEVICE_INDEX;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_CREATE_2_DISPATCH_BASE_BIT_KHR")]
     pub const DISPATCH_BASE_KHR: Self = Self::DISPATCH_BASE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_CREATE_2_FAIL_ON_PIPELINE_COMPILE_REQUIRED_BIT_KHR")]
     pub const FAIL_ON_PIPELINE_COMPILE_REQUIRED_KHR: Self = Self::FAIL_ON_PIPELINE_COMPILE_REQUIRED;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_CREATE_2_EARLY_RETURN_ON_FAILURE_BIT_KHR")]
     pub const EARLY_RETURN_ON_FAILURE_KHR: Self = Self::EARLY_RETURN_ON_FAILURE;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_CREATE_2_NO_PROTECTED_ACCESS_BIT_EXT")]
     pub const NO_PROTECTED_ACCESS_EXT: Self = Self::NO_PROTECTED_ACCESS;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_CREATE_2_PROTECTED_ACCESS_ONLY_BIT_EXT")]
     pub const PROTECTED_ACCESS_ONLY_EXT: Self = Self::PROTECTED_ACCESS_ONLY;
     /// # Requirements
     /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_Maintenance5`](Extension::KHR_Maintenance5)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
     /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -8272,7 +5669,6 @@ impl PipelineCreateFlags2 {
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
     /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -8294,85 +5690,22 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkSurfaceTransformFlagBitsKHR")]
     #[doc(alias = "VkSurfaceTransformFlagsKHR")]
     pub flags SurfaceTransformFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SURFACE_TRANSFORM_IDENTITY_BIT_KHR")]
         IDENTITY_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SURFACE_TRANSFORM_ROTATE_90_BIT_KHR")]
         ROTATE_90_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SURFACE_TRANSFORM_ROTATE_180_BIT_KHR")]
         ROTATE_180_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SURFACE_TRANSFORM_ROTATE_270_BIT_KHR")]
         ROTATE_270_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SURFACE_TRANSFORM_HORIZONTAL_MIRROR_BIT_KHR")]
         HORIZONTAL_MIRROR_KHR = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SURFACE_TRANSFORM_HORIZONTAL_MIRROR_ROTATE_90_BIT_KHR")]
         HORIZONTAL_MIRROR_ROTATE_90_KHR = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SURFACE_TRANSFORM_HORIZONTAL_MIRROR_ROTATE_180_BIT_KHR")]
         HORIZONTAL_MIRROR_ROTATE_180_KHR = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SURFACE_TRANSFORM_HORIZONTAL_MIRROR_ROTATE_270_BIT_KHR")]
         HORIZONTAL_MIRROR_ROTATE_270_KHR = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SURFACE_TRANSFORM_INHERIT_BIT_KHR")]
         INHERIT_KHR = 256,
     }
@@ -8390,36 +5723,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkCompositeAlphaFlagBitsKHR")]
     #[doc(alias = "VkCompositeAlphaFlagsKHR")]
     pub flags CompositeAlphaFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_COMPOSITE_ALPHA_OPAQUE_BIT_KHR")]
         OPAQUE_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_COMPOSITE_ALPHA_PRE_MULTIPLIED_BIT_KHR")]
         PRE_MULTIPLIED_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_COMPOSITE_ALPHA_POST_MULTIPLIED_BIT_KHR")]
         POST_MULTIPLIED_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_COMPOSITE_ALPHA_INHERIT_BIT_KHR")]
         INHERIT_KHR = 8,
     }
@@ -8440,19 +5749,12 @@ crate::__vkx_internal_flags! {
         /// # Requirements
         /// This requires _at least_ one of the following:
         /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
         /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
         ///
         /// Note this list might not be exhaustive. For more information check vulkan documentation.
         ///
         #[doc(alias = "VK_SWAPCHAIN_CREATE_SPLIT_INSTANCE_BIND_REGIONS_BIT_KHR")]
         SPLIT_INSTANCE_BIND_REGIONS_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SWAPCHAIN_CREATE_PROTECTED_BIT_KHR")]
         PROTECTED_KHR = 2,
         /// # Requirements
@@ -8533,44 +5835,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDeviceGroupPresentModeFlagBitsKHR")]
     #[doc(alias = "VkDeviceGroupPresentModeFlagsKHR")]
     pub flags DeviceGroupPresentModeFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
-        /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_GROUP_PRESENT_MODE_LOCAL_BIT_KHR")]
         LOCAL_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
-        /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_GROUP_PRESENT_MODE_REMOTE_BIT_KHR")]
         REMOTE_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
-        /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_GROUP_PRESENT_MODE_SUM_BIT_KHR")]
         SUM_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Version 1.1 with appropriate features
-        /// - Extension [`KHR_Swapchain`](Extension::KHR_Swapchain)
-        /// - Extension [`KHR_DeviceGroup`](Extension::KHR_DeviceGroup)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_GROUP_PRESENT_MODE_LOCAL_MULTI_DEVICE_BIT_KHR")]
         LOCAL_MULTI_DEVICE_KHR = 8,
     }
@@ -8588,36 +5858,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDisplayPlaneAlphaFlagBitsKHR")]
     #[doc(alias = "VkDisplayPlaneAlphaFlagsKHR")]
     pub flags DisplayPlaneAlphaFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DISPLAY_PLANE_ALPHA_OPAQUE_BIT_KHR")]
         OPAQUE_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DISPLAY_PLANE_ALPHA_GLOBAL_BIT_KHR")]
         GLOBAL_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DISPLAY_PLANE_ALPHA_PER_PIXEL_BIT_KHR")]
         PER_PIXEL_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Display`](Extension::KHR_Display)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DISPLAY_PLANE_ALPHA_PER_PIXEL_PREMULTIPLIED_BIT_KHR")]
         PER_PIXEL_PREMULTIPLIED_KHR = 8,
     }
@@ -8635,12 +5881,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoCodecOperationFlagBitsKHR")]
     #[doc(alias = "VkVideoCodecOperationFlagsKHR")]
     pub flags VideoCodecOperationFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_CODEC_OPERATION_NONE_KHR")]
         NONE_KHR = 0,
         /// # Requirements
@@ -8714,44 +5954,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoChromaSubsamplingFlagBitsKHR")]
     #[doc(alias = "VkVideoChromaSubsamplingFlagsKHR")]
     pub flags VideoChromaSubsamplingFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_CHROMA_SUBSAMPLING_INVALID_KHR")]
         INVALID_KHR = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_CHROMA_SUBSAMPLING_MONOCHROME_BIT_KHR")]
         MONOCHROME_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_CHROMA_SUBSAMPLING_420_BIT_KHR")]
         _420_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_CHROMA_SUBSAMPLING_422_BIT_KHR")]
         _422_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_CHROMA_SUBSAMPLING_444_BIT_KHR")]
         _444_KHR = 8,
     }
@@ -8769,36 +5979,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoComponentBitDepthFlagBitsKHR")]
     #[doc(alias = "VkVideoComponentBitDepthFlagsKHR")]
     pub flags VideoComponentBitDepthFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_COMPONENT_BIT_DEPTH_INVALID_KHR")]
         INVALID_KHR = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_COMPONENT_BIT_DEPTH_8_BIT_KHR")]
         _8_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_COMPONENT_BIT_DEPTH_10_BIT_KHR")]
         _10_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_COMPONENT_BIT_DEPTH_12_BIT_KHR")]
         _12_KHR = 16,
     }
@@ -8818,20 +6004,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoCapabilityFlagBitsKHR")]
     #[doc(alias = "VkVideoCapabilityFlagsKHR")]
     pub flags VideoCapabilityFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_CAPABILITY_PROTECTED_CONTENT_BIT_KHR")]
         PROTECTED_CONTENT_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_CAPABILITY_SEPARATE_REFERENCE_IMAGES_BIT_KHR")]
         SEPARATE_REFERENCE_IMAGES_KHR = 2,
     }
@@ -8849,12 +6023,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoSessionCreateFlagBitsKHR")]
     #[doc(alias = "VkVideoSessionCreateFlagsKHR")]
     pub flags VideoSessionCreateFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_SESSION_CREATE_PROTECTED_CONTENT_BIT_KHR")]
         PROTECTED_CONTENT_KHR = 1,
         /// # Requirements
@@ -8943,12 +6111,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoCodingControlFlagBitsKHR")]
     #[doc(alias = "VkVideoCodingControlFlagsKHR")]
     pub flags VideoCodingControlFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_CODING_CONTROL_RESET_BIT_KHR")]
         RESET_KHR = 1,
         /// # Requirements
@@ -8984,20 +6146,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoDecodeCapabilityFlagBitsKHR")]
     #[doc(alias = "VkVideoDecodeCapabilityFlagsKHR")]
     pub flags VideoDecodeCapabilityFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoDecodeQueue`](Extension::KHR_VideoDecodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_DECODE_CAPABILITY_DPB_AND_OUTPUT_COINCIDE_BIT_KHR")]
         DPB_AND_OUTPUT_COINCIDE_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoDecodeQueue`](Extension::KHR_VideoDecodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_DECODE_CAPABILITY_DPB_AND_OUTPUT_DISTINCT_BIT_KHR")]
         DPB_AND_OUTPUT_DISTINCT_KHR = 2,
     }
@@ -9015,36 +6165,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoDecodeUsageFlagBitsKHR")]
     #[doc(alias = "VkVideoDecodeUsageFlagsKHR")]
     pub flags VideoDecodeUsageFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoDecodeQueue`](Extension::KHR_VideoDecodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_DECODE_USAGE_DEFAULT_KHR")]
         DEFAULT_KHR = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoDecodeQueue`](Extension::KHR_VideoDecodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_DECODE_USAGE_TRANSCODING_BIT_KHR")]
         TRANSCODING_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoDecodeQueue`](Extension::KHR_VideoDecodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_DECODE_USAGE_OFFLINE_BIT_KHR")]
         OFFLINE_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoDecodeQueue`](Extension::KHR_VideoDecodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_DECODE_USAGE_STREAMING_BIT_KHR")]
         STREAMING_KHR = 4,
     }
@@ -9064,76 +6190,22 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeH264CapabilityFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH264CapabilityFlagsKHR")]
     pub flags VideoEncodeH264CapabilityFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_CAPABILITY_HRD_COMPLIANCE_BIT_KHR")]
         VIDEO_ENCODE_H264_CAPABILITY_HRD_COMPLIANCE_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_CAPABILITY_PREDICTION_WEIGHT_TABLE_GENERATED_BIT_KHR")]
         VIDEO_ENCODE_H264_CAPABILITY_PREDICTION_WEIGHT_TABLE_GENERATED_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_CAPABILITY_ROW_UNALIGNED_SLICE_BIT_KHR")]
         VIDEO_ENCODE_H264_CAPABILITY_ROW_UNALIGNED_SLICE_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_CAPABILITY_DIFFERENT_SLICE_TYPE_BIT_KHR")]
         VIDEO_ENCODE_H264_CAPABILITY_DIFFERENT_SLICE_TYPE_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_CAPABILITY_B_FRAME_IN_L0_LIST_BIT_KHR")]
         VIDEO_ENCODE_H264_CAPABILITY_B_FRAME_IN_L0_LIST_KHR = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_CAPABILITY_B_FRAME_IN_L1_LIST_BIT_KHR")]
         VIDEO_ENCODE_H264_CAPABILITY_B_FRAME_IN_L1_LIST_KHR = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_CAPABILITY_PER_PICTURE_TYPE_MIN_MAX_QP_BIT_KHR")]
         VIDEO_ENCODE_H264_CAPABILITY_PER_PICTURE_TYPE_MIN_MAX_QP_KHR = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_CAPABILITY_PER_SLICE_CONSTANT_QP_BIT_KHR")]
         VIDEO_ENCODE_H264_CAPABILITY_PER_SLICE_CONSTANT_QP_KHR = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_CAPABILITY_GENERATE_PREFIX_NALU_BIT_KHR")]
         VIDEO_ENCODE_H264_CAPABILITY_GENERATE_PREFIX_NALU_KHR = 256,
         /// # Requirements
@@ -9169,164 +6241,44 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeH264StdFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH264StdFlagsKHR")]
     pub flags VideoEncodeH264StdFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_SEPARATE_COLOR_PLANE_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_SEPARATE_COLOR_PLANE_FLAG_SET_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_QPPRIME_Y_ZERO_TRANSFORM_BYPASS_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_QPPRIME_Y_ZERO_TRANSFORM_BYPASS_FLAG_SET_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_SCALING_MATRIX_PRESENT_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_SCALING_MATRIX_PRESENT_FLAG_SET_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_CHROMA_QP_INDEX_OFFSET_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_CHROMA_QP_INDEX_OFFSET_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_SECOND_CHROMA_QP_INDEX_OFFSET_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_SECOND_CHROMA_QP_INDEX_OFFSET_KHR = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_PIC_INIT_QP_MINUS26_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_PIC_INIT_QP_MINUS26_KHR = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_WEIGHTED_PRED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_WEIGHTED_PRED_FLAG_SET_KHR = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_WEIGHTED_BIPRED_IDC_EXPLICIT_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_WEIGHTED_BIPRED_IDC_EXPLICIT_KHR = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_WEIGHTED_BIPRED_IDC_IMPLICIT_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_WEIGHTED_BIPRED_IDC_IMPLICIT_KHR = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_TRANSFORM_8X8_MODE_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_TRANSFORM_8X8_MODE_FLAG_SET_KHR = 512,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_DIRECT_SPATIAL_MV_PRED_FLAG_UNSET_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_DIRECT_SPATIAL_MV_PRED_FLAG_UNSET_KHR = 1024,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_ENTROPY_CODING_MODE_FLAG_UNSET_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_ENTROPY_CODING_MODE_FLAG_UNSET_KHR = 2048,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_ENTROPY_CODING_MODE_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_ENTROPY_CODING_MODE_FLAG_SET_KHR = 4096,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_DIRECT_8X8_INFERENCE_FLAG_UNSET_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_DIRECT_8X8_INFERENCE_FLAG_UNSET_KHR = 8192,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_CONSTRAINED_INTRA_PRED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_CONSTRAINED_INTRA_PRED_FLAG_SET_KHR = 16384,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_DEBLOCKING_FILTER_DISABLED_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_DEBLOCKING_FILTER_DISABLED_KHR = 32768,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_DEBLOCKING_FILTER_ENABLED_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_DEBLOCKING_FILTER_ENABLED_KHR = 65536,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_DEBLOCKING_FILTER_PARTIAL_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_DEBLOCKING_FILTER_PARTIAL_KHR = 131072,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_SLICE_QP_DELTA_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_SLICE_QP_DELTA_KHR = 524288,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_STD_DIFFERENT_SLICE_QP_DELTA_BIT_KHR")]
         VIDEO_ENCODE_H264_STD_DIFFERENT_SLICE_QP_DELTA_KHR = 1048576,
     }
@@ -9344,44 +6296,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeH264RateControlFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH264RateControlFlagsKHR")]
     pub flags VideoEncodeH264RateControlFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_RATE_CONTROL_ATTEMPT_HRD_COMPLIANCE_BIT_KHR")]
         VIDEO_ENCODE_H264_RATE_CONTROL_ATTEMPT_HRD_COMPLIANCE_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_RATE_CONTROL_REGULAR_GOP_BIT_KHR")]
         VIDEO_ENCODE_H264_RATE_CONTROL_REGULAR_GOP_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_RATE_CONTROL_REFERENCE_PATTERN_FLAT_BIT_KHR")]
         VIDEO_ENCODE_H264_RATE_CONTROL_REFERENCE_PATTERN_FLAT_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_RATE_CONTROL_REFERENCE_PATTERN_DYADIC_BIT_KHR")]
         VIDEO_ENCODE_H264_RATE_CONTROL_REFERENCE_PATTERN_DYADIC_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH264`](Extension::KHR_VideoEncodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H264_RATE_CONTROL_TEMPORAL_LAYER_PATTERN_DYADIC_BIT_KHR")]
         VIDEO_ENCODE_H264_RATE_CONTROL_TEMPORAL_LAYER_PATTERN_DYADIC_KHR = 16,
     }
@@ -9401,84 +6323,24 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeH265CapabilityFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH265CapabilityFlagsKHR")]
     pub flags VideoEncodeH265CapabilityFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CAPABILITY_HRD_COMPLIANCE_BIT_KHR")]
         VIDEO_ENCODE_H265_CAPABILITY_HRD_COMPLIANCE_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CAPABILITY_PREDICTION_WEIGHT_TABLE_GENERATED_BIT_KHR")]
         VIDEO_ENCODE_H265_CAPABILITY_PREDICTION_WEIGHT_TABLE_GENERATED_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CAPABILITY_ROW_UNALIGNED_SLICE_SEGMENT_BIT_KHR")]
         VIDEO_ENCODE_H265_CAPABILITY_ROW_UNALIGNED_SLICE_SEGMENT_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CAPABILITY_DIFFERENT_SLICE_SEGMENT_TYPE_BIT_KHR")]
         VIDEO_ENCODE_H265_CAPABILITY_DIFFERENT_SLICE_SEGMENT_TYPE_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CAPABILITY_B_FRAME_IN_L0_LIST_BIT_KHR")]
         VIDEO_ENCODE_H265_CAPABILITY_B_FRAME_IN_L0_LIST_KHR = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CAPABILITY_B_FRAME_IN_L1_LIST_BIT_KHR")]
         VIDEO_ENCODE_H265_CAPABILITY_B_FRAME_IN_L1_LIST_KHR = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CAPABILITY_PER_PICTURE_TYPE_MIN_MAX_QP_BIT_KHR")]
         VIDEO_ENCODE_H265_CAPABILITY_PER_PICTURE_TYPE_MIN_MAX_QP_KHR = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CAPABILITY_PER_SLICE_SEGMENT_CONSTANT_QP_BIT_KHR")]
         VIDEO_ENCODE_H265_CAPABILITY_PER_SLICE_SEGMENT_CONSTANT_QP_KHR = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CAPABILITY_MULTIPLE_TILES_PER_SLICE_SEGMENT_BIT_KHR")]
         VIDEO_ENCODE_H265_CAPABILITY_MULTIPLE_TILES_PER_SLICE_SEGMENT_KHR = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CAPABILITY_MULTIPLE_SLICE_SEGMENTS_PER_TILE_BIT_KHR")]
         VIDEO_ENCODE_H265_CAPABILITY_MULTIPLE_SLICE_SEGMENTS_PER_TILE_KHR = 512,
         /// # Requirements
@@ -9514,172 +6376,46 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeH265StdFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH265StdFlagsKHR")]
     pub flags VideoEncodeH265StdFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_SEPARATE_COLOR_PLANE_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_SEPARATE_COLOR_PLANE_FLAG_SET_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_SAMPLE_ADAPTIVE_OFFSET_ENABLED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_SAMPLE_ADAPTIVE_OFFSET_ENABLED_FLAG_SET_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_SCALING_LIST_DATA_PRESENT_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_SCALING_LIST_DATA_PRESENT_FLAG_SET_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_PCM_ENABLED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_PCM_ENABLED_FLAG_SET_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_SPS_TEMPORAL_MVP_ENABLED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_SPS_TEMPORAL_MVP_ENABLED_FLAG_SET_KHR = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_INIT_QP_MINUS26_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_INIT_QP_MINUS26_KHR = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_WEIGHTED_PRED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_WEIGHTED_PRED_FLAG_SET_KHR = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_WEIGHTED_BIPRED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_WEIGHTED_BIPRED_FLAG_SET_KHR = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_LOG2_PARALLEL_MERGE_LEVEL_MINUS2_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_LOG2_PARALLEL_MERGE_LEVEL_MINUS2_KHR = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_SIGN_DATA_HIDING_ENABLED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_SIGN_DATA_HIDING_ENABLED_FLAG_SET_KHR = 512,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_TRANSFORM_SKIP_ENABLED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_TRANSFORM_SKIP_ENABLED_FLAG_SET_KHR = 1024,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_TRANSFORM_SKIP_ENABLED_FLAG_UNSET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_TRANSFORM_SKIP_ENABLED_FLAG_UNSET_KHR = 2048,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_PPS_SLICE_CHROMA_QP_OFFSETS_PRESENT_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_PPS_SLICE_CHROMA_QP_OFFSETS_PRESENT_FLAG_SET_KHR = 4096,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_TRANSQUANT_BYPASS_ENABLED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_TRANSQUANT_BYPASS_ENABLED_FLAG_SET_KHR = 8192,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_CONSTRAINED_INTRA_PRED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_CONSTRAINED_INTRA_PRED_FLAG_SET_KHR = 16384,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_ENTROPY_CODING_SYNC_ENABLED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_ENTROPY_CODING_SYNC_ENABLED_FLAG_SET_KHR = 32768,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_DEBLOCKING_FILTER_OVERRIDE_ENABLED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_DEBLOCKING_FILTER_OVERRIDE_ENABLED_FLAG_SET_KHR = 65536,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_DEPENDENT_SLICE_SEGMENTS_ENABLED_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_DEPENDENT_SLICE_SEGMENTS_ENABLED_FLAG_SET_KHR = 131072,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_DEPENDENT_SLICE_SEGMENT_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_DEPENDENT_SLICE_SEGMENT_FLAG_SET_KHR = 262144,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_SLICE_QP_DELTA_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_SLICE_QP_DELTA_KHR = 524288,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_STD_DIFFERENT_SLICE_QP_DELTA_BIT_KHR")]
         VIDEO_ENCODE_H265_STD_DIFFERENT_SLICE_QP_DELTA_KHR = 1048576,
     }
@@ -9699,28 +6435,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeH265CtbSizeFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH265CtbSizeFlagsKHR")]
     pub flags VideoEncodeH265CtbSizeFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CTB_SIZE_16_BIT_KHR")]
         VIDEO_ENCODE_H265_CTB_SIZE_16_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CTB_SIZE_32_BIT_KHR")]
         VIDEO_ENCODE_H265_CTB_SIZE_32_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_CTB_SIZE_64_BIT_KHR")]
         VIDEO_ENCODE_H265_CTB_SIZE_64_KHR = 4,
     }
@@ -9740,36 +6458,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeH265TransformBlockSizeFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH265TransformBlockSizeFlagsKHR")]
     pub flags VideoEncodeH265TransformBlockSizeFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_TRANSFORM_BLOCK_SIZE_4_BIT_KHR")]
         VIDEO_ENCODE_H265_TRANSFORM_BLOCK_SIZE_4_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_TRANSFORM_BLOCK_SIZE_8_BIT_KHR")]
         VIDEO_ENCODE_H265_TRANSFORM_BLOCK_SIZE_8_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_TRANSFORM_BLOCK_SIZE_16_BIT_KHR")]
         VIDEO_ENCODE_H265_TRANSFORM_BLOCK_SIZE_16_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_TRANSFORM_BLOCK_SIZE_32_BIT_KHR")]
         VIDEO_ENCODE_H265_TRANSFORM_BLOCK_SIZE_32_KHR = 8,
     }
@@ -9787,44 +6481,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeH265RateControlFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH265RateControlFlagsKHR")]
     pub flags VideoEncodeH265RateControlFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_RATE_CONTROL_ATTEMPT_HRD_COMPLIANCE_BIT_KHR")]
         VIDEO_ENCODE_H265_RATE_CONTROL_ATTEMPT_HRD_COMPLIANCE_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_RATE_CONTROL_REGULAR_GOP_BIT_KHR")]
         VIDEO_ENCODE_H265_RATE_CONTROL_REGULAR_GOP_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_RATE_CONTROL_REFERENCE_PATTERN_FLAT_BIT_KHR")]
         VIDEO_ENCODE_H265_RATE_CONTROL_REFERENCE_PATTERN_FLAT_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_RATE_CONTROL_REFERENCE_PATTERN_DYADIC_BIT_KHR")]
         VIDEO_ENCODE_H265_RATE_CONTROL_REFERENCE_PATTERN_DYADIC_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeH265`](Extension::KHR_VideoEncodeH265)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_H265_RATE_CONTROL_TEMPORAL_SUB_LAYER_PATTERN_DYADIC_BIT_KHR")]
         VIDEO_ENCODE_H265_RATE_CONTROL_TEMPORAL_SUB_LAYER_PATTERN_DYADIC_KHR = 16,
     }
@@ -9842,28 +6506,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoDecodeH264PictureLayoutFlagBitsKHR")]
     #[doc(alias = "VkVideoDecodeH264PictureLayoutFlagsKHR")]
     pub flags VideoDecodeH264PictureLayoutFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoDecodeH264`](Extension::KHR_VideoDecodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_DECODE_H264_PICTURE_LAYOUT_PROGRESSIVE_KHR")]
         VIDEO_DECODE_H264_PICTURE_LAYOUT_PROGRESSIVE_KHR = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoDecodeH264`](Extension::KHR_VideoDecodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_DECODE_H264_PICTURE_LAYOUT_INTERLACED_INTERLEAVED_LINES_BIT_KHR")]
         VIDEO_DECODE_H264_PICTURE_LAYOUT_INTERLACED_INTERLEAVED_LINES_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoDecodeH264`](Extension::KHR_VideoDecodeH264)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_DECODE_H264_PICTURE_LAYOUT_INTERLACED_SEPARATE_PLANES_BIT_KHR")]
         VIDEO_DECODE_H264_PICTURE_LAYOUT_INTERLACED_SEPARATE_PLANES_KHR = 2,
     }
@@ -9883,20 +6529,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkPerformanceCounterDescriptionFlagBitsKHR")]
     #[doc(alias = "VkPerformanceCounterDescriptionFlagsKHR")]
     pub flags PerformanceCounterDescriptionFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PERFORMANCE_COUNTER_DESCRIPTION_PERFORMANCE_IMPACTING_BIT_KHR")]
         PERFORMANCE_IMPACTING_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PERFORMANCE_COUNTER_DESCRIPTION_CONCURRENTLY_IMPACTED_BIT_KHR")]
         CONCURRENTLY_IMPACTED_KHR = 2,
     }
@@ -9972,20 +6606,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeCapabilityFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeCapabilityFlagsKHR")]
     pub flags VideoEncodeCapabilityFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_CAPABILITY_PRECEDING_EXTERNALLY_ENCODED_BYTES_BIT_KHR")]
         PRECEDING_EXTERNALLY_ENCODED_BYTES_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_CAPABILITY_INSUFFICIENT_BITSTREAM_BUFFER_RANGE_DETECTION_BIT_KHR")]
         INSUFFICIENT_BITSTREAM_BUFFER_RANGE_DETECTION_KHR = 2,
         /// # Requirements
@@ -10019,36 +6641,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeRateControlModeFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeRateControlModeFlagsKHR")]
     pub flags VideoEncodeRateControlModeFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RATE_CONTROL_MODE_DEFAULT_KHR")]
         DEFAULT_KHR = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RATE_CONTROL_MODE_DISABLED_BIT_KHR")]
         DISABLED_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RATE_CONTROL_MODE_CBR_BIT_KHR")]
         CBR_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RATE_CONTROL_MODE_VBR_BIT_KHR")]
         VBR_KHR = 4,
     }
@@ -10066,28 +6664,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeFeedbackFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeFeedbackFlagsKHR")]
     pub flags VideoEncodeFeedbackFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_FEEDBACK_BITSTREAM_BUFFER_OFFSET_BIT_KHR")]
         BITSTREAM_BUFFER_OFFSET_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_FEEDBACK_BITSTREAM_BYTES_WRITTEN_BIT_KHR")]
         BITSTREAM_BYTES_WRITTEN_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_FEEDBACK_BITSTREAM_HAS_OVERRIDES_BIT_KHR")]
         BITSTREAM_HAS_OVERRIDES_KHR = 4,
         /// # Requirements
@@ -10161,44 +6741,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeUsageFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeUsageFlagsKHR")]
     pub flags VideoEncodeUsageFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_USAGE_DEFAULT_KHR")]
         DEFAULT_KHR = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_USAGE_TRANSCODING_BIT_KHR")]
         TRANSCODING_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_USAGE_STREAMING_BIT_KHR")]
         STREAMING_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_USAGE_RECORDING_BIT_KHR")]
         RECORDING_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_USAGE_CONFERENCING_BIT_KHR")]
         CONFERENCING_KHR = 8,
     }
@@ -10216,36 +6766,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeContentFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeContentFlagsKHR")]
     pub flags VideoEncodeContentFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_CONTENT_DEFAULT_KHR")]
         DEFAULT_KHR = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_CONTENT_CAMERA_BIT_KHR")]
         CAMERA_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_CONTENT_DESKTOP_BIT_KHR")]
         DESKTOP_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_CONTENT_RENDERED_BIT_KHR")]
         RENDERED_KHR = 4,
     }
@@ -10263,52 +6789,16 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkAddressCommandFlagBitsKHR")]
     #[doc(alias = "VkAddressCommandFlagsKHR")]
     pub flags AddressCommandFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ADDRESS_COMMAND_PROTECTED_BIT_KHR")]
         PROTECTED_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ADDRESS_COMMAND_FULLY_BOUND_BIT_KHR")]
         FULLY_BOUND_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ADDRESS_COMMAND_STORAGE_BUFFER_USAGE_BIT_KHR")]
         STORAGE_BUFFER_USAGE_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ADDRESS_COMMAND_UNKNOWN_STORAGE_BUFFER_USAGE_BIT_KHR")]
         UNKNOWN_STORAGE_BUFFER_USAGE_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ADDRESS_COMMAND_TRANSFORM_FEEDBACK_BUFFER_USAGE_BIT_KHR")]
         TRANSFORM_FEEDBACK_BUFFER_USAGE_KHR = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_DeviceAddressCommands`](Extension::KHR_DeviceAddressCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ADDRESS_COMMAND_UNKNOWN_TRANSFORM_FEEDBACK_BUFFER_USAGE_BIT_KHR")]
         UNKNOWN_TRANSFORM_FEEDBACK_BUFFER_USAGE_KHR = 32,
     }
@@ -10326,12 +6816,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkConditionalRenderingFlagBitsEXT")]
     #[doc(alias = "VkConditionalRenderingFlagsEXT")]
     pub flags ConditionalRenderingFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ConditionalRendering`](Extension::EXT_ConditionalRendering)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CONDITIONAL_RENDERING_INVERTED_BIT_EXT")]
         INVERTED_EXT = 1,
     }
@@ -10349,12 +6833,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkAccelerationStructureCreateFlagBitsKHR")]
     #[doc(alias = "VkAccelerationStructureCreateFlagsKHR")]
     pub flags AccelerationStructureCreateFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCELERATION_STRUCTURE_CREATE_DEVICE_ADDRESS_CAPTURE_REPLAY_BIT_KHR")]
         DEVICE_ADDRESS_CAPTURE_REPLAY_KHR = 1,
         /// # Requirements
@@ -10390,28 +6868,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkPresentScalingFlagBitsKHR")]
     #[doc(alias = "VkPresentScalingFlagsKHR")]
     pub flags PresentScalingFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PRESENT_SCALING_ONE_TO_ONE_BIT_KHR")]
         ONE_TO_ONE_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PRESENT_SCALING_ASPECT_RATIO_STRETCH_BIT_KHR")]
         ASPECT_RATIO_STRETCH_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PRESENT_SCALING_STRETCH_BIT_KHR")]
         STRETCH_KHR = 4,
     }
@@ -10422,28 +6882,10 @@ crate::__vkx_internal_flags! {
 pub type PresentScalingFlagsEXT = PresentScalingFlagsKHR;
 /// Flag aliases.
 impl PresentScalingFlagsKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PRESENT_SCALING_ONE_TO_ONE_BIT_EXT")]
     pub const ONE_TO_ONE_EXT: Self = Self::ONE_TO_ONE_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PRESENT_SCALING_ASPECT_RATIO_STRETCH_BIT_EXT")]
     pub const ASPECT_RATIO_STRETCH_EXT: Self = Self::ASPECT_RATIO_STRETCH_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PRESENT_SCALING_STRETCH_BIT_EXT")]
     pub const STRETCH_EXT: Self = Self::STRETCH_KHR;
 }
@@ -10461,28 +6903,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkPresentGravityFlagBitsKHR")]
     #[doc(alias = "VkPresentGravityFlagsKHR")]
     pub flags PresentGravityFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PRESENT_GRAVITY_MIN_BIT_KHR")]
         MIN_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PRESENT_GRAVITY_MAX_BIT_KHR")]
         MAX_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PRESENT_GRAVITY_CENTERED_BIT_KHR")]
         CENTERED_KHR = 4,
     }
@@ -10493,28 +6917,10 @@ crate::__vkx_internal_flags! {
 pub type PresentGravityFlagsEXT = PresentGravityFlagsKHR;
 /// Flag aliases.
 impl PresentGravityFlagsKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PRESENT_GRAVITY_MIN_BIT_EXT")]
     pub const MIN_EXT: Self = Self::MIN_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PRESENT_GRAVITY_MAX_BIT_EXT")]
     pub const MAX_EXT: Self = Self::MAX_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_SurfaceMaintenance1`](Extension::KHR_SurfaceMaintenance1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PRESENT_GRAVITY_CENTERED_BIT_EXT")]
     pub const CENTERED_EXT: Self = Self::CENTERED_KHR;
 }
@@ -10533,44 +6939,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeAV1CapabilityFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeAV1CapabilityFlagsKHR")]
     pub flags VideoEncodeAV1CapabilityFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_CAPABILITY_PER_RATE_CONTROL_GROUP_MIN_MAX_Q_INDEX_BIT_KHR")]
         VIDEO_ENCODE_AV1_CAPABILITY_PER_RATE_CONTROL_GROUP_MIN_MAX_Q_INDEX_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_CAPABILITY_GENERATE_OBU_EXTENSION_HEADER_BIT_KHR")]
         VIDEO_ENCODE_AV1_CAPABILITY_GENERATE_OBU_EXTENSION_HEADER_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_CAPABILITY_PRIMARY_REFERENCE_CDF_ONLY_BIT_KHR")]
         VIDEO_ENCODE_AV1_CAPABILITY_PRIMARY_REFERENCE_CDF_ONLY_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_CAPABILITY_FRAME_SIZE_OVERRIDE_BIT_KHR")]
         VIDEO_ENCODE_AV1_CAPABILITY_FRAME_SIZE_OVERRIDE_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_CAPABILITY_MOTION_VECTOR_SCALING_BIT_KHR")]
         VIDEO_ENCODE_AV1_CAPABILITY_MOTION_VECTOR_SCALING_KHR = 16,
         /// # Requirements
@@ -10598,36 +6974,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeAV1StdFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeAV1StdFlagsKHR")]
     pub flags VideoEncodeAV1StdFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_STD_UNIFORM_TILE_SPACING_FLAG_SET_BIT_KHR")]
         VIDEO_ENCODE_AV1_STD_UNIFORM_TILE_SPACING_FLAG_SET_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_STD_SKIP_MODE_PRESENT_UNSET_BIT_KHR")]
         VIDEO_ENCODE_AV1_STD_SKIP_MODE_PRESENT_UNSET_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_STD_PRIMARY_REF_FRAME_BIT_KHR")]
         VIDEO_ENCODE_AV1_STD_PRIMARY_REF_FRAME_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_STD_DELTA_Q_BIT_KHR")]
         VIDEO_ENCODE_AV1_STD_DELTA_Q_KHR = 8,
     }
@@ -10647,20 +6999,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeAV1SuperblockSizeFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeAV1SuperblockSizeFlagsKHR")]
     pub flags VideoEncodeAV1SuperblockSizeFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_SUPERBLOCK_SIZE_64_BIT_KHR")]
         VIDEO_ENCODE_AV1_SUPERBLOCK_SIZE_64_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_SUPERBLOCK_SIZE_128_BIT_KHR")]
         VIDEO_ENCODE_AV1_SUPERBLOCK_SIZE_128_KHR = 2,
     }
@@ -10678,36 +7018,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeAV1RateControlFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeAV1RateControlFlagsKHR")]
     pub flags VideoEncodeAV1RateControlFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_RATE_CONTROL_REGULAR_GOP_BIT_KHR")]
         VIDEO_ENCODE_AV1_RATE_CONTROL_REGULAR_GOP_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_RATE_CONTROL_TEMPORAL_LAYER_PATTERN_DYADIC_BIT_KHR")]
         VIDEO_ENCODE_AV1_RATE_CONTROL_TEMPORAL_LAYER_PATTERN_DYADIC_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_RATE_CONTROL_REFERENCE_PATTERN_FLAT_BIT_KHR")]
         VIDEO_ENCODE_AV1_RATE_CONTROL_REFERENCE_PATTERN_FLAT_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_AV1_RATE_CONTROL_REFERENCE_PATTERN_DYADIC_BIT_KHR")]
         VIDEO_ENCODE_AV1_RATE_CONTROL_REFERENCE_PATTERN_DYADIC_KHR = 8,
     }
@@ -10725,28 +7041,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkAddressCopyFlagBitsKHR")]
     #[doc(alias = "VkAddressCopyFlagsKHR")]
     pub flags AddressCopyFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_CopyMemoryIndirect`](Extension::KHR_CopyMemoryIndirect)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ADDRESS_COPY_DEVICE_LOCAL_BIT_KHR")]
         DEVICE_LOCAL_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_CopyMemoryIndirect`](Extension::KHR_CopyMemoryIndirect)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ADDRESS_COPY_SPARSE_BIT_KHR")]
         SPARSE_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_CopyMemoryIndirect`](Extension::KHR_CopyMemoryIndirect)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ADDRESS_COPY_PROTECTED_BIT_KHR")]
         PROTECTED_KHR = 4,
     }
@@ -10764,44 +7062,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeIntraRefreshModeFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeIntraRefreshModeFlagsKHR")]
     pub flags VideoEncodeIntraRefreshModeFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeIntraRefresh`](Extension::KHR_VideoEncodeIntraRefresh)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_INTRA_REFRESH_MODE_NONE_KHR")]
         NONE_KHR = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeIntraRefresh`](Extension::KHR_VideoEncodeIntraRefresh)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_INTRA_REFRESH_MODE_PER_PICTURE_PARTITION_BIT_KHR")]
         PER_PICTURE_PARTITION_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeIntraRefresh`](Extension::KHR_VideoEncodeIntraRefresh)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_INTRA_REFRESH_MODE_BLOCK_BASED_BIT_KHR")]
         BLOCK_BASED_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeIntraRefresh`](Extension::KHR_VideoEncodeIntraRefresh)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_INTRA_REFRESH_MODE_BLOCK_ROW_BASED_BIT_KHR")]
         BLOCK_ROW_BASED_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeIntraRefresh`](Extension::KHR_VideoEncodeIntraRefresh)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_INTRA_REFRESH_MODE_BLOCK_COLUMN_BASED_BIT_KHR")]
         BLOCK_COLUMN_BASED_KHR = 8,
     }
@@ -10821,52 +7089,16 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDeviceFaultFlagBitsKHR")]
     #[doc(alias = "VkDeviceFaultFlagsKHR")]
     pub flags DeviceFaultFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_FAULT_FLAG_DEVICE_LOST_KHR")]
         FLAG_DEVICE_LOST_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_FAULT_FLAG_MEMORY_ADDRESS_KHR")]
         FLAG_MEMORY_ADDRESS_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_FAULT_FLAG_INSTRUCTION_ADDRESS_KHR")]
         FLAG_INSTRUCTION_ADDRESS_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_FAULT_FLAG_VENDOR_KHR")]
         FLAG_VENDOR_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_FAULT_FLAG_WATCHDOG_TIMEOUT_KHR")]
         FLAG_WATCHDOG_TIMEOUT_KHR = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_FAULT_FLAG_OVERFLOW_KHR")]
         FLAG_OVERFLOW_KHR = 32,
     }
@@ -10884,12 +7116,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkAccessFlagBits3KHR")]
     #[doc(alias = "VkAccessFlags3KHR")]
     pub flags AccessFlags3KHR: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Maintenance8`](Extension::KHR_Maintenance8)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_ACCESS_3_NONE_KHR")]
         NONE_KHR = 0,
     }
@@ -10907,28 +7133,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodePerPartitionFeedbackFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodePerPartitionFeedbackFlagsKHR")]
     pub flags VideoEncodePerPartitionFeedbackFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeFeedback2`](Extension::KHR_VideoEncodeFeedback2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_PER_PARTITION_FEEDBACK_STATUS_BIT_KHR")]
         STATUS_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeFeedback2`](Extension::KHR_VideoEncodeFeedback2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_PER_PARTITION_FEEDBACK_BITSTREAM_BUFFER_OFFSET_BIT_KHR")]
         BITSTREAM_BUFFER_OFFSET_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_VideoEncodeFeedback2`](Extension::KHR_VideoEncodeFeedback2)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_PER_PARTITION_FEEDBACK_BITSTREAM_BYTES_WRITTEN_BIT_KHR")]
         BITSTREAM_BYTES_WRITTEN_KHR = 4,
     }
@@ -10946,28 +7154,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkRenderingAttachmentFlagBitsKHR")]
     #[doc(alias = "VkRenderingAttachmentFlagsKHR")]
     pub flags RenderingAttachmentFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Maintenance10`](Extension::KHR_Maintenance10)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RENDERING_ATTACHMENT_INPUT_ATTACHMENT_FEEDBACK_BIT_KHR")]
         INPUT_ATTACHMENT_FEEDBACK_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Maintenance10`](Extension::KHR_Maintenance10)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RENDERING_ATTACHMENT_RESOLVE_SKIP_TRANSFER_FUNCTION_BIT_KHR")]
         RESOLVE_SKIP_TRANSFER_FUNCTION_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Maintenance10`](Extension::KHR_Maintenance10)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RENDERING_ATTACHMENT_RESOLVE_ENABLE_TRANSFER_FUNCTION_BIT_KHR")]
         RESOLVE_ENABLE_TRANSFER_FUNCTION_KHR = 4,
     }
@@ -10985,20 +7175,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkResolveImageFlagBitsKHR")]
     #[doc(alias = "VkResolveImageFlagsKHR")]
     pub flags ResolveImageFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Maintenance10`](Extension::KHR_Maintenance10)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RESOLVE_IMAGE_SKIP_TRANSFER_FUNCTION_BIT_KHR")]
         SKIP_TRANSFER_FUNCTION_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_Maintenance10`](Extension::KHR_Maintenance10)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_RESOLVE_IMAGE_ENABLE_TRANSFER_FUNCTION_BIT_KHR")]
         ENABLE_TRANSFER_FUNCTION_KHR = 2,
     }
@@ -11033,204 +7211,54 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkImageUsageFlagBits2KHR")]
     #[doc(alias = "VkImageUsageFlags2KHR")]
     pub flags ImageUsageFlags2KHR: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_TRANSFER_SRC_BIT_KHR")]
         TRANSFER_SRC_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_TRANSFER_DST_BIT_KHR")]
         TRANSFER_DST_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_SAMPLED_BIT_KHR")]
         SAMPLED_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_STORAGE_BIT_KHR")]
         STORAGE_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_COLOR_ATTACHMENT_BIT_KHR")]
         COLOR_ATTACHMENT_KHR = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_DEPTH_STENCIL_ATTACHMENT_BIT_KHR")]
         DEPTH_STENCIL_ATTACHMENT_KHR = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_TRANSIENT_ATTACHMENT_BIT_KHR")]
         TRANSIENT_ATTACHMENT_KHR = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_INPUT_ATTACHMENT_BIT_KHR")]
         INPUT_ATTACHMENT_KHR = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_FRAGMENT_SHADING_RATE_ATTACHMENT_BIT_KHR")]
         FRAGMENT_SHADING_RATE_ATTACHMENT_KHR = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_FRAGMENT_DENSITY_MAP_BIT_EXT")]
         FRAGMENT_DENSITY_MAP_EXT = 512,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_VIDEO_DECODE_DST_BIT_KHR")]
         VIDEO_DECODE_DST_KHR = 1024,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_VIDEO_DECODE_SRC_BIT_KHR")]
         VIDEO_DECODE_SRC_KHR = 2048,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_VIDEO_DECODE_DPB_BIT_KHR")]
         VIDEO_DECODE_DPB_KHR = 4096,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_VIDEO_ENCODE_DST_BIT_KHR")]
         VIDEO_ENCODE_DST_KHR = 8192,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_VIDEO_ENCODE_SRC_BIT_KHR")]
         VIDEO_ENCODE_SRC_KHR = 16384,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_VIDEO_ENCODE_DPB_BIT_KHR")]
         VIDEO_ENCODE_DPB_KHR = 32768,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_INVOCATION_MASK_BIT_HUAWEI")]
         INVOCATION_MASK_HUAWEI = 262144,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_ATTACHMENT_FEEDBACK_LOOP_BIT_EXT")]
         ATTACHMENT_FEEDBACK_LOOP_EXT = 524288,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_SAMPLE_WEIGHT_BIT_QCOM")]
         SAMPLE_WEIGHT_QCOM = 1048576,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_SAMPLE_BLOCK_MATCH_BIT_QCOM")]
         SAMPLE_BLOCK_MATCH_QCOM = 2097152,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_HOST_TRANSFER_BIT_KHR")]
         HOST_TRANSFER_KHR = 4194304,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_TENSOR_ALIASING_BIT_ARM")]
         TENSOR_ALIASING_ARM = 8388608,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_VIDEO_ENCODE_QUANTIZATION_DELTA_MAP_BIT_KHR")]
         VIDEO_ENCODE_QUANTIZATION_DELTA_MAP_KHR = 33554432,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_VIDEO_ENCODE_EMPHASIS_MAP_BIT_KHR")]
         VIDEO_ENCODE_EMPHASIS_MAP_KHR = 67108864,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_USAGE_2_TILE_MEMORY_BIT_QCOM")]
         TILE_MEMORY_QCOM = 134217728,
     }
@@ -11248,44 +7276,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkImageCreateFlagBits2KHR")]
     #[doc(alias = "VkImageCreateFlags2KHR")]
     pub flags ImageCreateFlags2KHR: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_SPARSE_BINDING_BIT_KHR")]
         SPARSE_BINDING_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_SPARSE_RESIDENCY_BIT_KHR")]
         SPARSE_RESIDENCY_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_SPARSE_ALIASED_BIT_KHR")]
         SPARSE_ALIASED_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_MUTABLE_FORMAT_BIT_KHR")]
         MUTABLE_FORMAT_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_CUBE_COMPATIBLE_BIT_KHR")]
         CUBE_COMPATIBLE_KHR = 16,
         /// # Requirements
@@ -11296,124 +7294,34 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_IMAGE_CREATE_2_ALIAS_SINGLE_LAYER_DESCRIPTOR_BIT_KHR")]
         ALIAS_SINGLE_LAYER_DESCRIPTOR_KHR = 4194304,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_2D_ARRAY_COMPATIBLE_BIT_KHR")]
         _2D_ARRAY_COMPATIBLE_KHR = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_SPLIT_INSTANCE_BIND_REGIONS_BIT_KHR")]
         SPLIT_INSTANCE_BIND_REGIONS_KHR = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_BLOCK_TEXEL_VIEW_COMPATIBLE_BIT_KHR")]
         BLOCK_TEXEL_VIEW_COMPATIBLE_KHR = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_EXTENDED_USAGE_BIT_KHR")]
         EXTENDED_USAGE_KHR = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_DISJOINT_BIT_KHR")]
         DISJOINT_KHR = 512,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_ALIAS_BIT_KHR")]
         ALIAS_KHR = 1024,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_PROTECTED_BIT_KHR")]
         PROTECTED_KHR = 2048,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_SAMPLE_LOCATIONS_COMPATIBLE_DEPTH_BIT_EXT")]
         SAMPLE_LOCATIONS_COMPATIBLE_DEPTH_EXT = 4096,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_CORNER_SAMPLED_BIT_NV")]
         CORNER_SAMPLED_NV = 8192,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_SUBSAMPLED_BIT_EXT")]
         SUBSAMPLED_EXT = 16384,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_FRAGMENT_DENSITY_MAP_OFFSET_BIT_EXT")]
         FRAGMENT_DENSITY_MAP_OFFSET_EXT = 32768,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_DESCRIPTOR_BUFFER_CAPTURE_REPLAY_BIT_EXT")]
         DESCRIPTOR_BUFFER_CAPTURE_REPLAY_EXT = 65536,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_2D_VIEW_COMPATIBLE_BIT_EXT")]
         _2D_VIEW_COMPATIBLE_EXT = 131072,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_MULTISAMPLED_RENDER_TO_SINGLE_SAMPLED_BIT_EXT")]
         MULTISAMPLED_RENDER_TO_SINGLE_SAMPLED_EXT = 262144,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`KHR_ExtendedFlags`](Extension::KHR_ExtendedFlags)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CREATE_2_VIDEO_PROFILE_INDEPENDENT_BIT_KHR")]
         VIDEO_PROFILE_INDEPENDENT_KHR = 1048576,
     }
@@ -11432,49 +7340,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDebugReportFlagBitsEXT")]
     #[doc(alias = "VkDebugReportFlagsEXT")]
     pub flags DebugReportFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-        /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEBUG_REPORT_INFORMATION_BIT_EXT")]
         INFORMATION_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-        /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEBUG_REPORT_WARNING_BIT_EXT")]
         WARNING_EXT = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-        /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEBUG_REPORT_PERFORMANCE_WARNING_BIT_EXT")]
         PERFORMANCE_WARNING_EXT = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-        /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEBUG_REPORT_ERROR_BIT_EXT")]
         ERROR_EXT = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-        /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEBUG_REPORT_DEBUG_BIT_EXT")]
         DEBUG_EXT = 16,
     }
@@ -11493,40 +7366,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkExternalMemoryHandleTypeFlagBitsNV")]
     #[doc(alias = "VkExternalMemoryHandleTypeFlagsNV")]
     pub flags ExternalMemoryHandleTypeFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ExternalMemoryCapabilities`](Extension::NV_ExternalMemoryCapabilities)
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_WIN32_BIT_NV")]
         OPAQUE_WIN32_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ExternalMemoryCapabilities`](Extension::NV_ExternalMemoryCapabilities)
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_OPAQUE_WIN32_KMT_BIT_NV")]
         OPAQUE_WIN32_KMT_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ExternalMemoryCapabilities`](Extension::NV_ExternalMemoryCapabilities)
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_D3D11_IMAGE_BIT_NV")]
         D3D11_IMAGE_NV = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ExternalMemoryCapabilities`](Extension::NV_ExternalMemoryCapabilities)
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_HANDLE_TYPE_D3D11_IMAGE_KMT_BIT_NV")]
         D3D11_IMAGE_KMT_NV = 8,
     }
@@ -11547,31 +7392,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkExternalMemoryFeatureFlagBitsNV")]
     #[doc(alias = "VkExternalMemoryFeatureFlagsNV")]
     pub flags ExternalMemoryFeatureFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ExternalMemoryCapabilities`](Extension::NV_ExternalMemoryCapabilities)
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_FEATURE_DEDICATED_ONLY_BIT_NV")]
         DEDICATED_ONLY_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ExternalMemoryCapabilities`](Extension::NV_ExternalMemoryCapabilities)
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_FEATURE_EXPORTABLE_BIT_NV")]
         EXPORTABLE_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ExternalMemoryCapabilities`](Extension::NV_ExternalMemoryCapabilities)
-        /// - Extension [`KHR_ExternalMemoryCapabilities`](Extension::KHR_ExternalMemoryCapabilities)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXTERNAL_MEMORY_FEATURE_IMPORTABLE_BIT_NV")]
         IMPORTABLE_NV = 4,
     }
@@ -11589,12 +7413,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkSurfaceCounterFlagBitsEXT")]
     #[doc(alias = "VkSurfaceCounterFlagsEXT")]
     pub flags SurfaceCounterFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DisplaySurfaceCounter`](Extension::EXT_DisplaySurfaceCounter)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SURFACE_COUNTER_VBLANK_BIT_EXT")]
         VBLANK_EXT = 1,
     }
@@ -11614,36 +7432,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDebugUtilsMessageSeverityFlagBitsEXT")]
     #[doc(alias = "VkDebugUtilsMessageSeverityFlagsEXT")]
     pub flags DebugUtilsMessageSeverityFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEBUG_UTILS_MESSAGE_SEVERITY_VERBOSE_BIT_EXT")]
         VERBOSE_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEBUG_UTILS_MESSAGE_SEVERITY_INFO_BIT_EXT")]
         INFO_EXT = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEBUG_UTILS_MESSAGE_SEVERITY_WARNING_BIT_EXT")]
         WARNING_EXT = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEBUG_UTILS_MESSAGE_SEVERITY_ERROR_BIT_EXT")]
         ERROR_EXT = 4096,
     }
@@ -11661,28 +7455,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDebugUtilsMessageTypeFlagBitsEXT")]
     #[doc(alias = "VkDebugUtilsMessageTypeFlagsEXT")]
     pub flags DebugUtilsMessageTypeFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEBUG_UTILS_MESSAGE_TYPE_GENERAL_BIT_EXT")]
         GENERAL_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEBUG_UTILS_MESSAGE_TYPE_VALIDATION_BIT_EXT")]
         VALIDATION_EXT = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEBUG_UTILS_MESSAGE_TYPE_PERFORMANCE_BIT_EXT")]
         PERFORMANCE_EXT = 4,
         /// # Requirements
@@ -11708,60 +7484,18 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkGpaSqShaderStageFlagBitsAMD")]
     #[doc(alias = "VkGpaSqShaderStageFlagsAMD")]
     pub flags GpaSqShaderStageFlagsAMD: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GPA_SQ_SHADER_STAGE_PS_BIT_AMD")]
         PS_AMD = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GPA_SQ_SHADER_STAGE_VS_BIT_AMD")]
         VS_AMD = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GPA_SQ_SHADER_STAGE_GS_BIT_AMD")]
         GS_AMD = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GPA_SQ_SHADER_STAGE_ES_BIT_AMD")]
         ES_AMD = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GPA_SQ_SHADER_STAGE_HS_BIT_AMD")]
         HS_AMD = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GPA_SQ_SHADER_STAGE_LS_BIT_AMD")]
         LS_AMD = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GPA_SQ_SHADER_STAGE_CS_BIT_AMD")]
         CS_AMD = 64,
     }
@@ -11780,12 +7514,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkTensorViewCreateFlagBitsARM")]
     #[doc(alias = "VkTensorViewCreateFlagsARM")]
     pub flags TensorViewCreateFlagsARM: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_Tensors`](Extension::ARM_Tensors)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TENSOR_VIEW_CREATE_DESCRIPTOR_BUFFER_CAPTURE_REPLAY_BIT_ARM")]
         DESCRIPTOR_BUFFER_CAPTURE_REPLAY_ARM = 1,
     }
@@ -11803,92 +7531,26 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkSpirvResourceTypeFlagBitsEXT")]
     #[doc(alias = "VkSpirvResourceTypeFlagsEXT")]
     pub flags SpirvResourceTypeFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SPIRV_RESOURCE_TYPE_ALL_EXT")]
         ALL_EXT = 2147483647,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SPIRV_RESOURCE_TYPE_SAMPLER_BIT_EXT")]
         SAMPLER_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SPIRV_RESOURCE_TYPE_SAMPLED_IMAGE_BIT_EXT")]
         SAMPLED_IMAGE_EXT = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SPIRV_RESOURCE_TYPE_READ_ONLY_IMAGE_BIT_EXT")]
         READ_ONLY_IMAGE_EXT = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SPIRV_RESOURCE_TYPE_READ_WRITE_IMAGE_BIT_EXT")]
         READ_WRITE_IMAGE_EXT = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SPIRV_RESOURCE_TYPE_COMBINED_SAMPLED_IMAGE_BIT_EXT")]
         COMBINED_SAMPLED_IMAGE_EXT = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SPIRV_RESOURCE_TYPE_UNIFORM_BUFFER_BIT_EXT")]
         UNIFORM_BUFFER_EXT = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SPIRV_RESOURCE_TYPE_READ_ONLY_STORAGE_BUFFER_BIT_EXT")]
         READ_ONLY_STORAGE_BUFFER_EXT = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SPIRV_RESOURCE_TYPE_READ_WRITE_STORAGE_BUFFER_BIT_EXT")]
         READ_WRITE_STORAGE_BUFFER_EXT = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SPIRV_RESOURCE_TYPE_ACCELERATION_STRUCTURE_BIT_EXT")]
         ACCELERATION_STRUCTURE_EXT = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SPIRV_RESOURCE_TYPE_TENSOR_BIT_ARM")]
         TENSOR_ARM = 512,
     }
@@ -11908,24 +7570,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkGeometryFlagBitsKHR")]
     #[doc(alias = "VkGeometryFlagsKHR")]
     pub flags GeometryFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-        /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-        /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GEOMETRY_OPAQUE_BIT_KHR")]
         OPAQUE_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-        /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-        /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GEOMETRY_NO_DUPLICATE_ANY_HIT_INVOCATION_BIT_KHR")]
         NO_DUPLICATE_ANY_HIT_INVOCATION_KHR = 2,
     }
@@ -11936,24 +7582,8 @@ crate::__vkx_internal_flags! {
 pub type GeometryFlagsNV = GeometryFlagsKHR;
 /// Flag aliases.
 impl GeometryFlagsKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GEOMETRY_OPAQUE_BIT_NV")]
     pub const OPAQUE_NV: Self = Self::OPAQUE_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GEOMETRY_NO_DUPLICATE_ANY_HIT_INVOCATION_BIT_NV")]
     pub const NO_DUPLICATE_ANY_HIT_INVOCATION_NV: Self = Self::NO_DUPLICATE_ANY_HIT_INVOCATION_KHR;
 }
@@ -11972,44 +7602,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkGeometryInstanceFlagBitsKHR")]
     #[doc(alias = "VkGeometryInstanceFlagsKHR")]
     pub flags GeometryInstanceFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-        /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-        /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GEOMETRY_INSTANCE_TRIANGLE_FACING_CULL_DISABLE_BIT_KHR")]
         TRIANGLE_FACING_CULL_DISABLE_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-        /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-        /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GEOMETRY_INSTANCE_TRIANGLE_FLIP_FACING_BIT_KHR")]
         TRIANGLE_FLIP_FACING_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-        /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-        /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GEOMETRY_INSTANCE_FORCE_OPAQUE_BIT_KHR")]
         FORCE_OPAQUE_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-        /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-        /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GEOMETRY_INSTANCE_FORCE_NO_OPAQUE_BIT_KHR")]
         FORCE_NO_OPAQUE_KHR = 8,
         /// # Requirements
@@ -12038,54 +7636,14 @@ crate::__vkx_internal_flags! {
 pub type GeometryInstanceFlagsNV = GeometryInstanceFlagsKHR;
 /// Flag aliases.
 impl GeometryInstanceFlagsKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GEOMETRY_INSTANCE_TRIANGLE_CULL_DISABLE_BIT_NV")]
     pub const TRIANGLE_CULL_DISABLE_NV: Self = Self::TRIANGLE_FACING_CULL_DISABLE_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GEOMETRY_INSTANCE_TRIANGLE_FRONT_COUNTERCLOCKWISE_BIT_KHR")]
     pub const TRIANGLE_FRONT_COUNTERCLOCKWISE_KHR: Self = Self::TRIANGLE_FLIP_FACING_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GEOMETRY_INSTANCE_TRIANGLE_FRONT_COUNTERCLOCKWISE_BIT_NV")]
     pub const TRIANGLE_FRONT_COUNTERCLOCKWISE_NV: Self = Self::TRIANGLE_FLIP_FACING_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GEOMETRY_INSTANCE_FORCE_OPAQUE_BIT_NV")]
     pub const FORCE_OPAQUE_NV: Self = Self::FORCE_OPAQUE_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GEOMETRY_INSTANCE_FORCE_NO_OPAQUE_BIT_NV")]
     pub const FORCE_NO_OPAQUE_NV: Self = Self::FORCE_NO_OPAQUE_KHR;
     /// # Requirements
@@ -12122,54 +7680,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkBuildAccelerationStructureFlagBitsKHR")]
     #[doc(alias = "VkBuildAccelerationStructureFlagsKHR")]
     pub flags BuildAccelerationStructureFlagsKHR: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-        /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-        /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_ALLOW_UPDATE_BIT_KHR")]
         ALLOW_UPDATE_KHR = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-        /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-        /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_ALLOW_COMPACTION_BIT_KHR")]
         ALLOW_COMPACTION_KHR = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-        /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-        /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_PREFER_FAST_TRACE_BIT_KHR")]
         PREFER_FAST_TRACE_KHR = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-        /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-        /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_PREFER_FAST_BUILD_BIT_KHR")]
         PREFER_FAST_BUILD_KHR = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-        /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-        /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_LOW_MEMORY_BIT_KHR")]
         LOW_MEMORY_KHR = 16,
         /// # Requirements
@@ -12248,54 +7766,14 @@ crate::__vkx_internal_flags! {
 pub type BuildAccelerationStructureFlagsNV = BuildAccelerationStructureFlagsKHR;
 /// Flag aliases.
 impl BuildAccelerationStructureFlagsKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_ALLOW_UPDATE_BIT_NV")]
     pub const ALLOW_UPDATE_NV: Self = Self::ALLOW_UPDATE_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_ALLOW_COMPACTION_BIT_NV")]
     pub const ALLOW_COMPACTION_NV: Self = Self::ALLOW_COMPACTION_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_PREFER_FAST_TRACE_BIT_NV")]
     pub const PREFER_FAST_TRACE_NV: Self = Self::PREFER_FAST_TRACE_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_PREFER_FAST_BUILD_BIT_NV")]
     pub const PREFER_FAST_BUILD_NV: Self = Self::PREFER_FAST_BUILD_KHR;
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_LOW_MEMORY_BIT_NV")]
     pub const LOW_MEMORY_NV: Self = Self::LOW_MEMORY_KHR;
     /// # Requirements
@@ -12345,36 +7823,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkPresentStageFlagBitsEXT")]
     #[doc(alias = "VkPresentStageFlagsEXT")]
     pub flags PresentStageFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_PresentTiming`](Extension::EXT_PresentTiming)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PRESENT_STAGE_QUEUE_OPERATIONS_END_BIT_EXT")]
         QUEUE_OPERATIONS_END_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_PresentTiming`](Extension::EXT_PresentTiming)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PRESENT_STAGE_REQUEST_DEQUEUED_BIT_EXT")]
         REQUEST_DEQUEUED_EXT = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_PresentTiming`](Extension::EXT_PresentTiming)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PRESENT_STAGE_IMAGE_FIRST_PIXEL_OUT_BIT_EXT")]
         IMAGE_FIRST_PIXEL_OUT_EXT = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_PresentTiming`](Extension::EXT_PresentTiming)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PRESENT_STAGE_IMAGE_FIRST_PIXEL_VISIBLE_BIT_EXT")]
         IMAGE_FIRST_PIXEL_VISIBLE_EXT = 8,
     }
@@ -12392,20 +7846,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkPastPresentationTimingFlagBitsEXT")]
     #[doc(alias = "VkPastPresentationTimingFlagsEXT")]
     pub flags PastPresentationTimingFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_PresentTiming`](Extension::EXT_PresentTiming)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PAST_PRESENTATION_TIMING_ALLOW_PARTIAL_RESULTS_BIT_EXT")]
         ALLOW_PARTIAL_RESULTS_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_PresentTiming`](Extension::EXT_PresentTiming)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PAST_PRESENTATION_TIMING_ALLOW_OUT_OF_ORDER_RESULTS_BIT_EXT")]
         ALLOW_OUT_OF_ORDER_RESULTS_EXT = 2,
     }
@@ -12423,20 +7865,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkPresentTimingInfoFlagBitsEXT")]
     #[doc(alias = "VkPresentTimingInfoFlagsEXT")]
     pub flags PresentTimingInfoFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_PresentTiming`](Extension::EXT_PresentTiming)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PRESENT_TIMING_INFO_PRESENT_AT_RELATIVE_TIME_BIT_EXT")]
         PRESENT_AT_RELATIVE_TIME_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_PresentTiming`](Extension::EXT_PresentTiming)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PRESENT_TIMING_INFO_PRESENT_AT_NEAREST_REFRESH_CYCLE_BIT_EXT")]
         PRESENT_AT_NEAREST_REFRESH_CYCLE_EXT = 2,
     }
@@ -12471,12 +7901,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkIndirectStateFlagBitsNV")]
     #[doc(alias = "VkIndirectStateFlagsNV")]
     pub flags IndirectStateFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_INDIRECT_STATE_FLAG_FRONTFACE_BIT_NV")]
         FLAG_FRONTFACE_NV = 1,
     }
@@ -12494,28 +7918,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkIndirectCommandsLayoutUsageFlagBitsNV")]
     #[doc(alias = "VkIndirectCommandsLayoutUsageFlagsNV")]
     pub flags IndirectCommandsLayoutUsageFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_INDIRECT_COMMANDS_LAYOUT_USAGE_EXPLICIT_PREPROCESS_BIT_NV")]
         EXPLICIT_PREPROCESS_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_INDIRECT_COMMANDS_LAYOUT_USAGE_INDEXED_SEQUENCES_BIT_NV")]
         INDEXED_SEQUENCES_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_INDIRECT_COMMANDS_LAYOUT_USAGE_UNORDERED_SEQUENCES_BIT_NV")]
         UNORDERED_SEQUENCES_NV = 4,
     }
@@ -12533,36 +7939,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDeviceDiagnosticsConfigFlagBitsNV")]
     #[doc(alias = "VkDeviceDiagnosticsConfigFlagsNV")]
     pub flags DeviceDiagnosticsConfigFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_DeviceDiagnosticsConfig`](Extension::NV_DeviceDiagnosticsConfig)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_DIAGNOSTICS_CONFIG_ENABLE_SHADER_DEBUG_INFO_BIT_NV")]
         ENABLE_SHADER_DEBUG_INFO_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_DeviceDiagnosticsConfig`](Extension::NV_DeviceDiagnosticsConfig)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_DIAGNOSTICS_CONFIG_ENABLE_RESOURCE_TRACKING_BIT_NV")]
         ENABLE_RESOURCE_TRACKING_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_DeviceDiagnosticsConfig`](Extension::NV_DeviceDiagnosticsConfig)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_DIAGNOSTICS_CONFIG_ENABLE_AUTOMATIC_CHECKPOINTS_BIT_NV")]
         ENABLE_AUTOMATIC_CHECKPOINTS_NV = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_DeviceDiagnosticsConfig`](Extension::NV_DeviceDiagnosticsConfig)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_DIAGNOSTICS_CONFIG_ENABLE_SHADER_ERROR_REPORTING_BIT_NV")]
         ENABLE_SHADER_ERROR_REPORTING_NV = 8,
     }
@@ -12580,20 +7962,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkTileShadingRenderPassFlagBitsQCOM")]
     #[doc(alias = "VkTileShadingRenderPassFlagsQCOM")]
     pub flags TileShadingRenderPassFlagsQCOM: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`QCOM_TileShading`](Extension::QCOM_TileShading)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TILE_SHADING_RENDER_PASS_ENABLE_BIT_QCOM")]
         ENABLE_QCOM = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`QCOM_TileShading`](Extension::QCOM_TileShading)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TILE_SHADING_RENDER_PASS_PER_TILE_EXECUTION_BIT_QCOM")]
         PER_TILE_EXECUTION_QCOM = 2,
     }
@@ -12611,52 +7981,16 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkExportMetalObjectTypeFlagBitsEXT")]
     #[doc(alias = "VkExportMetalObjectTypeFlagsEXT")]
     pub flags ExportMetalObjectTypeFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_MetalObjects`](Extension::EXT_MetalObjects)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXPORT_METAL_OBJECT_TYPE_METAL_DEVICE_BIT_EXT")]
         METAL_DEVICE_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_MetalObjects`](Extension::EXT_MetalObjects)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXPORT_METAL_OBJECT_TYPE_METAL_COMMAND_QUEUE_BIT_EXT")]
         METAL_COMMAND_QUEUE_EXT = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_MetalObjects`](Extension::EXT_MetalObjects)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXPORT_METAL_OBJECT_TYPE_METAL_BUFFER_BIT_EXT")]
         METAL_BUFFER_EXT = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_MetalObjects`](Extension::EXT_MetalObjects)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXPORT_METAL_OBJECT_TYPE_METAL_TEXTURE_BIT_EXT")]
         METAL_TEXTURE_EXT = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_MetalObjects`](Extension::EXT_MetalObjects)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXPORT_METAL_OBJECT_TYPE_METAL_IOSURFACE_BIT_EXT")]
         METAL_IOSURFACE_EXT = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_MetalObjects`](Extension::EXT_MetalObjects)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_EXPORT_METAL_OBJECT_TYPE_METAL_SHARED_EVENT_BIT_EXT")]
         METAL_SHARED_EVENT_EXT = 32,
     }
@@ -12674,36 +8008,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkGraphicsPipelineLibraryFlagBitsEXT")]
     #[doc(alias = "VkGraphicsPipelineLibraryFlagsEXT")]
     pub flags GraphicsPipelineLibraryFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_GraphicsPipelineLibrary`](Extension::EXT_GraphicsPipelineLibrary)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GRAPHICS_PIPELINE_LIBRARY_VERTEX_INPUT_INTERFACE_BIT_EXT")]
         VERTEX_INPUT_INTERFACE_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_GraphicsPipelineLibrary`](Extension::EXT_GraphicsPipelineLibrary)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GRAPHICS_PIPELINE_LIBRARY_PRE_RASTERIZATION_SHADERS_BIT_EXT")]
         PRE_RASTERIZATION_SHADERS_EXT = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_GraphicsPipelineLibrary`](Extension::EXT_GraphicsPipelineLibrary)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GRAPHICS_PIPELINE_LIBRARY_FRAGMENT_SHADER_BIT_EXT")]
         FRAGMENT_SHADER_EXT = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_GraphicsPipelineLibrary`](Extension::EXT_GraphicsPipelineLibrary)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_GRAPHICS_PIPELINE_LIBRARY_FRAGMENT_OUTPUT_INTERFACE_BIT_EXT")]
         FRAGMENT_OUTPUT_INTERFACE_EXT = 8,
     }
@@ -12721,36 +8031,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkImageCompressionFlagBitsEXT")]
     #[doc(alias = "VkImageCompressionFlagsEXT")]
     pub flags ImageCompressionFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_DEFAULT_EXT")]
         DEFAULT_EXT = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_DEFAULT_EXT")]
         FIXED_RATE_DEFAULT_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_EXPLICIT_EXT")]
         FIXED_RATE_EXPLICIT_EXT = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_DISABLED_EXT")]
         DISABLED_EXT = 4,
     }
@@ -12768,204 +8054,54 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkImageCompressionFixedRateFlagBitsEXT")]
     #[doc(alias = "VkImageCompressionFixedRateFlagsEXT")]
     pub flags ImageCompressionFixedRateFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_NONE_EXT")]
         NONE_EXT = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_1BPC_BIT_EXT")]
         _1BPC_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_2BPC_BIT_EXT")]
         _2BPC_EXT = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_3BPC_BIT_EXT")]
         _3BPC_EXT = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_4BPC_BIT_EXT")]
         _4BPC_EXT = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_5BPC_BIT_EXT")]
         _5BPC_EXT = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_6BPC_BIT_EXT")]
         _6BPC_EXT = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_7BPC_BIT_EXT")]
         _7BPC_EXT = 64,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_8BPC_BIT_EXT")]
         _8BPC_EXT = 128,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_9BPC_BIT_EXT")]
         _9BPC_EXT = 256,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_10BPC_BIT_EXT")]
         _10BPC_EXT = 512,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_11BPC_BIT_EXT")]
         _11BPC_EXT = 1024,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_12BPC_BIT_EXT")]
         _12BPC_EXT = 2048,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_13BPC_BIT_EXT")]
         _13BPC_EXT = 4096,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_14BPC_BIT_EXT")]
         _14BPC_EXT = 8192,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_15BPC_BIT_EXT")]
         _15BPC_EXT = 16384,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_16BPC_BIT_EXT")]
         _16BPC_EXT = 32768,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_17BPC_BIT_EXT")]
         _17BPC_EXT = 65536,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_18BPC_BIT_EXT")]
         _18BPC_EXT = 131072,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_19BPC_BIT_EXT")]
         _19BPC_EXT = 262144,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_20BPC_BIT_EXT")]
         _20BPC_EXT = 524288,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_21BPC_BIT_EXT")]
         _21BPC_EXT = 1048576,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_22BPC_BIT_EXT")]
         _22BPC_EXT = 2097152,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_23BPC_BIT_EXT")]
         _23BPC_EXT = 4194304,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ImageCompressionControl`](Extension::EXT_ImageCompressionControl)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_COMPRESSION_FIXED_RATE_24BPC_BIT_EXT")]
         _24BPC_EXT = 8388608,
     }
@@ -12983,12 +8119,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDeviceAddressBindingFlagBitsEXT")]
     #[doc(alias = "VkDeviceAddressBindingFlagsEXT")]
     pub flags DeviceAddressBindingFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DeviceAddressBindingReport`](Extension::EXT_DeviceAddressBindingReport)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DEVICE_ADDRESS_BINDING_INTERNAL_OBJECT_BIT_EXT")]
         INTERNAL_OBJECT_EXT = 1,
     }
@@ -13006,44 +8136,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkImageConstraintsInfoFlagBitsFUCHSIA")]
     #[doc(alias = "VkImageConstraintsInfoFlagsFUCHSIA")]
     pub flags ImageConstraintsInfoFlagsFUCHSIA: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`FUCHSIA_BufferCollection`](Extension::FUCHSIA_BufferCollection)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CONSTRAINTS_INFO_CPU_READ_RARELY_FUCHSIA")]
         CPU_READ_RARELY_FUCHSIA = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`FUCHSIA_BufferCollection`](Extension::FUCHSIA_BufferCollection)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CONSTRAINTS_INFO_CPU_READ_OFTEN_FUCHSIA")]
         CPU_READ_OFTEN_FUCHSIA = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`FUCHSIA_BufferCollection`](Extension::FUCHSIA_BufferCollection)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CONSTRAINTS_INFO_CPU_WRITE_RARELY_FUCHSIA")]
         CPU_WRITE_RARELY_FUCHSIA = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`FUCHSIA_BufferCollection`](Extension::FUCHSIA_BufferCollection)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CONSTRAINTS_INFO_CPU_WRITE_OFTEN_FUCHSIA")]
         CPU_WRITE_OFTEN_FUCHSIA = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`FUCHSIA_BufferCollection`](Extension::FUCHSIA_BufferCollection)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_IMAGE_CONSTRAINTS_INFO_PROTECTED_OPTIONAL_FUCHSIA")]
         PROTECTED_OPTIONAL_FUCHSIA = 16,
     }
@@ -13061,12 +8161,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkFrameBoundaryFlagBitsEXT")]
     #[doc(alias = "VkFrameBoundaryFlagsEXT")]
     pub flags FrameBoundaryFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_FrameBoundary`](Extension::EXT_FrameBoundary)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_FRAME_BOUNDARY_FRAME_END_BIT_EXT")]
         FRAME_END_EXT = 1,
     }
@@ -13084,44 +8178,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeRgbModelConversionFlagBitsVALVE")]
     #[doc(alias = "VkVideoEncodeRgbModelConversionFlagsVALVE")]
     pub flags VideoEncodeRgbModelConversionFlagsVALVE: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`VALVE_VideoEncodeRgbConversion`](Extension::VALVE_VideoEncodeRgbConversion)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RGB_MODEL_CONVERSION_RGB_IDENTITY_BIT_VALVE")]
         RGB_IDENTITY_VALVE = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`VALVE_VideoEncodeRgbConversion`](Extension::VALVE_VideoEncodeRgbConversion)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RGB_MODEL_CONVERSION_YCBCR_IDENTITY_BIT_VALVE")]
         YCBCR_IDENTITY_VALVE = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`VALVE_VideoEncodeRgbConversion`](Extension::VALVE_VideoEncodeRgbConversion)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RGB_MODEL_CONVERSION_YCBCR_709_BIT_VALVE")]
         YCBCR_709_VALVE = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`VALVE_VideoEncodeRgbConversion`](Extension::VALVE_VideoEncodeRgbConversion)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RGB_MODEL_CONVERSION_YCBCR_601_BIT_VALVE")]
         YCBCR_601_VALVE = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`VALVE_VideoEncodeRgbConversion`](Extension::VALVE_VideoEncodeRgbConversion)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RGB_MODEL_CONVERSION_YCBCR_2020_BIT_VALVE")]
         YCBCR_2020_VALVE = 16,
     }
@@ -13139,20 +8203,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeRgbRangeCompressionFlagBitsVALVE")]
     #[doc(alias = "VkVideoEncodeRgbRangeCompressionFlagsVALVE")]
     pub flags VideoEncodeRgbRangeCompressionFlagsVALVE: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`VALVE_VideoEncodeRgbConversion`](Extension::VALVE_VideoEncodeRgbConversion)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RGB_RANGE_COMPRESSION_FULL_RANGE_BIT_VALVE")]
         FULL_RANGE_VALVE = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`VALVE_VideoEncodeRgbConversion`](Extension::VALVE_VideoEncodeRgbConversion)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RGB_RANGE_COMPRESSION_NARROW_RANGE_BIT_VALVE")]
         NARROW_RANGE_VALVE = 2,
     }
@@ -13170,20 +8222,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeRgbChromaOffsetFlagBitsVALVE")]
     #[doc(alias = "VkVideoEncodeRgbChromaOffsetFlagsVALVE")]
     pub flags VideoEncodeRgbChromaOffsetFlagsVALVE: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`VALVE_VideoEncodeRgbConversion`](Extension::VALVE_VideoEncodeRgbConversion)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RGB_CHROMA_OFFSET_COSITED_EVEN_BIT_VALVE")]
         COSITED_EVEN_VALVE = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`VALVE_VideoEncodeRgbConversion`](Extension::VALVE_VideoEncodeRgbConversion)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RGB_CHROMA_OFFSET_MIDPOINT_BIT_VALVE")]
         MIDPOINT_VALVE = 2,
     }
@@ -13202,31 +8242,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkBuildMicromapFlagBitsEXT")]
     #[doc(alias = "VkBuildMicromapFlagsEXT")]
     pub flags BuildMicromapFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-        /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUILD_MICROMAP_PREFER_FAST_TRACE_BIT_EXT")]
         PREFER_FAST_TRACE_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-        /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUILD_MICROMAP_PREFER_FAST_BUILD_BIT_EXT")]
         PREFER_FAST_BUILD_EXT = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-        /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_BUILD_MICROMAP_ALLOW_COMPACTION_BIT_EXT")]
         ALLOW_COMPACTION_EXT = 4,
     }
@@ -13245,13 +8264,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkMicromapCreateFlagBitsEXT")]
     #[doc(alias = "VkMicromapCreateFlagsEXT")]
     pub flags MicromapCreateFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-        /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_MICROMAP_CREATE_DEVICE_ADDRESS_CAPTURE_REPLAY_BIT_EXT")]
         DEVICE_ADDRESS_CAPTURE_REPLAY_EXT = 1,
     }
@@ -13271,20 +8283,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkPhysicalDeviceSchedulingControlsFlagBitsARM")]
     #[doc(alias = "VkPhysicalDeviceSchedulingControlsFlagsARM")]
     pub flags PhysicalDeviceSchedulingControlsFlagsARM: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_SchedulingControls`](Extension::ARM_SchedulingControls)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PHYSICAL_DEVICE_SCHEDULING_CONTROLS_SHADER_CORE_COUNT_ARM")]
         SHADER_CORE_COUNT_ARM = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_SchedulingControls`](Extension::ARM_SchedulingControls)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PHYSICAL_DEVICE_SCHEDULING_CONTROLS_DISPATCH_PARAMETERS_ARM")]
         DISPATCH_PARAMETERS_ARM = 2,
     }
@@ -13303,12 +8303,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkMemoryDecompressionMethodFlagBitsEXT")]
     #[doc(alias = "VkMemoryDecompressionMethodFlagsEXT")]
     pub flags MemoryDecompressionMethodFlagsEXT: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_MemoryDecompression`](Extension::EXT_MemoryDecompression)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_MEMORY_DECOMPRESSION_METHOD_GDEFLATE_1_0_BIT_EXT")]
         GDEFLATE_1_0_EXT = 1,
     }
@@ -13319,12 +8313,6 @@ crate::__vkx_internal_flags! {
 pub type MemoryDecompressionMethodFlagsNV = MemoryDecompressionMethodFlagsEXT;
 /// Flag aliases.
 impl MemoryDecompressionMethodFlagsEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_MemoryDecompression`](Extension::EXT_MemoryDecompression)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_MEMORY_DECOMPRESSION_METHOD_GDEFLATE_1_0_BIT_NV")]
     pub const GDEFLATE_1_0_NV: Self = Self::GDEFLATE_1_0_EXT;
 }
@@ -13341,20 +8329,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkTensorCreateFlagBitsARM")]
     #[doc(alias = "VkTensorCreateFlagsARM")]
     pub flags TensorCreateFlagsARM: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_Tensors`](Extension::ARM_Tensors)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TENSOR_CREATE_MUTABLE_FORMAT_BIT_ARM")]
         MUTABLE_FORMAT_ARM = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_Tensors`](Extension::ARM_Tensors)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TENSOR_CREATE_PROTECTED_BIT_ARM")]
         PROTECTED_ARM = 2,
         /// # Requirements
@@ -13365,12 +8341,6 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_TENSOR_CREATE_DESCRIPTOR_HEAP_CAPTURE_REPLAY_BIT_ARM")]
         DESCRIPTOR_HEAP_CAPTURE_REPLAY_ARM = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_Tensors`](Extension::ARM_Tensors)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TENSOR_CREATE_DESCRIPTOR_BUFFER_CAPTURE_REPLAY_BIT_ARM")]
         DESCRIPTOR_BUFFER_CAPTURE_REPLAY_ARM = 4,
     }
@@ -13388,36 +8358,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkTensorUsageFlagBitsARM")]
     #[doc(alias = "VkTensorUsageFlagsARM")]
     pub flags TensorUsageFlagsARM: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_Tensors`](Extension::ARM_Tensors)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TENSOR_USAGE_SHADER_BIT_ARM")]
         SHADER_ARM = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_Tensors`](Extension::ARM_Tensors)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TENSOR_USAGE_TRANSFER_SRC_BIT_ARM")]
         TRANSFER_SRC_ARM = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_Tensors`](Extension::ARM_Tensors)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TENSOR_USAGE_TRANSFER_DST_BIT_ARM")]
         TRANSFER_DST_ARM = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_Tensors`](Extension::ARM_Tensors)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_TENSOR_USAGE_IMAGE_ALIASING_BIT_ARM")]
         IMAGE_ALIASING_ARM = 16,
         /// # Requirements
@@ -13443,44 +8389,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkOpticalFlowGridSizeFlagBitsNV")]
     #[doc(alias = "VkOpticalFlowGridSizeFlagsNV")]
     pub flags OpticalFlowGridSizeFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_GRID_SIZE_UNKNOWN_NV")]
         UNKNOWN_NV = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_GRID_SIZE_1X1_BIT_NV")]
         _1X1_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_GRID_SIZE_2X2_BIT_NV")]
         _2X2_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_GRID_SIZE_4X4_BIT_NV")]
         _4X4_NV = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_GRID_SIZE_8X8_BIT_NV")]
         _8X8_NV = 8,
     }
@@ -13498,52 +8414,16 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkOpticalFlowUsageFlagBitsNV")]
     #[doc(alias = "VkOpticalFlowUsageFlagsNV")]
     pub flags OpticalFlowUsageFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_USAGE_UNKNOWN_NV")]
         UNKNOWN_NV = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_USAGE_INPUT_BIT_NV")]
         INPUT_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_USAGE_OUTPUT_BIT_NV")]
         OUTPUT_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_USAGE_HINT_BIT_NV")]
         HINT_NV = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_USAGE_COST_BIT_NV")]
         COST_NV = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_USAGE_GLOBAL_FLOW_BIT_NV")]
         GLOBAL_FLOW_NV = 16,
     }
@@ -13561,44 +8441,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkOpticalFlowSessionCreateFlagBitsNV")]
     #[doc(alias = "VkOpticalFlowSessionCreateFlagsNV")]
     pub flags OpticalFlowSessionCreateFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_SESSION_CREATE_ENABLE_HINT_BIT_NV")]
         ENABLE_HINT_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_SESSION_CREATE_ENABLE_COST_BIT_NV")]
         ENABLE_COST_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_SESSION_CREATE_ENABLE_GLOBAL_FLOW_BIT_NV")]
         ENABLE_GLOBAL_FLOW_NV = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_SESSION_CREATE_ALLOW_REGIONS_BIT_NV")]
         ALLOW_REGIONS_NV = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_SESSION_CREATE_BOTH_DIRECTIONS_BIT_NV")]
         BOTH_DIRECTIONS_NV = 16,
     }
@@ -13616,12 +8466,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkOpticalFlowExecuteFlagBitsNV")]
     #[doc(alias = "VkOpticalFlowExecuteFlagsNV")]
     pub flags OpticalFlowExecuteFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_OPTICAL_FLOW_EXECUTE_DISABLE_TEMPORAL_HINTS_BIT_NV")]
         DISABLE_TEMPORAL_HINTS_NV = 1,
     }
@@ -13639,12 +8483,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkShaderCreateFlagBitsEXT")]
     #[doc(alias = "VkShaderCreateFlagsEXT")]
     pub flags ShaderCreateFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ShaderObject`](Extension::EXT_ShaderObject)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SHADER_CREATE_LINK_STAGE_BIT_EXT")]
         LINK_STAGE_EXT = 1,
         /// # Requirements
@@ -13665,52 +8503,16 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_SHADER_CREATE_INSTRUMENT_SHADER_BIT_ARM")]
         INSTRUMENT_SHADER_ARM = 2048,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ShaderObject`](Extension::EXT_ShaderObject)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SHADER_CREATE_ALLOW_VARYING_SUBGROUP_SIZE_BIT_EXT")]
         ALLOW_VARYING_SUBGROUP_SIZE_EXT = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ShaderObject`](Extension::EXT_ShaderObject)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SHADER_CREATE_REQUIRE_FULL_SUBGROUPS_BIT_EXT")]
         REQUIRE_FULL_SUBGROUPS_EXT = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ShaderObject`](Extension::EXT_ShaderObject)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SHADER_CREATE_NO_TASK_SHADER_BIT_EXT")]
         NO_TASK_SHADER_EXT = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ShaderObject`](Extension::EXT_ShaderObject)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SHADER_CREATE_DISPATCH_BASE_BIT_EXT")]
         DISPATCH_BASE_EXT = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ShaderObject`](Extension::EXT_ShaderObject)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SHADER_CREATE_FRAGMENT_SHADING_RATE_ATTACHMENT_BIT_EXT")]
         FRAGMENT_SHADING_RATE_ATTACHMENT_EXT = 32,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_ShaderObject`](Extension::EXT_ShaderObject)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_SHADER_CREATE_FRAGMENT_DENSITY_MAP_ATTACHMENT_BIT_EXT")]
         FRAGMENT_DENSITY_MAP_ATTACHMENT_EXT = 64,
         /// # Requirements
@@ -13760,12 +8562,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDataGraphPipelineSessionCreateFlagBitsARM")]
     #[doc(alias = "VkDataGraphPipelineSessionCreateFlagsARM")]
     pub flags DataGraphPipelineSessionCreateFlagsARM: u64 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraph`](Extension::ARM_DataGraph)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_PIPELINE_SESSION_CREATE_PROTECTED_BIT_ARM")]
         PROTECTED_ARM = 1,
         /// # Requirements
@@ -13808,36 +8604,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDataGraphTOSAQualityFlagBitsARM")]
     #[doc(alias = "VkDataGraphTOSAQualityFlagsARM")]
     pub flags DataGraphTOSAQualityFlagsARM: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphInstructionSetTosa`](Extension::ARM_DataGraphInstructionSetTosa)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_TOSA_QUALITY_ACCELERATED_ARM")]
         ACCELERATED_ARM = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphInstructionSetTosa`](Extension::ARM_DataGraphInstructionSetTosa)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_TOSA_QUALITY_CONFORMANT_ARM")]
         CONFORMANT_ARM = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphInstructionSetTosa`](Extension::ARM_DataGraphInstructionSetTosa)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_TOSA_QUALITY_EXPERIMENTAL_ARM")]
         EXPERIMENTAL_ARM = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphInstructionSetTosa`](Extension::ARM_DataGraphInstructionSetTosa)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_TOSA_QUALITY_DEPRECATED_ARM")]
         DEPRECATED_ARM = 8,
     }
@@ -13855,60 +8627,18 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkClusterAccelerationStructureAddressResolutionFlagBitsNV")]
     #[doc(alias = "VkClusterAccelerationStructureAddressResolutionFlagsNV")]
     pub flags ClusterAccelerationStructureAddressResolutionFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_ADDRESS_RESOLUTION_NONE_NV")]
         NONE_NV = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_ADDRESS_RESOLUTION_INDIRECTED_DST_IMPLICIT_DATA_BIT_NV")]
         INDIRECTED_DST_IMPLICIT_DATA_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_ADDRESS_RESOLUTION_INDIRECTED_SCRATCH_DATA_BIT_NV")]
         INDIRECTED_SCRATCH_DATA_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_ADDRESS_RESOLUTION_INDIRECTED_DST_ADDRESS_ARRAY_BIT_NV")]
         INDIRECTED_DST_ADDRESS_ARRAY_NV = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_ADDRESS_RESOLUTION_INDIRECTED_DST_SIZES_ARRAY_BIT_NV")]
         INDIRECTED_DST_SIZES_ARRAY_NV = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_ADDRESS_RESOLUTION_INDIRECTED_SRC_INFOS_ARRAY_BIT_NV")]
         INDIRECTED_SRC_INFOS_ARRAY_NV = 16,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_ADDRESS_RESOLUTION_INDIRECTED_SRC_INFOS_COUNT_BIT_NV")]
         INDIRECTED_SRC_INFOS_COUNT_NV = 32,
     }
@@ -13926,12 +8656,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkClusterAccelerationStructureClusterFlagBitsNV")]
     #[doc(alias = "VkClusterAccelerationStructureClusterFlagsNV")]
     pub flags ClusterAccelerationStructureClusterFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_CLUSTER_ALLOW_DISABLE_OPACITY_MICROMAPS_NV")]
         ALLOW_DISABLE_OPACITY_MICROMAPS_NV = 1,
     }
@@ -13951,28 +8675,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkClusterAccelerationStructureGeometryFlagBitsNV")]
     #[doc(alias = "VkClusterAccelerationStructureGeometryFlagsNV")]
     pub flags ClusterAccelerationStructureGeometryFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_GEOMETRY_CULL_DISABLE_BIT_NV")]
         CULL_DISABLE_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_GEOMETRY_NO_DUPLICATE_ANYHIT_INVOCATION_BIT_NV")]
         NO_DUPLICATE_ANYHIT_INVOCATION_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_GEOMETRY_OPAQUE_BIT_NV")]
         OPAQUE_NV = 4,
     }
@@ -13992,28 +8698,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkClusterAccelerationStructureIndexFormatFlagBitsNV")]
     #[doc(alias = "VkClusterAccelerationStructureIndexFormatFlagsNV")]
     pub flags ClusterAccelerationStructureIndexFormatFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_INDEX_FORMAT_8BIT_NV")]
         _8BIT_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_INDEX_FORMAT_16BIT_NV")]
         _16BIT_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_INDEX_FORMAT_32BIT_NV")]
         _32BIT_NV = 4,
     }
@@ -14031,44 +8719,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkPartitionedAccelerationStructureInstanceFlagBitsNV")]
     #[doc(alias = "VkPartitionedAccelerationStructureInstanceFlagsNV")]
     pub flags PartitionedAccelerationStructureInstanceFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_PartitionedAccelerationStructure`](Extension::NV_PartitionedAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PARTITIONED_ACCELERATION_STRUCTURE_INSTANCE_FLAG_TRIANGLE_FACING_CULL_DISABLE_BIT_NV")]
         FLAG_TRIANGLE_FACING_CULL_DISABLE_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_PartitionedAccelerationStructure`](Extension::NV_PartitionedAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PARTITIONED_ACCELERATION_STRUCTURE_INSTANCE_FLAG_TRIANGLE_FLIP_FACING_BIT_NV")]
         FLAG_TRIANGLE_FLIP_FACING_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_PartitionedAccelerationStructure`](Extension::NV_PartitionedAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PARTITIONED_ACCELERATION_STRUCTURE_INSTANCE_FLAG_FORCE_OPAQUE_BIT_NV")]
         FLAG_FORCE_OPAQUE_NV = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_PartitionedAccelerationStructure`](Extension::NV_PartitionedAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PARTITIONED_ACCELERATION_STRUCTURE_INSTANCE_FLAG_FORCE_NO_OPAQUE_BIT_NV")]
         FLAG_FORCE_NO_OPAQUE_NV = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_PartitionedAccelerationStructure`](Extension::NV_PartitionedAccelerationStructure)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_PARTITIONED_ACCELERATION_STRUCTURE_INSTANCE_FLAG_ENABLE_EXPLICIT_BOUNDING_BOX_NV")]
         FLAG_ENABLE_EXPLICIT_BOUNDING_BOX_NV = 16,
     }
@@ -14086,20 +8744,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkIndirectCommandsInputModeFlagBitsEXT")]
     #[doc(alias = "VkIndirectCommandsInputModeFlagsEXT")]
     pub flags IndirectCommandsInputModeFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_INDIRECT_COMMANDS_INPUT_MODE_VULKAN_INDEX_BUFFER_EXT")]
         VULKAN_INDEX_BUFFER_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_INDIRECT_COMMANDS_INPUT_MODE_DXGI_INDEX_BUFFER_EXT")]
         DXGI_INDEX_BUFFER_EXT = 2,
     }
@@ -14117,20 +8763,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkIndirectCommandsLayoutUsageFlagBitsEXT")]
     #[doc(alias = "VkIndirectCommandsLayoutUsageFlagsEXT")]
     pub flags IndirectCommandsLayoutUsageFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_INDIRECT_COMMANDS_LAYOUT_USAGE_EXPLICIT_PREPROCESS_BIT_EXT")]
         EXPLICIT_PREPROCESS_EXT = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_INDIRECT_COMMANDS_LAYOUT_USAGE_UNORDERED_SEQUENCES_BIT_EXT")]
         UNORDERED_SEQUENCES_EXT = 2,
     }
@@ -14148,44 +8782,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDataGraphOpticalFlowGridSizeFlagBitsARM")]
     #[doc(alias = "VkDataGraphOpticalFlowGridSizeFlagsARM")]
     pub flags DataGraphOpticalFlowGridSizeFlagsARM: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_GRID_SIZE_UNKNOWN_ARM")]
         UNKNOWN_ARM = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_GRID_SIZE_1X1_BIT_ARM")]
         _1X1_ARM = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_GRID_SIZE_2X2_BIT_ARM")]
         _2X2_ARM = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_GRID_SIZE_4X4_BIT_ARM")]
         _4X4_ARM = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_GRID_SIZE_8X8_BIT_ARM")]
         _8X8_ARM = 8,
     }
@@ -14203,28 +8807,10 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDataGraphOpticalFlowCreateFlagBitsARM")]
     #[doc(alias = "VkDataGraphOpticalFlowCreateFlagsARM")]
     pub flags DataGraphOpticalFlowCreateFlagsARM: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_CREATE_ENABLE_HINT_BIT_ARM")]
         ENABLE_HINT_ARM = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_CREATE_ENABLE_COST_BIT_ARM")]
         ENABLE_COST_ARM = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_CREATE_RESERVED_30_BIT_ARM")]
         RESERVED_30_ARM = 1073741824,
     }
@@ -14242,44 +8828,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDataGraphOpticalFlowImageUsageFlagBitsARM")]
     #[doc(alias = "VkDataGraphOpticalFlowImageUsageFlagsARM")]
     pub flags DataGraphOpticalFlowImageUsageFlagsARM: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_IMAGE_USAGE_UNKNOWN_ARM")]
         UNKNOWN_ARM = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_IMAGE_USAGE_INPUT_BIT_ARM")]
         INPUT_ARM = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_IMAGE_USAGE_OUTPUT_BIT_ARM")]
         OUTPUT_ARM = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_IMAGE_USAGE_HINT_BIT_ARM")]
         HINT_ARM = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_IMAGE_USAGE_COST_BIT_ARM")]
         COST_ARM = 8,
     }
@@ -14297,44 +8853,14 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkDataGraphOpticalFlowExecuteFlagBitsARM")]
     #[doc(alias = "VkDataGraphOpticalFlowExecuteFlagsARM")]
     pub flags DataGraphOpticalFlowExecuteFlagsARM: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_EXECUTE_DISABLE_TEMPORAL_HINTS_BIT_ARM")]
         DISABLE_TEMPORAL_HINTS_ARM = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_EXECUTE_INPUT_UNCHANGED_BIT_ARM")]
         INPUT_UNCHANGED_ARM = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_EXECUTE_REFERENCE_UNCHANGED_BIT_ARM")]
         REFERENCE_UNCHANGED_ARM = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_EXECUTE_INPUT_IS_PREVIOUS_REFERENCE_BIT_ARM")]
         INPUT_IS_PREVIOUS_REFERENCE_ARM = 8,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_EXECUTE_REFERENCE_IS_PREVIOUS_INPUT_BIT_ARM")]
         REFERENCE_IS_PREVIOUS_INPUT_ARM = 16,
     }
@@ -14352,12 +8878,6 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkCooperativeMatrixFlagBitsEXT")]
     #[doc(alias = "VkCooperativeMatrixFlagsEXT")]
     pub flags CooperativeMatrixFlagsEXT: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`EXT_CooperativeMatrixMaintenance1`](Extension::EXT_CooperativeMatrixMaintenance1)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_COOPERATIVE_MATRIX_SATURATING_ACCUMULATION_BIT_EXT")]
         SATURATING_ACCUMULATION_EXT = 1,
     }
@@ -14377,36 +8897,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeDownsampledPicturesCapabilityFlagBitsNV")]
     #[doc(alias = "VkVideoEncodeDownsampledPicturesCapabilityFlagsNV")]
     pub flags VideoEncodeDownsampledPicturesCapabilityFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_CAPABILITY_DOWNSAMPLED_INPUT_BIT_NV")]
         DOWNSAMPLED_INPUT_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_CAPABILITY_IMPLEMENTATION_DOWNSAMPLING_BIT_NV")]
         IMPLEMENTATION_DOWNSAMPLING_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_CAPABILITY_ENCODE_INPUT_MARGIN_READ_BIT_NV")]
         ENCODE_INPUT_MARGIN_READ_NV = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_CAPABILITY_DOWNSAMPLED_MARGIN_READ_BIT_NV")]
         DOWNSAMPLED_MARGIN_READ_NV = 8,
     }
@@ -14424,20 +8920,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeDownsampledReferenceSourceFlagBitsNV")]
     #[doc(alias = "VkVideoEncodeDownsampledReferenceSourceFlagsNV")]
     pub flags VideoEncodeDownsampledReferenceSourceFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_REFERENCE_SOURCE_NONE_NV")]
         NONE_NV = 0,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_REFERENCE_SOURCE_IMPLEMENTATION_BIT_NV")]
         IMPLEMENTATION_NV = 4,
     }
@@ -14455,36 +8939,12 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeDownsampleFactorFlagBitsNV")]
     #[doc(alias = "VkVideoEncodeDownsampleFactorFlagsNV")]
     pub flags VideoEncodeDownsampleFactorFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLE_FACTOR_2X2_BIT_NV")]
         _2X2_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLE_FACTOR_4X4_BIT_NV")]
         _4X4_NV = 2,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLE_FACTOR_8X8_BIT_NV")]
         _8X8_NV = 4,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLE_FACTOR_16X16_BIT_NV")]
         _16X16_NV = 8,
     }
@@ -14502,20 +8962,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeDownsampledPictureComponentFlagBitsNV")]
     #[doc(alias = "VkVideoEncodeDownsampledPictureComponentFlagsNV")]
     pub flags VideoEncodeDownsampledPictureComponentFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_PICTURE_COMPONENT_LUMA_BIT_NV")]
         LUMA_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLED_PICTURE_COMPONENT_CHROMA_BIT_NV")]
         CHROMA_NV = 2,
     }
@@ -14535,20 +8983,8 @@ crate::__vkx_internal_flags! {
     #[doc(alias = "VkVideoEncodeRateLimitedQuantizationMapFlagBitsNV")]
     #[doc(alias = "VkVideoEncodeRateLimitedQuantizationMapFlagsNV")]
     pub flags VideoEncodeRateLimitedQuantizationMapFlagsNV: u32 {
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeRateLimitedQuantizationMap`](Extension::NV_VideoEncodeRateLimitedQuantizationMap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_LIMIT_NEGATIVE_DELTAS_BIT_NV")]
         LIMIT_NEGATIVE_DELTAS_NV = 1,
-        /// # Requirements
-        /// This requires _at least_ one of the following:
-        /// - Extension [`NV_VideoEncodeRateLimitedQuantizationMap`](Extension::NV_VideoEncodeRateLimitedQuantizationMap)
-        ///
-        /// Note this list might not be exhaustive. For more information check vulkan documentation.
-        ///
         #[doc(alias = "VK_VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_LIMIT_POSITIVE_DELTAS_BIT_NV")]
         LIMIT_POSITIVE_DELTAS_NV = 2,
     }

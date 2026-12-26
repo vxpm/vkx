@@ -59,7 +59,6 @@ use crate::structs::*;
 
 FLAGS_MODULE_PREFIX: str = """
 use crate::enums::*;
-use crate::FlagSet;
 """
 
 HANDLES_MODULE_PREFIX: str = """
@@ -822,7 +821,7 @@ class Context:
                 first_variant = False
                 first_variant_name = name
 
-            self.requirements_doc_header(out, None, variant.extensions, x.protect)
+            self.requirements_doc_header(out, None, variant.extensions, None)
             out.writeln(f'#[doc(alias = "{variant.name}")]')
             out.writeln(f"pub const {name}: Self = Self({variant.value});")
 
@@ -893,7 +892,14 @@ class Context:
             for alias in flag.aliases:
                 flag_aliases.append((flag, alias))
 
-            self.requirements_doc_header(out, None, flag.extensions, x.protect)
+            flag_only_extensions = list(
+                filter(
+                    lambda ext: ext not in x.extensions,
+                    flag.extensions,
+                )
+            )
+
+            self.requirements_doc_header(out, None, flag_only_extensions, None)
             out.writeln(f'#[doc(alias = "{flag.name}")]')
             out.writeln(f"{name} = {flag.value},")
 
@@ -923,7 +929,15 @@ class Context:
                     continue
 
                 generated_aliases.append(alias_name)
-                self.requirements_doc_header(out, None, flag.extensions, x.protect)
+
+                flag_only_extensions = list(
+                    filter(
+                        lambda ext: ext not in x.extensions,
+                        flag.extensions,
+                    )
+                )
+
+                self.requirements_doc_header(out, None, flag_only_extensions, None)
                 out.writeln(f'#[doc(alias = "{alias}")]')
                 out.writeln(f"pub const {alias_name}: Self = Self::{flag_name};")
 
