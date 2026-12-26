@@ -492,6 +492,15 @@ impl FormatComponent {
     pub const A: Self = Self::Alpha;
 }
 
+/// Information about a block of a format.
+#[derive(Debug, Clone, Copy, PartialEq)]
+pub struct FormatBlock {
+    /// Extent of the block in texels.
+    pub extent: crate::Extent3D,
+    /// Size of the block in bytes.
+    pub size: u8,
+}
+
 /// Hacky workaround for comparing two function pointers within an option.
 #[inline(always)]
 pub(crate) fn compare_fn_ptr_hack<T>(

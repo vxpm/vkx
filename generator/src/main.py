@@ -68,6 +68,7 @@ use crate::enums::*;
 
 ENUMS_MODULE_PREFIX: str = """
 use crate::internal::FormatComponent;
+use crate::internal::FormatBlock;
 """
 
 
@@ -734,7 +735,7 @@ class Context:
 
         # components
         out.writeln("/// Returns the components this format has.")
-        out.writeln("pub fn components(self) -> &'static [FormatComponent] {")
+        out.writeln("pub fn components(self) -> Option<&'static [FormatComponent]> {")
         out.indent()
         out.writeln("match self {")
         out.indent()
@@ -747,9 +748,9 @@ class Context:
                 ]
             )
             variant_name = names.enum_variant("FORMAT", format.name)
-            out.writeln(f"Self::{variant_name} => &[{components}],")
+            out.writeln(f"Self::{variant_name} => Some(&[{components}]),")
 
-        out.writeln("_ => unreachable!()")
+        out.writeln("_ => None")
         out.deindent()
         out.writeln("}")
         out.deindent()
@@ -770,7 +771,29 @@ class Context:
                 f"Self::{variant_name} => {'None' if len(format.planes) == 0 else f'Some({len(format.planes)})'},"
             )
 
-        out.writeln("_ => unreachable!()")
+        out.writeln("_ => None")
+        out.deindent()
+        out.writeln("}")
+        out.deindent()
+        out.writeln("}")
+
+        # block
+        out.writeln("/// Returns information about the blocks of this format.")
+        out.writeln("pub fn block(self) -> Option<FormatBlock> {")
+        out.indent()
+        out.writeln("match self {")
+        out.indent()
+
+        for format in self.vk.formats.values():
+            extent = format.blockExtent
+            for _ in range(3 - len(format.blockExtent)):
+                extent.append("1")
+
+            block_info = f"FormatBlock {{ size: {format.blockSize}, extent: crate::Extent3D {{ width: {extent[0]}, height: {extent[1]}, depth: {extent[2]} }} }}"
+            variant_name = names.enum_variant("FORMAT", format.name)
+            out.writeln(f"Self::{variant_name} => Some({block_info}),")
+
+        out.writeln("_ => None")
         out.deindent()
         out.writeln("}")
         out.deindent()

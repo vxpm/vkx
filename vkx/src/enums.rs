@@ -7,6 +7,7 @@ use crate::loader::*;
 use crate::platform::*;
 use std::ffi::{c_char, c_int, c_uint, c_void};
 
+use crate::internal::FormatBlock;
 use crate::internal::FormatComponent;
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 #[non_exhaustive]
@@ -22851,1358 +22852,1366 @@ impl Default for Format {
 }
 impl Format {
     /// Returns the components this format has.
-    pub fn components(self) -> &'static [FormatComponent] {
+    pub fn components(self) -> Option<&'static [FormatComponent]> {
         match self {
-            Self::R4G4_UNORM_PACK8 => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R4G4B4A4_UNORM_PACK16 => &[
+            Self::R4G4_UNORM_PACK8 => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R4G4B4A4_UNORM_PACK16 => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::B4G4R4A4_UNORM_PACK16 => &[
+            ]),
+            Self::B4G4R4A4_UNORM_PACK16 => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Alpha,
-            ],
-            Self::R5G6B5_UNORM_PACK16 => &[
+            ]),
+            Self::R5G6B5_UNORM_PACK16 => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::B5G6R5_UNORM_PACK16 => &[
+            ]),
+            Self::B5G6R5_UNORM_PACK16 => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::R5G5B5A1_UNORM_PACK16 => &[
+            ]),
+            Self::R5G5B5A1_UNORM_PACK16 => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::B5G5R5A1_UNORM_PACK16 => &[
+            ]),
+            Self::B5G5R5A1_UNORM_PACK16 => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Alpha,
-            ],
-            Self::A1R5G5B5_UNORM_PACK16 => &[
+            ]),
+            Self::A1R5G5B5_UNORM_PACK16 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::A1B5G5R5_UNORM_PACK16 => &[
+            ]),
+            Self::A1B5G5R5_UNORM_PACK16 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A8_UNORM => &[FormatComponent::Alpha],
-            Self::R8_UNORM => &[FormatComponent::Red],
-            Self::R8_SNORM => &[FormatComponent::Red],
-            Self::R8_USCALED => &[FormatComponent::Red],
-            Self::R8_SSCALED => &[FormatComponent::Red],
-            Self::R8_UINT => &[FormatComponent::Red],
-            Self::R8_SINT => &[FormatComponent::Red],
-            Self::R8_SRGB => &[FormatComponent::Red],
-            Self::R8G8_UNORM => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R8G8_SNORM => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R8G8_USCALED => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R8G8_SSCALED => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R8G8_UINT => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R8G8_SINT => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R8G8_SRGB => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R8G8B8_UNORM => &[
+            ]),
+            Self::A8_UNORM => Some(&[FormatComponent::Alpha]),
+            Self::R8_UNORM => Some(&[FormatComponent::Red]),
+            Self::R8_SNORM => Some(&[FormatComponent::Red]),
+            Self::R8_USCALED => Some(&[FormatComponent::Red]),
+            Self::R8_SSCALED => Some(&[FormatComponent::Red]),
+            Self::R8_UINT => Some(&[FormatComponent::Red]),
+            Self::R8_SINT => Some(&[FormatComponent::Red]),
+            Self::R8_SRGB => Some(&[FormatComponent::Red]),
+            Self::R8G8_UNORM => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R8G8_SNORM => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R8G8_USCALED => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R8G8_SSCALED => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R8G8_UINT => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R8G8_SINT => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R8G8_SRGB => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R8G8B8_UNORM => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R8G8B8_SNORM => &[
+            ]),
+            Self::R8G8B8_SNORM => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R8G8B8_USCALED => &[
+            ]),
+            Self::R8G8B8_USCALED => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R8G8B8_SSCALED => &[
+            ]),
+            Self::R8G8B8_SSCALED => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R8G8B8_UINT => &[
+            ]),
+            Self::R8G8B8_UINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R8G8B8_SINT => &[
+            ]),
+            Self::R8G8B8_SINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R8G8B8_SRGB => &[
+            ]),
+            Self::R8G8B8_SRGB => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::B8G8R8_UNORM => &[
+            ]),
+            Self::B8G8R8_UNORM => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::B8G8R8_SNORM => &[
+            ]),
+            Self::B8G8R8_SNORM => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::B8G8R8_USCALED => &[
+            ]),
+            Self::B8G8R8_USCALED => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::B8G8R8_SSCALED => &[
+            ]),
+            Self::B8G8R8_SSCALED => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::B8G8R8_UINT => &[
+            ]),
+            Self::B8G8R8_UINT => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::B8G8R8_SINT => &[
+            ]),
+            Self::B8G8R8_SINT => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::B8G8R8_SRGB => &[
+            ]),
+            Self::B8G8R8_SRGB => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::R8G8B8A8_UNORM => &[
+            ]),
+            Self::R8G8B8A8_UNORM => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R8G8B8A8_SNORM => &[
+            ]),
+            Self::R8G8B8A8_SNORM => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R8G8B8A8_USCALED => &[
+            ]),
+            Self::R8G8B8A8_USCALED => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R8G8B8A8_SSCALED => &[
+            ]),
+            Self::R8G8B8A8_SSCALED => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R8G8B8A8_UINT => &[
+            ]),
+            Self::R8G8B8A8_UINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R8G8B8A8_SINT => &[
+            ]),
+            Self::R8G8B8A8_SINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R8G8B8A8_SRGB => &[
+            ]),
+            Self::R8G8B8A8_SRGB => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::B8G8R8A8_UNORM => &[
+            ]),
+            Self::B8G8R8A8_UNORM => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Alpha,
-            ],
-            Self::B8G8R8A8_SNORM => &[
+            ]),
+            Self::B8G8R8A8_SNORM => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Alpha,
-            ],
-            Self::B8G8R8A8_USCALED => &[
+            ]),
+            Self::B8G8R8A8_USCALED => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Alpha,
-            ],
-            Self::B8G8R8A8_SSCALED => &[
+            ]),
+            Self::B8G8R8A8_SSCALED => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Alpha,
-            ],
-            Self::B8G8R8A8_UINT => &[
+            ]),
+            Self::B8G8R8A8_UINT => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Alpha,
-            ],
-            Self::B8G8R8A8_SINT => &[
+            ]),
+            Self::B8G8R8A8_SINT => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Alpha,
-            ],
-            Self::B8G8R8A8_SRGB => &[
+            ]),
+            Self::B8G8R8A8_SRGB => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Alpha,
-            ],
-            Self::A8B8G8R8_UNORM_PACK32 => &[
+            ]),
+            Self::A8B8G8R8_UNORM_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A8B8G8R8_SNORM_PACK32 => &[
+            ]),
+            Self::A8B8G8R8_SNORM_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A8B8G8R8_USCALED_PACK32 => &[
+            ]),
+            Self::A8B8G8R8_USCALED_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A8B8G8R8_SSCALED_PACK32 => &[
+            ]),
+            Self::A8B8G8R8_SSCALED_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A8B8G8R8_UINT_PACK32 => &[
+            ]),
+            Self::A8B8G8R8_UINT_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A8B8G8R8_SINT_PACK32 => &[
+            ]),
+            Self::A8B8G8R8_SINT_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A8B8G8R8_SRGB_PACK32 => &[
+            ]),
+            Self::A8B8G8R8_SRGB_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A2R10G10B10_UNORM_PACK32 => &[
+            ]),
+            Self::A2R10G10B10_UNORM_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::A2R10G10B10_SNORM_PACK32 => &[
+            ]),
+            Self::A2R10G10B10_SNORM_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::A2R10G10B10_USCALED_PACK32 => &[
+            ]),
+            Self::A2R10G10B10_USCALED_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::A2R10G10B10_SSCALED_PACK32 => &[
+            ]),
+            Self::A2R10G10B10_SSCALED_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::A2R10G10B10_UINT_PACK32 => &[
+            ]),
+            Self::A2R10G10B10_UINT_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::A2R10G10B10_SINT_PACK32 => &[
+            ]),
+            Self::A2R10G10B10_SINT_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::A2B10G10R10_UNORM_PACK32 => &[
+            ]),
+            Self::A2B10G10R10_UNORM_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A2B10G10R10_SNORM_PACK32 => &[
+            ]),
+            Self::A2B10G10R10_SNORM_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A2B10G10R10_USCALED_PACK32 => &[
+            ]),
+            Self::A2B10G10R10_USCALED_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A2B10G10R10_SSCALED_PACK32 => &[
+            ]),
+            Self::A2B10G10R10_SSCALED_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A2B10G10R10_UINT_PACK32 => &[
+            ]),
+            Self::A2B10G10R10_UINT_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::A2B10G10R10_SINT_PACK32 => &[
+            ]),
+            Self::A2B10G10R10_SINT_PACK32 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::R16_UNORM => &[FormatComponent::Red],
-            Self::R16_SNORM => &[FormatComponent::Red],
-            Self::R16_USCALED => &[FormatComponent::Red],
-            Self::R16_SSCALED => &[FormatComponent::Red],
-            Self::R16_UINT => &[FormatComponent::Red],
-            Self::R16_SINT => &[FormatComponent::Red],
-            Self::R16_SFLOAT => &[FormatComponent::Red],
-            Self::R16G16_UNORM => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R16G16_SNORM => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R16G16_USCALED => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R16G16_SSCALED => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R16G16_UINT => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R16G16_SINT => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R16G16_SFLOAT => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R16G16B16_UNORM => &[
+            ]),
+            Self::R16_UNORM => Some(&[FormatComponent::Red]),
+            Self::R16_SNORM => Some(&[FormatComponent::Red]),
+            Self::R16_USCALED => Some(&[FormatComponent::Red]),
+            Self::R16_SSCALED => Some(&[FormatComponent::Red]),
+            Self::R16_UINT => Some(&[FormatComponent::Red]),
+            Self::R16_SINT => Some(&[FormatComponent::Red]),
+            Self::R16_SFLOAT => Some(&[FormatComponent::Red]),
+            Self::R16G16_UNORM => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R16G16_SNORM => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R16G16_USCALED => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R16G16_SSCALED => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R16G16_UINT => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R16G16_SINT => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R16G16_SFLOAT => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R16G16B16_UNORM => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R16G16B16_SNORM => &[
+            ]),
+            Self::R16G16B16_SNORM => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R16G16B16_USCALED => &[
+            ]),
+            Self::R16G16B16_USCALED => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R16G16B16_SSCALED => &[
+            ]),
+            Self::R16G16B16_SSCALED => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R16G16B16_UINT => &[
+            ]),
+            Self::R16G16B16_UINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R16G16B16_SINT => &[
+            ]),
+            Self::R16G16B16_SINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R16G16B16_SFLOAT => &[
+            ]),
+            Self::R16G16B16_SFLOAT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R16G16B16A16_UNORM => &[
+            ]),
+            Self::R16G16B16A16_UNORM => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R16G16B16A16_SNORM => &[
+            ]),
+            Self::R16G16B16A16_SNORM => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R16G16B16A16_USCALED => &[
+            ]),
+            Self::R16G16B16A16_USCALED => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R16G16B16A16_SSCALED => &[
+            ]),
+            Self::R16G16B16A16_SSCALED => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R16G16B16A16_UINT => &[
+            ]),
+            Self::R16G16B16A16_UINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R16G16B16A16_SINT => &[
+            ]),
+            Self::R16G16B16A16_SINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R16G16B16A16_SFLOAT => &[
+            ]),
+            Self::R16G16B16A16_SFLOAT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R32_UINT => &[FormatComponent::Red],
-            Self::R32_SINT => &[FormatComponent::Red],
-            Self::R32_SFLOAT => &[FormatComponent::Red],
-            Self::R32G32_UINT => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R32G32_SINT => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R32G32_SFLOAT => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R32G32B32_UINT => &[
+            ]),
+            Self::R32_UINT => Some(&[FormatComponent::Red]),
+            Self::R32_SINT => Some(&[FormatComponent::Red]),
+            Self::R32_SFLOAT => Some(&[FormatComponent::Red]),
+            Self::R32G32_UINT => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R32G32_SINT => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R32G32_SFLOAT => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R32G32B32_UINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R32G32B32_SINT => &[
+            ]),
+            Self::R32G32B32_SINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R32G32B32_SFLOAT => &[
+            ]),
+            Self::R32G32B32_SFLOAT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R32G32B32A32_UINT => &[
+            ]),
+            Self::R32G32B32A32_UINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R32G32B32A32_SINT => &[
+            ]),
+            Self::R32G32B32A32_SINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R32G32B32A32_SFLOAT => &[
+            ]),
+            Self::R32G32B32A32_SFLOAT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R64_UINT => &[FormatComponent::Red],
-            Self::R64_SINT => &[FormatComponent::Red],
-            Self::R64_SFLOAT => &[FormatComponent::Red],
-            Self::R64G64_UINT => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R64G64_SINT => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R64G64_SFLOAT => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R64G64B64_UINT => &[
+            ]),
+            Self::R64_UINT => Some(&[FormatComponent::Red]),
+            Self::R64_SINT => Some(&[FormatComponent::Red]),
+            Self::R64_SFLOAT => Some(&[FormatComponent::Red]),
+            Self::R64G64_UINT => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R64G64_SINT => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R64G64_SFLOAT => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R64G64B64_UINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R64G64B64_SINT => &[
+            ]),
+            Self::R64G64B64_SINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R64G64B64_SFLOAT => &[
+            ]),
+            Self::R64G64B64_SFLOAT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::R64G64B64A64_UINT => &[
+            ]),
+            Self::R64G64B64A64_UINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R64G64B64A64_SINT => &[
+            ]),
+            Self::R64G64B64A64_SINT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R64G64B64A64_SFLOAT => &[
+            ]),
+            Self::R64G64B64A64_SFLOAT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::B10G11R11_UFLOAT_PACK32 => &[
+            ]),
+            Self::B10G11R11_UFLOAT_PACK32 => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::E5B9G9R9_UFLOAT_PACK32 => &[
+            ]),
+            Self::E5B9G9R9_UFLOAT_PACK32 => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::D16_UNORM => &[FormatComponent::Depth],
-            Self::X8_D24_UNORM_PACK32 => &[FormatComponent::Depth],
-            Self::D32_SFLOAT => &[FormatComponent::Depth],
-            Self::S8_UINT => &[FormatComponent::Stencil],
-            Self::D16_UNORM_S8_UINT => &[FormatComponent::Depth, FormatComponent::Stencil],
-            Self::D24_UNORM_S8_UINT => &[FormatComponent::Depth, FormatComponent::Stencil],
-            Self::D32_SFLOAT_S8_UINT => &[FormatComponent::Depth, FormatComponent::Stencil],
-            Self::BC1_RGB_UNORM_BLOCK => &[
+            ]),
+            Self::D16_UNORM => Some(&[FormatComponent::Depth]),
+            Self::X8_D24_UNORM_PACK32 => Some(&[FormatComponent::Depth]),
+            Self::D32_SFLOAT => Some(&[FormatComponent::Depth]),
+            Self::S8_UINT => Some(&[FormatComponent::Stencil]),
+            Self::D16_UNORM_S8_UINT => Some(&[FormatComponent::Depth, FormatComponent::Stencil]),
+            Self::D24_UNORM_S8_UINT => Some(&[FormatComponent::Depth, FormatComponent::Stencil]),
+            Self::D32_SFLOAT_S8_UINT => Some(&[FormatComponent::Depth, FormatComponent::Stencil]),
+            Self::BC1_RGB_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::BC1_RGB_SRGB_BLOCK => &[
+            ]),
+            Self::BC1_RGB_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::BC1_RGBA_UNORM_BLOCK => &[
+            ]),
+            Self::BC1_RGBA_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::BC1_RGBA_SRGB_BLOCK => &[
+            ]),
+            Self::BC1_RGBA_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::BC2_UNORM_BLOCK => &[
+            ]),
+            Self::BC2_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::BC2_SRGB_BLOCK => &[
+            ]),
+            Self::BC2_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::BC3_UNORM_BLOCK => &[
+            ]),
+            Self::BC3_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::BC3_SRGB_BLOCK => &[
+            ]),
+            Self::BC3_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::BC4_UNORM_BLOCK => &[FormatComponent::Red],
-            Self::BC4_SNORM_BLOCK => &[FormatComponent::Red],
-            Self::BC5_UNORM_BLOCK => &[FormatComponent::Red, FormatComponent::Green],
-            Self::BC5_SNORM_BLOCK => &[FormatComponent::Red, FormatComponent::Green],
-            Self::BC6H_UFLOAT_BLOCK => &[
+            ]),
+            Self::BC4_UNORM_BLOCK => Some(&[FormatComponent::Red]),
+            Self::BC4_SNORM_BLOCK => Some(&[FormatComponent::Red]),
+            Self::BC5_UNORM_BLOCK => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::BC5_SNORM_BLOCK => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::BC6H_UFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::BC6H_SFLOAT_BLOCK => &[
+            ]),
+            Self::BC6H_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::BC7_UNORM_BLOCK => &[
+            ]),
+            Self::BC7_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::BC7_SRGB_BLOCK => &[
+            ]),
+            Self::BC7_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ETC2_R8G8B8_UNORM_BLOCK => &[
+            ]),
+            Self::ETC2_R8G8B8_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::ETC2_R8G8B8_SRGB_BLOCK => &[
+            ]),
+            Self::ETC2_R8G8B8_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::ETC2_R8G8B8A1_UNORM_BLOCK => &[
+            ]),
+            Self::ETC2_R8G8B8A1_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ETC2_R8G8B8A1_SRGB_BLOCK => &[
+            ]),
+            Self::ETC2_R8G8B8A1_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ETC2_R8G8B8A8_UNORM_BLOCK => &[
+            ]),
+            Self::ETC2_R8G8B8A8_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ETC2_R8G8B8A8_SRGB_BLOCK => &[
+            ]),
+            Self::ETC2_R8G8B8A8_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::EAC_R11_UNORM_BLOCK => &[FormatComponent::Red],
-            Self::EAC_R11_SNORM_BLOCK => &[FormatComponent::Red],
-            Self::EAC_R11G11_UNORM_BLOCK => &[FormatComponent::Red, FormatComponent::Green],
-            Self::EAC_R11G11_SNORM_BLOCK => &[FormatComponent::Red, FormatComponent::Green],
-            Self::ASTC_4x4_UNORM_BLOCK => &[
+            ]),
+            Self::EAC_R11_UNORM_BLOCK => Some(&[FormatComponent::Red]),
+            Self::EAC_R11_SNORM_BLOCK => Some(&[FormatComponent::Red]),
+            Self::EAC_R11G11_UNORM_BLOCK => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::EAC_R11G11_SNORM_BLOCK => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::ASTC_4x4_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_4x4_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_4x4_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x4_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_5x4_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x4_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_5x4_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x5_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_5x5_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x5_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_5x5_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x5_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_6x5_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x5_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_6x5_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x6_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_6x6_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x6_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_6x6_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_8x5_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_8x5_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_8x5_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_8x5_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_8x6_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_8x6_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_8x6_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_8x6_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_8x8_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_8x8_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_8x8_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_8x8_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_10x5_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_10x5_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_10x5_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_10x5_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_10x6_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_10x6_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_10x6_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_10x6_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_10x8_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_10x8_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_10x8_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_10x8_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_10x10_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_10x10_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_10x10_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_10x10_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_12x10_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_12x10_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_12x10_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_12x10_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_12x12_UNORM_BLOCK => &[
+            ]),
+            Self::ASTC_12x12_UNORM_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_12x12_SRGB_BLOCK => &[
+            ]),
+            Self::ASTC_12x12_SRGB_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::G8B8G8R8_422_UNORM => &[
+            ]),
+            Self::G8B8G8R8_422_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::B8G8R8G8_422_UNORM => &[
+            ]),
+            Self::B8G8R8G8_422_UNORM => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Green,
-            ],
-            Self::G8_B8_R8_3PLANE_420_UNORM => &[
+            ]),
+            Self::G8_B8_R8_3PLANE_420_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G8_B8R8_2PLANE_420_UNORM => &[
+            ]),
+            Self::G8_B8R8_2PLANE_420_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G8_B8_R8_3PLANE_422_UNORM => &[
+            ]),
+            Self::G8_B8_R8_3PLANE_422_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G8_B8R8_2PLANE_422_UNORM => &[
+            ]),
+            Self::G8_B8R8_2PLANE_422_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G8_B8_R8_3PLANE_444_UNORM => &[
+            ]),
+            Self::G8_B8_R8_3PLANE_444_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::R10X6_UNORM_PACK16 => &[FormatComponent::Red],
-            Self::R10X6G10X6_UNORM_2PACK16 => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R10X6G10X6B10X6A10X6_UNORM_4PACK16 => &[
+            ]),
+            Self::R10X6_UNORM_PACK16 => Some(&[FormatComponent::Red]),
+            Self::R10X6G10X6_UNORM_2PACK16 => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R10X6G10X6B10X6A10X6_UNORM_4PACK16 => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::G10X6B10X6G10X6R10X6_422_UNORM_4PACK16 => &[
+            ]),
+            Self::G10X6B10X6G10X6R10X6_422_UNORM_4PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::B10X6G10X6R10X6G10X6_422_UNORM_4PACK16 => &[
+            ]),
+            Self::B10X6G10X6R10X6G10X6_422_UNORM_4PACK16 => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Green,
-            ],
-            Self::G10X6_B10X6_R10X6_3PLANE_420_UNORM_3PACK16 => &[
+            ]),
+            Self::G10X6_B10X6_R10X6_3PLANE_420_UNORM_3PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G10X6_B10X6R10X6_2PLANE_420_UNORM_3PACK16 => &[
+            ]),
+            Self::G10X6_B10X6R10X6_2PLANE_420_UNORM_3PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G10X6_B10X6_R10X6_3PLANE_422_UNORM_3PACK16 => &[
+            ]),
+            Self::G10X6_B10X6_R10X6_3PLANE_422_UNORM_3PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G10X6_B10X6R10X6_2PLANE_422_UNORM_3PACK16 => &[
+            ]),
+            Self::G10X6_B10X6R10X6_2PLANE_422_UNORM_3PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G10X6_B10X6_R10X6_3PLANE_444_UNORM_3PACK16 => &[
+            ]),
+            Self::G10X6_B10X6_R10X6_3PLANE_444_UNORM_3PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::R12X4_UNORM_PACK16 => &[FormatComponent::Red],
-            Self::R12X4G12X4_UNORM_2PACK16 => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R12X4G12X4B12X4A12X4_UNORM_4PACK16 => &[
+            ]),
+            Self::R12X4_UNORM_PACK16 => Some(&[FormatComponent::Red]),
+            Self::R12X4G12X4_UNORM_2PACK16 => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R12X4G12X4B12X4A12X4_UNORM_4PACK16 => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::G12X4B12X4G12X4R12X4_422_UNORM_4PACK16 => &[
+            ]),
+            Self::G12X4B12X4G12X4R12X4_422_UNORM_4PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::B12X4G12X4R12X4G12X4_422_UNORM_4PACK16 => &[
+            ]),
+            Self::B12X4G12X4R12X4G12X4_422_UNORM_4PACK16 => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Green,
-            ],
-            Self::G12X4_B12X4_R12X4_3PLANE_420_UNORM_3PACK16 => &[
+            ]),
+            Self::G12X4_B12X4_R12X4_3PLANE_420_UNORM_3PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G12X4_B12X4R12X4_2PLANE_420_UNORM_3PACK16 => &[
+            ]),
+            Self::G12X4_B12X4R12X4_2PLANE_420_UNORM_3PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G12X4_B12X4_R12X4_3PLANE_422_UNORM_3PACK16 => &[
+            ]),
+            Self::G12X4_B12X4_R12X4_3PLANE_422_UNORM_3PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G12X4_B12X4R12X4_2PLANE_422_UNORM_3PACK16 => &[
+            ]),
+            Self::G12X4_B12X4R12X4_2PLANE_422_UNORM_3PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G12X4_B12X4_R12X4_3PLANE_444_UNORM_3PACK16 => &[
+            ]),
+            Self::G12X4_B12X4_R12X4_3PLANE_444_UNORM_3PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G16B16G16R16_422_UNORM => &[
+            ]),
+            Self::G16B16G16R16_422_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::B16G16R16G16_422_UNORM => &[
+            ]),
+            Self::B16G16R16G16_422_UNORM => Some(&[
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
                 FormatComponent::Green,
-            ],
-            Self::G16_B16_R16_3PLANE_420_UNORM => &[
+            ]),
+            Self::G16_B16_R16_3PLANE_420_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G16_B16R16_2PLANE_420_UNORM => &[
+            ]),
+            Self::G16_B16R16_2PLANE_420_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G16_B16_R16_3PLANE_422_UNORM => &[
+            ]),
+            Self::G16_B16_R16_3PLANE_422_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G16_B16R16_2PLANE_422_UNORM => &[
+            ]),
+            Self::G16_B16R16_2PLANE_422_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G16_B16_R16_3PLANE_444_UNORM => &[
+            ]),
+            Self::G16_B16_R16_3PLANE_444_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::PVRTC1_2BPP_UNORM_BLOCK_IMG => &[
+            ]),
+            Self::PVRTC1_2BPP_UNORM_BLOCK_IMG => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::PVRTC1_4BPP_UNORM_BLOCK_IMG => &[
+            ]),
+            Self::PVRTC1_4BPP_UNORM_BLOCK_IMG => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::PVRTC2_2BPP_UNORM_BLOCK_IMG => &[
+            ]),
+            Self::PVRTC2_2BPP_UNORM_BLOCK_IMG => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::PVRTC2_4BPP_UNORM_BLOCK_IMG => &[
+            ]),
+            Self::PVRTC2_4BPP_UNORM_BLOCK_IMG => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::PVRTC1_2BPP_SRGB_BLOCK_IMG => &[
+            ]),
+            Self::PVRTC1_2BPP_SRGB_BLOCK_IMG => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::PVRTC1_4BPP_SRGB_BLOCK_IMG => &[
+            ]),
+            Self::PVRTC1_4BPP_SRGB_BLOCK_IMG => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::PVRTC2_2BPP_SRGB_BLOCK_IMG => &[
+            ]),
+            Self::PVRTC2_2BPP_SRGB_BLOCK_IMG => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::PVRTC2_4BPP_SRGB_BLOCK_IMG => &[
+            ]),
+            Self::PVRTC2_4BPP_SRGB_BLOCK_IMG => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_4x4_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_4x4_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x4_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_5x4_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x5_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_5x5_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x5_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_6x5_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x6_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_6x6_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_8x5_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_8x5_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_8x6_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_8x6_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_8x8_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_8x8_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_10x5_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_10x5_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_10x6_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_10x6_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_10x8_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_10x8_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_10x10_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_10x10_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_12x10_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_12x10_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_12x12_SFLOAT_BLOCK => &[
+            ]),
+            Self::ASTC_12x12_SFLOAT_BLOCK => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_3x3x3_UNORM_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_3x3x3_UNORM_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_3x3x3_SRGB_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_3x3x3_SRGB_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_3x3x3_SFLOAT_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_3x3x3_SFLOAT_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_4x3x3_UNORM_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_4x3x3_UNORM_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_4x3x3_SRGB_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_4x3x3_SRGB_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_4x3x3_SFLOAT_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_4x3x3_SFLOAT_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_4x4x3_UNORM_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_4x4x3_UNORM_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_4x4x3_SRGB_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_4x4x3_SRGB_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_4x4x3_SFLOAT_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_4x4x3_SFLOAT_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_4x4x4_UNORM_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_4x4x4_UNORM_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_4x4x4_SRGB_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_4x4x4_SRGB_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_4x4x4_SFLOAT_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_4x4x4_SFLOAT_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x4x4_UNORM_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_5x4x4_UNORM_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x4x4_SRGB_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_5x4x4_SRGB_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x4x4_SFLOAT_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_5x4x4_SFLOAT_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x5x4_UNORM_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_5x5x4_UNORM_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x5x4_SRGB_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_5x5x4_SRGB_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x5x4_SFLOAT_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_5x5x4_SFLOAT_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x5x5_UNORM_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_5x5x5_UNORM_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x5x5_SRGB_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_5x5x5_SRGB_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_5x5x5_SFLOAT_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_5x5x5_SFLOAT_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x5x5_UNORM_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_6x5x5_UNORM_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x5x5_SRGB_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_6x5x5_SRGB_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x5x5_SFLOAT_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_6x5x5_SFLOAT_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x6x5_UNORM_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_6x6x5_UNORM_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x6x5_SRGB_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_6x6x5_SRGB_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x6x5_SFLOAT_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_6x6x5_SFLOAT_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x6x6_UNORM_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_6x6x6_UNORM_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x6x6_SRGB_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_6x6x6_SRGB_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::ASTC_6x6x6_SFLOAT_BLOCK_EXT => &[
+            ]),
+            Self::ASTC_6x6x6_SFLOAT_BLOCK_EXT => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::G8_B8R8_2PLANE_444_UNORM => &[
+            ]),
+            Self::G8_B8R8_2PLANE_444_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G10X6_B10X6R10X6_2PLANE_444_UNORM_3PACK16 => &[
+            ]),
+            Self::G10X6_B10X6R10X6_2PLANE_444_UNORM_3PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G12X4_B12X4R12X4_2PLANE_444_UNORM_3PACK16 => &[
+            ]),
+            Self::G12X4_B12X4R12X4_2PLANE_444_UNORM_3PACK16 => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G16_B16R16_2PLANE_444_UNORM => &[
+            ]),
+            Self::G16_B16R16_2PLANE_444_UNORM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::A4R4G4B4_UNORM_PACK16 => &[
+            ]),
+            Self::A4R4G4B4_UNORM_PACK16 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
-            ],
-            Self::A4B4G4R4_UNORM_PACK16 => &[
+            ]),
+            Self::A4B4G4R4_UNORM_PACK16 => Some(&[
                 FormatComponent::Alpha,
                 FormatComponent::Blue,
                 FormatComponent::Green,
                 FormatComponent::Red,
-            ],
-            Self::R16G16_SFIXED5_NV => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R10X6_UINT_PACK16_ARM => &[FormatComponent::Red],
-            Self::R10X6G10X6_UINT_2PACK16_ARM => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R10X6G10X6B10X6A10X6_UINT_4PACK16_ARM => &[
+            ]),
+            Self::R16G16_SFIXED5_NV => Some(&[FormatComponent::Red, FormatComponent::Green]),
+            Self::R10X6_UINT_PACK16_ARM => Some(&[FormatComponent::Red]),
+            Self::R10X6G10X6_UINT_2PACK16_ARM => {
+                Some(&[FormatComponent::Red, FormatComponent::Green])
+            }
+            Self::R10X6G10X6B10X6A10X6_UINT_4PACK16_ARM => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R12X4_UINT_PACK16_ARM => &[FormatComponent::Red],
-            Self::R12X4G12X4_UINT_2PACK16_ARM => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R12X4G12X4B12X4A12X4_UINT_4PACK16_ARM => &[
+            ]),
+            Self::R12X4_UINT_PACK16_ARM => Some(&[FormatComponent::Red]),
+            Self::R12X4G12X4_UINT_2PACK16_ARM => {
+                Some(&[FormatComponent::Red, FormatComponent::Green])
+            }
+            Self::R12X4G12X4B12X4A12X4_UINT_4PACK16_ARM => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R14X2_UINT_PACK16_ARM => &[FormatComponent::Red],
-            Self::R14X2G14X2_UINT_2PACK16_ARM => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R14X2G14X2B14X2A14X2_UINT_4PACK16_ARM => &[
+            ]),
+            Self::R14X2_UINT_PACK16_ARM => Some(&[FormatComponent::Red]),
+            Self::R14X2G14X2_UINT_2PACK16_ARM => {
+                Some(&[FormatComponent::Red, FormatComponent::Green])
+            }
+            Self::R14X2G14X2B14X2A14X2_UINT_4PACK16_ARM => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::R14X2_UNORM_PACK16_ARM => &[FormatComponent::Red],
-            Self::R14X2G14X2_UNORM_2PACK16_ARM => &[FormatComponent::Red, FormatComponent::Green],
-            Self::R14X2G14X2B14X2A14X2_UNORM_4PACK16_ARM => &[
+            ]),
+            Self::R14X2_UNORM_PACK16_ARM => Some(&[FormatComponent::Red]),
+            Self::R14X2G14X2_UNORM_2PACK16_ARM => {
+                Some(&[FormatComponent::Red, FormatComponent::Green])
+            }
+            Self::R14X2G14X2B14X2A14X2_UNORM_4PACK16_ARM => Some(&[
                 FormatComponent::Red,
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Alpha,
-            ],
-            Self::G14X2_B14X2R14X2_2PLANE_420_UNORM_3PACK16_ARM => &[
+            ]),
+            Self::G14X2_B14X2R14X2_2PLANE_420_UNORM_3PACK16_ARM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::G14X2_B14X2R14X2_2PLANE_422_UNORM_3PACK16_ARM => &[
+            ]),
+            Self::G14X2_B14X2R14X2_2PLANE_422_UNORM_3PACK16_ARM => Some(&[
                 FormatComponent::Green,
                 FormatComponent::Blue,
                 FormatComponent::Red,
-            ],
-            Self::R8_BOOL_ARM => &[FormatComponent::Red],
-            Self::R16_SFLOAT_FPENCODING_BFLOAT16_ARM => &[FormatComponent::Red],
-            Self::R8_SFLOAT_FPENCODING_FLOAT8E4M3_ARM => &[FormatComponent::Red],
-            Self::R8_SFLOAT_FPENCODING_FLOAT8E5M2_ARM => &[FormatComponent::Red],
-            _ => unreachable!(),
+            ]),
+            Self::R8_BOOL_ARM => Some(&[FormatComponent::Red]),
+            Self::R16_SFLOAT_FPENCODING_BFLOAT16_ARM => Some(&[FormatComponent::Red]),
+            Self::R8_SFLOAT_FPENCODING_FLOAT8E4M3_ARM => Some(&[FormatComponent::Red]),
+            Self::R8_SFLOAT_FPENCODING_FLOAT8E5M2_ARM => Some(&[FormatComponent::Red]),
+            _ => None,
         }
     }
     /// Returns how many planes this format has if it is multi planar.
@@ -24505,7 +24514,2389 @@ impl Format {
             Self::R16_SFLOAT_FPENCODING_BFLOAT16_ARM => None,
             Self::R8_SFLOAT_FPENCODING_FLOAT8E4M3_ARM => None,
             Self::R8_SFLOAT_FPENCODING_FLOAT8E5M2_ARM => None,
-            _ => unreachable!(),
+            _ => None,
+        }
+    }
+    /// Returns information about the blocks of this format.
+    pub fn block(self) -> Option<FormatBlock> {
+        match self {
+            Self::R4G4_UNORM_PACK8 => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R4G4B4A4_UNORM_PACK16 => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B4G4R4A4_UNORM_PACK16 => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R5G6B5_UNORM_PACK16 => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B5G6R5_UNORM_PACK16 => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R5G5B5A1_UNORM_PACK16 => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B5G5R5A1_UNORM_PACK16 => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A1R5G5B5_UNORM_PACK16 => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A1B5G5R5_UNORM_PACK16 => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A8_UNORM => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8_UNORM => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8_SNORM => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8_USCALED => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8_SSCALED => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8_UINT => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8_SINT => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8_SRGB => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8_UNORM => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8_SNORM => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8_USCALED => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8_SSCALED => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8_UINT => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8_SINT => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8_SRGB => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8_UNORM => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8_SNORM => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8_USCALED => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8_SSCALED => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8_UINT => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8_SINT => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8_SRGB => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8_UNORM => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8_SNORM => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8_USCALED => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8_SSCALED => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8_UINT => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8_SINT => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8_SRGB => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8A8_UNORM => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8A8_SNORM => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8A8_USCALED => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8A8_SSCALED => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8A8_UINT => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8A8_SINT => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8G8B8A8_SRGB => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8A8_UNORM => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8A8_SNORM => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8A8_USCALED => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8A8_SSCALED => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8A8_UINT => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8A8_SINT => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8A8_SRGB => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A8B8G8R8_UNORM_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A8B8G8R8_SNORM_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A8B8G8R8_USCALED_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A8B8G8R8_SSCALED_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A8B8G8R8_UINT_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A8B8G8R8_SINT_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A8B8G8R8_SRGB_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A2R10G10B10_UNORM_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A2R10G10B10_SNORM_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A2R10G10B10_USCALED_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A2R10G10B10_SSCALED_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A2R10G10B10_UINT_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A2R10G10B10_SINT_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A2B10G10R10_UNORM_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A2B10G10R10_SNORM_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A2B10G10R10_USCALED_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A2B10G10R10_SSCALED_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A2B10G10R10_UINT_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A2B10G10R10_SINT_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16_UNORM => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16_SNORM => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16_USCALED => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16_SSCALED => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16_UINT => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16_SINT => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16_SFLOAT => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16_UNORM => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16_SNORM => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16_USCALED => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16_SSCALED => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16_UINT => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16_SINT => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16_SFLOAT => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16_UNORM => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16_SNORM => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16_USCALED => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16_SSCALED => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16_UINT => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16_SINT => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16_SFLOAT => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16A16_UNORM => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16A16_SNORM => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16A16_USCALED => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16A16_SSCALED => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16A16_UINT => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16A16_SINT => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16B16A16_SFLOAT => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R32_UINT => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R32_SINT => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R32_SFLOAT => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R32G32_UINT => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R32G32_SINT => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R32G32_SFLOAT => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R32G32B32_UINT => Some(FormatBlock {
+                size: 12,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R32G32B32_SINT => Some(FormatBlock {
+                size: 12,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R32G32B32_SFLOAT => Some(FormatBlock {
+                size: 12,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R32G32B32A32_UINT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R32G32B32A32_SINT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R32G32B32A32_SFLOAT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R64_UINT => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R64_SINT => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R64_SFLOAT => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R64G64_UINT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R64G64_SINT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R64G64_SFLOAT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R64G64B64_UINT => Some(FormatBlock {
+                size: 24,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R64G64B64_SINT => Some(FormatBlock {
+                size: 24,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R64G64B64_SFLOAT => Some(FormatBlock {
+                size: 24,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R64G64B64A64_UINT => Some(FormatBlock {
+                size: 32,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R64G64B64A64_SINT => Some(FormatBlock {
+                size: 32,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R64G64B64A64_SFLOAT => Some(FormatBlock {
+                size: 32,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B10G11R11_UFLOAT_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::E5B9G9R9_UFLOAT_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::D16_UNORM => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::X8_D24_UNORM_PACK32 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::D32_SFLOAT => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::S8_UINT => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::D16_UNORM_S8_UINT => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::D24_UNORM_S8_UINT => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::D32_SFLOAT_S8_UINT => Some(FormatBlock {
+                size: 5,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::BC1_RGB_UNORM_BLOCK => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC1_RGB_SRGB_BLOCK => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC1_RGBA_UNORM_BLOCK => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC1_RGBA_SRGB_BLOCK => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC2_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC2_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC3_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC3_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC4_UNORM_BLOCK => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC4_SNORM_BLOCK => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC5_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC5_SNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC6H_UFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC6H_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC7_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::BC7_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ETC2_R8G8B8_UNORM_BLOCK => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ETC2_R8G8B8_SRGB_BLOCK => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ETC2_R8G8B8A1_UNORM_BLOCK => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ETC2_R8G8B8A1_SRGB_BLOCK => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ETC2_R8G8B8A8_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ETC2_R8G8B8A8_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::EAC_R11_UNORM_BLOCK => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::EAC_R11_SNORM_BLOCK => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::EAC_R11G11_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::EAC_R11G11_SNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_4x4_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_4x4_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_5x4_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_5x4_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_5x5_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 5,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_5x5_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 5,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_6x5_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 5,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_6x5_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 5,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_6x6_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 6,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_6x6_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 6,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_8x5_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 5,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_8x5_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 5,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_8x6_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 6,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_8x6_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 6,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_8x8_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 8,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_8x8_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 8,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_10x5_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 10,
+                    height: 5,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_10x5_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 10,
+                    height: 5,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_10x6_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 10,
+                    height: 6,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_10x6_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 10,
+                    height: 6,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_10x8_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 10,
+                    height: 8,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_10x8_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 10,
+                    height: 8,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_10x10_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 10,
+                    height: 10,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_10x10_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 10,
+                    height: 10,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_12x10_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 12,
+                    height: 10,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_12x10_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 12,
+                    height: 10,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_12x12_UNORM_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 12,
+                    height: 12,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_12x12_SRGB_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 12,
+                    height: 12,
+                    depth: 1,
+                },
+            }),
+            Self::G8B8G8R8_422_UNORM => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 2,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B8G8R8G8_422_UNORM => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 2,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G8_B8_R8_3PLANE_420_UNORM => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G8_B8R8_2PLANE_420_UNORM => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G8_B8_R8_3PLANE_422_UNORM => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G8_B8R8_2PLANE_422_UNORM => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G8_B8_R8_3PLANE_444_UNORM => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R10X6_UNORM_PACK16 => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R10X6G10X6_UNORM_2PACK16 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R10X6G10X6B10X6A10X6_UNORM_4PACK16 => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G10X6B10X6G10X6R10X6_422_UNORM_4PACK16 => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 2,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B10X6G10X6R10X6G10X6_422_UNORM_4PACK16 => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 2,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G10X6_B10X6_R10X6_3PLANE_420_UNORM_3PACK16 => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G10X6_B10X6R10X6_2PLANE_420_UNORM_3PACK16 => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G10X6_B10X6_R10X6_3PLANE_422_UNORM_3PACK16 => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G10X6_B10X6R10X6_2PLANE_422_UNORM_3PACK16 => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G10X6_B10X6_R10X6_3PLANE_444_UNORM_3PACK16 => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R12X4_UNORM_PACK16 => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R12X4G12X4_UNORM_2PACK16 => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R12X4G12X4B12X4A12X4_UNORM_4PACK16 => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G12X4B12X4G12X4R12X4_422_UNORM_4PACK16 => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 2,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B12X4G12X4R12X4G12X4_422_UNORM_4PACK16 => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 2,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G12X4_B12X4_R12X4_3PLANE_420_UNORM_3PACK16 => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G12X4_B12X4R12X4_2PLANE_420_UNORM_3PACK16 => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G12X4_B12X4_R12X4_3PLANE_422_UNORM_3PACK16 => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G12X4_B12X4R12X4_2PLANE_422_UNORM_3PACK16 => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G12X4_B12X4_R12X4_3PLANE_444_UNORM_3PACK16 => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G16B16G16R16_422_UNORM => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 2,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::B16G16R16G16_422_UNORM => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 2,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G16_B16_R16_3PLANE_420_UNORM => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G16_B16R16_2PLANE_420_UNORM => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G16_B16_R16_3PLANE_422_UNORM => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G16_B16R16_2PLANE_422_UNORM => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G16_B16_R16_3PLANE_444_UNORM => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::PVRTC1_2BPP_UNORM_BLOCK_IMG => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::PVRTC1_4BPP_UNORM_BLOCK_IMG => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::PVRTC2_2BPP_UNORM_BLOCK_IMG => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::PVRTC2_4BPP_UNORM_BLOCK_IMG => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::PVRTC1_2BPP_SRGB_BLOCK_IMG => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::PVRTC1_4BPP_SRGB_BLOCK_IMG => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::PVRTC2_2BPP_SRGB_BLOCK_IMG => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::PVRTC2_4BPP_SRGB_BLOCK_IMG => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_4x4_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_5x4_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 4,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_5x5_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 5,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_6x5_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 5,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_6x6_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 6,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_8x5_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 5,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_8x6_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 6,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_8x8_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 8,
+                    height: 8,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_10x5_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 10,
+                    height: 5,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_10x6_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 10,
+                    height: 6,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_10x8_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 10,
+                    height: 8,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_10x10_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 10,
+                    height: 10,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_12x10_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 12,
+                    height: 10,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_12x12_SFLOAT_BLOCK => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 12,
+                    height: 12,
+                    depth: 1,
+                },
+            }),
+            Self::ASTC_3x3x3_UNORM_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 3,
+                    height: 3,
+                    depth: 3,
+                },
+            }),
+            Self::ASTC_3x3x3_SRGB_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 3,
+                    height: 3,
+                    depth: 3,
+                },
+            }),
+            Self::ASTC_3x3x3_SFLOAT_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 3,
+                    height: 3,
+                    depth: 3,
+                },
+            }),
+            Self::ASTC_4x3x3_UNORM_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 3,
+                    depth: 3,
+                },
+            }),
+            Self::ASTC_4x3x3_SRGB_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 3,
+                    depth: 3,
+                },
+            }),
+            Self::ASTC_4x3x3_SFLOAT_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 3,
+                    depth: 3,
+                },
+            }),
+            Self::ASTC_4x4x3_UNORM_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 3,
+                },
+            }),
+            Self::ASTC_4x4x3_SRGB_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 3,
+                },
+            }),
+            Self::ASTC_4x4x3_SFLOAT_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 3,
+                },
+            }),
+            Self::ASTC_4x4x4_UNORM_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 4,
+                },
+            }),
+            Self::ASTC_4x4x4_SRGB_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 4,
+                },
+            }),
+            Self::ASTC_4x4x4_SFLOAT_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 4,
+                    height: 4,
+                    depth: 4,
+                },
+            }),
+            Self::ASTC_5x4x4_UNORM_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 4,
+                    depth: 4,
+                },
+            }),
+            Self::ASTC_5x4x4_SRGB_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 4,
+                    depth: 4,
+                },
+            }),
+            Self::ASTC_5x4x4_SFLOAT_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 4,
+                    depth: 4,
+                },
+            }),
+            Self::ASTC_5x5x4_UNORM_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 5,
+                    depth: 4,
+                },
+            }),
+            Self::ASTC_5x5x4_SRGB_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 5,
+                    depth: 4,
+                },
+            }),
+            Self::ASTC_5x5x4_SFLOAT_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 5,
+                    depth: 4,
+                },
+            }),
+            Self::ASTC_5x5x5_UNORM_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 5,
+                    depth: 5,
+                },
+            }),
+            Self::ASTC_5x5x5_SRGB_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 5,
+                    depth: 5,
+                },
+            }),
+            Self::ASTC_5x5x5_SFLOAT_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 5,
+                    height: 5,
+                    depth: 5,
+                },
+            }),
+            Self::ASTC_6x5x5_UNORM_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 5,
+                    depth: 5,
+                },
+            }),
+            Self::ASTC_6x5x5_SRGB_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 5,
+                    depth: 5,
+                },
+            }),
+            Self::ASTC_6x5x5_SFLOAT_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 5,
+                    depth: 5,
+                },
+            }),
+            Self::ASTC_6x6x5_UNORM_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 6,
+                    depth: 5,
+                },
+            }),
+            Self::ASTC_6x6x5_SRGB_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 6,
+                    depth: 5,
+                },
+            }),
+            Self::ASTC_6x6x5_SFLOAT_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 6,
+                    depth: 5,
+                },
+            }),
+            Self::ASTC_6x6x6_UNORM_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 6,
+                    depth: 6,
+                },
+            }),
+            Self::ASTC_6x6x6_SRGB_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 6,
+                    depth: 6,
+                },
+            }),
+            Self::ASTC_6x6x6_SFLOAT_BLOCK_EXT => Some(FormatBlock {
+                size: 16,
+                extent: crate::Extent3D {
+                    width: 6,
+                    height: 6,
+                    depth: 6,
+                },
+            }),
+            Self::G8_B8R8_2PLANE_444_UNORM => Some(FormatBlock {
+                size: 3,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G10X6_B10X6R10X6_2PLANE_444_UNORM_3PACK16 => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G12X4_B12X4R12X4_2PLANE_444_UNORM_3PACK16 => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G16_B16R16_2PLANE_444_UNORM => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A4R4G4B4_UNORM_PACK16 => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::A4B4G4R4_UNORM_PACK16 => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16G16_SFIXED5_NV => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R10X6_UINT_PACK16_ARM => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R10X6G10X6_UINT_2PACK16_ARM => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R10X6G10X6B10X6A10X6_UINT_4PACK16_ARM => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R12X4_UINT_PACK16_ARM => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R12X4G12X4_UINT_2PACK16_ARM => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R12X4G12X4B12X4A12X4_UINT_4PACK16_ARM => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R14X2_UINT_PACK16_ARM => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R14X2G14X2_UINT_2PACK16_ARM => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R14X2G14X2B14X2A14X2_UINT_4PACK16_ARM => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R14X2_UNORM_PACK16_ARM => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R14X2G14X2_UNORM_2PACK16_ARM => Some(FormatBlock {
+                size: 4,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R14X2G14X2B14X2A14X2_UNORM_4PACK16_ARM => Some(FormatBlock {
+                size: 8,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G14X2_B14X2R14X2_2PLANE_420_UNORM_3PACK16_ARM => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::G14X2_B14X2R14X2_2PLANE_422_UNORM_3PACK16_ARM => Some(FormatBlock {
+                size: 6,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8_BOOL_ARM => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R16_SFLOAT_FPENCODING_BFLOAT16_ARM => Some(FormatBlock {
+                size: 2,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8_SFLOAT_FPENCODING_FLOAT8E4M3_ARM => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            Self::R8_SFLOAT_FPENCODING_FLOAT8E5M2_ARM => Some(FormatBlock {
+                size: 1,
+                extent: crate::Extent3D {
+                    width: 1,
+                    height: 1,
+                    depth: 1,
+                },
+            }),
+            _ => None,
         }
     }
 }
