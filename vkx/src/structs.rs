@@ -352,8 +352,6 @@ unsafe impl Extendable for ApplicationInfo {
 
 /// [`VkFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkFormatProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -390,8 +388,6 @@ where
 
 /// [`VkImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatProperties.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkImageFormatProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -506,8 +502,6 @@ unsafe impl Extendable for InstanceCreateInfo {
 
 /// [`VkMemoryHeap`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryHeap.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkMemoryHeap")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -539,8 +533,6 @@ where
 
 /// [`VkMemoryType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryType.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkMemoryType")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -769,8 +761,6 @@ where
 
 /// [`VkPhysicalDeviceLimits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLimits.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPhysicalDeviceLimits")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -1148,8 +1138,6 @@ where
 
 /// [`VkPhysicalDeviceMemoryProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryProperties.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPhysicalDeviceMemoryProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -1188,8 +1176,6 @@ where
 
 /// [`VkPhysicalDeviceSparseProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSparseProperties.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPhysicalDeviceSparseProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -1230,8 +1216,6 @@ where
 
 /// [`VkPhysicalDeviceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProperties.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPhysicalDeviceProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -1289,8 +1273,6 @@ where
 
 /// [`VkQueueFamilyProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyProperties.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkQueueFamilyProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -1754,8 +1736,6 @@ unsafe impl Extendable for DeviceCreateInfo {
 
 /// [`VkExtensionProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExtensionProperties.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkExtensionProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -1787,8 +1767,6 @@ where
 
 /// [`VkLayerProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayerProperties.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkLayerProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -2017,8 +1995,6 @@ unsafe impl Extendable for MemoryAllocateInfo {
 
 /// [`VkMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryRequirements.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkMemoryRequirements")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -2087,8 +2063,6 @@ where
 
 /// [`VkSparseImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageFormatProperties.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkSparseImageFormatProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -2210,8 +2184,6 @@ where
 
 /// [`VkSparseImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageMemoryRequirements.html) (Struct)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkSparseImageMemoryRequirements")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -6388,8 +6360,6 @@ pub type BindImageMemoryInfoKHR = BindImageMemoryInfo;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`MemoryRequirements2`]
 #[doc(alias = "VkMemoryDedicatedRequirements")]
@@ -6870,8 +6840,6 @@ pub type BindImageMemoryDeviceGroupInfoKHR = BindImageMemoryDeviceGroupInfo;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPhysicalDeviceGroupProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -7136,8 +7104,6 @@ pub type ImageSparseMemoryRequirementsInfo2KHR = ImageSparseMemoryRequirementsIn
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`MemoryDedicatedRequirements`]
 /// - [`TileMemoryRequirementsQCOM`]
@@ -7191,8 +7157,6 @@ pub type MemoryRequirements2KHR = MemoryRequirements2;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkSparseImageMemoryRequirements2")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -7585,8 +7549,6 @@ pub type PhysicalDeviceFeatures2KHR = PhysicalDeviceFeatures2;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`PhysicalDeviceAccelerationStructurePropertiesKHR`]
 /// - [`PhysicalDeviceApplicationDriverStatePropertiesNV`]
@@ -7766,8 +7728,6 @@ pub type PhysicalDeviceProperties2KHR = PhysicalDeviceProperties2;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`DrmFormatModifierPropertiesList2EXT`]
 /// - [`DrmFormatModifierPropertiesListEXT`]
@@ -7826,8 +7786,6 @@ pub type FormatProperties2KHR = FormatProperties2;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`AndroidHardwareBufferUsageANDROID`]
 /// - [`ExternalImageFormatProperties`]
@@ -7970,8 +7928,6 @@ pub type PhysicalDeviceImageFormatInfo2KHR = PhysicalDeviceImageFormatInfo2;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`QueueFamilyCheckpointProperties2NV`]
 /// - [`QueueFamilyCheckpointPropertiesNV`]
@@ -8030,8 +7986,6 @@ pub type QueueFamilyProperties2KHR = QueueFamilyProperties2;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`PhysicalDeviceMemoryBudgetPropertiesEXT`]
 #[doc(alias = "VkPhysicalDeviceMemoryProperties2")]
@@ -8084,8 +8038,6 @@ pub type PhysicalDeviceMemoryProperties2KHR = PhysicalDeviceMemoryProperties2;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkSparseImageFormatProperties2")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -8304,8 +8256,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceProtectedMemoryFeatures 
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceProtectedMemoryProperties")]
@@ -8563,8 +8513,6 @@ pub type ImagePlaneMemoryRequirementsInfoKHR = ImagePlaneMemoryRequirementsInfo;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkExternalMemoryProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -8665,8 +8613,6 @@ pub type PhysicalDeviceExternalImageFormatInfoKHR = PhysicalDeviceExternalImageF
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`ImageFormatProperties2`]
 #[doc(alias = "VkExternalImageFormatProperties")]
@@ -8782,8 +8728,6 @@ pub type PhysicalDeviceExternalBufferInfoKHR = PhysicalDeviceExternalBufferInfo;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkExternalBufferProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -8836,8 +8780,6 @@ pub type ExternalBufferPropertiesKHR = ExternalBufferProperties;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceIDProperties")]
@@ -9117,8 +9059,6 @@ pub type PhysicalDeviceExternalFenceInfoKHR = PhysicalDeviceExternalFenceInfo;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkExternalFenceProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -9337,8 +9277,6 @@ pub type PhysicalDeviceExternalSemaphoreInfoKHR = PhysicalDeviceExternalSemaphor
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkExternalSemaphoreProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -9396,8 +9334,6 @@ pub type ExternalSemaphorePropertiesKHR = ExternalSemaphoreProperties;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceSubgroupProperties")]
@@ -9723,8 +9659,6 @@ pub type DescriptorUpdateTemplateCreateInfoKHR = DescriptorUpdateTemplateCreateI
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMaintenance3Properties")]
@@ -9782,8 +9716,6 @@ pub type PhysicalDeviceMaintenance3PropertiesKHR = PhysicalDeviceMaintenance3Pro
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`DescriptorSetVariableDescriptorCountLayoutSupport`]
 #[doc(alias = "VkDescriptorSetLayoutSupport")]
@@ -10030,8 +9962,6 @@ pub type PhysicalDeviceSamplerYcbcrConversionFeaturesKHR =
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`ImageFormatProperties2`]
 #[doc(alias = "VkSamplerYcbcrConversionImageFormatProperties")]
@@ -10151,8 +10081,6 @@ pub type DeviceGroupRenderPassBeginInfoKHR = DeviceGroupRenderPassBeginInfo;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDevicePointClippingProperties")]
@@ -10501,8 +10429,6 @@ pub type PhysicalDeviceMultiviewFeaturesKHR = PhysicalDeviceMultiviewFeatures;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMultiviewProperties")]
@@ -10661,8 +10587,6 @@ pub type ConformanceVersionKHR = ConformanceVersion;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceDriverProperties")]
@@ -10812,8 +10736,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVulkan11Features {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceVulkan11Properties")]
@@ -11120,8 +11042,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVulkan12Features {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceVulkan12Properties")]
@@ -11603,8 +11523,6 @@ pub type PhysicalDeviceTimelineSemaphoreFeaturesKHR = PhysicalDeviceTimelineSema
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceTimelineSemaphoreProperties")]
@@ -12358,8 +12276,6 @@ pub type PhysicalDeviceFloat16Int8FeaturesKHR = PhysicalDeviceShaderFloat16Int8F
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceFloatControlsProperties")]
@@ -12658,8 +12574,6 @@ pub type PhysicalDeviceDescriptorIndexingFeaturesEXT = PhysicalDeviceDescriptorI
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceDescriptorIndexingProperties")]
@@ -12866,8 +12780,6 @@ pub type DescriptorSetVariableDescriptorCountAllocateInfoEXT =
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`DescriptorSetLayoutSupport`]
 #[doc(alias = "VkDescriptorSetVariableDescriptorCountLayoutSupport")]
@@ -13035,8 +12947,6 @@ pub type SamplerReductionModeCreateInfoEXT = SamplerReductionModeCreateInfo;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceSamplerFilterMinmaxProperties")]
@@ -13783,8 +13693,6 @@ pub type SubpassDescriptionDepthStencilResolveKHR = SubpassDescriptionDepthStenc
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceDepthStencilResolveProperties")]
@@ -14412,8 +14320,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVulkan13Features {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceVulkan13Properties")]
@@ -14599,8 +14505,6 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceVulkan13Propert
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPhysicalDeviceToolProperties")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -15915,8 +15819,6 @@ pub type PhysicalDeviceTextureCompressionASTCHDRFeaturesEXT =
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`FormatProperties2`]
 #[doc(alias = "VkFormatProperties3")]
@@ -16034,8 +15936,6 @@ pub type PhysicalDeviceMaintenance4FeaturesKHR = PhysicalDeviceMaintenance4Featu
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMaintenance4Properties")]
@@ -16194,8 +16094,6 @@ pub type DeviceImageMemoryRequirementsKHR = DeviceImageMemoryRequirements;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPipelineCreationFeedback")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -16663,8 +16561,6 @@ pub type PhysicalDeviceSubgroupSizeControlFeaturesEXT = PhysicalDeviceSubgroupSi
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceSubgroupSizeControlProperties")]
@@ -16856,8 +16752,6 @@ pub type PhysicalDeviceInlineUniformBlockFeaturesEXT = PhysicalDeviceInlineUnifo
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceInlineUniformBlockProperties")]
@@ -17095,8 +16989,6 @@ pub type PhysicalDeviceShaderIntegerDotProductFeaturesKHR =
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderIntegerDotProductProperties")]
@@ -17240,8 +17132,6 @@ pub type PhysicalDeviceShaderIntegerDotProductPropertiesKHR =
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceTexelBufferAlignmentProperties")]
@@ -18065,8 +17955,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVulkan14Features {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceVulkan14Properties")]
@@ -18327,8 +18215,6 @@ pub type PhysicalDeviceGlobalPriorityQueryFeaturesEXT = PhysicalDeviceGlobalPrio
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`QueueFamilyProperties2`]
 #[doc(alias = "VkQueueFamilyGlobalPriorityProperties")]
@@ -18624,8 +18510,6 @@ pub type PhysicalDeviceMaintenance5FeaturesKHR = PhysicalDeviceMaintenance5Featu
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMaintenance5Properties")]
@@ -18700,8 +18584,6 @@ pub type PhysicalDeviceMaintenance5PropertiesKHR = PhysicalDeviceMaintenance5Pro
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`ImageCompressionPropertiesEXT`]
 /// - [`SubresourceHostMemcpySize`]
@@ -18982,8 +18864,6 @@ pub type PhysicalDeviceMaintenance6FeaturesKHR = PhysicalDeviceMaintenance6Featu
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMaintenance6Properties")]
@@ -19638,8 +19518,6 @@ pub type HostImageLayoutTransitionInfoEXT = HostImageLayoutTransitionInfo;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`SubresourceLayout2`]
 #[doc(alias = "VkSubresourceHostMemcpySize")]
@@ -19691,8 +19569,6 @@ pub type SubresourceHostMemcpySizeEXT = SubresourceHostMemcpySize;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`ImageFormatProperties2`]
 #[doc(alias = "VkHostImageCopyDevicePerformanceQuery")]
@@ -19979,8 +19855,6 @@ pub type PipelineCreateFlags2CreateInfoKHR = PipelineCreateFlags2CreateInfo;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDevicePushDescriptorProperties")]
@@ -20427,8 +20301,6 @@ pub type PhysicalDevicePipelineRobustnessFeaturesEXT = PhysicalDevicePipelineRob
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDevicePipelineRobustnessProperties")]
@@ -20639,8 +20511,6 @@ pub type PhysicalDeviceLineRasterizationFeaturesEXT = PhysicalDeviceLineRasteriz
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceLineRasterizationProperties")]
@@ -20773,8 +20643,6 @@ pub type PipelineRasterizationLineStateCreateInfoEXT = PipelineRasterizationLine
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceVertexAttributeDivisorProperties")]
@@ -21267,8 +21135,6 @@ pub type RenderingInputAttachmentIndexInfoKHR = RenderingInputAttachmentIndexInf
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkSurfaceCapabilitiesKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -21333,8 +21199,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkSurfaceFormatKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -21742,8 +21606,6 @@ unsafe impl Extendable for AcquireNextImageInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDeviceGroupPresentCapabilitiesKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -21986,8 +21848,6 @@ unsafe impl Extendable for DisplayModeCreateInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDisplayModePropertiesKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -22024,8 +21884,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDisplayPlaneCapabilitiesKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -22086,8 +21944,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDisplayPlanePropertiesKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -22125,8 +21981,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDisplayPropertiesKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -22580,8 +22434,6 @@ unsafe impl Extendable for Win32SurfaceCreateInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`QueueFamilyProperties2`]
 #[doc(alias = "VkQueueFamilyQueryResultStatusPropertiesKHR")]
@@ -22631,8 +22483,6 @@ unsafe impl Extends<QueueFamilyProperties2> for QueueFamilyQueryResultStatusProp
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`QueueFamilyProperties2`]
 #[doc(alias = "VkQueueFamilyVideoPropertiesKHR")]
@@ -22811,8 +22661,6 @@ unsafe impl Extends<BufferCreateInfo> for VideoProfileListInfoKHR {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`VideoDecodeAV1CapabilitiesKHR`]
 /// - [`VideoDecodeCapabilitiesKHR`]
@@ -22954,8 +22802,6 @@ unsafe impl Extendable for PhysicalDeviceVideoFormatInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`ImageCreateFlags2CreateInfoKHR`]
 /// - [`ImageUsageFlags2CreateInfoKHR`]
@@ -23142,8 +22988,6 @@ unsafe impl Extendable for VideoReferenceSlotInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkVideoSessionMemoryRequirementsKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -23610,8 +23454,6 @@ unsafe impl Extendable for VideoCodingControlInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoDecodeCapabilitiesKHR")]
@@ -23792,8 +23634,6 @@ unsafe impl Extendable for VideoDecodeInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeH264CapabilitiesKHR")]
@@ -23921,8 +23761,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoEncodeQualityLevelPropertiesKHR`]
 #[doc(alias = "VkVideoEncodeH264QualityLevelPropertiesKHR")]
@@ -24244,8 +24082,6 @@ unsafe impl Extends<VideoEncodeSessionParametersGetInfoKHR>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoEncodeSessionParametersFeedbackInfoKHR`]
 #[doc(alias = "VkVideoEncodeH264SessionParametersFeedbackInfoKHR")]
@@ -24736,8 +24572,6 @@ unsafe impl Extends<VideoBeginCodingInfoKHR> for VideoEncodeH264GopRemainingFram
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeH265CapabilitiesKHR")]
@@ -24929,8 +24763,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoEncodeQualityLevelPropertiesKHR`]
 #[doc(alias = "VkVideoEncodeH265QualityLevelPropertiesKHR")]
@@ -25213,8 +25045,6 @@ unsafe impl Extends<VideoEncodeSessionParametersGetInfoKHR>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoEncodeSessionParametersFeedbackInfoKHR`]
 #[doc(alias = "VkVideoEncodeH265SessionParametersFeedbackInfoKHR")]
@@ -25760,8 +25590,6 @@ unsafe impl Extends<QueryPoolCreateInfo> for VideoDecodeH264ProfileInfoKHR {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoDecodeH264CapabilitiesKHR")]
@@ -26159,8 +25987,6 @@ unsafe impl Extends<MemoryAllocateInfo> for ExportMemoryWin32HandleInfoKHR {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkMemoryWin32HandlePropertiesKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -26308,8 +26134,6 @@ unsafe impl Extends<MemoryAllocateInfo> for ImportMemoryFdInfoKHR {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkMemoryFdPropertiesKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -26946,8 +26770,6 @@ unsafe impl Extends<PresentInfoKHR> for PresentRegionsKHR {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`SurfaceCapabilities2KHR`]
 #[doc(alias = "VkSharedPresentSurfaceCapabilitiesKHR")]
@@ -27330,8 +27152,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePerformanceQueryFeatures
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDevicePerformanceQueryPropertiesKHR")]
@@ -27381,8 +27201,6 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDevicePerformanceQuer
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPerformanceCounterKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -27440,8 +27258,6 @@ unsafe impl Extendable for PerformanceCounterKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPerformanceCounterDescriptionKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -27738,8 +27554,6 @@ unsafe impl Extendable for PhysicalDeviceSurfaceInfo2KHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`DisplayNativeHdrSurfaceCapabilitiesAMD`]
 /// - [`ImageUsageFlags2CreateInfoKHR`]
@@ -27801,8 +27615,6 @@ unsafe impl Extendable for SurfaceCapabilities2KHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`ImageCompressionPropertiesEXT`]
 #[doc(alias = "VkSurfaceFormat2KHR")]
@@ -27850,8 +27662,6 @@ unsafe impl Extendable for SurfaceFormat2KHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDisplayProperties2KHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -27897,8 +27707,6 @@ unsafe impl Extendable for DisplayProperties2KHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDisplayPlaneProperties2KHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -27944,8 +27752,6 @@ unsafe impl Extendable for DisplayPlaneProperties2KHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`DisplayModeStereoPropertiesNV`]
 #[doc(alias = "VkDisplayModeProperties2KHR")]
@@ -28042,8 +27848,6 @@ unsafe impl Extendable for DisplayPlaneInfo2KHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDisplayPlaneCapabilities2KHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -28250,8 +28054,6 @@ unsafe impl Extends<QueryPoolCreateInfo> for VideoDecodeH265ProfileInfoKHR {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoDecodeH265CapabilitiesKHR")]
@@ -28705,8 +28507,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentShadingRateFeatu
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceFragmentShadingRatePropertiesKHR")]
@@ -28821,8 +28621,6 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceFragmentShading
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPhysicalDeviceFragmentShadingRateKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -29031,8 +28829,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderAbortFeaturesKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`DeviceFaultDebugInfoKHR`]
 #[doc(alias = "VkDeviceFaultShaderAbortMessageInfoKHR")]
@@ -29186,8 +28982,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderQuadControlFeature
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`SurfaceCapabilities2KHR`]
 #[doc(alias = "VkSurfaceProtectedCapabilitiesKHR")]
@@ -29390,8 +29184,6 @@ pub type PipelineInfoEXT = PipelineInfoKHR;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPipelineExecutablePropertiesKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -29499,8 +29291,6 @@ unsafe impl Extendable for PipelineExecutableInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPipelineExecutableStatisticValueKHR")]
 #[repr(C)]
 #[derive(Clone, Copy)]
@@ -29533,8 +29323,6 @@ impl Default for PipelineExecutableStatisticValueKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPipelineExecutableStatisticKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -29593,8 +29381,6 @@ unsafe impl Extendable for PipelineExecutableStatisticKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPipelineExecutableInternalRepresentationKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -29900,8 +29686,6 @@ unsafe impl Extendable for VideoEncodeInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeCapabilitiesKHR")]
@@ -30263,8 +30047,6 @@ unsafe impl Extendable for PhysicalDeviceVideoEncodeQualityLevelInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`VideoEncodeAV1QualityLevelPropertiesKHR`]
 /// - [`VideoEncodeH264QualityLevelPropertiesKHR`]
@@ -30418,8 +30200,6 @@ unsafe impl Extendable for VideoEncodeSessionParametersGetInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`VideoEncodeH264SessionParametersFeedbackInfoKHR`]
 /// - [`VideoEncodeH265SessionParametersFeedbackInfoKHR`]
@@ -31524,8 +31304,6 @@ pub type PhysicalDeviceFragmentShaderBarycentricFeaturesNV =
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceFragmentShaderBarycentricPropertiesKHR")]
@@ -32340,8 +32118,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePipelineBinaryFeaturesKH
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDevicePipelineBinaryPropertiesKHR")]
@@ -33465,8 +33241,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceInternallySynchronizedQu
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkCooperativeMatrixPropertiesKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -33594,8 +33368,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeMatrixFeature
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceCooperativeMatrixPropertiesKHR")]
@@ -33705,8 +33477,6 @@ pub type PhysicalDeviceComputeShaderDerivativesFeaturesNV =
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceComputeShaderDerivativesPropertiesKHR")]
@@ -33813,8 +33583,6 @@ unsafe impl Extends<QueryPoolCreateInfo> for VideoDecodeAV1ProfileInfoKHR {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoDecodeAV1CapabilitiesKHR")]
@@ -34080,8 +33848,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeAV1FeaturesKH
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeAV1CapabilitiesKHR")]
@@ -34251,8 +34017,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoEncodeQualityLevelPropertiesKHR`]
 #[doc(alias = "VkVideoEncodeAV1QualityLevelPropertiesKHR")]
@@ -34977,8 +34741,6 @@ unsafe impl Extends<QueryPoolCreateInfo> for VideoDecodeVP9ProfileInfoKHR {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoDecodeVP9CapabilitiesKHR")]
@@ -35761,8 +35523,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCopyMemoryIndirectFeatur
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceCopyMemoryIndirectPropertiesKHR")]
@@ -35817,8 +35577,6 @@ pub type PhysicalDeviceCopyMemoryIndirectPropertiesNV =
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeIntraRefreshCapabilitiesKHR")]
@@ -36086,8 +35844,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeIntraRefreshF
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeQuantizationMapCapabilitiesKHR")]
@@ -36137,8 +35893,6 @@ unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeQuantizationMapCapabili
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoFormatPropertiesKHR`]
 #[doc(alias = "VkVideoFormatQuantizationMapPropertiesKHR")]
@@ -36347,8 +36101,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeQuantizationM
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeH264QuantizationMapCapabilitiesKHR")]
@@ -36401,8 +36153,6 @@ unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeH264QuantizationMapCapa
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeH265QuantizationMapCapabilitiesKHR")]
@@ -36455,8 +36205,6 @@ unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeH265QuantizationMapCapa
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoFormatPropertiesKHR`]
 #[doc(alias = "VkVideoFormatH265QuantizationMapPropertiesKHR")]
@@ -36506,8 +36254,6 @@ unsafe impl Extends<VideoFormatPropertiesKHR> for VideoFormatH265QuantizationMap
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeAV1QuantizationMapCapabilitiesKHR")]
@@ -36560,8 +36306,6 @@ unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeAV1QuantizationMapCapab
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoFormatPropertiesKHR`]
 #[doc(alias = "VkVideoFormatAV1QuantizationMapPropertiesKHR")]
@@ -36718,8 +36462,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance7FeaturesKHR 
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMaintenance7PropertiesKHR")]
@@ -36799,8 +36541,6 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMaintenance7Pro
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`PhysicalDeviceLayeredApiVulkanPropertiesKHR`]
 #[doc(alias = "VkPhysicalDeviceLayeredApiPropertiesKHR")]
@@ -36915,8 +36655,6 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceLayeredApiPrope
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceLayeredApiPropertiesKHR`]
 #[doc(alias = "VkPhysicalDeviceLayeredApiVulkanPropertiesKHR")]
@@ -37028,8 +36766,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFaultFeaturesKHR {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceFaultPropertiesKHR")]
@@ -37079,8 +36815,6 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceFaultProperties
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDeviceFaultAddressInfoKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -37127,8 +36861,6 @@ pub type DeviceFaultAddressInfoEXT = DeviceFaultAddressInfoKHR;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDeviceFaultVendorInfoKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -37174,8 +36906,6 @@ pub type DeviceFaultVendorInfoEXT = DeviceFaultVendorInfoKHR;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDeviceFaultInfoKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -37244,8 +36974,6 @@ unsafe impl Extendable for DeviceFaultInfoKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`DeviceFaultShaderAbortMessageInfoKHR`]
 #[doc(alias = "VkDeviceFaultDebugInfoKHR")]
@@ -37584,8 +37312,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance9FeaturesKHR 
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMaintenance9PropertiesKHR")]
@@ -37639,8 +37365,6 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMaintenance9Pro
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`QueueFamilyProperties2`]
 #[doc(alias = "VkQueueFamilyOwnershipTransferPropertiesKHR")]
@@ -37958,8 +37682,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeFeedback2Feat
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeFeedback2CapabilitiesKHR")]
@@ -38186,8 +37908,6 @@ pub type PhysicalDeviceRobustness2FeaturesEXT = PhysicalDeviceRobustness2Feature
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceRobustness2PropertiesKHR")]
@@ -38471,8 +38191,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceOpacityMicromapFeaturesK
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceOpacityMicromapPropertiesKHR")]
@@ -38705,8 +38423,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance10FeaturesKHR
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMaintenance10PropertiesKHR")]
@@ -39027,8 +38743,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance11FeaturesKHR
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`QueueFamilyProperties2`]
 #[doc(alias = "VkQueueFamilyOptimalImageTransferGranularityPropertiesKHR")]
@@ -39081,8 +38795,6 @@ unsafe impl Extends<QueueFamilyProperties2>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`FormatProperties2`]
 #[doc(alias = "VkFormatProperties4KHR")]
@@ -39400,8 +39112,6 @@ unsafe impl Extends<PhysicalDeviceImageFormatInfo2> for ImageStencilUsage2Create
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`SurfaceCapabilities2KHR`]
 #[doc(alias = "VkSharedPresentSurfaceCapabilities2KHR")]
@@ -39503,8 +39213,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance12FeaturesKHR
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMaintenance12PropertiesKHR")]
@@ -40043,8 +39751,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceTransformFeedbackFeature
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceTransformFeedbackPropertiesEXT")]
@@ -40471,8 +40177,6 @@ unsafe impl Extendable for ImageViewHandleInfoNVX {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkImageViewAddressPropertiesNVX")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -40522,8 +40226,6 @@ unsafe impl Extendable for ImageViewAddressPropertiesNVX {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`ImageFormatProperties2`]
 #[doc(alias = "VkTextureLODGatherFormatPropertiesAMD")]
@@ -40573,8 +40275,6 @@ unsafe impl Extends<ImageFormatProperties2> for TextureLODGatherFormatProperties
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkShaderResourceUsageAMD")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -40621,8 +40321,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkShaderStatisticsInfoAMD")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -40778,8 +40476,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCornerSampledImageFeatur
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkExternalImageFormatPropertiesNV")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -41565,8 +41261,6 @@ unsafe impl Extends<PipelineViewportStateCreateInfo> for PipelineViewportWScalin
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkSurfaceCapabilities2EXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -41832,8 +41526,6 @@ unsafe impl Extends<SwapchainCreateInfoKHR> for SwapchainCounterCreateInfoEXT {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkRefreshCycleDurationGOOGLE")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -41867,8 +41559,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPastPresentationTimingGOOGLE")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -42005,8 +41695,6 @@ unsafe impl Extends<PresentInfoKHR> for PresentTimesInfoGOOGLE {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMultiviewPerViewAttributesPropertiesNVX")]
@@ -42211,8 +41899,6 @@ unsafe impl Extends<PipelineViewportStateCreateInfo> for PipelineViewportSwizzle
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceDiscardRectanglePropertiesEXT")]
@@ -42325,8 +42011,6 @@ unsafe impl Extends<GraphicsPipelineCreateInfo> for PipelineDiscardRectangleStat
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceConservativeRasterizationPropertiesEXT")]
@@ -43163,8 +42847,6 @@ unsafe impl Extendable for DebugUtilsObjectTagInfoEXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`ImageFormatProperties2`]
 #[doc(alias = "VkAndroidHardwareBufferUsageANDROID")]
@@ -43213,8 +42895,6 @@ unsafe impl Extends<ImageFormatProperties2> for AndroidHardwareBufferUsageANDROI
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`AndroidHardwareBufferFormatProperties2ANDROID`]
 /// - [`AndroidHardwareBufferFormatPropertiesANDROID`]
@@ -43268,8 +42948,6 @@ unsafe impl Extendable for AndroidHardwareBufferPropertiesANDROID {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`AndroidHardwareBufferPropertiesANDROID`]
 #[doc(alias = "VkAndroidHardwareBufferFormatPropertiesANDROID")]
@@ -43496,8 +43174,6 @@ unsafe impl Extends<CommandBufferInheritanceInfo> for ExternalFormatANDROID {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`AndroidHardwareBufferPropertiesANDROID`]
 #[doc(alias = "VkAndroidHardwareBufferFormatProperties2ANDROID")]
@@ -43689,8 +43365,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceGpaFeaturesAMD {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceGpaPropertiesAMD")]
@@ -43754,8 +43428,6 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceGpaPropertiesAM
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceGpaProperties2AMD")]
@@ -43991,8 +43663,6 @@ unsafe impl Extendable for GpaDeviceClockModeInfoAMD {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkGpaDeviceGetClockInfoAMD")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -44152,8 +43822,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderEnqueueFeaturesAMD
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderEnqueuePropertiesAMDX")]
@@ -45594,8 +45262,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDescriptorHeapFeaturesEX
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceDescriptorHeapPropertiesEXT")]
@@ -45963,8 +45629,6 @@ unsafe impl Extends<ImageFormatProperties2> for SubsampledImageFormatPropertiesE
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceDescriptorHeapTensorPropertiesARM")]
@@ -46381,8 +46045,6 @@ unsafe impl Extends<PipelineMultisampleStateCreateInfo>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceSampleLocationsPropertiesEXT")]
@@ -46448,8 +46110,6 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceSampleLocations
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkMultisamplePropertiesEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -46546,8 +46206,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceBlendOperationAdvancedFe
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceBlendOperationAdvancedPropertiesEXT")]
@@ -46811,8 +46469,6 @@ unsafe impl Extends<PipelineMultisampleStateCreateInfo>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderSMBuiltinsPropertiesNV")]
@@ -46916,8 +46572,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderSMBuiltinsFeatures
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDrmFormatModifierPropertiesEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -46959,8 +46613,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`FormatProperties2`]
 #[doc(alias = "VkDrmFormatModifierPropertiesListEXT")]
@@ -47192,8 +46844,6 @@ unsafe impl Extends<ImageCreateInfo> for ImageDrmFormatModifierExplicitCreateInf
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkImageDrmFormatModifierPropertiesEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -47239,8 +46889,6 @@ unsafe impl Extendable for ImageDrmFormatModifierPropertiesEXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDrmFormatModifierProperties2EXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -47282,8 +46930,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`FormatProperties2`]
 #[doc(alias = "VkDrmFormatModifierPropertiesList2EXT")]
@@ -47597,8 +47243,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShadingRateImageFeatures
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShadingRateImagePropertiesNV")]
@@ -48458,8 +48102,6 @@ unsafe impl Extendable for AccelerationStructureMemoryRequirementsInfoNV {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceRayTracingPropertiesNV")]
@@ -48838,8 +48480,6 @@ unsafe impl Extends<PhysicalDeviceImageFormatInfo2> for PhysicalDeviceImageViewI
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`ImageFormatProperties2`]
 #[doc(alias = "VkFilterCubicImageViewImageFormatPropertiesEXT")]
@@ -49049,8 +48689,6 @@ unsafe impl Extends<MemoryAllocateInfo> for ImportMemoryHostPointerInfoEXT {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkMemoryHostPointerPropertiesEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -49096,8 +48734,6 @@ unsafe impl Extendable for MemoryHostPointerPropertiesEXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceExternalMemoryHostPropertiesEXT")]
@@ -49200,8 +48836,6 @@ unsafe impl Extends<ExecutionGraphPipelineCreateInfoAMDX> for PipelineCompilerCo
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderCorePropertiesAMD")]
@@ -49339,8 +48973,6 @@ unsafe impl Extends<DeviceCreateInfo> for DeviceMemoryOverallocationCreateInfoAM
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceVertexAttributeDivisorPropertiesEXT")]
@@ -49494,8 +49126,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMeshShaderFeaturesNV {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMeshShaderPropertiesNV")]
@@ -49775,8 +49405,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExclusiveScissorFeatures
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`QueueFamilyProperties2`]
 #[doc(alias = "VkQueueFamilyCheckpointPropertiesNV")]
@@ -49825,8 +49453,6 @@ unsafe impl Extends<QueueFamilyProperties2> for QueueFamilyCheckpointPropertiesN
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkCheckpointDataNV")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -49875,8 +49501,6 @@ unsafe impl Extendable for CheckpointDataNV {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`QueueFamilyProperties2`]
 #[doc(alias = "VkQueueFamilyCheckpointProperties2NV")]
@@ -49925,8 +49549,6 @@ unsafe impl Extends<QueueFamilyProperties2> for QueueFamilyCheckpointProperties2
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkCheckpointData2NV")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -50032,8 +49654,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePresentTimingFeaturesEXT
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`SurfaceCapabilities2KHR`]
 #[doc(alias = "VkPresentTimingSurfaceCapabilitiesEXT")]
@@ -50149,8 +49769,6 @@ unsafe impl Extends<CalibratedTimestampInfoKHR> for SwapchainCalibratedTimestamp
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkSwapchainTimingPropertiesEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -50199,8 +49817,6 @@ unsafe impl Extendable for SwapchainTimingPropertiesEXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkSwapchainTimeDomainPropertiesEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -50306,8 +49922,6 @@ unsafe impl Extendable for PastPresentationTimingInfoEXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPresentStageTimeEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -50344,8 +49958,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPastPresentationTimingEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -50413,8 +50025,6 @@ unsafe impl Extendable for PastPresentationTimingEXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPastPresentationTimingPropertiesEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -50674,8 +50284,6 @@ impl Default for PerformanceValueDataINTEL {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPerformanceValueINTEL")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -50994,8 +50602,6 @@ unsafe impl Extendable for PerformanceConfigurationAcquireInfoINTEL {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDevicePCIBusInfoPropertiesEXT")]
@@ -51054,8 +50660,6 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDevicePCIBusInfoPrope
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`SurfaceCapabilities2KHR`]
 #[doc(alias = "VkDisplayNativeHdrSurfaceCapabilitiesAMD")]
@@ -51312,8 +50916,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentDensityMapFeatur
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceFragmentDensityMapPropertiesEXT")]
@@ -51474,8 +51076,6 @@ unsafe impl Extends<RenderingInfo> for RenderingFragmentDensityMapAttachmentInfo
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderCoreProperties2AMD")]
@@ -51634,8 +51234,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderImageAtomicInt64Fe
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceMemoryProperties2`]
 #[doc(alias = "VkPhysicalDeviceMemoryBudgetPropertiesEXT")]
@@ -52028,8 +51626,6 @@ unsafe impl Extends<RayTracingPipelineCreateInfoKHR> for ValidationFeaturesEXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkCooperativeMatrixPropertiesNV")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -52153,8 +51749,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeMatrixFeature
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceCooperativeMatrixPropertiesNV")]
@@ -52312,8 +51906,6 @@ unsafe impl Extends<PipelineMultisampleStateCreateInfo>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkFramebufferMixedSamplesCombinationNV")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -52533,8 +52125,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceProvokingVertexFeaturesE
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceProvokingVertexPropertiesEXT")]
@@ -52690,8 +52280,6 @@ unsafe impl Extends<SwapchainCreateInfoKHR> for SurfaceFullScreenExclusiveInfoEX
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`SurfaceCapabilities2KHR`]
 #[doc(alias = "VkSurfaceCapabilitiesFullScreenExclusiveEXT")]
@@ -53029,8 +52617,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMapMemoryPlacedFeaturesE
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMapMemoryPlacedPropertiesEXT")]
@@ -53220,8 +52806,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderAtomicFloat2Featur
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceDeviceGeneratedCommandsPropertiesNV")]
@@ -54450,8 +54034,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDeviceMemoryReportFeatur
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDeviceMemoryReportCallbackDataEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -54586,8 +54168,6 @@ unsafe impl Extends<DeviceDeviceMemoryReportCreateInfoEXT>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceCustomBorderColorPropertiesEXT")]
@@ -54793,8 +54373,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePresentBarrierFeaturesNV
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`SurfaceCapabilities2KHR`]
 #[doc(alias = "VkSurfaceCapabilitiesPresentBarrierNV")]
@@ -55089,8 +54667,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceQueuePerfHintFeaturesQCO
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceQueuePerfHintPropertiesQCOM")]
@@ -55251,8 +54827,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderMultipleWaitQueues
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderMultipleWaitQueuesPropertiesQCOM")]
@@ -55357,8 +54931,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderSplitBarrierFeatur
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderSplitBarrierPropertiesEXT")]
@@ -55651,8 +55223,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCudaKernelLaunchFeatures
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceCudaKernelLaunchPropertiesNV")]
@@ -55794,8 +55364,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceTileShadingFeaturesQCOM 
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceTileShadingPropertiesQCOM")]
@@ -56729,8 +56297,6 @@ unsafe impl Extends<EventCreateInfo> for ImportMetalSharedEventInfoEXT {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceDescriptorBufferPropertiesEXT")]
@@ -57527,8 +57093,6 @@ unsafe impl Extendable for AccelerationStructureCaptureDescriptorDataInfoEXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceDescriptorBufferDensityMapPropertiesEXT")]
@@ -57633,8 +57197,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceGraphicsPipelineLibraryF
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceGraphicsPipelineLibraryPropertiesEXT")]
@@ -57852,8 +57414,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentShadingRateEnums
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceFragmentShadingRateEnumsPropertiesNV")]
@@ -58521,8 +58081,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentDensityMap2Featu
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceFragmentDensityMap2PropertiesEXT")]
@@ -58748,8 +58306,6 @@ unsafe impl Extends<PhysicalDeviceImageFormatInfo2> for ImageCompressionControlE
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`ImageFormatProperties2`]
 /// - [`SurfaceFormat2KHR`]
@@ -59025,8 +58581,6 @@ unsafe impl Extendable for DeviceFaultCountsEXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDeviceFaultInfoEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -59589,8 +59143,6 @@ unsafe impl Extendable for VertexInputAttributeDescription2EXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceDrmPropertiesEXT")]
@@ -59982,8 +59534,6 @@ unsafe impl Extends<MemoryAllocateInfo> for ImportMemoryZirconHandleInfoFUCHSIA 
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkMemoryZirconHandlePropertiesFUCHSIA")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -60546,8 +60096,6 @@ unsafe impl Extendable for SysmemColorSpaceFUCHSIA {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkBufferCollectionPropertiesFUCHSIA")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -60859,8 +60407,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceSubpassShadingFeaturesHU
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceSubpassShadingPropertiesHUAWEI")]
@@ -61062,8 +60608,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExternalMemoryRDMAFeatur
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPipelinePropertiesIdentifierEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -61361,8 +60905,6 @@ unsafe impl Extends<DeviceCreateInfo>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`FormatProperties2`]
 #[doc(alias = "VkSubpassResolvePerformanceQueryEXT")]
@@ -61795,8 +61337,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeRgbConversion
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeRgbConversionCapabilitiesVALVE")]
@@ -62111,8 +61651,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMultiDrawFeaturesEXT {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMultiDrawPropertiesEXT")]
@@ -62348,8 +61886,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderTileImageFeaturesE
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderTileImagePropertiesEXT")]
@@ -62695,8 +62231,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceOpacityMicromapFeaturesE
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceOpacityMicromapPropertiesEXT")]
@@ -63157,8 +62691,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDisplacementMicromapFeat
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceDisplacementMicromapPropertiesNV")]
@@ -63377,8 +62909,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceClusterCullingShaderFeat
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceClusterCullingShaderPropertiesHUAWEI")]
@@ -63654,8 +63184,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePageableDeviceLocalMemor
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderCorePropertiesARM")]
@@ -63812,8 +63340,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceSchedulingControlsFeatur
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceSchedulingControlsPropertiesARM")]
@@ -63917,8 +63443,6 @@ unsafe impl Extendable for DispatchParametersARM {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceSchedulingControlsDispatchParametersPropertiesARM")]
@@ -64336,8 +63860,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRenderPassStripedFeature
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceRenderPassStripedPropertiesARM")]
@@ -64600,8 +64122,6 @@ pub type PhysicalDeviceFragmentDensityMapOffsetFeaturesQCOM =
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceFragmentDensityMapOffsetPropertiesEXT")]
@@ -64877,8 +64397,6 @@ pub type PhysicalDeviceMemoryDecompressionFeaturesNV = PhysicalDeviceMemoryDecom
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMemoryDecompressionPropertiesEXT")]
@@ -65462,8 +64980,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceApplicationDriverStateFe
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceApplicationDriverStatePropertiesNV")]
@@ -65735,8 +65251,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImageProcessingFeaturesQ
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceImageProcessingPropertiesQCOM")]
@@ -65858,8 +65372,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceNestedCommandBufferFeatu
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceNestedCommandBufferPropertiesEXT")]
@@ -65909,8 +65421,6 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceNestedCommandBu
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`ImageFormatProperties2`]
 #[doc(alias = "VkNativeBufferUsageOHOS")]
@@ -65959,8 +65469,6 @@ unsafe impl Extends<ImageFormatProperties2> for NativeBufferUsageOHOS {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`NativeBufferFormatPropertiesOHOS`]
 #[doc(alias = "VkNativeBufferPropertiesOHOS")]
@@ -66012,8 +65520,6 @@ unsafe impl Extendable for NativeBufferPropertiesOHOS {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`NativeBufferPropertiesOHOS`]
 #[doc(alias = "VkNativeBufferFormatPropertiesOHOS")]
@@ -66460,8 +65966,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExtendedDynamicState3Fea
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceExtendedDynamicState3PropertiesEXT")]
@@ -66714,8 +66218,6 @@ unsafe impl Extends<SubpassDescription2> for RenderPassCreationControlEXT {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkRenderPassCreationFeedbackInfoEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -66798,8 +66300,6 @@ unsafe impl Extends<RenderPassCreateInfo2> for RenderPassCreationFeedbackCreateI
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkRenderPassSubpassFeedbackInfoEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -67286,8 +66786,6 @@ unsafe impl Extends<WriteDescriptorSet> for WriteDescriptorSetTensorARM {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`FormatProperties2`]
 #[doc(alias = "VkTensorFormatPropertiesARM")]
@@ -67339,8 +66837,6 @@ unsafe impl Extends<FormatProperties2> for TensorFormatPropertiesARM {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceTensorPropertiesARM")]
@@ -68340,8 +67836,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderModuleIdentifierFe
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderModuleIdentifierPropertiesEXT")]
@@ -68452,8 +67946,6 @@ unsafe impl Extends<PipelineShaderStageCreateInfo>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkShaderModuleIdentifierEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -68553,8 +68045,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceOpticalFlowFeaturesNV {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceOpticalFlowPropertiesNV")]
@@ -68683,8 +68173,6 @@ unsafe impl Extends<ImageCreateInfo> for OpticalFlowImageFormatInfoNV {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkOpticalFlowImageFormatPropertiesNV")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -69023,8 +68511,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExternalFormatResolveFea
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceExternalFormatResolvePropertiesANDROID")]
@@ -69087,8 +68573,6 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`AndroidHardwareBufferPropertiesANDROID`]
 #[doc(alias = "VkAndroidHardwareBufferFormatResolvePropertiesANDROID")]
@@ -69475,8 +68959,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderObjectFeaturesEXT 
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderObjectPropertiesEXT")]
@@ -69926,8 +69408,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMultiviewPerViewViewport
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceRayTracingInvocationReorderPropertiesNV")]
@@ -70037,8 +69517,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayTracingInvocationReor
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceCooperativeVectorPropertiesEXT")]
@@ -70369,8 +69847,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExtendedSparseAddressSpa
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceExtendedSparseAddressSpacePropertiesNV")]
@@ -70482,8 +69958,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceLegacyVertexAttributesFe
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceLegacyVertexAttributesPropertiesEXT")]
@@ -70692,8 +70166,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderCoreBuiltinsFeatur
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderCoreBuiltinsPropertiesARM")]
@@ -70959,8 +70431,6 @@ unsafe impl Extendable for SetLatencyMarkerInfoNV {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkLatencyTimingsFrameReportNV")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -71752,8 +71222,6 @@ unsafe impl Extendable for DataGraphPipelineSessionBindPointRequirementsInfoARM 
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDataGraphPipelineSessionBindPointRequirementARM")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -72362,8 +71830,6 @@ unsafe impl Extendable for PhysicalDeviceQueueFamilyDataGraphProcessingEngineInf
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkQueueFamilyDataGraphProcessingEnginePropertiesARM")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -72477,8 +71943,6 @@ unsafe impl Extends<DataGraphPipelineConstantTensorSemiStructuredSparsityInfoARM
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDataGraphTOSANameQualityARM")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -72516,8 +71980,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkQueueFamilyDataGraphTOSAPropertiesARM")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -72794,8 +72256,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImageProcessing2Features
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceImageProcessing2PropertiesQCOM")]
@@ -73261,8 +72721,6 @@ unsafe impl Extends<DeviceCreateInfo>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extended by
 /// - [`ScreenBufferFormatPropertiesQNX`]
 #[doc(alias = "VkScreenBufferPropertiesQNX")]
@@ -73314,8 +72772,6 @@ unsafe impl Extendable for ScreenBufferPropertiesQNX {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`ScreenBufferPropertiesQNX`]
 #[doc(alias = "VkScreenBufferFormatPropertiesQNX")]
@@ -73544,8 +73000,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExternalMemoryScreenBuff
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceLayeredDriverPropertiesMSFT")]
@@ -74043,8 +73497,6 @@ unsafe impl Extends<DisplaySurfaceCreateInfoKHR> for DisplaySurfaceStereoCreateI
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`DisplayModeProperties2KHR`]
 #[doc(alias = "VkDisplayModeStereoPropertiesNV")]
@@ -74283,8 +73735,6 @@ unsafe impl Extendable for ExternalComputeQueueDataParamsNV {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceExternalComputeQueuePropertiesNV")]
@@ -74539,8 +73989,6 @@ unsafe impl Extends<TensorCreateInfoARM> for TensorRollingBackingCreateInfoARM {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`FormatProperties2`]
 #[doc(alias = "VkTensorExplicitTilingFormatPropertiesARM")]
@@ -74760,8 +74208,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceClusterAccelerationStruc
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceClusterAccelerationStructurePropertiesNV")]
@@ -75637,8 +75083,6 @@ where
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkAccelerationStructureBuildSizesInfoKHR")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -75799,8 +75243,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePartitionedAccelerationS
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDevicePartitionedAccelerationStructurePropertiesNV")]
@@ -76320,8 +75762,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDeviceGeneratedCommandsF
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceDeviceGeneratedCommandsPropertiesEXT")]
@@ -77472,8 +76912,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImageAlignmentControlFea
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceImageAlignmentControlPropertiesMESA")]
@@ -77677,8 +77115,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePushConstantBankFeatures
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDevicePushConstantBankPropertiesNV")]
@@ -77737,8 +77173,6 @@ unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDevicePushConstantBan
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceRayTracingInvocationReorderPropertiesEXT")]
@@ -78110,8 +77544,6 @@ unsafe impl Extends<HdrMetadataEXT> for HdrVividDynamicMetadataHUAWEI {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkCooperativeMatrixFlexibleDimensionsPropertiesNV")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -78260,8 +77692,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeMatrix2Featur
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceCooperativeMatrix2PropertiesNV")]
@@ -78425,8 +77855,6 @@ unsafe impl Extends<MemoryAllocateInfo> for ImportMemoryMetalHandleInfoEXT {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkMemoryMetalHandlePropertiesEXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -78575,8 +78003,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePerformanceCountersByReg
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDevicePerformanceCountersByRegionPropertiesARM")]
@@ -78643,8 +78069,6 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPerformanceCounterARM")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -78690,8 +78114,6 @@ unsafe impl Extendable for PerformanceCounterARM {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPerformanceCounterDescriptionARM")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -78860,8 +78282,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderInstrumentationFea
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderInstrumentationPropertiesARM")]
@@ -79211,8 +78631,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentDensityMapLayere
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceFragmentDensityMapLayeredPropertiesVALVE")]
@@ -79473,8 +78891,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMultisampledRenderToSwap
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`SurfaceCapabilities2KHR`]
 #[doc(alias = "VkSwapchainFlagsSurfaceCapabilitiesEXT")]
@@ -79989,8 +79405,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDataGraphOpticalFlowFeat
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkQueueFamilyDataGraphOpticalFlowPropertiesARM")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -80140,8 +79554,6 @@ unsafe impl Extends<DataGraphPipelineCreateInfoARM> for DataGraphPipelineOptical
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDataGraphOpticalFlowImageFormatPropertiesARM")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -80504,8 +79916,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderLongVectorFeatures
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceShaderLongVectorPropertiesEXT")]
@@ -80821,8 +80231,6 @@ unsafe impl Extends<DeviceCreateInfo>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkCooperativeMatrixProperties2EXT")]
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
@@ -82042,8 +81450,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePrivateDataBaseHandleFea
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceInfoPropertiesINTEL")]
@@ -82311,8 +81717,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceYcbcrImageMipmapsFeature
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`ImageFormatProperties2`]
 #[doc(alias = "VkYcbcrImageMipmapsImageFormatPropertiesNV")]
@@ -82422,8 +81826,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeDownsampledPi
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeDownsampledPicturesCapabilitiesNV")]
@@ -82496,8 +81898,6 @@ unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeDownsampledPicturesCapa
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoEncodeQualityLevelPropertiesKHR`]
 #[doc(alias = "VkVideoEncodeQualityLevelDownsampledPicturesPropertiesNV")]
@@ -82793,8 +82193,6 @@ unsafe impl Extends<DeviceCreateInfo>
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`VideoCapabilitiesKHR`]
 #[doc(alias = "VkVideoEncodeRateLimitedQuantizationMapCapabilitiesNV")]
@@ -83000,8 +82398,6 @@ unsafe impl Extends<HdrMetadataEXT> for HdrSmpteSt209450GOOGLE {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`SurfaceCapabilities2KHR`]
 #[doc(alias = "VkSurfaceCapabilitiesHdrSmpteSt209450GOOGLE")]
@@ -83628,8 +83024,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceAccelerationStructureFea
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceAccelerationStructurePropertiesKHR")]
@@ -84245,8 +83639,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayTracingPipelineFeatur
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceRayTracingPipelinePropertiesKHR")]
@@ -84468,8 +83860,6 @@ unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMeshShaderFeaturesEXT {}
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 /// # Extends
 /// - [`PhysicalDeviceProperties2`]
 #[doc(alias = "VkPhysicalDeviceMeshShaderPropertiesEXT")]

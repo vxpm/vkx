@@ -21295,8 +21295,6 @@ impl Default for ObjectType {
 
 /// [`VkVendorId`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVendorId.html) (Enum)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkVendorId")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -21331,8 +21329,6 @@ impl Default for VendorId {
 
 /// [`VkSystemAllocationScope`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSystemAllocationScope.html) (Enum)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkSystemAllocationScope")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -21357,8 +21353,6 @@ impl Default for SystemAllocationScope {
 
 /// [`VkInternalAllocationType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInternalAllocationType.html) (Enum)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkInternalAllocationType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -26949,8 +26943,6 @@ impl Default for ImageType {
 
 /// [`VkPhysicalDeviceType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceType.html) (Enum)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPhysicalDeviceType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -29185,8 +29177,6 @@ impl Default for SubpassContents {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPointClippingBehavior")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -29206,8 +29196,6 @@ impl PointClippingBehavior {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPointClippingBehaviorKHR")]
 pub type PointClippingBehaviorKHR = PointClippingBehavior;
 impl PointClippingBehavior {
@@ -29460,8 +29448,6 @@ impl Default for TessellationDomainOrigin {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDriverId")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -29551,8 +29537,6 @@ impl DriverId {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDriverIdKHR")]
 pub type DriverIdKHR = DriverId;
 impl DriverId {
@@ -29596,8 +29580,6 @@ impl Default for DriverId {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkShaderFloatControlsIndependence")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -29619,8 +29601,6 @@ impl ShaderFloatControlsIndependence {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkShaderFloatControlsIndependenceKHR")]
 pub type ShaderFloatControlsIndependenceKHR = ShaderFloatControlsIndependence;
 impl ShaderFloatControlsIndependence {
@@ -30190,8 +30170,6 @@ impl Default for ColorSpaceKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkQueryResultStatusKHR")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -30226,8 +30204,6 @@ impl Default for QueryResultStatusKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPerformanceCounterUnitKHR")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -30270,8 +30246,6 @@ impl Default for PerformanceCounterUnitKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPerformanceCounterScopeKHR")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -30306,8 +30280,6 @@ impl Default for PerformanceCounterScopeKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPerformanceCounterStorageKHR")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -30370,8 +30342,6 @@ impl Default for FragmentShadingRateCombinerOpKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPipelineExecutableStatisticFormatKHR")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -30822,8 +30792,6 @@ impl Default for TimeDomainKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPhysicalDeviceLayeredApiKHR")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -30855,8 +30823,6 @@ impl Default for PhysicalDeviceLayeredApiKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDeviceFaultAddressTypeKHR")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -30886,8 +30852,6 @@ impl DeviceFaultAddressTypeKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDeviceFaultAddressTypeEXT")]
 pub type DeviceFaultAddressTypeEXT = DeviceFaultAddressTypeKHR;
 impl DeviceFaultAddressTypeKHR {
@@ -30958,8 +30922,6 @@ impl Default for DeviceFaultVendorBinaryHeaderVersionKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDefaultVertexAttributeValueKHR")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -31027,8 +30989,6 @@ impl Default for OpacityMicromapFormatKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkOpacityMicromapSpecialIndexKHR")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -31060,8 +31020,6 @@ impl OpacityMicromapSpecialIndexKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkOpacityMicromapSpecialIndexEXT")]
 pub type OpacityMicromapSpecialIndexEXT = OpacityMicromapSpecialIndexKHR;
 impl OpacityMicromapSpecialIndexKHR {
@@ -31088,8 +31046,6 @@ impl Default for OpacityMicromapSpecialIndexKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkAccelerationStructureSerializedBlockTypeKHR")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -31808,8 +31764,6 @@ impl Default for CoverageModulationModeNV {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkValidationCacheHeaderVersionEXT")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -32225,8 +32179,6 @@ impl Default for PerformanceParameterTypeINTEL {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPerformanceValueTypeINTEL")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -32495,8 +32447,6 @@ impl Default for DepthBiasRepresentationEXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDeviceMemoryReportEventTypeEXT")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -32812,8 +32762,6 @@ impl Default for AccelerationStructureBuildTypeKHR {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDisplacementMicromapFormatNV")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -32888,8 +32836,6 @@ impl Default for RayTracingLssPrimitiveEndCapsModeNV {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkSubpassMergeStatusEXT")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -33215,8 +33161,6 @@ impl Default for DepthClampModeEXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkRayTracingInvocationReorderModeEXT")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -33236,8 +33180,6 @@ impl RayTracingInvocationReorderModeEXT {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkRayTracingInvocationReorderModeNV")]
 pub type RayTracingInvocationReorderModeNV = RayTracingInvocationReorderModeEXT;
 impl RayTracingInvocationReorderModeEXT {
@@ -33452,8 +33394,6 @@ impl Default for DataGraphPipelineSessionBindPointARM {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDataGraphPipelineSessionBindPointTypeARM")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -33602,8 +33542,6 @@ impl Default for PhysicalDeviceDataGraphOperationTypeARM {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDataGraphTOSALevelARM")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -33680,8 +33618,6 @@ impl Default for CubicFilterWeightsQCOM {
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkLayeredDriverUnderlyingApiMSFT")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34238,8 +34174,6 @@ impl Default for ShaderGroupShaderKHR {
 
 /// [`StdVideoH264ChromaFormatIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264ChromaFormatIdc")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34264,8 +34198,6 @@ impl Default for H264ChromaFormatIdc {
 
 /// [`StdVideoH264ProfileIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264ProfileIdc")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34294,8 +34226,6 @@ impl Default for H264ProfileIdc {
 
 /// [`StdVideoH264LevelIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264LevelIdc")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34350,8 +34280,6 @@ impl Default for H264LevelIdc {
 
 /// [`StdVideoH264PocType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264PocType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34374,8 +34302,6 @@ impl Default for H264PocType {
 
 /// [`StdVideoH264AspectRatioIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264AspectRatioIdc")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34428,8 +34354,6 @@ impl Default for H264AspectRatioIdc {
 
 /// [`StdVideoH264WeightedBipredIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264WeightedBipredIdc")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34452,8 +34376,6 @@ impl Default for H264WeightedBipredIdc {
 
 /// [`StdVideoH264ModificationOfPicNumsIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264ModificationOfPicNumsIdc")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34478,8 +34400,6 @@ impl Default for H264ModificationOfPicNumsIdc {
 
 /// [`StdVideoH264MemMgmtControlOp`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264MemMgmtControlOp")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34510,8 +34430,6 @@ impl Default for H264MemMgmtControlOp {
 
 /// [`StdVideoH264CabacInitIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264CabacInitIdc")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34534,8 +34452,6 @@ impl Default for H264CabacInitIdc {
 
 /// [`StdVideoH264DisableDeblockingFilterIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264DisableDeblockingFilterIdc")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34558,8 +34474,6 @@ impl Default for H264DisableDeblockingFilterIdc {
 
 /// [`StdVideoH264SliceType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264SliceType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34582,8 +34496,6 @@ impl Default for H264SliceType {
 
 /// [`StdVideoH264PictureType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264PictureType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34608,8 +34520,6 @@ impl Default for H264PictureType {
 
 /// [`StdVideoH264NonVclNaluType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH264NonVclNaluType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34640,8 +34550,6 @@ impl Default for H264NonVclNaluType {
 
 /// [`StdVideoDecodeH264FieldOrderCount`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoDecodeH264FieldOrderCount")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34662,8 +34570,6 @@ impl Default for DecodeH264FieldOrderCount {
 
 /// [`StdVideoH265ChromaFormatIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH265ChromaFormatIdc")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34688,8 +34594,6 @@ impl Default for H265ChromaFormatIdc {
 
 /// [`StdVideoH265ProfileIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH265ProfileIdc")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34716,8 +34620,6 @@ impl Default for H265ProfileIdc {
 
 /// [`StdVideoH265LevelIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH265LevelIdc")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34760,8 +34662,6 @@ impl Default for H265LevelIdc {
 
 /// [`StdVideoH265SliceType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH265SliceType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34784,8 +34684,6 @@ impl Default for H265SliceType {
 
 /// [`StdVideoH265PictureType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH265PictureType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34810,8 +34708,6 @@ impl Default for H265PictureType {
 
 /// [`StdVideoH265AspectRatioIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoH265AspectRatioIdc")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34864,8 +34760,6 @@ impl Default for H265AspectRatioIdc {
 
 /// [`StdVideoAV1Profile`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoAV1Profile")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34888,8 +34782,6 @@ impl Default for AV1Profile {
 
 /// [`StdVideoAV1Level`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoAV1Level")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34954,8 +34846,6 @@ impl Default for AV1Level {
 
 /// [`StdVideoAV1FrameType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoAV1FrameType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -34980,8 +34870,6 @@ impl Default for AV1FrameType {
 
 /// [`StdVideoAV1ReferenceName`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoAV1ReferenceName")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35014,8 +34902,6 @@ impl Default for AV1ReferenceName {
 
 /// [`StdVideoAV1InterpolationFilter`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoAV1InterpolationFilter")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35042,8 +34928,6 @@ impl Default for AV1InterpolationFilter {
 
 /// [`StdVideoAV1TxMode`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoAV1TxMode")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35066,8 +34950,6 @@ impl Default for AV1TxMode {
 
 /// [`StdVideoAV1FrameRestorationType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoAV1FrameRestorationType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35092,8 +34974,6 @@ impl Default for AV1FrameRestorationType {
 
 /// [`StdVideoAV1ColorPrimaries`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoAV1ColorPrimaries")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35134,8 +35014,6 @@ impl Default for AV1ColorPrimaries {
 
 /// [`StdVideoAV1TransferCharacteristics`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoAV1TransferCharacteristics")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35190,8 +35068,6 @@ impl Default for AV1TransferCharacteristics {
 
 /// [`StdVideoAV1MatrixCoefficients`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoAV1MatrixCoefficients")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35238,8 +35114,6 @@ impl Default for AV1MatrixCoefficients {
 
 /// [`StdVideoAV1ChromaSamplePosition`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoAV1ChromaSamplePosition")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35264,8 +35138,6 @@ impl Default for AV1ChromaSamplePosition {
 
 /// [`StdVideoVP9Profile`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoVP9Profile")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35290,8 +35162,6 @@ impl Default for VP9Profile {
 
 /// [`StdVideoVP9Level`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoVP9Level")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35336,8 +35206,6 @@ impl Default for VP9Level {
 
 /// [`StdVideoVP9FrameType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoVP9FrameType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35358,8 +35226,6 @@ impl Default for VP9FrameType {
 
 /// [`StdVideoVP9ReferenceName`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoVP9ReferenceName")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35384,8 +35250,6 @@ impl Default for VP9ReferenceName {
 
 /// [`StdVideoVP9InterpolationFilter`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoVP9InterpolationFilter")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]
@@ -35412,8 +35276,6 @@ impl Default for VP9InterpolationFilter {
 
 /// [`StdVideoVP9ColorSpace`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Enum, Vulkan Video)
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "StdVideoVP9ColorSpace")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 #[repr(transparent)]

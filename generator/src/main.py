@@ -444,13 +444,6 @@ class Context:
 
             out.writeln("///")
 
-    def returned_only_doc_header(self, out: CodeWriter, returned_only: bool):
-        if returned_only:
-            out.writeln("/// # Returned only")
-            out.writeln(
-                "/// This type is only returned by Vulkan, never constructed by the API user."
-            )
-
     # Generates a struct (or union) definition from a vulkan struct.
     def generate_struct(self, x: vkobj.Struct) -> str:
         out = CodeWriter()
@@ -463,7 +456,6 @@ class Context:
         # docs
         self.vulkan_doc_header(out, "Struct", x.name, x.videoStdHeader is not None)
         self.requirements_doc_header(out, x.version, x.extensions, x.protect)
-        self.returned_only_doc_header(out, x.returnedOnly)
 
         if not x.union and len(x.extends) > 0:
             parents = (f"[`{names.struct(parent)}`]" for parent in x.extends)
@@ -819,7 +811,6 @@ class Context:
         # docs
         self.vulkan_doc_header(out, "Enum", x.name, x.videoStdHeader is not None)
         self.requirements_doc_header(out, None, x.extensions, x.protect)
-        self.returned_only_doc_header(out, x.returnedOnly)
 
         # definition
         out.writeln(f'#[doc(alias = "{x.name}")]')
@@ -866,7 +857,6 @@ class Context:
             alias_name = names.enum(alias)
             self.vulkan_doc_header(out, "Enum", alias)
             self.requirements_doc_header(out, None, x.extensions, x.protect)
-            self.returned_only_doc_header(out, x.returnedOnly)
             out.writeln(f'#[doc(alias = "{alias}")]')
             out.writeln(f"pub type {alias_name} = {enum_name};")
 
@@ -925,7 +915,6 @@ class Context:
         # docs
         self.vulkan_doc_header(out, "Flags", x.name)
         self.requirements_doc_header(out, None, x.extensions, x.protect)
-        self.returned_only_doc_header(out, x.returnedOnly)
 
         # definition
         out.writeln(f'#[doc(alias = "{x.name}")]')
@@ -1006,7 +995,6 @@ class Context:
         # docs
         self.vulkan_doc_header(out, "Flags", x.name)
         self.requirements_doc_header(out, None, x.extensions, x.protect)
-        self.returned_only_doc_header(out, x.returnedOnly)
 
         # definition
         out.writeln(f'#[doc(alias = "{x.name}")]')
@@ -1017,7 +1005,6 @@ class Context:
             alias_name = names.flags(alias)
             self.vulkan_doc_header(out, "Flags", alias)
             self.requirements_doc_header(out, None, x.extensions, x.protect)
-            self.returned_only_doc_header(out, x.returnedOnly)
             out.writeln(f'#[doc(alias = "{alias}")]')
             out.writeln(f"pub type {alias_name} = {flag_set_name};")
 

@@ -762,8 +762,6 @@ crate::__vkx_internal_flags! {
 crate::__vkx_internal_flags! {
     /// [`VkMemoryHeapFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryHeapFlagBits.html) (Flags)
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkMemoryHeapFlagBits")]
     #[doc(alias = "VkMemoryHeapFlags")]
     pub flags MemoryHeapFlags: u32 {
@@ -804,8 +802,6 @@ impl MemoryHeapFlags {
 crate::__vkx_internal_flags! {
     /// [`VkMemoryPropertyFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryPropertyFlagBits.html) (Flags)
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkMemoryPropertyFlagBits")]
     #[doc(alias = "VkMemoryPropertyFlags")]
     pub flags MemoryPropertyFlags: u32 {
@@ -851,8 +847,6 @@ crate::__vkx_internal_flags! {
 crate::__vkx_internal_flags! {
     /// [`VkQueueFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFlagBits.html) (Flags)
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkQueueFlagBits")]
     #[doc(alias = "VkQueueFlags")]
     pub flags QueueFlags: u32 {
@@ -1450,8 +1444,6 @@ impl ImageAspectFlags {
 crate::__vkx_internal_flags! {
     /// [`VkSparseImageFormatFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageFormatFlagBits.html) (Flags)
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkSparseImageFormatFlagBits")]
     #[doc(alias = "VkSparseImageFormatFlags")]
     pub flags SparseImageFormatFlags: u32 {
@@ -3307,8 +3299,6 @@ impl StencilFaceFlags {
 crate::__vkx_internal_flags! {
     /// [`VkSubgroupFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubgroupFeatureFlagBits.html) (Flags)
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkSubgroupFeatureFlagBits")]
     #[doc(alias = "VkSubgroupFeatureFlags")]
     pub flags SubgroupFeatureFlags: u32 {
@@ -3647,8 +3637,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkExternalMemoryFeatureFlagBits")]
     #[doc(alias = "VkExternalMemoryFeatureFlags")]
     pub flags ExternalMemoryFeatureFlags: u32 {
@@ -3723,8 +3711,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkExternalFenceFeatureFlagBits")]
     #[doc(alias = "VkExternalFenceFeatureFlags")]
     pub flags ExternalFenceFeatureFlags: u32 {
@@ -3871,8 +3857,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkExternalSemaphoreFeatureFlagBits")]
     #[doc(alias = "VkExternalSemaphoreFeatureFlags")]
     pub flags ExternalSemaphoreFeatureFlags: u32 {
@@ -4029,8 +4013,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkToolPurposeFlagBits")]
     #[doc(alias = "VkToolPurposeFlags")]
     pub flags ToolPurposeFlags: u32 {
@@ -4700,8 +4682,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkFormatFeatureFlagBits2")]
     #[doc(alias = "VkFormatFeatureFlags2")]
     pub flags FormatFeatureFlags2: u64 {
@@ -5109,8 +5089,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkPipelineCreationFeedbackFlagBits")]
     #[doc(alias = "VkPipelineCreationFeedbackFlags")]
     pub flags PipelineCreationFeedbackFlags: u32 {
@@ -6013,8 +5991,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoCapabilityFlagBitsKHR")]
     #[doc(alias = "VkVideoCapabilityFlagsKHR")]
     pub flags VideoCapabilityFlagsKHR: u32 {
@@ -6155,8 +6131,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoDecodeCapabilityFlagBitsKHR")]
     #[doc(alias = "VkVideoDecodeCapabilityFlagsKHR")]
     pub flags VideoDecodeCapabilityFlagsKHR: u32 {
@@ -6199,8 +6173,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoEncodeH264CapabilityFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH264CapabilityFlagsKHR")]
     pub flags VideoEncodeH264CapabilityFlagsKHR: u32 {
@@ -6250,8 +6222,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoEncodeH264StdFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH264StdFlagsKHR")]
     pub flags VideoEncodeH264StdFlagsKHR: u32 {
@@ -6332,8 +6302,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoEncodeH265CapabilityFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH265CapabilityFlagsKHR")]
     pub flags VideoEncodeH265CapabilityFlagsKHR: u32 {
@@ -6385,8 +6353,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoEncodeH265StdFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH265StdFlagsKHR")]
     pub flags VideoEncodeH265StdFlagsKHR: u32 {
@@ -6444,8 +6410,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoEncodeH265CtbSizeFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH265CtbSizeFlagsKHR")]
     pub flags VideoEncodeH265CtbSizeFlagsKHR: u32 {
@@ -6467,8 +6431,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoEncodeH265TransformBlockSizeFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeH265TransformBlockSizeFlagsKHR")]
     pub flags VideoEncodeH265TransformBlockSizeFlagsKHR: u32 {
@@ -6538,8 +6500,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkPerformanceCounterDescriptionFlagBitsKHR")]
     #[doc(alias = "VkPerformanceCounterDescriptionFlagsKHR")]
     pub flags PerformanceCounterDescriptionFlagsKHR: u32 {
@@ -6615,8 +6575,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoEncodeCapabilityFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeCapabilityFlagsKHR")]
     pub flags VideoEncodeCapabilityFlagsKHR: u32 {
@@ -6948,8 +6906,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoEncodeAV1CapabilityFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeAV1CapabilityFlagsKHR")]
     pub flags VideoEncodeAV1CapabilityFlagsKHR: u32 {
@@ -6983,8 +6939,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoEncodeAV1StdFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeAV1StdFlagsKHR")]
     pub flags VideoEncodeAV1StdFlagsKHR: u32 {
@@ -7008,8 +6962,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoEncodeAV1SuperblockSizeFlagBitsKHR")]
     #[doc(alias = "VkVideoEncodeAV1SuperblockSizeFlagsKHR")]
     pub flags VideoEncodeAV1SuperblockSizeFlagsKHR: u32 {
@@ -7098,8 +7050,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkDeviceFaultFlagBitsKHR")]
     #[doc(alias = "VkDeviceFaultFlagsKHR")]
     pub flags DeviceFaultFlagsKHR: u32 {
@@ -7205,8 +7155,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkFormatFeatureFlagBits4KHR")]
     #[doc(alias = "VkFormatFeatureFlags4KHR")]
     pub flags FormatFeatureFlags4KHR: u64 {
@@ -7401,8 +7349,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkExternalMemoryFeatureFlagBitsNV")]
     #[doc(alias = "VkExternalMemoryFeatureFlagsNV")]
     pub flags ExternalMemoryFeatureFlagsNV: u32 {
@@ -7897,8 +7843,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkShaderCorePropertiesFlagBitsAMD")]
     #[doc(alias = "VkShaderCorePropertiesFlagsAMD")]
     pub flags ShaderCorePropertiesFlagsAMD: u32 {
@@ -8294,8 +8238,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkPhysicalDeviceSchedulingControlsFlagBitsARM")]
     #[doc(alias = "VkPhysicalDeviceSchedulingControlsFlagsARM")]
     pub flags PhysicalDeviceSchedulingControlsFlagsARM: u64 {
@@ -8615,8 +8557,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkDataGraphTOSAQualityFlagBitsARM")]
     #[doc(alias = "VkDataGraphTOSAQualityFlagsARM")]
     pub flags DataGraphTOSAQualityFlagsARM: u32 {
@@ -8686,8 +8626,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkClusterAccelerationStructureGeometryFlagBitsNV")]
     #[doc(alias = "VkClusterAccelerationStructureGeometryFlagsNV")]
     pub flags ClusterAccelerationStructureGeometryFlagsNV: u32 {
@@ -8709,8 +8647,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkClusterAccelerationStructureIndexFormatFlagBitsNV")]
     #[doc(alias = "VkClusterAccelerationStructureIndexFormatFlagsNV")]
     pub flags ClusterAccelerationStructureIndexFormatFlagsNV: u32 {
@@ -8908,8 +8844,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoEncodeDownsampledPicturesCapabilityFlagBitsNV")]
     #[doc(alias = "VkVideoEncodeDownsampledPicturesCapabilityFlagsNV")]
     pub flags VideoEncodeDownsampledPicturesCapabilityFlagsNV: u32 {
@@ -8994,8 +8928,6 @@ crate::__vkx_internal_flags! {
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
-    /// # Returned only
-    /// This type is only returned by Vulkan, never constructed by the API user.
     #[doc(alias = "VkVideoEncodeRateLimitedQuantizationMapFlagBitsNV")]
     #[doc(alias = "VkVideoEncodeRateLimitedQuantizationMapFlagsNV")]
     pub flags VideoEncodeRateLimitedQuantizationMapFlagsNV: u32 {
@@ -9347,8 +9279,6 @@ pub type GpaPerfBlockPropertiesFlagsAMD = u32;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPhysicalDeviceGpaPropertiesFlagsAMD")]
 pub type PhysicalDeviceGpaPropertiesFlagsAMD = u32;
 
@@ -9525,8 +9455,6 @@ pub type SurfaceCreateFlagsOHOS = u32;
 ///
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
-/// # Returned only
-/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPerformanceCounterDescriptionFlagsARM")]
 pub type PerformanceCounterDescriptionFlagsARM = u32;
 
