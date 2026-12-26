@@ -325,6 +325,10 @@ pub enum ErrorCode {
 
 impl ResultCode {
     /// Splits this result code into a [`Result`] containing either a [`SuccessCode`] or an [`ErrorCode`].
+    ///
+    /// # Unknown codes
+    /// If an unknown [`ResultCode`] is found, this method **always** returns [`ErrorCode::Unknown`],
+    /// even if the result is positive (i.e. a success code). It is up to the user to deal with this case.
     pub fn split(self) -> Result<SuccessCode, ErrorCode> {
         match self {
             Self::SUCCESS => Ok(SuccessCode::SUCCESS),
@@ -13291,6 +13295,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_GPA_DEVICE_GET_CLOCK_INFO_AMD")]
     pub const GPA_DEVICE_GET_CLOCK_INFO_AMD: Self = Self(1000133006);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -13299,6 +13305,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_SHADER_ENQUEUE_FEATURES_AMDX")]
     pub const PHYSICAL_DEVICE_SHADER_ENQUEUE_FEATURES_AMDX: Self = Self(1000134000);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -13307,6 +13315,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_SHADER_ENQUEUE_PROPERTIES_AMDX")]
     pub const PHYSICAL_DEVICE_SHADER_ENQUEUE_PROPERTIES_AMDX: Self = Self(1000134001);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -13315,6 +13325,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_EXECUTION_GRAPH_PIPELINE_SCRATCH_SIZE_AMDX")]
     pub const EXECUTION_GRAPH_PIPELINE_SCRATCH_SIZE_AMDX: Self = Self(1000134002);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -13323,6 +13335,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_EXECUTION_GRAPH_PIPELINE_CREATE_INFO_AMDX")]
     pub const EXECUTION_GRAPH_PIPELINE_CREATE_INFO_AMDX: Self = Self(1000134003);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -15188,6 +15202,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_SHADER_SPLIT_BARRIER_PROPERTIES_EXT")]
     pub const PHYSICAL_DEVICE_SHADER_SPLIT_BARRIER_PROPERTIES_EXT: Self = Self(1000305001);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -15196,6 +15212,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_CUDA_MODULE_CREATE_INFO_NV")]
     pub const CUDA_MODULE_CREATE_INFO_NV: Self = Self(1000307000);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -15204,6 +15222,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_CUDA_FUNCTION_CREATE_INFO_NV")]
     pub const CUDA_FUNCTION_CREATE_INFO_NV: Self = Self(1000307001);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -15212,6 +15232,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_CUDA_LAUNCH_INFO_NV")]
     pub const CUDA_LAUNCH_INFO_NV: Self = Self(1000307002);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -15220,6 +15242,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_CUDA_KERNEL_LAUNCH_FEATURES_NV")]
     pub const PHYSICAL_DEVICE_CUDA_KERNEL_LAUNCH_FEATURES_NV: Self = Self(1000307003);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -16417,6 +16441,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_ACCELERATION_STRUCTURE_TRIANGLES_OPACITY_MICROMAP_EXT")]
     pub const ACCELERATION_STRUCTURE_TRIANGLES_OPACITY_MICROMAP_EXT: Self = Self(1000396009);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -16426,6 +16452,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_DISPLACEMENT_MICROMAP_FEATURES_NV")]
     pub const PHYSICAL_DEVICE_DISPLACEMENT_MICROMAP_FEATURES_NV: Self = Self(1000397000);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -16435,6 +16463,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_DISPLACEMENT_MICROMAP_PROPERTIES_NV")]
     pub const PHYSICAL_DEVICE_DISPLACEMENT_MICROMAP_PROPERTIES_NV: Self = Self(1000397001);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -17250,6 +17280,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_ANTI_LAG_PRESENTATION_INFO_AMD")]
     pub const ANTI_LAG_PRESENTATION_INFO_AMD: Self = Self(1000476002);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_DenseGeometryFormat`](Extension::AMDX_DenseGeometryFormat)
@@ -17258,6 +17290,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_DENSE_GEOMETRY_FORMAT_FEATURES_AMDX")]
     pub const PHYSICAL_DEVICE_DENSE_GEOMETRY_FORMAT_FEATURES_AMDX: Self = Self(1000478000);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_DenseGeometryFormat`](Extension::AMDX_DenseGeometryFormat)
@@ -19735,6 +19769,8 @@ impl StructureType {
     ///
     #[doc(alias = "VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_COMPUTE_OCCUPANCY_PRIORITY_FEATURES_NV")]
     pub const PHYSICAL_DEVICE_COMPUTE_OCCUPANCY_PRIORITY_FEATURES_NV: Self = Self(1000645001);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_MultiLevelAccelerationStructure`](Extension::AMDX_MultiLevelAccelerationStructure)
@@ -21124,6 +21160,8 @@ impl ObjectType {
     ///
     #[doc(alias = "VK_OBJECT_TYPE_INDIRECT_COMMANDS_LAYOUT_NV")]
     pub const INDIRECT_COMMANDS_LAYOUT_NV: Self = Self(1000277000);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -21132,6 +21170,8 @@ impl ObjectType {
     ///
     #[doc(alias = "VK_OBJECT_TYPE_CUDA_MODULE_NV")]
     pub const CUDA_MODULE_NV: Self = Self(1000307000);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_CudaKernelLaunch`](Extension::NV_CudaKernelLaunch)
@@ -25374,6 +25414,8 @@ impl PipelineBindPoint {
     pub const GRAPHICS: Self = Self(0);
     #[doc(alias = "VK_PIPELINE_BIND_POINT_COMPUTE")]
     pub const COMPUTE: Self = Self(1);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -26759,27 +26801,22 @@ impl Default for SubpassContents {
 #[repr(transparent)]
 pub struct PointClippingBehavior(pub i32);
 impl PointClippingBehavior {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_Maintenance2`](Extension::KHR_Maintenance2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_POINT_CLIPPING_BEHAVIOR_ALL_CLIP_PLANES")]
     pub const ALL_CLIP_PLANES: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_Maintenance2`](Extension::KHR_Maintenance2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_POINT_CLIPPING_BEHAVIOR_USER_CLIP_PLANES_ONLY")]
     pub const USER_CLIP_PLANES_ONLY: Self = Self(1);
 }
 /// [`VkPointClippingBehaviorKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPointClippingBehaviorKHR.html) (Enum)
 ///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.1 with appropriate features
+/// - Extension [`KHR_Maintenance2`](Extension::KHR_Maintenance2)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkPointClippingBehaviorKHR")]
 pub type PointClippingBehaviorKHR = PointClippingBehavior;
 impl PointClippingBehavior {
@@ -26808,20 +26845,12 @@ impl Default for PointClippingBehavior {
 #[repr(transparent)]
 pub struct DescriptorUpdateTemplateType(pub i32);
 impl DescriptorUpdateTemplateType {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_DescriptorUpdateTemplate`](Extension::KHR_DescriptorUpdateTemplate)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_UPDATE_TEMPLATE_TYPE_DESCRIPTOR_SET")]
     pub const DESCRIPTOR_SET: Self = Self(0);
     /// # Requirements
     /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
+    /// - Version 1.4 with appropriate features
     /// - Extension [`KHR_PushDescriptor`](Extension::KHR_PushDescriptor)
-    /// - Extension [`KHR_DescriptorUpdateTemplate`](Extension::KHR_DescriptorUpdateTemplate)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -26829,6 +26858,13 @@ impl DescriptorUpdateTemplateType {
     pub const PUSH_DESCRIPTORS: Self = Self(1);
 }
 /// [`VkDescriptorUpdateTemplateTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateTypeKHR.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.1 with appropriate features
+/// - Extension [`KHR_DescriptorUpdateTemplate`](Extension::KHR_DescriptorUpdateTemplate)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkDescriptorUpdateTemplateTypeKHR")]
 pub type DescriptorUpdateTemplateTypeKHR = DescriptorUpdateTemplateType;
@@ -26858,53 +26894,25 @@ impl Default for DescriptorUpdateTemplateType {
 #[repr(transparent)]
 pub struct SamplerYcbcrModelConversion(pub i32);
 impl SamplerYcbcrModelConversion {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SAMPLER_YCBCR_MODEL_CONVERSION_RGB_IDENTITY")]
     pub const RGB_IDENTITY: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SAMPLER_YCBCR_MODEL_CONVERSION_YCBCR_IDENTITY")]
     pub const YCBCR_IDENTITY: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SAMPLER_YCBCR_MODEL_CONVERSION_YCBCR_709")]
     pub const YCBCR_709: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SAMPLER_YCBCR_MODEL_CONVERSION_YCBCR_601")]
     pub const YCBCR_601: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SAMPLER_YCBCR_MODEL_CONVERSION_YCBCR_2020")]
     pub const YCBCR_2020: Self = Self(4);
 }
 /// [`VkSamplerYcbcrModelConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrModelConversionKHR.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.1 with appropriate features
+/// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkSamplerYcbcrModelConversionKHR")]
 pub type SamplerYcbcrModelConversionKHR = SamplerYcbcrModelConversion;
@@ -26940,26 +26948,19 @@ impl Default for SamplerYcbcrModelConversion {
 #[repr(transparent)]
 pub struct SamplerYcbcrRange(pub i32);
 impl SamplerYcbcrRange {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SAMPLER_YCBCR_RANGE_ITU_FULL")]
     pub const ITU_FULL: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SAMPLER_YCBCR_RANGE_ITU_NARROW")]
     pub const ITU_NARROW: Self = Self(1);
 }
 /// [`VkSamplerYcbcrRangeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrRangeKHR.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.1 with appropriate features
+/// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkSamplerYcbcrRangeKHR")]
 pub type SamplerYcbcrRangeKHR = SamplerYcbcrRange;
@@ -26989,26 +26990,19 @@ impl Default for SamplerYcbcrRange {
 #[repr(transparent)]
 pub struct ChromaLocation(pub i32);
 impl ChromaLocation {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CHROMA_LOCATION_COSITED_EVEN")]
     pub const COSITED_EVEN: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CHROMA_LOCATION_MIDPOINT")]
     pub const MIDPOINT: Self = Self(1);
 }
 /// [`VkChromaLocationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkChromaLocationKHR.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.1 with appropriate features
+/// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkChromaLocationKHR")]
 pub type ChromaLocationKHR = ChromaLocation;
@@ -27038,26 +27032,19 @@ impl Default for ChromaLocation {
 #[repr(transparent)]
 pub struct TessellationDomainOrigin(pub i32);
 impl TessellationDomainOrigin {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_Maintenance2`](Extension::KHR_Maintenance2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TESSELLATION_DOMAIN_ORIGIN_UPPER_LEFT")]
     pub const UPPER_LEFT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.1 with appropriate features
-    /// - Extension [`KHR_Maintenance2`](Extension::KHR_Maintenance2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TESSELLATION_DOMAIN_ORIGIN_LOWER_LEFT")]
     pub const LOWER_LEFT: Self = Self(1);
 }
 /// [`VkTessellationDomainOriginKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTessellationDomainOriginKHR.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.1 with appropriate features
+/// - Extension [`KHR_Maintenance2`](Extension::KHR_Maintenance2)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkTessellationDomainOriginKHR")]
 pub type TessellationDomainOriginKHR = TessellationDomainOrigin;
@@ -27089,112 +27076,28 @@ impl Default for TessellationDomainOrigin {
 #[repr(transparent)]
 pub struct DriverId(pub i32);
 impl DriverId {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DRIVER_ID_AMD_PROPRIETARY")]
     pub const AMD_PROPRIETARY: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DRIVER_ID_AMD_OPEN_SOURCE")]
     pub const AMD_OPEN_SOURCE: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DRIVER_ID_MESA_RADV")]
     pub const MESA_RADV: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DRIVER_ID_NVIDIA_PROPRIETARY")]
     pub const NVIDIA_PROPRIETARY: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DRIVER_ID_INTEL_PROPRIETARY_WINDOWS")]
     pub const INTEL_PROPRIETARY_WINDOWS: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DRIVER_ID_INTEL_OPEN_SOURCE_MESA")]
     pub const INTEL_OPEN_SOURCE_MESA: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DRIVER_ID_IMAGINATION_PROPRIETARY")]
     pub const IMAGINATION_PROPRIETARY: Self = Self(7);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DRIVER_ID_QUALCOMM_PROPRIETARY")]
     pub const QUALCOMM_PROPRIETARY: Self = Self(8);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DRIVER_ID_ARM_PROPRIETARY")]
     pub const ARM_PROPRIETARY: Self = Self(9);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DRIVER_ID_GOOGLE_SWIFTSHADER")]
     pub const GOOGLE_SWIFTSHADER: Self = Self(10);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DRIVER_ID_GGP_PROPRIETARY")]
     pub const GGP_PROPRIETARY: Self = Self(11);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DRIVER_ID_BROADCOM_PROPRIETARY")]
     pub const BROADCOM_PROPRIETARY: Self = Self(12);
     #[doc(alias = "VK_DRIVER_ID_MESA_LLVMPIPE")]
@@ -27250,6 +27153,15 @@ impl DriverId {
 }
 /// [`VkDriverIdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDriverIdKHR.html) (Enum)
 ///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.2 with appropriate features
+/// - Extension [`KHR_DriverProperties`](Extension::KHR_DriverProperties)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDriverIdKHR")]
 pub type DriverIdKHR = DriverId;
 impl DriverId {
@@ -27300,36 +27212,24 @@ impl Default for DriverId {
 #[repr(transparent)]
 pub struct ShaderFloatControlsIndependence(pub i32);
 impl ShaderFloatControlsIndependence {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_ShaderFloatControls`](Extension::KHR_ShaderFloatControls)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADER_FLOAT_CONTROLS_INDEPENDENCE_32_BIT_ONLY")]
     pub const _32_BIT_ONLY: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_ShaderFloatControls`](Extension::KHR_ShaderFloatControls)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADER_FLOAT_CONTROLS_INDEPENDENCE_ALL")]
     pub const ALL: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_ShaderFloatControls`](Extension::KHR_ShaderFloatControls)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADER_FLOAT_CONTROLS_INDEPENDENCE_NONE")]
     pub const NONE: Self = Self(2);
 }
 /// [`VkShaderFloatControlsIndependenceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderFloatControlsIndependenceKHR.html) (Enum)
 ///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.2 with appropriate features
+/// - Extension [`KHR_ShaderFloatControls`](Extension::KHR_ShaderFloatControls)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkShaderFloatControlsIndependenceKHR")]
 pub type ShaderFloatControlsIndependenceKHR = ShaderFloatControlsIndependence;
 impl ShaderFloatControlsIndependence {
@@ -27360,26 +27260,19 @@ impl Default for ShaderFloatControlsIndependence {
 #[repr(transparent)]
 pub struct SemaphoreType(pub i32);
 impl SemaphoreType {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_TimelineSemaphore`](Extension::KHR_TimelineSemaphore)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SEMAPHORE_TYPE_BINARY")]
     pub const BINARY: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`KHR_TimelineSemaphore`](Extension::KHR_TimelineSemaphore)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SEMAPHORE_TYPE_TIMELINE")]
     pub const TIMELINE: Self = Self(1);
 }
 /// [`VkSemaphoreTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreTypeKHR.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.2 with appropriate features
+/// - Extension [`KHR_TimelineSemaphore`](Extension::KHR_TimelineSemaphore)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkSemaphoreTypeKHR")]
 pub type SemaphoreTypeKHR = SemaphoreType;
@@ -27409,31 +27302,10 @@ impl Default for SemaphoreType {
 #[repr(transparent)]
 pub struct SamplerReductionMode(pub i32);
 impl SamplerReductionMode {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`EXT_SamplerFilterMinmax`](Extension::EXT_SamplerFilterMinmax)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SAMPLER_REDUCTION_MODE_WEIGHTED_AVERAGE")]
     pub const WEIGHTED_AVERAGE: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`EXT_SamplerFilterMinmax`](Extension::EXT_SamplerFilterMinmax)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SAMPLER_REDUCTION_MODE_MIN")]
     pub const MIN: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.2 with appropriate features
-    /// - Extension [`EXT_SamplerFilterMinmax`](Extension::EXT_SamplerFilterMinmax)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SAMPLER_REDUCTION_MODE_MAX")]
     pub const MAX: Self = Self(2);
     /// # Requirements
@@ -27446,6 +27318,13 @@ impl SamplerReductionMode {
     pub const WEIGHTED_AVERAGE_RANGECLAMP_QCOM: Self = Self(1000521000);
 }
 /// [`VkSamplerReductionModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerReductionModeEXT.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.2 with appropriate features
+/// - Extension [`EXT_SamplerFilterMinmax`](Extension::EXT_SamplerFilterMinmax)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkSamplerReductionModeEXT")]
 pub type SamplerReductionModeEXT = SamplerReductionMode;
@@ -27477,44 +27356,23 @@ impl Default for SamplerReductionMode {
 #[repr(transparent)]
 pub struct PipelineRobustnessBufferBehavior(pub i32);
 impl PipelineRobustnessBufferBehavior {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`EXT_PipelineRobustness`](Extension::EXT_PipelineRobustness)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_ROBUSTNESS_BUFFER_BEHAVIOR_DEVICE_DEFAULT")]
     pub const DEVICE_DEFAULT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`EXT_PipelineRobustness`](Extension::EXT_PipelineRobustness)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_ROBUSTNESS_BUFFER_BEHAVIOR_DISABLED")]
     pub const DISABLED: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`EXT_PipelineRobustness`](Extension::EXT_PipelineRobustness)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_ROBUSTNESS_BUFFER_BEHAVIOR_ROBUST_BUFFER_ACCESS")]
     pub const ROBUST_BUFFER_ACCESS: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`EXT_PipelineRobustness`](Extension::EXT_PipelineRobustness)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_ROBUSTNESS_BUFFER_BEHAVIOR_ROBUST_BUFFER_ACCESS_2")]
     pub const ROBUST_BUFFER_ACCESS_2: Self = Self(3);
 }
 /// [`VkPipelineRobustnessBufferBehaviorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessBufferBehaviorEXT.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.4 with appropriate features
+/// - Extension [`EXT_PipelineRobustness`](Extension::EXT_PipelineRobustness)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkPipelineRobustnessBufferBehaviorEXT")]
 pub type PipelineRobustnessBufferBehaviorEXT = PipelineRobustnessBufferBehavior;
@@ -27548,44 +27406,23 @@ impl Default for PipelineRobustnessBufferBehavior {
 #[repr(transparent)]
 pub struct PipelineRobustnessImageBehavior(pub i32);
 impl PipelineRobustnessImageBehavior {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`EXT_PipelineRobustness`](Extension::EXT_PipelineRobustness)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_ROBUSTNESS_IMAGE_BEHAVIOR_DEVICE_DEFAULT")]
     pub const DEVICE_DEFAULT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`EXT_PipelineRobustness`](Extension::EXT_PipelineRobustness)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_ROBUSTNESS_IMAGE_BEHAVIOR_DISABLED")]
     pub const DISABLED: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`EXT_PipelineRobustness`](Extension::EXT_PipelineRobustness)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_ROBUSTNESS_IMAGE_BEHAVIOR_ROBUST_IMAGE_ACCESS")]
     pub const ROBUST_IMAGE_ACCESS: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`EXT_PipelineRobustness`](Extension::EXT_PipelineRobustness)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_ROBUSTNESS_IMAGE_BEHAVIOR_ROBUST_IMAGE_ACCESS_2")]
     pub const ROBUST_IMAGE_ACCESS_2: Self = Self(3);
 }
 /// [`VkPipelineRobustnessImageBehaviorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessImageBehaviorEXT.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.4 with appropriate features
+/// - Extension [`EXT_PipelineRobustness`](Extension::EXT_PipelineRobustness)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkPipelineRobustnessImageBehaviorEXT")]
 pub type PipelineRobustnessImageBehaviorEXT = PipelineRobustnessImageBehavior;
@@ -27620,52 +27457,36 @@ impl Default for PipelineRobustnessImageBehavior {
 #[repr(transparent)]
 pub struct QueueGlobalPriority(pub i32);
 impl QueueGlobalPriority {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_GlobalPriority`](Extension::KHR_GlobalPriority)
-    /// - Extension [`EXT_GlobalPriority`](Extension::EXT_GlobalPriority)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_QUEUE_GLOBAL_PRIORITY_LOW")]
     pub const LOW: Self = Self(128);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_GlobalPriority`](Extension::KHR_GlobalPriority)
-    /// - Extension [`EXT_GlobalPriority`](Extension::EXT_GlobalPriority)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_QUEUE_GLOBAL_PRIORITY_MEDIUM")]
     pub const MEDIUM: Self = Self(256);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_GlobalPriority`](Extension::KHR_GlobalPriority)
-    /// - Extension [`EXT_GlobalPriority`](Extension::EXT_GlobalPriority)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_QUEUE_GLOBAL_PRIORITY_HIGH")]
     pub const HIGH: Self = Self(512);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_GlobalPriority`](Extension::KHR_GlobalPriority)
-    /// - Extension [`EXT_GlobalPriority`](Extension::EXT_GlobalPriority)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_QUEUE_GLOBAL_PRIORITY_REALTIME")]
     pub const REALTIME: Self = Self(1024);
 }
 /// [`VkQueueGlobalPriorityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueGlobalPriorityKHR.html) (Enum)
 ///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.4 with appropriate features
+/// - Extension [`KHR_GlobalPriority`](Extension::KHR_GlobalPriority)
+/// - Extension [`EXT_GlobalPriority`](Extension::EXT_GlobalPriority)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
 #[doc(alias = "VkQueueGlobalPriorityKHR")]
 pub type QueueGlobalPriorityKHR = QueueGlobalPriority;
 /// [`VkQueueGlobalPriorityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueGlobalPriorityEXT.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.4 with appropriate features
+/// - Extension [`KHR_GlobalPriority`](Extension::KHR_GlobalPriority)
+/// - Extension [`EXT_GlobalPriority`](Extension::EXT_GlobalPriority)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkQueueGlobalPriorityEXT")]
 pub type QueueGlobalPriorityEXT = QueueGlobalPriority;
@@ -27708,52 +27529,36 @@ impl Default for QueueGlobalPriority {
 #[repr(transparent)]
 pub struct LineRasterizationMode(pub i32);
 impl LineRasterizationMode {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_LineRasterization`](Extension::KHR_LineRasterization)
-    /// - Extension [`EXT_LineRasterization`](Extension::EXT_LineRasterization)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LINE_RASTERIZATION_MODE_DEFAULT")]
     pub const DEFAULT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_LineRasterization`](Extension::KHR_LineRasterization)
-    /// - Extension [`EXT_LineRasterization`](Extension::EXT_LineRasterization)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LINE_RASTERIZATION_MODE_RECTANGULAR")]
     pub const RECTANGULAR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_LineRasterization`](Extension::KHR_LineRasterization)
-    /// - Extension [`EXT_LineRasterization`](Extension::EXT_LineRasterization)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LINE_RASTERIZATION_MODE_BRESENHAM")]
     pub const BRESENHAM: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Version 1.4 with appropriate features
-    /// - Extension [`KHR_LineRasterization`](Extension::KHR_LineRasterization)
-    /// - Extension [`EXT_LineRasterization`](Extension::EXT_LineRasterization)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LINE_RASTERIZATION_MODE_RECTANGULAR_SMOOTH")]
     pub const RECTANGULAR_SMOOTH: Self = Self(3);
 }
 /// [`VkLineRasterizationModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLineRasterizationModeKHR.html) (Enum)
 ///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.4 with appropriate features
+/// - Extension [`KHR_LineRasterization`](Extension::KHR_LineRasterization)
+/// - Extension [`EXT_LineRasterization`](Extension::EXT_LineRasterization)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
 #[doc(alias = "VkLineRasterizationModeKHR")]
 pub type LineRasterizationModeKHR = LineRasterizationMode;
 /// [`VkLineRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLineRasterizationModeEXT.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Version 1.4 with appropriate features
+/// - Extension [`KHR_LineRasterization`](Extension::KHR_LineRasterization)
+/// - Extension [`EXT_LineRasterization`](Extension::EXT_LineRasterization)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkLineRasterizationModeEXT")]
 pub type LineRasterizationModeEXT = LineRasterizationMode;
@@ -27794,36 +27599,12 @@ impl Default for LineRasterizationMode {
 #[repr(transparent)]
 pub struct PresentModeKHR(pub i32);
 impl PresentModeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PRESENT_MODE_IMMEDIATE_KHR")]
     pub const IMMEDIATE_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PRESENT_MODE_MAILBOX_KHR")]
     pub const MAILBOX_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PRESENT_MODE_FIFO_KHR")]
     pub const FIFO_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PRESENT_MODE_FIFO_RELAXED_KHR")]
     pub const FIFO_RELAXED_KHR: Self = Self(3);
     /// # Requirements
@@ -27875,12 +27656,6 @@ impl Default for PresentModeKHR {
 #[repr(transparent)]
 pub struct ColorSpaceKHR(pub i32);
 impl ColorSpaceKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_Surface`](Extension::KHR_Surface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR")]
     pub const SRGB_NONLINEAR_KHR: Self = Self(0);
     /// # Requirements
@@ -28031,28 +27806,10 @@ impl Default for ColorSpaceKHR {
 #[repr(transparent)]
 pub struct QueryResultStatusKHR(pub i32);
 impl QueryResultStatusKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_QUERY_RESULT_STATUS_ERROR_KHR")]
     pub const ERROR_KHR: Self = Self(-1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_QUERY_RESULT_STATUS_NOT_READY_KHR")]
     pub const NOT_READY_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoQueue`](Extension::KHR_VideoQueue)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_QUERY_RESULT_STATUS_COMPLETE_KHR")]
     pub const COMPLETE_KHR: Self = Self(1);
     /// # Requirements
@@ -28085,92 +27842,26 @@ impl Default for QueryResultStatusKHR {
 #[repr(transparent)]
 pub struct PerformanceCounterUnitKHR(pub i32);
 impl PerformanceCounterUnitKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_GENERIC_KHR")]
     pub const GENERIC_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_PERCENTAGE_KHR")]
     pub const PERCENTAGE_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_NANOSECONDS_KHR")]
     pub const NANOSECONDS_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_BYTES_KHR")]
     pub const BYTES_KHR: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_BYTES_PER_SECOND_KHR")]
     pub const BYTES_PER_SECOND_KHR: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_KELVIN_KHR")]
     pub const KELVIN_KHR: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_WATTS_KHR")]
     pub const WATTS_KHR: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_VOLTS_KHR")]
     pub const VOLTS_KHR: Self = Self(7);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_AMPS_KHR")]
     pub const AMPS_KHR: Self = Self(8);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_HERTZ_KHR")]
     pub const HERTZ_KHR: Self = Self(9);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_UNIT_CYCLES_KHR")]
     pub const CYCLES_KHR: Self = Self(10);
 }
@@ -28195,28 +27886,10 @@ impl Default for PerformanceCounterUnitKHR {
 #[repr(transparent)]
 pub struct PerformanceCounterScopeKHR(pub i32);
 impl PerformanceCounterScopeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_SCOPE_COMMAND_BUFFER_KHR")]
     pub const COMMAND_BUFFER_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_SCOPE_RENDER_PASS_KHR")]
     pub const RENDER_PASS_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_SCOPE_COMMAND_KHR")]
     pub const COMMAND_KHR: Self = Self(2);
 }
@@ -28249,52 +27922,16 @@ impl Default for PerformanceCounterScopeKHR {
 #[repr(transparent)]
 pub struct PerformanceCounterStorageKHR(pub i32);
 impl PerformanceCounterStorageKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_STORAGE_INT32_KHR")]
     pub const INT32_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_STORAGE_INT64_KHR")]
     pub const INT64_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_STORAGE_UINT32_KHR")]
     pub const UINT32_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_STORAGE_UINT64_KHR")]
     pub const UINT64_KHR: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_STORAGE_FLOAT32_KHR")]
     pub const FLOAT32_KHR: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PerformanceQuery`](Extension::KHR_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_COUNTER_STORAGE_FLOAT64_KHR")]
     pub const FLOAT64_KHR: Self = Self(5);
 }
@@ -28317,44 +27954,14 @@ impl Default for PerformanceCounterStorageKHR {
 #[repr(transparent)]
 pub struct FragmentShadingRateCombinerOpKHR(pub i32);
 impl FragmentShadingRateCombinerOpKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_FragmentShadingRate`](Extension::KHR_FragmentShadingRate)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_COMBINER_OP_KEEP_KHR")]
     pub const KEEP_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_FragmentShadingRate`](Extension::KHR_FragmentShadingRate)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_COMBINER_OP_REPLACE_KHR")]
     pub const REPLACE_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_FragmentShadingRate`](Extension::KHR_FragmentShadingRate)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_COMBINER_OP_MIN_KHR")]
     pub const MIN_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_FragmentShadingRate`](Extension::KHR_FragmentShadingRate)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_COMBINER_OP_MAX_KHR")]
     pub const MAX_KHR: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_FragmentShadingRate`](Extension::KHR_FragmentShadingRate)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_COMBINER_OP_MUL_KHR")]
     pub const MUL_KHR: Self = Self(4);
 }
@@ -28379,36 +27986,12 @@ impl Default for FragmentShadingRateCombinerOpKHR {
 #[repr(transparent)]
 pub struct PipelineExecutableStatisticFormatKHR(pub i32);
 impl PipelineExecutableStatisticFormatKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PipelineExecutableProperties`](Extension::KHR_PipelineExecutableProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_EXECUTABLE_STATISTIC_FORMAT_BOOL32_KHR")]
     pub const BOOL32_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PipelineExecutableProperties`](Extension::KHR_PipelineExecutableProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_EXECUTABLE_STATISTIC_FORMAT_INT64_KHR")]
     pub const INT64_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PipelineExecutableProperties`](Extension::KHR_PipelineExecutableProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_EXECUTABLE_STATISTIC_FORMAT_UINT64_KHR")]
     pub const UINT64_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_PipelineExecutableProperties`](Extension::KHR_PipelineExecutableProperties)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PIPELINE_EXECUTABLE_STATISTIC_FORMAT_FLOAT64_KHR")]
     pub const FLOAT64_KHR: Self = Self(3);
 }
@@ -28431,44 +28014,14 @@ impl Default for PipelineExecutableStatisticFormatKHR {
 #[repr(transparent)]
 pub struct VideoEncodeTuningModeKHR(pub i32);
 impl VideoEncodeTuningModeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_TUNING_MODE_DEFAULT_KHR")]
     pub const DEFAULT_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_TUNING_MODE_HIGH_QUALITY_KHR")]
     pub const HIGH_QUALITY_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_TUNING_MODE_LOW_LATENCY_KHR")]
     pub const LOW_LATENCY_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_TUNING_MODE_ULTRA_LOW_LATENCY_KHR")]
     pub const ULTRA_LOW_LATENCY_KHR: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoEncodeQueue`](Extension::KHR_VideoEncodeQueue)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_TUNING_MODE_LOSSLESS_KHR")]
     pub const LOSSLESS_KHR: Self = Self(4);
 }
@@ -28493,32 +28046,10 @@ impl Default for VideoEncodeTuningModeKHR {
 #[repr(transparent)]
 pub struct AccelerationStructureTypeKHR(pub i32);
 impl AccelerationStructureTypeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_TOP_LEVEL_KHR")]
     pub const TOP_LEVEL_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_BOTTOM_LEVEL_KHR")]
     pub const BOTTOM_LEVEL_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_GENERIC_KHR")]
     pub const GENERIC_KHR: Self = Self(2);
     /// # Requirements
@@ -28529,6 +28060,8 @@ impl AccelerationStructureTypeKHR {
     ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_OPACITY_MICROMAP_KHR")]
     pub const OPACITY_MICROMAP_KHR: Self = Self(1000623000);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_MultiLevelAccelerationStructure`](Extension::AMDX_MultiLevelAccelerationStructure)
@@ -28539,6 +28072,14 @@ impl AccelerationStructureTypeKHR {
     pub const MID_LEVEL_AMDX: Self = Self(1000648000);
 }
 /// [`VkAccelerationStructureTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTypeNV.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
+/// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
+/// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkAccelerationStructureTypeNV")]
 pub type AccelerationStructureTypeNV = AccelerationStructureTypeKHR;
@@ -28570,114 +28111,26 @@ impl Default for AccelerationStructureTypeKHR {
 #[repr(transparent)]
 pub struct ComponentTypeKHR(pub i32);
 impl ComponentTypeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT16_KHR")]
     pub const FLOAT16_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT32_KHR")]
     pub const FLOAT32_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_FLOAT64_KHR")]
     pub const FLOAT64_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT8_KHR")]
     pub const SINT8_KHR: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT16_KHR")]
     pub const SINT16_KHR: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT32_KHR")]
     pub const SINT32_KHR: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT64_KHR")]
     pub const SINT64_KHR: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT8_KHR")]
     pub const UINT8_KHR: Self = Self(7);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT16_KHR")]
     pub const UINT16_KHR: Self = Self(8);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT32_KHR")]
     pub const UINT32_KHR: Self = Self(9);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT64_KHR")]
     pub const UINT64_KHR: Self = Self(10);
     /// # Requirements
@@ -28690,8 +28143,6 @@ impl ComponentTypeKHR {
     pub const BFLOAT16_KHR: Self = Self(1000141000);
     /// # Requirements
     /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     /// - Extension [`EXT_ShaderFloat8`](Extension::EXT_ShaderFloat8)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -28700,8 +28151,6 @@ impl ComponentTypeKHR {
     pub const FLOAT8_E4M3_EXT: Self = Self(1000491002);
     /// # Requirements
     /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
     /// - Extension [`EXT_ShaderFloat8`](Extension::EXT_ShaderFloat8)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
@@ -28748,26 +28197,21 @@ impl ComponentTypeKHR {
     ///
     #[doc(alias = "VK_COMPONENT_TYPE_MXINT8_EXT")]
     pub const MXINT8_EXT: Self = Self(1000672004);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_SINT8_PACKED_EXT")]
     pub const SINT8_PACKED_EXT: Self = Self(1000491000);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPONENT_TYPE_UINT8_PACKED_EXT")]
     pub const UINT8_PACKED_EXT: Self = Self(1000491001);
 }
 /// [`VkComponentTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComponentTypeNV.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`KHR_CooperativeMatrix`](Extension::KHR_CooperativeMatrix)
+/// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
+/// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+/// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkComponentTypeNV")]
 pub type ComponentTypeNV = ComponentTypeKHR;
@@ -28823,40 +28267,23 @@ impl Default for ComponentTypeKHR {
 #[repr(transparent)]
 pub struct ScopeKHR(pub i32);
 impl ScopeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SCOPE_DEVICE_KHR")]
     pub const DEVICE_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SCOPE_WORKGROUP_KHR")]
     pub const WORKGROUP_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SCOPE_SUBGROUP_KHR")]
     pub const SUBGROUP_KHR: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SCOPE_QUEUE_FAMILY_KHR")]
     pub const QUEUE_FAMILY_KHR: Self = Self(5);
 }
 /// [`VkScopeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScopeNV.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`KHR_CooperativeMatrix`](Extension::KHR_CooperativeMatrix)
+/// - Extension [`NV_CooperativeMatrix`](Extension::NV_CooperativeMatrix)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkScopeNV")]
 pub type ScopeNV = ScopeKHR;
@@ -28889,36 +28316,12 @@ impl Default for ScopeKHR {
 #[repr(transparent)]
 pub struct VideoEncodeAV1PredictionModeKHR(pub i32);
 impl VideoEncodeAV1PredictionModeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_AV1_PREDICTION_MODE_INTRA_ONLY_KHR")]
     pub const VIDEO_ENCODE_AV1_PREDICTION_MODE_INTRA_ONLY_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_AV1_PREDICTION_MODE_SINGLE_REFERENCE_KHR")]
     pub const VIDEO_ENCODE_AV1_PREDICTION_MODE_SINGLE_REFERENCE_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_AV1_PREDICTION_MODE_UNIDIRECTIONAL_COMPOUND_KHR")]
     pub const VIDEO_ENCODE_AV1_PREDICTION_MODE_UNIDIRECTIONAL_COMPOUND_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_AV1_PREDICTION_MODE_BIDIRECTIONAL_COMPOUND_KHR")]
     pub const VIDEO_ENCODE_AV1_PREDICTION_MODE_BIDIRECTIONAL_COMPOUND_KHR: Self = Self(3);
 }
@@ -28941,28 +28344,10 @@ impl Default for VideoEncodeAV1PredictionModeKHR {
 #[repr(transparent)]
 pub struct VideoEncodeAV1RateControlGroupKHR(pub i32);
 impl VideoEncodeAV1RateControlGroupKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_AV1_RATE_CONTROL_GROUP_INTRA_KHR")]
     pub const VIDEO_ENCODE_AV1_RATE_CONTROL_GROUP_INTRA_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_AV1_RATE_CONTROL_GROUP_PREDICTIVE_KHR")]
     pub const VIDEO_ENCODE_AV1_RATE_CONTROL_GROUP_PREDICTIVE_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_VideoEncodeAv1`](Extension::KHR_VideoEncodeAv1)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_AV1_RATE_CONTROL_GROUP_BIPREDICTIVE_KHR")]
     pub const VIDEO_ENCODE_AV1_RATE_CONTROL_GROUP_BIPREDICTIVE_KHR: Self = Self(2);
 }
@@ -28986,40 +28371,12 @@ impl Default for VideoEncodeAV1RateControlGroupKHR {
 #[repr(transparent)]
 pub struct TimeDomainKHR(pub i32);
 impl TimeDomainKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_CalibratedTimestamps`](Extension::EXT_CalibratedTimestamps)
-    /// - Extension [`KHR_CalibratedTimestamps`](Extension::KHR_CalibratedTimestamps)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TIME_DOMAIN_DEVICE_KHR")]
     pub const DEVICE_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_CalibratedTimestamps`](Extension::EXT_CalibratedTimestamps)
-    /// - Extension [`KHR_CalibratedTimestamps`](Extension::KHR_CalibratedTimestamps)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TIME_DOMAIN_CLOCK_MONOTONIC_KHR")]
     pub const CLOCK_MONOTONIC_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_CalibratedTimestamps`](Extension::EXT_CalibratedTimestamps)
-    /// - Extension [`KHR_CalibratedTimestamps`](Extension::KHR_CalibratedTimestamps)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TIME_DOMAIN_CLOCK_MONOTONIC_RAW_KHR")]
     pub const CLOCK_MONOTONIC_RAW_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_CalibratedTimestamps`](Extension::EXT_CalibratedTimestamps)
-    /// - Extension [`KHR_CalibratedTimestamps`](Extension::KHR_CalibratedTimestamps)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TIME_DOMAIN_QUERY_PERFORMANCE_COUNTER_KHR")]
     pub const QUERY_PERFORMANCE_COUNTER_KHR: Self = Self(3);
     /// # Requirements
@@ -29040,6 +28397,13 @@ impl TimeDomainKHR {
     pub const SWAPCHAIN_LOCAL_EXT: Self = Self(1000208001);
 }
 /// [`VkTimeDomainEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTimeDomainEXT.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`KHR_CalibratedTimestamps`](Extension::KHR_CalibratedTimestamps)
+/// - Extension [`EXT_CalibratedTimestamps`](Extension::EXT_CalibratedTimestamps)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkTimeDomainEXT")]
 pub type TimeDomainEXT = TimeDomainKHR;
@@ -29074,44 +28438,14 @@ impl Default for TimeDomainKHR {
 #[repr(transparent)]
 pub struct PhysicalDeviceLayeredApiKHR(pub i32);
 impl PhysicalDeviceLayeredApiKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_Maintenance7`](Extension::KHR_Maintenance7)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_LAYERED_API_VULKAN_KHR")]
     pub const VULKAN_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_Maintenance7`](Extension::KHR_Maintenance7)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_LAYERED_API_D3D12_KHR")]
     pub const D3D12_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_Maintenance7`](Extension::KHR_Maintenance7)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_LAYERED_API_METAL_KHR")]
     pub const METAL_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_Maintenance7`](Extension::KHR_Maintenance7)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_LAYERED_API_OPENGL_KHR")]
     pub const OPENGL_KHR: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_Maintenance7`](Extension::KHR_Maintenance7)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_LAYERED_API_OPENGLES_KHR")]
     pub const OPENGLES_KHR: Self = Self(4);
 }
@@ -29137,72 +28471,32 @@ impl Default for PhysicalDeviceLayeredApiKHR {
 #[repr(transparent)]
 pub struct DeviceFaultAddressTypeKHR(pub i32);
 impl DeviceFaultAddressTypeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
-    /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_NONE_KHR")]
     pub const NONE_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
-    /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_READ_INVALID_KHR")]
     pub const READ_INVALID_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
-    /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_WRITE_INVALID_KHR")]
     pub const WRITE_INVALID_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
-    /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_EXECUTE_INVALID_KHR")]
     pub const EXECUTE_INVALID_KHR: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
-    /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_UNKNOWN_KHR")]
     pub const INSTRUCTION_POINTER_UNKNOWN_KHR: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
-    /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_INVALID_KHR")]
     pub const INSTRUCTION_POINTER_INVALID_KHR: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
-    /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_FAULT_KHR")]
     pub const INSTRUCTION_POINTER_FAULT_KHR: Self = Self(6);
 }
 /// [`VkDeviceFaultAddressTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultAddressTypeEXT.html) (Enum)
 ///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
+/// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkDeviceFaultAddressTypeEXT")]
 pub type DeviceFaultAddressTypeEXT = DeviceFaultAddressTypeKHR;
 impl DeviceFaultAddressTypeKHR {
@@ -29241,16 +28535,17 @@ impl Default for DeviceFaultAddressTypeKHR {
 #[repr(transparent)]
 pub struct DeviceFaultVendorBinaryHeaderVersionKHR(pub i32);
 impl DeviceFaultVendorBinaryHeaderVersionKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_FAULT_VENDOR_BINARY_HEADER_VERSION_ONE_KHR")]
     pub const ONE_KHR: Self = Self(1);
 }
 /// [`VkDeviceFaultVendorBinaryHeaderVersionEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorBinaryHeaderVersionEXT.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`KHR_DeviceFault`](Extension::KHR_DeviceFault)
+/// - Extension [`EXT_DeviceFault`](Extension::EXT_DeviceFault)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkDeviceFaultVendorBinaryHeaderVersionEXT")]
 pub type DeviceFaultVendorBinaryHeaderVersionEXT = DeviceFaultVendorBinaryHeaderVersionKHR;
@@ -29279,20 +28574,8 @@ impl Default for DeviceFaultVendorBinaryHeaderVersionKHR {
 #[repr(transparent)]
 pub struct DefaultVertexAttributeValueKHR(pub i32);
 impl DefaultVertexAttributeValueKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_Maintenance9`](Extension::KHR_Maintenance9)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEFAULT_VERTEX_ATTRIBUTE_VALUE_ZERO_ZERO_ZERO_ZERO_KHR")]
     pub const ZERO_ZERO_ZERO_ZERO_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_Maintenance9`](Extension::KHR_Maintenance9)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEFAULT_VERTEX_ATTRIBUTE_VALUE_ZERO_ZERO_ZERO_ONE_KHR")]
     pub const ZERO_ZERO_ZERO_ONE_KHR: Self = Self(1);
 }
@@ -29316,26 +28599,19 @@ impl Default for DefaultVertexAttributeValueKHR {
 #[repr(transparent)]
 pub struct OpacityMicromapFormatKHR(pub i32);
 impl OpacityMicromapFormatKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPACITY_MICROMAP_FORMAT_2_STATE_KHR")]
     pub const _2_STATE_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPACITY_MICROMAP_FORMAT_4_STATE_KHR")]
     pub const _4_STATE_KHR: Self = Self(2);
 }
 /// [`VkOpacityMicromapFormatEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapFormatEXT.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
+/// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkOpacityMicromapFormatEXT")]
 pub type OpacityMicromapFormatEXT = OpacityMicromapFormatKHR;
@@ -29367,40 +28643,12 @@ impl Default for OpacityMicromapFormatKHR {
 #[repr(transparent)]
 pub struct OpacityMicromapSpecialIndexKHR(pub i32);
 impl OpacityMicromapSpecialIndexKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_TRANSPARENT_KHR")]
     pub const FULLY_TRANSPARENT_KHR: Self = Self(-1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_OPAQUE_KHR")]
     pub const FULLY_OPAQUE_KHR: Self = Self(-2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_TRANSPARENT_KHR")]
     pub const FULLY_UNKNOWN_TRANSPARENT_KHR: Self = Self(-3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_FULLY_UNKNOWN_OPAQUE_KHR")]
     pub const FULLY_UNKNOWN_OPAQUE_KHR: Self = Self(-4);
     /// # Requirements
@@ -29414,6 +28662,15 @@ impl OpacityMicromapSpecialIndexKHR {
 }
 /// [`VkOpacityMicromapSpecialIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapSpecialIndexEXT.html) (Enum)
 ///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
+/// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkOpacityMicromapSpecialIndexEXT")]
 pub type OpacityMicromapSpecialIndexEXT = OpacityMicromapSpecialIndexKHR;
 impl OpacityMicromapSpecialIndexKHR {
@@ -29447,12 +28704,6 @@ impl Default for OpacityMicromapSpecialIndexKHR {
 #[repr(transparent)]
 pub struct AccelerationStructureSerializedBlockTypeKHR(pub i32);
 impl AccelerationStructureSerializedBlockTypeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_SERIALIZED_BLOCK_TYPE_OPACITY_MICROMAP_KHR")]
     pub const OPACITY_MICROMAP_KHR: Self = Self(0);
 }
@@ -29477,332 +28728,74 @@ impl Default for AccelerationStructureSerializedBlockTypeKHR {
 #[repr(transparent)]
 pub struct DebugReportObjectTypeEXT(pub i32);
 impl DebugReportObjectTypeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_UNKNOWN_EXT")]
     pub const UNKNOWN_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_INSTANCE_EXT")]
     pub const INSTANCE_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_PHYSICAL_DEVICE_EXT")]
     pub const PHYSICAL_DEVICE_EXT: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DEVICE_EXT")]
     pub const DEVICE_EXT: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_QUEUE_EXT")]
     pub const QUEUE_EXT: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_SEMAPHORE_EXT")]
     pub const SEMAPHORE_EXT: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_COMMAND_BUFFER_EXT")]
     pub const COMMAND_BUFFER_EXT: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_FENCE_EXT")]
     pub const FENCE_EXT: Self = Self(7);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DEVICE_MEMORY_EXT")]
     pub const DEVICE_MEMORY_EXT: Self = Self(8);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_BUFFER_EXT")]
     pub const BUFFER_EXT: Self = Self(9);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_IMAGE_EXT")]
     pub const IMAGE_EXT: Self = Self(10);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_EVENT_EXT")]
     pub const EVENT_EXT: Self = Self(11);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_QUERY_POOL_EXT")]
     pub const QUERY_POOL_EXT: Self = Self(12);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_BUFFER_VIEW_EXT")]
     pub const BUFFER_VIEW_EXT: Self = Self(13);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_IMAGE_VIEW_EXT")]
     pub const IMAGE_VIEW_EXT: Self = Self(14);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_SHADER_MODULE_EXT")]
     pub const SHADER_MODULE_EXT: Self = Self(15);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_PIPELINE_CACHE_EXT")]
     pub const PIPELINE_CACHE_EXT: Self = Self(16);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_PIPELINE_LAYOUT_EXT")]
     pub const PIPELINE_LAYOUT_EXT: Self = Self(17);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_RENDER_PASS_EXT")]
     pub const RENDER_PASS_EXT: Self = Self(18);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_PIPELINE_EXT")]
     pub const PIPELINE_EXT: Self = Self(19);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_SET_LAYOUT_EXT")]
     pub const DESCRIPTOR_SET_LAYOUT_EXT: Self = Self(20);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_SAMPLER_EXT")]
     pub const SAMPLER_EXT: Self = Self(21);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_POOL_EXT")]
     pub const DESCRIPTOR_POOL_EXT: Self = Self(22);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DESCRIPTOR_SET_EXT")]
     pub const DESCRIPTOR_SET_EXT: Self = Self(23);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_FRAMEBUFFER_EXT")]
     pub const FRAMEBUFFER_EXT: Self = Self(24);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_COMMAND_POOL_EXT")]
     pub const COMMAND_POOL_EXT: Self = Self(25);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_SURFACE_KHR_EXT")]
     pub const SURFACE_KHR_EXT: Self = Self(26);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_SWAPCHAIN_KHR_EXT")]
     pub const SWAPCHAIN_KHR_EXT: Self = Self(27);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DEBUG_REPORT_CALLBACK_EXT_EXT")]
     pub const DEBUG_REPORT_CALLBACK_EXT_EXT: Self = Self(28);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DISPLAY_KHR_EXT")]
     pub const DISPLAY_KHR_EXT: Self = Self(29);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_DISPLAY_MODE_KHR_EXT")]
     pub const DISPLAY_MODE_KHR_EXT: Self = Self(30);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
-    /// - Extension [`EXT_DebugMarker`](Extension::EXT_DebugMarker)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEBUG_REPORT_OBJECT_TYPE_VALIDATION_CACHE_EXT_EXT")]
     pub const VALIDATION_CACHE_EXT_EXT: Self = Self(33);
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Version 1.1 with appropriate features
     /// - Extension [`KHR_SamplerYcbcrConversion`](Extension::KHR_SamplerYcbcrConversion)
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -29812,8 +28805,6 @@ impl DebugReportObjectTypeEXT {
     /// This requires _at least_ one of the following:
     /// - Version 1.1 with appropriate features
     /// - Extension [`KHR_DescriptorUpdateTemplate`](Extension::KHR_DescriptorUpdateTemplate)
-    /// - Extension [`EXT_DebugReport`](Extension::EXT_DebugReport)
-    /// - Extension [`EXT_DebugUtils`](Extension::EXT_DebugUtils)
     ///
     /// Note this list might not be exhaustive. For more information check vulkan documentation.
     ///
@@ -29906,20 +28897,8 @@ impl Default for DebugReportObjectTypeEXT {
 #[repr(transparent)]
 pub struct RasterizationOrderAMD(pub i32);
 impl RasterizationOrderAMD {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_RasterizationOrder`](Extension::AMD_RasterizationOrder)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RASTERIZATION_ORDER_STRICT_AMD")]
     pub const STRICT_AMD: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_RasterizationOrder`](Extension::AMD_RasterizationOrder)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RASTERIZATION_ORDER_RELAXED_AMD")]
     pub const RELAXED_AMD: Self = Self(1);
 }
@@ -29942,28 +28921,10 @@ impl Default for RasterizationOrderAMD {
 #[repr(transparent)]
 pub struct ShaderInfoTypeAMD(pub i32);
 impl ShaderInfoTypeAMD {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_ShaderInfo`](Extension::AMD_ShaderInfo)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADER_INFO_TYPE_STATISTICS_AMD")]
     pub const STATISTICS_AMD: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_ShaderInfo`](Extension::AMD_ShaderInfo)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADER_INFO_TYPE_BINARY_AMD")]
     pub const BINARY_AMD: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_ShaderInfo`](Extension::AMD_ShaderInfo)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADER_INFO_TYPE_DISASSEMBLY_AMD")]
     pub const DISASSEMBLY_AMD: Self = Self(2);
 }
@@ -29987,22 +28948,8 @@ impl Default for ShaderInfoTypeAMD {
 #[repr(transparent)]
 pub struct ValidationCheckEXT(pub i32);
 impl ValidationCheckEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFlags`](Extension::EXT_ValidationFlags)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_CHECK_ALL_EXT")]
     pub const ALL_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFlags`](Extension::EXT_ValidationFlags)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_CHECK_SHADERS_EXT")]
     pub const SHADERS_EXT: Self = Self(1);
 }
@@ -30025,28 +28972,10 @@ impl Default for ValidationCheckEXT {
 #[repr(transparent)]
 pub struct DisplayPowerStateEXT(pub i32);
 impl DisplayPowerStateEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DisplayControl`](Extension::EXT_DisplayControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISPLAY_POWER_STATE_OFF_EXT")]
     pub const OFF_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DisplayControl`](Extension::EXT_DisplayControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISPLAY_POWER_STATE_SUSPEND_EXT")]
     pub const SUSPEND_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DisplayControl`](Extension::EXT_DisplayControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISPLAY_POWER_STATE_ON_EXT")]
     pub const ON_EXT: Self = Self(2);
 }
@@ -30069,12 +28998,6 @@ impl Default for DisplayPowerStateEXT {
 #[repr(transparent)]
 pub struct DeviceEventTypeEXT(pub i32);
 impl DeviceEventTypeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DisplayControl`](Extension::EXT_DisplayControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_EVENT_TYPE_DISPLAY_HOTPLUG_EXT")]
     pub const DISPLAY_HOTPLUG_EXT: Self = Self(0);
 }
@@ -30097,12 +29020,6 @@ impl Default for DeviceEventTypeEXT {
 #[repr(transparent)]
 pub struct DisplayEventTypeEXT(pub i32);
 impl DisplayEventTypeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DisplayControl`](Extension::EXT_DisplayControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISPLAY_EVENT_TYPE_FIRST_PIXEL_OUT_EXT")]
     pub const FIRST_PIXEL_OUT_EXT: Self = Self(0);
 }
@@ -30125,68 +29042,20 @@ impl Default for DisplayEventTypeEXT {
 #[repr(transparent)]
 pub struct ViewportCoordinateSwizzleNV(pub i32);
 impl ViewportCoordinateSwizzleNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_POSITIVE_X_NV")]
     pub const POSITIVE_X_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_NEGATIVE_X_NV")]
     pub const NEGATIVE_X_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_POSITIVE_Y_NV")]
     pub const POSITIVE_Y_NV: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_NEGATIVE_Y_NV")]
     pub const NEGATIVE_Y_NV: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_POSITIVE_Z_NV")]
     pub const POSITIVE_Z_NV: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_NEGATIVE_Z_NV")]
     pub const NEGATIVE_Z_NV: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_POSITIVE_W_NV")]
     pub const POSITIVE_W_NV: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ViewportSwizzle`](Extension::NV_ViewportSwizzle)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIEWPORT_COORDINATE_SWIZZLE_NEGATIVE_W_NV")]
     pub const NEGATIVE_W_NV: Self = Self(7);
 }
@@ -30209,20 +29078,8 @@ impl Default for ViewportCoordinateSwizzleNV {
 #[repr(transparent)]
 pub struct DiscardRectangleModeEXT(pub i32);
 impl DiscardRectangleModeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DiscardRectangles`](Extension::EXT_DiscardRectangles)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISCARD_RECTANGLE_MODE_INCLUSIVE_EXT")]
     pub const INCLUSIVE_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DiscardRectangles`](Extension::EXT_DiscardRectangles)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISCARD_RECTANGLE_MODE_EXCLUSIVE_EXT")]
     pub const EXCLUSIVE_EXT: Self = Self(1);
 }
@@ -30245,28 +29102,10 @@ impl Default for DiscardRectangleModeEXT {
 #[repr(transparent)]
 pub struct ConservativeRasterizationModeEXT(pub i32);
 impl ConservativeRasterizationModeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ConservativeRasterization`](Extension::EXT_ConservativeRasterization)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CONSERVATIVE_RASTERIZATION_MODE_DISABLED_EXT")]
     pub const DISABLED_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ConservativeRasterization`](Extension::EXT_ConservativeRasterization)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CONSERVATIVE_RASTERIZATION_MODE_OVERESTIMATE_EXT")]
     pub const OVERESTIMATE_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ConservativeRasterization`](Extension::EXT_ConservativeRasterization)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CONSERVATIVE_RASTERIZATION_MODE_UNDERESTIMATE_EXT")]
     pub const UNDERESTIMATE_EXT: Self = Self(2);
 }
@@ -30289,460 +29128,118 @@ impl Default for ConservativeRasterizationModeEXT {
 #[repr(transparent)]
 pub struct GpaPerfBlockAMD(pub i32);
 impl GpaPerfBlockAMD {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CPF_AMD")]
     pub const CPF_AMD: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_IA_AMD")]
     pub const IA_AMD: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_VGT_AMD")]
     pub const VGT_AMD: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_PA_AMD")]
     pub const PA_AMD: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_SC_AMD")]
     pub const SC_AMD: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_SPI_AMD")]
     pub const SPI_AMD: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_SQ_AMD")]
     pub const SQ_AMD: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_SX_AMD")]
     pub const SX_AMD: Self = Self(7);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_TA_AMD")]
     pub const TA_AMD: Self = Self(8);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_TD_AMD")]
     pub const TD_AMD: Self = Self(9);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_TCP_AMD")]
     pub const TCP_AMD: Self = Self(10);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_TCC_AMD")]
     pub const TCC_AMD: Self = Self(11);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_TCA_AMD")]
     pub const TCA_AMD: Self = Self(12);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_DB_AMD")]
     pub const DB_AMD: Self = Self(13);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CB_AMD")]
     pub const CB_AMD: Self = Self(14);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GDS_AMD")]
     pub const GDS_AMD: Self = Self(15);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_SRBM_AMD")]
     pub const SRBM_AMD: Self = Self(16);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GRBM_AMD")]
     pub const GRBM_AMD: Self = Self(17);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GRBM_SE_AMD")]
     pub const GRBM_SE_AMD: Self = Self(18);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_RLC_AMD")]
     pub const RLC_AMD: Self = Self(19);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_DMA_AMD")]
     pub const DMA_AMD: Self = Self(20);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_MC_AMD")]
     pub const MC_AMD: Self = Self(21);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CPG_AMD")]
     pub const CPG_AMD: Self = Self(22);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CPC_AMD")]
     pub const CPC_AMD: Self = Self(23);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_WD_AMD")]
     pub const WD_AMD: Self = Self(24);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_TCS_AMD")]
     pub const TCS_AMD: Self = Self(25);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_ATC_AMD")]
     pub const ATC_AMD: Self = Self(26);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_ATC_L2_AMD")]
     pub const ATC_L2_AMD: Self = Self(27);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_MC_VM_L2_AMD")]
     pub const MC_VM_L2_AMD: Self = Self(28);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_EA_AMD")]
     pub const EA_AMD: Self = Self(29);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_RPB_AMD")]
     pub const RPB_AMD: Self = Self(30);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_RMI_AMD")]
     pub const RMI_AMD: Self = Self(31);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_UMCCH_AMD")]
     pub const UMCCH_AMD: Self = Self(32);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GE_AMD")]
     pub const GE_AMD: Self = Self(33);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL1A_AMD")]
     pub const GL1A_AMD: Self = Self(34);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL1C_AMD")]
     pub const GL1C_AMD: Self = Self(35);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL1CG_AMD")]
     pub const GL1CG_AMD: Self = Self(36);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL2A_AMD")]
     pub const GL2A_AMD: Self = Self(37);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL2C_AMD")]
     pub const GL2C_AMD: Self = Self(38);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CHA_AMD")]
     pub const CHA_AMD: Self = Self(39);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CHC_AMD")]
     pub const CHC_AMD: Self = Self(40);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_CHCG_AMD")]
     pub const CHCG_AMD: Self = Self(41);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GUS_AMD")]
     pub const GUS_AMD: Self = Self(42);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GCR_AMD")]
     pub const GCR_AMD: Self = Self(43);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_PH_AMD")]
     pub const PH_AMD: Self = Self(44);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_UTCL1_AMD")]
     pub const UTCL1_AMD: Self = Self(45);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GE_DIST_AMD")]
     pub const GE_DIST_AMD: Self = Self(46);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GE_SE_AMD")]
     pub const GE_SE_AMD: Self = Self(47);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_DF_MALL_AMD")]
     pub const DF_MALL_AMD: Self = Self(48);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_SQ_WGP_AMD")]
     pub const SQ_WGP_AMD: Self = Self(49);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_PC_AMD")]
     pub const PC_AMD: Self = Self(50);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL1XA_AMD")]
     pub const GL1XA_AMD: Self = Self(51);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_GL1XC_AMD")]
     pub const GL1XC_AMD: Self = Self(52);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_WGS_AMD")]
     pub const WGS_AMD: Self = Self(53);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_EACPWD_AMD")]
     pub const EACPWD_AMD: Self = Self(54);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_EASE_AMD")]
     pub const EASE_AMD: Self = Self(55);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_PERF_BLOCK_RLCUSER_AMD")]
     pub const RLCUSER_AMD: Self = Self(56);
 }
@@ -30771,28 +29268,10 @@ impl Default for GpaPerfBlockAMD {
 #[repr(transparent)]
 pub struct GpaSampleTypeAMD(pub i32);
 impl GpaSampleTypeAMD {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_SAMPLE_TYPE_CUMULATIVE_AMD")]
     pub const CUMULATIVE_AMD: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_SAMPLE_TYPE_TRACE_AMD")]
     pub const TRACE_AMD: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_SAMPLE_TYPE_TIMING_AMD")]
     pub const TIMING_AMD: Self = Self(2);
 }
@@ -30815,52 +29294,16 @@ impl Default for GpaSampleTypeAMD {
 #[repr(transparent)]
 pub struct GpaDeviceClockModeAMD(pub i32);
 impl GpaDeviceClockModeAMD {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_DEVICE_CLOCK_MODE_DEFAULT_AMD")]
     pub const DEFAULT_AMD: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_DEVICE_CLOCK_MODE_QUERY_AMD")]
     pub const QUERY_AMD: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_DEVICE_CLOCK_MODE_PROFILING_AMD")]
     pub const PROFILING_AMD: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_DEVICE_CLOCK_MODE_MIN_MEMORY_AMD")]
     pub const MIN_MEMORY_AMD: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_DEVICE_CLOCK_MODE_MIN_ENGINE_AMD")]
     pub const MIN_ENGINE_AMD: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_GpaInterface`](Extension::AMD_GpaInterface)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GPA_DEVICE_CLOCK_MODE_PEAK_AMD")]
     pub const PEAK_AMD: Self = Self(5);
 }
@@ -30883,92 +29326,26 @@ impl Default for GpaDeviceClockModeAMD {
 #[repr(transparent)]
 pub struct DescriptorMappingSourceEXT(pub i32);
 impl DescriptorMappingSourceEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_CONSTANT_OFFSET_EXT")]
     pub const HEAP_WITH_CONSTANT_OFFSET_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_PUSH_INDEX_EXT")]
     pub const HEAP_WITH_PUSH_INDEX_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_INDIRECT_INDEX_EXT")]
     pub const HEAP_WITH_INDIRECT_INDEX_EXT: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_INDIRECT_INDEX_ARRAY_EXT")]
     pub const HEAP_WITH_INDIRECT_INDEX_ARRAY_EXT: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_RESOURCE_HEAP_DATA_EXT")]
     pub const RESOURCE_HEAP_DATA_EXT: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_PUSH_DATA_EXT")]
     pub const PUSH_DATA_EXT: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_PUSH_ADDRESS_EXT")]
     pub const PUSH_ADDRESS_EXT: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_INDIRECT_ADDRESS_EXT")]
     pub const INDIRECT_ADDRESS_EXT: Self = Self(7);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_HEAP_WITH_SHADER_RECORD_INDEX_EXT")]
     pub const HEAP_WITH_SHADER_RECORD_INDEX_EXT: Self = Self(8);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_SHADER_RECORD_DATA_EXT")]
     pub const SHADER_RECORD_DATA_EXT: Self = Self(9);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DescriptorHeap`](Extension::EXT_DescriptorHeap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DESCRIPTOR_MAPPING_SOURCE_SHADER_RECORD_ADDRESS_EXT")]
     pub const SHADER_RECORD_ADDRESS_EXT: Self = Self(10);
 }
@@ -30991,28 +29368,10 @@ impl Default for DescriptorMappingSourceEXT {
 #[repr(transparent)]
 pub struct BlendOverlapEXT(pub i32);
 impl BlendOverlapEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_BlendOperationAdvanced`](Extension::EXT_BlendOperationAdvanced)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BLEND_OVERLAP_UNCORRELATED_EXT")]
     pub const UNCORRELATED_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_BlendOperationAdvanced`](Extension::EXT_BlendOperationAdvanced)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BLEND_OVERLAP_DISJOINT_EXT")]
     pub const DISJOINT_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_BlendOperationAdvanced`](Extension::EXT_BlendOperationAdvanced)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BLEND_OVERLAP_CONJOINT_EXT")]
     pub const CONJOINT_EXT: Self = Self(2);
 }
@@ -31035,36 +29394,12 @@ impl Default for BlendOverlapEXT {
 #[repr(transparent)]
 pub struct CoverageModulationModeNV(pub i32);
 impl CoverageModulationModeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FramebufferMixedSamples`](Extension::NV_FramebufferMixedSamples)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COVERAGE_MODULATION_MODE_NONE_NV")]
     pub const NONE_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FramebufferMixedSamples`](Extension::NV_FramebufferMixedSamples)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COVERAGE_MODULATION_MODE_RGB_NV")]
     pub const RGB_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FramebufferMixedSamples`](Extension::NV_FramebufferMixedSamples)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COVERAGE_MODULATION_MODE_ALPHA_NV")]
     pub const ALPHA_NV: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FramebufferMixedSamples`](Extension::NV_FramebufferMixedSamples)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COVERAGE_MODULATION_MODE_RGBA_NV")]
     pub const RGBA_NV: Self = Self(3);
 }
@@ -31089,12 +29424,6 @@ impl Default for CoverageModulationModeNV {
 #[repr(transparent)]
 pub struct ValidationCacheHeaderVersionEXT(pub i32);
 impl ValidationCacheHeaderVersionEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationCache`](Extension::EXT_ValidationCache)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_CACHE_HEADER_VERSION_ONE_EXT")]
     pub const ONE_EXT: Self = Self(1);
 }
@@ -31117,100 +29446,28 @@ impl Default for ValidationCacheHeaderVersionEXT {
 #[repr(transparent)]
 pub struct ShadingRatePaletteEntryNV(pub i32);
 impl ShadingRatePaletteEntryNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_NO_INVOCATIONS_NV")]
     pub const NO_INVOCATIONS_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_16_INVOCATIONS_PER_PIXEL_NV")]
     pub const _16_INVOCATIONS_PER_PIXEL_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_8_INVOCATIONS_PER_PIXEL_NV")]
     pub const _8_INVOCATIONS_PER_PIXEL_NV: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_4_INVOCATIONS_PER_PIXEL_NV")]
     pub const _4_INVOCATIONS_PER_PIXEL_NV: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_2_INVOCATIONS_PER_PIXEL_NV")]
     pub const _2_INVOCATIONS_PER_PIXEL_NV: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_PIXEL_NV")]
     pub const _1_INVOCATION_PER_PIXEL_NV: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_2X1_PIXELS_NV")]
     pub const _1_INVOCATION_PER_2X1_PIXELS_NV: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_1X2_PIXELS_NV")]
     pub const _1_INVOCATION_PER_1X2_PIXELS_NV: Self = Self(7);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_2X2_PIXELS_NV")]
     pub const _1_INVOCATION_PER_2X2_PIXELS_NV: Self = Self(8);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_4X2_PIXELS_NV")]
     pub const _1_INVOCATION_PER_4X2_PIXELS_NV: Self = Self(9);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_2X4_PIXELS_NV")]
     pub const _1_INVOCATION_PER_2X4_PIXELS_NV: Self = Self(10);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADING_RATE_PALETTE_ENTRY_1_INVOCATION_PER_4X4_PIXELS_NV")]
     pub const _1_INVOCATION_PER_4X4_PIXELS_NV: Self = Self(11);
 }
@@ -31233,36 +29490,12 @@ impl Default for ShadingRatePaletteEntryNV {
 #[repr(transparent)]
 pub struct CoarseSampleOrderTypeNV(pub i32);
 impl CoarseSampleOrderTypeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COARSE_SAMPLE_ORDER_TYPE_DEFAULT_NV")]
     pub const DEFAULT_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COARSE_SAMPLE_ORDER_TYPE_CUSTOM_NV")]
     pub const CUSTOM_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COARSE_SAMPLE_ORDER_TYPE_PIXEL_MAJOR_NV")]
     pub const PIXEL_MAJOR_NV: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ShadingRateImage`](Extension::NV_ShadingRateImage)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COARSE_SAMPLE_ORDER_TYPE_SAMPLE_MAJOR_NV")]
     pub const SAMPLE_MAJOR_NV: Self = Self(3);
 }
@@ -31286,35 +29519,21 @@ impl Default for CoarseSampleOrderTypeNV {
 #[repr(transparent)]
 pub struct RayTracingShaderGroupTypeKHR(pub i32);
 impl RayTracingShaderGroupTypeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RAY_TRACING_SHADER_GROUP_TYPE_GENERAL_KHR")]
     pub const GENERAL_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RAY_TRACING_SHADER_GROUP_TYPE_TRIANGLES_HIT_GROUP_KHR")]
     pub const TRIANGLES_HIT_GROUP_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RAY_TRACING_SHADER_GROUP_TYPE_PROCEDURAL_HIT_GROUP_KHR")]
     pub const PROCEDURAL_HIT_GROUP_KHR: Self = Self(2);
 }
 /// [`VkRayTracingShaderGroupTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingShaderGroupTypeNV.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
+/// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkRayTracingShaderGroupTypeNV")]
 pub type RayTracingShaderGroupTypeNV = RayTracingShaderGroupTypeKHR;
@@ -31347,32 +29566,10 @@ impl Default for RayTracingShaderGroupTypeKHR {
 #[repr(transparent)]
 pub struct GeometryTypeKHR(pub i32);
 impl GeometryTypeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GEOMETRY_TYPE_TRIANGLES_KHR")]
     pub const TRIANGLES_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GEOMETRY_TYPE_AABBS_KHR")]
     pub const AABBS_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_GEOMETRY_TYPE_INSTANCES_KHR")]
     pub const INSTANCES_KHR: Self = Self(2);
     /// # Requirements
@@ -31391,6 +29588,8 @@ impl GeometryTypeKHR {
     ///
     #[doc(alias = "VK_GEOMETRY_TYPE_LINEAR_SWEPT_SPHERES_NV")]
     pub const LINEAR_SWEPT_SPHERES_NV: Self = Self(1000429005);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`AMDX_DenseGeometryFormat`](Extension::AMDX_DenseGeometryFormat)
@@ -31409,6 +29608,14 @@ impl GeometryTypeKHR {
     pub const MICROMAP_KHR: Self = Self(1000623000);
 }
 /// [`VkGeometryTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryTypeNV.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
+/// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
+/// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkGeometryTypeNV")]
 pub type GeometryTypeNV = GeometryTypeKHR;
@@ -31439,44 +29646,24 @@ impl Default for GeometryTypeKHR {
 #[repr(transparent)]
 pub struct CopyAccelerationStructureModeKHR(pub i32);
 impl CopyAccelerationStructureModeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COPY_ACCELERATION_STRUCTURE_MODE_CLONE_KHR")]
     pub const CLONE_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COPY_ACCELERATION_STRUCTURE_MODE_COMPACT_KHR")]
     pub const COMPACT_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COPY_ACCELERATION_STRUCTURE_MODE_SERIALIZE_KHR")]
     pub const SERIALIZE_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COPY_ACCELERATION_STRUCTURE_MODE_DESERIALIZE_KHR")]
     pub const DESERIALIZE_KHR: Self = Self(3);
 }
 /// [`VkCopyAccelerationStructureModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyAccelerationStructureModeNV.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
+/// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
+/// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkCopyAccelerationStructureModeNV")]
 pub type CopyAccelerationStructureModeNV = CopyAccelerationStructureModeKHR;
@@ -31506,31 +29693,10 @@ impl Default for CopyAccelerationStructureModeKHR {
 #[repr(transparent)]
 pub struct AccelerationStructureMemoryRequirementsTypeNV(pub i32);
 impl AccelerationStructureMemoryRequirementsTypeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_MEMORY_REQUIREMENTS_TYPE_OBJECT_NV")]
     pub const OBJECT_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_MEMORY_REQUIREMENTS_TYPE_BUILD_SCRATCH_NV")]
     pub const BUILD_SCRATCH_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracing`](Extension::NV_RayTracing)
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_MEMORY_REQUIREMENTS_TYPE_UPDATE_SCRATCH_NV")]
     pub const UPDATE_SCRATCH_NV: Self = Self(2);
 }
@@ -31553,28 +29719,10 @@ impl Default for AccelerationStructureMemoryRequirementsTypeNV {
 #[repr(transparent)]
 pub struct MemoryOverallocationBehaviorAMD(pub i32);
 impl MemoryOverallocationBehaviorAMD {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_MemoryOverallocationBehavior`](Extension::AMD_MemoryOverallocationBehavior)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_MEMORY_OVERALLOCATION_BEHAVIOR_DEFAULT_AMD")]
     pub const DEFAULT_AMD: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_MemoryOverallocationBehavior`](Extension::AMD_MemoryOverallocationBehavior)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_MEMORY_OVERALLOCATION_BEHAVIOR_ALLOWED_AMD")]
     pub const ALLOWED_AMD: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_MemoryOverallocationBehavior`](Extension::AMD_MemoryOverallocationBehavior)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_MEMORY_OVERALLOCATION_BEHAVIOR_DISALLOWED_AMD")]
     pub const DISALLOWED_AMD: Self = Self(2);
 }
@@ -31597,12 +29745,6 @@ impl Default for MemoryOverallocationBehaviorAMD {
 #[repr(transparent)]
 pub struct PerformanceConfigurationTypeINTEL(pub i32);
 impl PerformanceConfigurationTypeINTEL {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(
         alias = "VK_PERFORMANCE_CONFIGURATION_TYPE_COMMAND_QUEUE_METRICS_DISCOVERY_ACTIVATED_INTEL"
     )]
@@ -31627,12 +29769,6 @@ impl Default for PerformanceConfigurationTypeINTEL {
 #[repr(transparent)]
 pub struct QueryPoolSamplingModeINTEL(pub i32);
 impl QueryPoolSamplingModeINTEL {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_QUERY_POOL_SAMPLING_MODE_MANUAL_INTEL")]
     pub const MANUAL_INTEL: Self = Self(0);
 }
@@ -31655,20 +29791,8 @@ impl Default for QueryPoolSamplingModeINTEL {
 #[repr(transparent)]
 pub struct PerformanceOverrideTypeINTEL(pub i32);
 impl PerformanceOverrideTypeINTEL {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_OVERRIDE_TYPE_NULL_HARDWARE_INTEL")]
     pub const NULL_HARDWARE_INTEL: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_OVERRIDE_TYPE_FLUSH_GPU_CACHES_INTEL")]
     pub const FLUSH_GPU_CACHES_INTEL: Self = Self(1);
 }
@@ -31691,20 +29815,8 @@ impl Default for PerformanceOverrideTypeINTEL {
 #[repr(transparent)]
 pub struct PerformanceParameterTypeINTEL(pub i32);
 impl PerformanceParameterTypeINTEL {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_PARAMETER_TYPE_HW_COUNTERS_SUPPORTED_INTEL")]
     pub const HW_COUNTERS_SUPPORTED_INTEL: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_PARAMETER_TYPE_STREAM_MARKER_VALID_BITS_INTEL")]
     pub const STREAM_MARKER_VALID_BITS_INTEL: Self = Self(1);
 }
@@ -31729,44 +29841,14 @@ impl Default for PerformanceParameterTypeINTEL {
 #[repr(transparent)]
 pub struct PerformanceValueTypeINTEL(pub i32);
 impl PerformanceValueTypeINTEL {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_VALUE_TYPE_UINT32_INTEL")]
     pub const UINT32_INTEL: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_VALUE_TYPE_UINT64_INTEL")]
     pub const UINT64_INTEL: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_VALUE_TYPE_FLOAT_INTEL")]
     pub const FLOAT_INTEL: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_VALUE_TYPE_BOOL_INTEL")]
     pub const BOOL_INTEL: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`INTEL_PerformanceQuery`](Extension::INTEL_PerformanceQuery)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERFORMANCE_VALUE_TYPE_STRING_INTEL")]
     pub const STRING_INTEL: Self = Self(4);
 }
@@ -31790,49 +29872,14 @@ impl Default for PerformanceValueTypeINTEL {
 #[repr(transparent)]
 pub struct ValidationFeatureEnableEXT(pub i32);
 impl ValidationFeatureEnableEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_ENABLE_GPU_ASSISTED_EXT")]
     pub const GPU_ASSISTED_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_ENABLE_GPU_ASSISTED_RESERVE_BINDING_SLOT_EXT")]
     pub const GPU_ASSISTED_RESERVE_BINDING_SLOT_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_ENABLE_BEST_PRACTICES_EXT")]
     pub const BEST_PRACTICES_EXT: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_ENABLE_DEBUG_PRINTF_EXT")]
     pub const DEBUG_PRINTF_EXT: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_ENABLE_SYNCHRONIZATION_VALIDATION_EXT")]
     pub const SYNCHRONIZATION_VALIDATION_EXT: Self = Self(4);
 }
@@ -31856,76 +29903,20 @@ impl Default for ValidationFeatureEnableEXT {
 #[repr(transparent)]
 pub struct ValidationFeatureDisableEXT(pub i32);
 impl ValidationFeatureDisableEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_ALL_EXT")]
     pub const ALL_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_SHADERS_EXT")]
     pub const SHADERS_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_THREAD_SAFETY_EXT")]
     pub const THREAD_SAFETY_EXT: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_API_PARAMETERS_EXT")]
     pub const API_PARAMETERS_EXT: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_OBJECT_LIFETIMES_EXT")]
     pub const OBJECT_LIFETIMES_EXT: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_CORE_CHECKS_EXT")]
     pub const CORE_CHECKS_EXT: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_UNIQUE_HANDLES_EXT")]
     pub const UNIQUE_HANDLES_EXT: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ValidationFeatures`](Extension::EXT_ValidationFeatures)
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VALIDATION_FEATURE_DISABLE_SHADER_VALIDATION_CACHE_EXT")]
     pub const SHADER_VALIDATION_CACHE_EXT: Self = Self(7);
 }
@@ -31948,20 +29939,8 @@ impl Default for ValidationFeatureDisableEXT {
 #[repr(transparent)]
 pub struct CoverageReductionModeNV(pub i32);
 impl CoverageReductionModeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CoverageReductionMode`](Extension::NV_CoverageReductionMode)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COVERAGE_REDUCTION_MODE_MERGE_NV")]
     pub const MERGE_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CoverageReductionMode`](Extension::NV_CoverageReductionMode)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COVERAGE_REDUCTION_MODE_TRUNCATE_NV")]
     pub const TRUNCATE_NV: Self = Self(1);
 }
@@ -31984,20 +29963,8 @@ impl Default for CoverageReductionModeNV {
 #[repr(transparent)]
 pub struct ProvokingVertexModeEXT(pub i32);
 impl ProvokingVertexModeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ProvokingVertex`](Extension::EXT_ProvokingVertex)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PROVOKING_VERTEX_MODE_FIRST_VERTEX_EXT")]
     pub const FIRST_VERTEX_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ProvokingVertex`](Extension::EXT_ProvokingVertex)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PROVOKING_VERTEX_MODE_LAST_VERTEX_EXT")]
     pub const LAST_VERTEX_EXT: Self = Self(1);
 }
@@ -32020,36 +29987,12 @@ impl Default for ProvokingVertexModeEXT {
 #[repr(transparent)]
 pub struct FullScreenExclusiveEXT(pub i32);
 impl FullScreenExclusiveEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_FullScreenExclusive`](Extension::EXT_FullScreenExclusive)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FULL_SCREEN_EXCLUSIVE_DEFAULT_EXT")]
     pub const DEFAULT_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_FullScreenExclusive`](Extension::EXT_FullScreenExclusive)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FULL_SCREEN_EXCLUSIVE_ALLOWED_EXT")]
     pub const ALLOWED_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_FullScreenExclusive`](Extension::EXT_FullScreenExclusive)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FULL_SCREEN_EXCLUSIVE_DISALLOWED_EXT")]
     pub const DISALLOWED_EXT: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_FullScreenExclusive`](Extension::EXT_FullScreenExclusive)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FULL_SCREEN_EXCLUSIVE_APPLICATION_CONTROLLED_EXT")]
     pub const APPLICATION_CONTROLLED_EXT: Self = Self(3);
 }
@@ -32072,68 +30015,20 @@ impl Default for FullScreenExclusiveEXT {
 #[repr(transparent)]
 pub struct IndirectCommandsTokenTypeNV(pub i32);
 impl IndirectCommandsTokenTypeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_SHADER_GROUP_NV")]
     pub const SHADER_GROUP_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_STATE_FLAGS_NV")]
     pub const STATE_FLAGS_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_INDEX_BUFFER_NV")]
     pub const INDEX_BUFFER_NV: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_VERTEX_BUFFER_NV")]
     pub const VERTEX_BUFFER_NV: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_PUSH_CONSTANT_NV")]
     pub const PUSH_CONSTANT_NV: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_INDEXED_NV")]
     pub const DRAW_INDEXED_NV: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_NV")]
     pub const DRAW_NV: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DeviceGeneratedCommands`](Extension::NV_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_TASKS_NV")]
     pub const DRAW_TASKS_NV: Self = Self(7);
     /// # Requirements
@@ -32188,28 +30083,10 @@ impl Default for IndirectCommandsTokenTypeNV {
 #[repr(transparent)]
 pub struct DepthBiasRepresentationEXT(pub i32);
 impl DepthBiasRepresentationEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DepthBiasControl`](Extension::EXT_DepthBiasControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEPTH_BIAS_REPRESENTATION_LEAST_REPRESENTABLE_VALUE_FORMAT_EXT")]
     pub const LEAST_REPRESENTABLE_VALUE_FORMAT_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DepthBiasControl`](Extension::EXT_DepthBiasControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEPTH_BIAS_REPRESENTATION_LEAST_REPRESENTABLE_VALUE_FORCE_UNORM_EXT")]
     pub const LEAST_REPRESENTABLE_VALUE_FORCE_UNORM_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DepthBiasControl`](Extension::EXT_DepthBiasControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEPTH_BIAS_REPRESENTATION_FLOAT_EXT")]
     pub const FLOAT_EXT: Self = Self(2);
 }
@@ -32234,44 +30111,14 @@ impl Default for DepthBiasRepresentationEXT {
 #[repr(transparent)]
 pub struct DeviceMemoryReportEventTypeEXT(pub i32);
 impl DeviceMemoryReportEventTypeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceMemoryReport`](Extension::EXT_DeviceMemoryReport)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_MEMORY_REPORT_EVENT_TYPE_ALLOCATE_EXT")]
     pub const ALLOCATE_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceMemoryReport`](Extension::EXT_DeviceMemoryReport)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_MEMORY_REPORT_EVENT_TYPE_FREE_EXT")]
     pub const FREE_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceMemoryReport`](Extension::EXT_DeviceMemoryReport)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_MEMORY_REPORT_EVENT_TYPE_IMPORT_EXT")]
     pub const IMPORT_EXT: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceMemoryReport`](Extension::EXT_DeviceMemoryReport)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_MEMORY_REPORT_EVENT_TYPE_UNIMPORT_EXT")]
     pub const UNIMPORT_EXT: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceMemoryReport`](Extension::EXT_DeviceMemoryReport)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_MEMORY_REPORT_EVENT_TYPE_ALLOCATION_FAILED_EXT")]
     pub const ALLOCATION_FAILED_EXT: Self = Self(4);
 }
@@ -32294,36 +30141,12 @@ impl Default for DeviceMemoryReportEventTypeEXT {
 #[repr(transparent)]
 pub struct PerfHintTypeQCOM(pub i32);
 impl PerfHintTypeQCOM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`QCOM_QueuePerfHint`](Extension::QCOM_QueuePerfHint)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERF_HINT_TYPE_DEFAULT_QCOM")]
     pub const DEFAULT_QCOM: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`QCOM_QueuePerfHint`](Extension::QCOM_QueuePerfHint)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERF_HINT_TYPE_FREQUENCY_MIN_QCOM")]
     pub const FREQUENCY_MIN_QCOM: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`QCOM_QueuePerfHint`](Extension::QCOM_QueuePerfHint)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERF_HINT_TYPE_FREQUENCY_MAX_QCOM")]
     pub const FREQUENCY_MAX_QCOM: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`QCOM_QueuePerfHint`](Extension::QCOM_QueuePerfHint)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PERF_HINT_TYPE_FREQUENCY_SCALED_QCOM")]
     pub const FREQUENCY_SCALED_QCOM: Self = Self(3);
 }
@@ -32346,20 +30169,8 @@ impl Default for PerfHintTypeQCOM {
 #[repr(transparent)]
 pub struct FragmentShadingRateTypeNV(pub i32);
 impl FragmentShadingRateTypeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_TYPE_FRAGMENT_SIZE_NV")]
     pub const FRAGMENT_SIZE_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_TYPE_ENUMS_NV")]
     pub const ENUMS_NV: Self = Self(1);
 }
@@ -32382,100 +30193,28 @@ impl Default for FragmentShadingRateTypeNV {
 #[repr(transparent)]
 pub struct FragmentShadingRateNV(pub i32);
 impl FragmentShadingRateNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_PIXEL_NV")]
     pub const _1_INVOCATION_PER_PIXEL_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_1X2_PIXELS_NV")]
     pub const _1_INVOCATION_PER_1X2_PIXELS_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_2X1_PIXELS_NV")]
     pub const _1_INVOCATION_PER_2X1_PIXELS_NV: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_2X2_PIXELS_NV")]
     pub const _1_INVOCATION_PER_2X2_PIXELS_NV: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_2X4_PIXELS_NV")]
     pub const _1_INVOCATION_PER_2X4_PIXELS_NV: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_4X2_PIXELS_NV")]
     pub const _1_INVOCATION_PER_4X2_PIXELS_NV: Self = Self(9);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_1_INVOCATION_PER_4X4_PIXELS_NV")]
     pub const _1_INVOCATION_PER_4X4_PIXELS_NV: Self = Self(10);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_2_INVOCATIONS_PER_PIXEL_NV")]
     pub const _2_INVOCATIONS_PER_PIXEL_NV: Self = Self(11);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_4_INVOCATIONS_PER_PIXEL_NV")]
     pub const _4_INVOCATIONS_PER_PIXEL_NV: Self = Self(12);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_8_INVOCATIONS_PER_PIXEL_NV")]
     pub const _8_INVOCATIONS_PER_PIXEL_NV: Self = Self(13);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_16_INVOCATIONS_PER_PIXEL_NV")]
     pub const _16_INVOCATIONS_PER_PIXEL_NV: Self = Self(14);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_FragmentShadingRateEnums`](Extension::NV_FragmentShadingRateEnums)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_FRAGMENT_SHADING_RATE_NO_INVOCATIONS_NV")]
     pub const NO_INVOCATIONS_NV: Self = Self(15);
 }
@@ -32498,28 +30237,10 @@ impl Default for FragmentShadingRateNV {
 #[repr(transparent)]
 pub struct AccelerationStructureMotionInstanceTypeNV(pub i32);
 impl AccelerationStructureMotionInstanceTypeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracingMotionBlur`](Extension::NV_RayTracingMotionBlur)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_MOTION_INSTANCE_TYPE_STATIC_NV")]
     pub const STATIC_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracingMotionBlur`](Extension::NV_RayTracingMotionBlur)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_MOTION_INSTANCE_TYPE_MATRIX_MOTION_NV")]
     pub const MATRIX_MOTION_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracingMotionBlur`](Extension::NV_RayTracingMotionBlur)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_MOTION_INSTANCE_TYPE_SRT_MOTION_NV")]
     pub const SRT_MOTION_NV: Self = Self(2);
 }
@@ -32542,20 +30263,8 @@ impl Default for AccelerationStructureMotionInstanceTypeNV {
 #[repr(transparent)]
 pub struct DeviceAddressBindingTypeEXT(pub i32);
 impl DeviceAddressBindingTypeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceAddressBindingReport`](Extension::EXT_DeviceAddressBindingReport)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_ADDRESS_BINDING_TYPE_BIND_EXT")]
     pub const BIND_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceAddressBindingReport`](Extension::EXT_DeviceAddressBindingReport)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEVICE_ADDRESS_BINDING_TYPE_UNBIND_EXT")]
     pub const UNBIND_EXT: Self = Self(1);
 }
@@ -32579,15 +30288,10 @@ impl Default for DeviceAddressBindingTypeEXT {
 #[repr(transparent)]
 pub struct MicromapTypeEXT(pub i32);
 impl MicromapTypeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_MICROMAP_TYPE_OPACITY_MICROMAP_EXT")]
     pub const OPACITY_MICROMAP_EXT: Self = Self(0);
+    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+    ///
     /// # Requirements
     /// This requires _at least_ one of the following:
     /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -32618,13 +30322,6 @@ impl Default for MicromapTypeEXT {
 #[repr(transparent)]
 pub struct BuildMicromapModeEXT(pub i32);
 impl BuildMicromapModeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUILD_MICROMAP_MODE_BUILD_EXT")]
     pub const BUILD_EXT: Self = Self(0);
 }
@@ -32648,40 +30345,12 @@ impl Default for BuildMicromapModeEXT {
 #[repr(transparent)]
 pub struct CopyMicromapModeEXT(pub i32);
 impl CopyMicromapModeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COPY_MICROMAP_MODE_CLONE_EXT")]
     pub const CLONE_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COPY_MICROMAP_MODE_SERIALIZE_EXT")]
     pub const SERIALIZE_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COPY_MICROMAP_MODE_DESERIALIZE_EXT")]
     pub const DESERIALIZE_EXT: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_OpacityMicromap`](Extension::EXT_OpacityMicromap)
-    /// - Extension [`KHR_OpacityMicromap`](Extension::KHR_OpacityMicromap)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COPY_MICROMAP_MODE_COMPACT_EXT")]
     pub const COMPACT_EXT: Self = Self(3);
 }
@@ -32704,20 +30373,8 @@ impl Default for CopyMicromapModeEXT {
 #[repr(transparent)]
 pub struct AccelerationStructureCompatibilityKHR(pub i32);
 impl AccelerationStructureCompatibilityKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_COMPATIBILITY_COMPATIBLE_KHR")]
     pub const COMPATIBLE_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_COMPATIBILITY_INCOMPATIBLE_KHR")]
     pub const INCOMPATIBLE_KHR: Self = Self(1);
 }
@@ -32740,28 +30397,10 @@ impl Default for AccelerationStructureCompatibilityKHR {
 #[repr(transparent)]
 pub struct AccelerationStructureBuildTypeKHR(pub i32);
 impl AccelerationStructureBuildTypeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_BUILD_TYPE_HOST_KHR")]
     pub const HOST_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_BUILD_TYPE_DEVICE_KHR")]
     pub const DEVICE_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_BUILD_TYPE_HOST_OR_DEVICE_KHR")]
     pub const HOST_OR_DEVICE_KHR: Self = Self(2);
 }
@@ -32789,37 +30428,10 @@ impl Default for AccelerationStructureBuildTypeKHR {
 #[repr(transparent)]
 pub struct DisplacementMicromapFormatNV(pub i32);
 impl DisplacementMicromapFormatNV {
-    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
-    ///
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISPLACEMENT_MICROMAP_FORMAT_64_TRIANGLES_64_BYTES_NV")]
     pub const _64_TRIANGLES_64_BYTES_NV: Self = Self(1);
-    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
-    ///
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISPLACEMENT_MICROMAP_FORMAT_256_TRIANGLES_128_BYTES_NV")]
     pub const _256_TRIANGLES_128_BYTES_NV: Self = Self(2);
-    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
-    ///
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISPLACEMENT_MICROMAP_FORMAT_1024_TRIANGLES_128_BYTES_NV")]
     pub const _1024_TRIANGLES_128_BYTES_NV: Self = Self(3);
 }
@@ -32842,20 +30454,8 @@ impl Default for DisplacementMicromapFormatNV {
 #[repr(transparent)]
 pub struct RayTracingLssIndexingModeNV(pub i32);
 impl RayTracingLssIndexingModeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracingLinearSweptSpheres`](Extension::NV_RayTracingLinearSweptSpheres)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RAY_TRACING_LSS_INDEXING_MODE_LIST_NV")]
     pub const LIST_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracingLinearSweptSpheres`](Extension::NV_RayTracingLinearSweptSpheres)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RAY_TRACING_LSS_INDEXING_MODE_SUCCESSIVE_NV")]
     pub const SUCCESSIVE_NV: Self = Self(1);
 }
@@ -32878,20 +30478,8 @@ impl Default for RayTracingLssIndexingModeNV {
 #[repr(transparent)]
 pub struct RayTracingLssPrimitiveEndCapsModeNV(pub i32);
 impl RayTracingLssPrimitiveEndCapsModeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracingLinearSweptSpheres`](Extension::NV_RayTracingLinearSweptSpheres)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RAY_TRACING_LSS_PRIMITIVE_END_CAPS_MODE_NONE_NV")]
     pub const NONE_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracingLinearSweptSpheres`](Extension::NV_RayTracingLinearSweptSpheres)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RAY_TRACING_LSS_PRIMITIVE_END_CAPS_MODE_CHAINED_NV")]
     pub const CHAINED_NV: Self = Self(1);
 }
@@ -32916,116 +30504,32 @@ impl Default for RayTracingLssPrimitiveEndCapsModeNV {
 #[repr(transparent)]
 pub struct SubpassMergeStatusEXT(pub i32);
 impl SubpassMergeStatusEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_MERGED_EXT")]
     pub const MERGED_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_DISALLOWED_EXT")]
     pub const DISALLOWED_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_SIDE_EFFECTS_EXT")]
     pub const NOT_MERGED_SIDE_EFFECTS_EXT: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_SAMPLES_MISMATCH_EXT")]
     pub const NOT_MERGED_SAMPLES_MISMATCH_EXT: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_VIEWS_MISMATCH_EXT")]
     pub const NOT_MERGED_VIEWS_MISMATCH_EXT: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_ALIASING_EXT")]
     pub const NOT_MERGED_ALIASING_EXT: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_DEPENDENCIES_EXT")]
     pub const NOT_MERGED_DEPENDENCIES_EXT: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_INCOMPATIBLE_INPUT_ATTACHMENT_EXT")]
     pub const NOT_MERGED_INCOMPATIBLE_INPUT_ATTACHMENT_EXT: Self = Self(7);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_TOO_MANY_ATTACHMENTS_EXT")]
     pub const NOT_MERGED_TOO_MANY_ATTACHMENTS_EXT: Self = Self(8);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_INSUFFICIENT_STORAGE_EXT")]
     pub const NOT_MERGED_INSUFFICIENT_STORAGE_EXT: Self = Self(9);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_DEPTH_STENCIL_COUNT_EXT")]
     pub const NOT_MERGED_DEPTH_STENCIL_COUNT_EXT: Self = Self(10);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_RESOLVE_ATTACHMENT_REUSE_EXT")]
     pub const NOT_MERGED_RESOLVE_ATTACHMENT_REUSE_EXT: Self = Self(11);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_SINGLE_SUBPASS_EXT")]
     pub const NOT_MERGED_SINGLE_SUBPASS_EXT: Self = Self(12);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_SubpassMergeFeedback`](Extension::EXT_SubpassMergeFeedback)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SUBPASS_MERGE_STATUS_NOT_MERGED_UNSPECIFIED_EXT")]
     pub const NOT_MERGED_UNSPECIFIED_EXT: Self = Self(13);
 }
@@ -33048,20 +30552,8 @@ impl Default for SubpassMergeStatusEXT {
 #[repr(transparent)]
 pub struct DirectDriverLoadingModeLUNARG(pub i32);
 impl DirectDriverLoadingModeLUNARG {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`LUNARG_DirectDriverLoading`](Extension::LUNARG_DirectDriverLoading)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DIRECT_DRIVER_LOADING_MODE_EXCLUSIVE_LUNARG")]
     pub const EXCLUSIVE_LUNARG: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`LUNARG_DirectDriverLoading`](Extension::LUNARG_DirectDriverLoading)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DIRECT_DRIVER_LOADING_MODE_INCLUSIVE_LUNARG")]
     pub const INCLUSIVE_LUNARG: Self = Self(1);
 }
@@ -33084,20 +30576,8 @@ impl Default for DirectDriverLoadingModeLUNARG {
 #[repr(transparent)]
 pub struct TensorTilingARM(pub i32);
 impl TensorTilingARM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_Tensors`](Extension::ARM_Tensors)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TENSOR_TILING_OPTIMAL_ARM")]
     pub const OPTIMAL_ARM: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_Tensors`](Extension::ARM_Tensors)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_TENSOR_TILING_LINEAR_ARM")]
     pub const LINEAR_ARM: Self = Self(1);
     /// # Requirements
@@ -33160,36 +30640,12 @@ impl Default for TensorTilingARM {
 #[repr(transparent)]
 pub struct OpticalFlowPerformanceLevelNV(pub i32);
 impl OpticalFlowPerformanceLevelNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_PERFORMANCE_LEVEL_UNKNOWN_NV")]
     pub const UNKNOWN_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_PERFORMANCE_LEVEL_SLOW_NV")]
     pub const SLOW_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_PERFORMANCE_LEVEL_MEDIUM_NV")]
     pub const MEDIUM_NV: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_PERFORMANCE_LEVEL_FAST_NV")]
     pub const FAST_NV: Self = Self(3);
 }
@@ -33212,76 +30668,22 @@ impl Default for OpticalFlowPerformanceLevelNV {
 #[repr(transparent)]
 pub struct OpticalFlowSessionBindingPointNV(pub i32);
 impl OpticalFlowSessionBindingPointNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_UNKNOWN_NV")]
     pub const UNKNOWN_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_INPUT_NV")]
     pub const INPUT_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_REFERENCE_NV")]
     pub const REFERENCE_NV: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_HINT_NV")]
     pub const HINT_NV: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_FLOW_VECTOR_NV")]
     pub const FLOW_VECTOR_NV: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_BACKWARD_FLOW_VECTOR_NV")]
     pub const BACKWARD_FLOW_VECTOR_NV: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_COST_NV")]
     pub const COST_NV: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_BACKWARD_COST_NV")]
     pub const BACKWARD_COST_NV: Self = Self(7);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_OpticalFlow`](Extension::NV_OpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OPTICAL_FLOW_SESSION_BINDING_POINT_GLOBAL_FLOW_NV")]
     pub const GLOBAL_FLOW_NV: Self = Self(8);
 }
@@ -33304,28 +30706,10 @@ impl Default for OpticalFlowSessionBindingPointNV {
 #[repr(transparent)]
 pub struct AntiLagModeAMD(pub i32);
 impl AntiLagModeAMD {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_AntiLag`](Extension::AMD_AntiLag)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ANTI_LAG_MODE_DRIVER_CONTROL_AMD")]
     pub const DRIVER_CONTROL_AMD: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_AntiLag`](Extension::AMD_AntiLag)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ANTI_LAG_MODE_ON_AMD")]
     pub const ON_AMD: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_AntiLag`](Extension::AMD_AntiLag)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ANTI_LAG_MODE_OFF_AMD")]
     pub const OFF_AMD: Self = Self(2);
 }
@@ -33348,20 +30732,8 @@ impl Default for AntiLagModeAMD {
 #[repr(transparent)]
 pub struct AntiLagStageAMD(pub i32);
 impl AntiLagStageAMD {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_AntiLag`](Extension::AMD_AntiLag)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ANTI_LAG_STAGE_INPUT_AMD")]
     pub const INPUT_AMD: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMD_AntiLag`](Extension::AMD_AntiLag)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_ANTI_LAG_STAGE_PRESENT_AMD")]
     pub const PRESENT_AMD: Self = Self(1);
 }
@@ -33386,14 +30758,6 @@ impl Default for AntiLagStageAMD {
 #[repr(transparent)]
 pub struct CompressedTriangleFormatAMDX(pub i32);
 impl CompressedTriangleFormatAMDX {
-    /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
-    ///
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`AMDX_DenseGeometryFormat`](Extension::AMDX_DenseGeometryFormat)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COMPRESSED_TRIANGLE_FORMAT_DGF1_AMDX")]
     pub const DGF1_AMDX: Self = Self(0);
 }
@@ -33416,20 +30780,8 @@ impl Default for CompressedTriangleFormatAMDX {
 #[repr(transparent)]
 pub struct ShaderCodeTypeEXT(pub i32);
 impl ShaderCodeTypeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ShaderObject`](Extension::EXT_ShaderObject)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADER_CODE_TYPE_BINARY_EXT")]
     pub const BINARY_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ShaderObject`](Extension::EXT_ShaderObject)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADER_CODE_TYPE_SPIRV_EXT")]
     pub const SPIRV_EXT: Self = Self(1);
 }
@@ -33452,20 +30804,8 @@ impl Default for ShaderCodeTypeEXT {
 #[repr(transparent)]
 pub struct DepthClampModeEXT(pub i32);
 impl DepthClampModeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DepthClampControl`](Extension::EXT_DepthClampControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEPTH_CLAMP_MODE_VIEWPORT_RANGE_EXT")]
     pub const VIEWPORT_RANGE_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DepthClampControl`](Extension::EXT_DepthClampControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DEPTH_CLAMP_MODE_USER_DEFINED_RANGE_EXT")]
     pub const USER_DEFINED_RANGE_EXT: Self = Self(1);
 }
@@ -33491,27 +30831,22 @@ impl Default for DepthClampModeEXT {
 #[repr(transparent)]
 pub struct RayTracingInvocationReorderModeEXT(pub i32);
 impl RayTracingInvocationReorderModeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracingInvocationReorder`](Extension::NV_RayTracingInvocationReorder)
-    /// - Extension [`EXT_RayTracingInvocationReorder`](Extension::EXT_RayTracingInvocationReorder)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RAY_TRACING_INVOCATION_REORDER_MODE_NONE_EXT")]
     pub const NONE_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_RayTracingInvocationReorder`](Extension::NV_RayTracingInvocationReorder)
-    /// - Extension [`EXT_RayTracingInvocationReorder`](Extension::EXT_RayTracingInvocationReorder)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_RAY_TRACING_INVOCATION_REORDER_MODE_REORDER_EXT")]
     pub const REORDER_EXT: Self = Self(1);
 }
 /// [`VkRayTracingInvocationReorderModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingInvocationReorderModeNV.html) (Enum)
 ///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_RayTracingInvocationReorder`](Extension::NV_RayTracingInvocationReorder)
+/// - Extension [`EXT_RayTracingInvocationReorder`](Extension::EXT_RayTracingInvocationReorder)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
+///
+/// # Returned only
+/// This type is only returned by Vulkan, never constructed by the API user.
 #[doc(alias = "VkRayTracingInvocationReorderModeNV")]
 pub type RayTracingInvocationReorderModeNV = RayTracingInvocationReorderModeEXT;
 impl RayTracingInvocationReorderModeEXT {
@@ -33540,44 +30875,23 @@ impl Default for RayTracingInvocationReorderModeEXT {
 #[repr(transparent)]
 pub struct CooperativeVectorMatrixLayoutEXT(pub i32);
 impl CooperativeVectorMatrixLayoutEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_ROW_MAJOR_EXT")]
     pub const ROW_MAJOR_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_COLUMN_MAJOR_EXT")]
     pub const COLUMN_MAJOR_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_INFERENCING_OPTIMAL_EXT")]
     pub const INFERENCING_OPTIMAL_EXT: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
-    /// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_TRAINING_OPTIMAL_EXT")]
     pub const TRAINING_OPTIMAL_EXT: Self = Self(3);
 }
 /// [`VkCooperativeVectorMatrixLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorMatrixLayoutNV.html) (Enum)
+///
+/// # Requirements
+/// This requires _at least_ one of the following:
+/// - Extension [`NV_CooperativeVector`](Extension::NV_CooperativeVector)
+/// - Extension [`EXT_CooperativeVector`](Extension::EXT_CooperativeVector)
+///
+/// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkCooperativeVectorMatrixLayoutNV")]
 pub type CooperativeVectorMatrixLayoutNV = CooperativeVectorMatrixLayoutEXT;
@@ -33610,68 +30924,20 @@ impl Default for CooperativeVectorMatrixLayoutEXT {
 #[repr(transparent)]
 pub struct LayerSettingTypeEXT(pub i32);
 impl LayerSettingTypeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_BOOL32_EXT")]
     pub const BOOL32_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_INT32_EXT")]
     pub const INT32_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_INT64_EXT")]
     pub const INT64_EXT: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_UINT32_EXT")]
     pub const UINT32_EXT: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_UINT64_EXT")]
     pub const UINT64_EXT: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_FLOAT32_EXT")]
     pub const FLOAT32_EXT: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_FLOAT64_EXT")]
     pub const FLOAT64_EXT: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_LayerSettings`](Extension::EXT_LayerSettings)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LAYER_SETTING_TYPE_STRING_EXT")]
     pub const STRING_EXT: Self = Self(7);
 }
@@ -33694,100 +30960,28 @@ impl Default for LayerSettingTypeEXT {
 #[repr(transparent)]
 pub struct LatencyMarkerNV(pub i32);
 impl LatencyMarkerNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LATENCY_MARKER_SIMULATION_START_NV")]
     pub const SIMULATION_START_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LATENCY_MARKER_SIMULATION_END_NV")]
     pub const SIMULATION_END_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LATENCY_MARKER_RENDERSUBMIT_START_NV")]
     pub const RENDERSUBMIT_START_NV: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LATENCY_MARKER_RENDERSUBMIT_END_NV")]
     pub const RENDERSUBMIT_END_NV: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LATENCY_MARKER_PRESENT_START_NV")]
     pub const PRESENT_START_NV: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LATENCY_MARKER_PRESENT_END_NV")]
     pub const PRESENT_END_NV: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LATENCY_MARKER_INPUT_SAMPLE_NV")]
     pub const INPUT_SAMPLE_NV: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LATENCY_MARKER_TRIGGER_FLASH_NV")]
     pub const TRIGGER_FLASH_NV: Self = Self(7);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LATENCY_MARKER_OUT_OF_BAND_RENDERSUBMIT_START_NV")]
     pub const OUT_OF_BAND_RENDERSUBMIT_START_NV: Self = Self(8);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LATENCY_MARKER_OUT_OF_BAND_RENDERSUBMIT_END_NV")]
     pub const OUT_OF_BAND_RENDERSUBMIT_END_NV: Self = Self(9);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LATENCY_MARKER_OUT_OF_BAND_PRESENT_START_NV")]
     pub const OUT_OF_BAND_PRESENT_START_NV: Self = Self(10);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LATENCY_MARKER_OUT_OF_BAND_PRESENT_END_NV")]
     pub const OUT_OF_BAND_PRESENT_END_NV: Self = Self(11);
 }
@@ -33810,20 +31004,8 @@ impl Default for LatencyMarkerNV {
 #[repr(transparent)]
 pub struct OutOfBandQueueTypeNV(pub i32);
 impl OutOfBandQueueTypeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OUT_OF_BAND_QUEUE_TYPE_RENDER_NV")]
     pub const RENDER_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_LowLatency2`](Extension::NV_LowLatency2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_OUT_OF_BAND_QUEUE_TYPE_PRESENT_NV")]
     pub const PRESENT_NV: Self = Self(1);
 }
@@ -33846,12 +31028,6 @@ impl Default for OutOfBandQueueTypeNV {
 #[repr(transparent)]
 pub struct DataGraphPipelineSessionBindPointARM(pub i32);
 impl DataGraphPipelineSessionBindPointARM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraph`](Extension::ARM_DataGraph)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_SESSION_BIND_POINT_TRANSIENT_ARM")]
     pub const TRANSIENT_ARM: Self = Self(0);
     /// # Requirements
@@ -33892,12 +31068,6 @@ impl Default for DataGraphPipelineSessionBindPointARM {
 #[repr(transparent)]
 pub struct DataGraphPipelineSessionBindPointTypeARM(pub i32);
 impl DataGraphPipelineSessionBindPointTypeARM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraph`](Extension::ARM_DataGraph)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_SESSION_BIND_POINT_TYPE_MEMORY_ARM")]
     pub const MEMORY_ARM: Self = Self(0);
 }
@@ -33920,20 +31090,8 @@ impl Default for DataGraphPipelineSessionBindPointTypeARM {
 #[repr(transparent)]
 pub struct DataGraphPipelinePropertyARM(pub i32);
 impl DataGraphPipelinePropertyARM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraph`](Extension::ARM_DataGraph)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_PROPERTY_CREATION_LOG_ARM")]
     pub const CREATION_LOG_ARM: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraph`](Extension::ARM_DataGraph)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_PROPERTY_IDENTIFIER_ARM")]
     pub const IDENTIFIER_ARM: Self = Self(1);
     /// # Requirements
@@ -33972,12 +31130,6 @@ impl Default for DataGraphPipelinePropertyARM {
 #[repr(transparent)]
 pub struct PhysicalDeviceDataGraphProcessingEngineTypeARM(pub i32);
 impl PhysicalDeviceDataGraphProcessingEngineTypeARM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraph`](Extension::ARM_DataGraph)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PHYSICAL_DEVICE_DATA_GRAPH_PROCESSING_ENGINE_TYPE_DEFAULT_ARM")]
     pub const DEFAULT_ARM: Self = Self(0);
     /// # Requirements
@@ -34016,12 +31168,6 @@ impl Default for PhysicalDeviceDataGraphProcessingEngineTypeARM {
 #[repr(transparent)]
 pub struct PhysicalDeviceDataGraphOperationTypeARM(pub i32);
 impl PhysicalDeviceDataGraphOperationTypeARM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraph`](Extension::ARM_DataGraph)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(
         alias = "VK_PHYSICAL_DEVICE_DATA_GRAPH_OPERATION_TYPE_SPIRV_EXTENDED_INSTRUCTION_SET_ARM"
     )]
@@ -34072,20 +31218,8 @@ impl Default for PhysicalDeviceDataGraphOperationTypeARM {
 #[repr(transparent)]
 pub struct DataGraphTOSALevelARM(pub i32);
 impl DataGraphTOSALevelARM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphInstructionSetTosa`](Extension::ARM_DataGraphInstructionSetTosa)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_TOSA_LEVEL_NONE_ARM")]
     pub const NONE_ARM: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphInstructionSetTosa`](Extension::ARM_DataGraphInstructionSetTosa)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_TOSA_LEVEL_8K_ARM")]
     pub const _8K_ARM: Self = Self(1);
 }
@@ -34108,20 +31242,8 @@ impl Default for DataGraphTOSALevelARM {
 #[repr(transparent)]
 pub struct BlockMatchWindowCompareModeQCOM(pub i32);
 impl BlockMatchWindowCompareModeQCOM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`QCOM_ImageProcessing2`](Extension::QCOM_ImageProcessing2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BLOCK_MATCH_WINDOW_COMPARE_MODE_MIN_QCOM")]
     pub const MIN_QCOM: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`QCOM_ImageProcessing2`](Extension::QCOM_ImageProcessing2)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BLOCK_MATCH_WINDOW_COMPARE_MODE_MAX_QCOM")]
     pub const MAX_QCOM: Self = Self(1);
 }
@@ -34144,36 +31266,12 @@ impl Default for BlockMatchWindowCompareModeQCOM {
 #[repr(transparent)]
 pub struct CubicFilterWeightsQCOM(pub i32);
 impl CubicFilterWeightsQCOM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`QCOM_FilterCubicWeights`](Extension::QCOM_FilterCubicWeights)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CUBIC_FILTER_WEIGHTS_CATMULL_ROM_QCOM")]
     pub const CATMULL_ROM_QCOM: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`QCOM_FilterCubicWeights`](Extension::QCOM_FilterCubicWeights)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CUBIC_FILTER_WEIGHTS_ZERO_TANGENT_CARDINAL_QCOM")]
     pub const ZERO_TANGENT_CARDINAL_QCOM: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`QCOM_FilterCubicWeights`](Extension::QCOM_FilterCubicWeights)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CUBIC_FILTER_WEIGHTS_B_SPLINE_QCOM")]
     pub const B_SPLINE_QCOM: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`QCOM_FilterCubicWeights`](Extension::QCOM_FilterCubicWeights)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CUBIC_FILTER_WEIGHTS_MITCHELL_NETRAVALI_QCOM")]
     pub const MITCHELL_NETRAVALI_QCOM: Self = Self(3);
 }
@@ -34198,20 +31296,8 @@ impl Default for CubicFilterWeightsQCOM {
 #[repr(transparent)]
 pub struct LayeredDriverUnderlyingApiMSFT(pub i32);
 impl LayeredDriverUnderlyingApiMSFT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`MSFT_LayeredDriver`](Extension::MSFT_LayeredDriver)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LAYERED_DRIVER_UNDERLYING_API_NONE_MSFT")]
     pub const NONE_MSFT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`MSFT_LayeredDriver`](Extension::MSFT_LayeredDriver)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_LAYERED_DRIVER_UNDERLYING_API_D3D12_MSFT")]
     pub const D3D12_MSFT: Self = Self(1);
 }
@@ -34234,36 +31320,12 @@ impl Default for LayeredDriverUnderlyingApiMSFT {
 #[repr(transparent)]
 pub struct DisplaySurfaceStereoTypeNV(pub i32);
 impl DisplaySurfaceStereoTypeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DisplayStereo`](Extension::NV_DisplayStereo)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISPLAY_SURFACE_STEREO_TYPE_NONE_NV")]
     pub const NONE_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DisplayStereo`](Extension::NV_DisplayStereo)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISPLAY_SURFACE_STEREO_TYPE_ONBOARD_DIN_NV")]
     pub const ONBOARD_DIN_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DisplayStereo`](Extension::NV_DisplayStereo)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISPLAY_SURFACE_STEREO_TYPE_HDMI_3D_NV")]
     pub const HDMI_3D_NV: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_DisplayStereo`](Extension::NV_DisplayStereo)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DISPLAY_SURFACE_STEREO_TYPE_INBAND_DISPLAYPORT_NV")]
     pub const INBAND_DISPLAYPORT_NV: Self = Self(3);
 }
@@ -34286,28 +31348,10 @@ impl Default for DisplaySurfaceStereoTypeNV {
 #[repr(transparent)]
 pub struct ClusterAccelerationStructureTypeNV(pub i32);
 impl ClusterAccelerationStructureTypeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_TYPE_CLUSTERS_BOTTOM_LEVEL_NV")]
     pub const CLUSTERS_BOTTOM_LEVEL_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_TYPE_TRIANGLE_CLUSTER_NV")]
     pub const TRIANGLE_CLUSTER_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_TYPE_TRIANGLE_CLUSTER_TEMPLATE_NV")]
     pub const TRIANGLE_CLUSTER_TEMPLATE_NV: Self = Self(2);
 }
@@ -34330,52 +31374,16 @@ impl Default for ClusterAccelerationStructureTypeNV {
 #[repr(transparent)]
 pub struct ClusterAccelerationStructureOpTypeNV(pub i32);
 impl ClusterAccelerationStructureOpTypeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_MOVE_OBJECTS_NV")]
     pub const MOVE_OBJECTS_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_BUILD_CLUSTERS_BOTTOM_LEVEL_NV")]
     pub const BUILD_CLUSTERS_BOTTOM_LEVEL_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_BUILD_TRIANGLE_CLUSTER_NV")]
     pub const BUILD_TRIANGLE_CLUSTER_NV: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_BUILD_TRIANGLE_CLUSTER_TEMPLATE_NV")]
     pub const BUILD_TRIANGLE_CLUSTER_TEMPLATE_NV: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_INSTANTIATE_TRIANGLE_CLUSTER_NV")]
     pub const INSTANTIATE_TRIANGLE_CLUSTER_NV: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_TYPE_GET_CLUSTER_TEMPLATE_INDICES_NV")]
     pub const GET_CLUSTER_TEMPLATE_INDICES_NV: Self = Self(5);
 }
@@ -34398,28 +31406,10 @@ impl Default for ClusterAccelerationStructureOpTypeNV {
 #[repr(transparent)]
 pub struct ClusterAccelerationStructureOpModeNV(pub i32);
 impl ClusterAccelerationStructureOpModeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_MODE_IMPLICIT_DESTINATIONS_NV")]
     pub const IMPLICIT_DESTINATIONS_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_MODE_EXPLICIT_DESTINATIONS_NV")]
     pub const EXPLICIT_DESTINATIONS_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_ClusterAccelerationStructure`](Extension::NV_ClusterAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_CLUSTER_ACCELERATION_STRUCTURE_OP_MODE_COMPUTE_SIZES_NV")]
     pub const COMPUTE_SIZES_NV: Self = Self(2);
 }
@@ -34442,28 +31432,10 @@ impl Default for ClusterAccelerationStructureOpModeNV {
 #[repr(transparent)]
 pub struct PartitionedAccelerationStructureOpTypeNV(pub i32);
 impl PartitionedAccelerationStructureOpTypeNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_PartitionedAccelerationStructure`](Extension::NV_PartitionedAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PARTITIONED_ACCELERATION_STRUCTURE_OP_TYPE_WRITE_INSTANCE_NV")]
     pub const WRITE_INSTANCE_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_PartitionedAccelerationStructure`](Extension::NV_PartitionedAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PARTITIONED_ACCELERATION_STRUCTURE_OP_TYPE_UPDATE_INSTANCE_NV")]
     pub const UPDATE_INSTANCE_NV: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_PartitionedAccelerationStructure`](Extension::NV_PartitionedAccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_PARTITIONED_ACCELERATION_STRUCTURE_OP_TYPE_WRITE_PARTITION_TRANSLATION_NV")]
     pub const WRITE_PARTITION_TRANSLATION_NV: Self = Self(2);
 }
@@ -34486,20 +31458,8 @@ impl Default for PartitionedAccelerationStructureOpTypeNV {
 #[repr(transparent)]
 pub struct IndirectExecutionSetInfoTypeEXT(pub i32);
 impl IndirectExecutionSetInfoTypeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_EXECUTION_SET_INFO_TYPE_PIPELINES_EXT")]
     pub const PIPELINES_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_EXECUTION_SET_INFO_TYPE_SHADER_OBJECTS_EXT")]
     pub const SHADER_OBJECTS_EXT: Self = Self(1);
 }
@@ -34522,84 +31482,24 @@ impl Default for IndirectExecutionSetInfoTypeEXT {
 #[repr(transparent)]
 pub struct IndirectCommandsTokenTypeEXT(pub i32);
 impl IndirectCommandsTokenTypeEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_EXECUTION_SET_EXT")]
     pub const EXECUTION_SET_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_PUSH_CONSTANT_EXT")]
     pub const PUSH_CONSTANT_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_SEQUENCE_INDEX_EXT")]
     pub const SEQUENCE_INDEX_EXT: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_INDEX_BUFFER_EXT")]
     pub const INDEX_BUFFER_EXT: Self = Self(3);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_VERTEX_BUFFER_EXT")]
     pub const VERTEX_BUFFER_EXT: Self = Self(4);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_INDEXED_EXT")]
     pub const DRAW_INDEXED_EXT: Self = Self(5);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_EXT")]
     pub const DRAW_EXT: Self = Self(6);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_INDEXED_COUNT_EXT")]
     pub const DRAW_INDEXED_COUNT_EXT: Self = Self(7);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DRAW_COUNT_EXT")]
     pub const DRAW_COUNT_EXT: Self = Self(8);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_DeviceGeneratedCommands`](Extension::EXT_DeviceGeneratedCommands)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_INDIRECT_COMMANDS_TOKEN_TYPE_DISPATCH_EXT")]
     pub const DISPATCH_EXT: Self = Self(9);
     /// # Requirements
@@ -34678,12 +31578,6 @@ impl Default for IndirectCommandsTokenTypeEXT {
 #[repr(transparent)]
 pub struct DataGraphModelCacheTypeQCOM(pub i32);
 impl DataGraphModelCacheTypeQCOM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`QCOM_DataGraphModel`](Extension::QCOM_DataGraphModel)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_MODEL_CACHE_TYPE_GENERIC_BINARY_QCOM")]
     pub const GENERIC_BINARY_QCOM: Self = Self(0);
 }
@@ -34706,36 +31600,12 @@ impl Default for DataGraphModelCacheTypeQCOM {
 #[repr(transparent)]
 pub struct DataGraphOpticalFlowPerformanceLevelARM(pub i32);
 impl DataGraphOpticalFlowPerformanceLevelARM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_PERFORMANCE_LEVEL_UNKNOWN_ARM")]
     pub const UNKNOWN_ARM: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_PERFORMANCE_LEVEL_SLOW_ARM")]
     pub const SLOW_ARM: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_PERFORMANCE_LEVEL_MEDIUM_ARM")]
     pub const MEDIUM_ARM: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_OPTICAL_FLOW_PERFORMANCE_LEVEL_FAST_ARM")]
     pub const FAST_ARM: Self = Self(3);
 }
@@ -34758,12 +31628,6 @@ impl Default for DataGraphOpticalFlowPerformanceLevelARM {
 #[repr(transparent)]
 pub struct DataGraphPipelineNodeTypeARM(pub i32);
 impl DataGraphPipelineNodeTypeARM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_NODE_TYPE_OPTICAL_FLOW_ARM")]
     pub const OPTICAL_FLOW_ARM: Self = Self(1000631000);
 }
@@ -34786,44 +31650,14 @@ impl Default for DataGraphPipelineNodeTypeARM {
 #[repr(transparent)]
 pub struct DataGraphPipelineNodeConnectionTypeARM(pub i32);
 impl DataGraphPipelineNodeConnectionTypeARM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_INPUT_ARM")]
     pub const OPTICAL_FLOW_INPUT_ARM: Self = Self(1000631000);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_REFERENCE_ARM")]
     pub const OPTICAL_FLOW_REFERENCE_ARM: Self = Self(1000631001);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_HINT_ARM")]
     pub const OPTICAL_FLOW_HINT_ARM: Self = Self(1000631002);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_FLOW_VECTOR_ARM")]
     pub const OPTICAL_FLOW_FLOW_VECTOR_ARM: Self = Self(1000631003);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphOpticalFlow`](Extension::ARM_DataGraphOpticalFlow)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_DATA_GRAPH_PIPELINE_NODE_CONNECTION_TYPE_OPTICAL_FLOW_COST_ARM")]
     pub const OPTICAL_FLOW_COST_ARM: Self = Self(1000631004);
 }
@@ -34846,28 +31680,10 @@ impl Default for DataGraphPipelineNodeConnectionTypeARM {
 #[repr(transparent)]
 pub struct ThrottleHintTypeSEC(pub i32);
 impl ThrottleHintTypeSEC {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`SEC_ThrottleHint`](Extension::SEC_ThrottleHint)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_THROTTLE_HINT_TYPE_DEFAULT_SEC")]
     pub const DEFAULT_SEC: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`SEC_ThrottleHint`](Extension::SEC_ThrottleHint)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_THROTTLE_HINT_TYPE_LOW_SEC")]
     pub const LOW_SEC: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`SEC_ThrottleHint`](Extension::SEC_ThrottleHint)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_THROTTLE_HINT_TYPE_HIGH_SEC")]
     pub const HIGH_SEC: Self = Self(2);
 }
@@ -34890,28 +31706,10 @@ impl Default for ThrottleHintTypeSEC {
 #[repr(transparent)]
 pub struct NeuralAcceleratorStatisticsModeARM(pub i32);
 impl NeuralAcceleratorStatisticsModeARM {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphNeuralAcceleratorStatistics`](Extension::ARM_DataGraphNeuralAcceleratorStatistics)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_NEURAL_ACCELERATOR_STATISTICS_MODE_DISABLED_ARM")]
     pub const DISABLED_ARM: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphNeuralAcceleratorStatistics`](Extension::ARM_DataGraphNeuralAcceleratorStatistics)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_NEURAL_ACCELERATOR_STATISTICS_MODE_STATISTICS0_ARM")]
     pub const STATISTICS0_ARM: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`ARM_DataGraphNeuralAcceleratorStatistics`](Extension::ARM_DataGraphNeuralAcceleratorStatistics)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_NEURAL_ACCELERATOR_STATISTICS_MODE_STATISTICS1_ARM")]
     pub const STATISTICS1_ARM: Self = Self(2);
 }
@@ -34934,28 +31732,10 @@ impl Default for NeuralAcceleratorStatisticsModeARM {
 #[repr(transparent)]
 pub struct ImageTilingControlEXT(pub i32);
 impl ImageTilingControlEXT {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ImageTilingControl`](Extension::EXT_ImageTilingControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_IMAGE_TILING_CONTROL_DEFAULT_EXT")]
     pub const DEFAULT_EXT: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ImageTilingControl`](Extension::EXT_ImageTilingControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_IMAGE_TILING_CONTROL_MIN_SIZE_EXT")]
     pub const MIN_SIZE_EXT: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`EXT_ImageTilingControl`](Extension::EXT_ImageTilingControl)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_IMAGE_TILING_CONTROL_MAX_PERFORMANCE_EXT")]
     pub const MAX_PERFORMANCE_EXT: Self = Self(2);
 }
@@ -34978,20 +31758,8 @@ impl Default for ImageTilingControlEXT {
 #[repr(transparent)]
 pub struct VideoEncodeDownsamplingFilterClassNV(pub i32);
 impl VideoEncodeDownsamplingFilterClassNV {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLING_FILTER_CLASS_LOW_PASS_NV")]
     pub const LOW_PASS_NV: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`NV_VideoEncodeDownsampledPictures`](Extension::NV_VideoEncodeDownsampledPictures)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_VIDEO_ENCODE_DOWNSAMPLING_FILTER_CLASS_POINT_SAMPLED_NV")]
     pub const POINT_SAMPLED_NV: Self = Self(1);
 }
@@ -35014,20 +31782,8 @@ impl Default for VideoEncodeDownsamplingFilterClassNV {
 #[repr(transparent)]
 pub struct HdrSmpteSt209450PowerPreferenceGOOGLE(pub i32);
 impl HdrSmpteSt209450PowerPreferenceGOOGLE {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`GOOGLE_HdrSmpteSt209450Metadata`](Extension::GOOGLE_HdrSmpteSt209450Metadata)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_HDR_SMPTE_ST_209450_POWER_PREFERENCE_COLOR_ACCURACY_GOOGLE")]
     pub const COLOR_ACCURACY_GOOGLE: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`GOOGLE_HdrSmpteSt209450Metadata`](Extension::GOOGLE_HdrSmpteSt209450Metadata)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_HDR_SMPTE_ST_209450_POWER_PREFERENCE_LOW_POWER_GOOGLE")]
     pub const LOW_POWER_GOOGLE: Self = Self(1);
 }
@@ -35050,20 +31806,8 @@ impl Default for HdrSmpteSt209450PowerPreferenceGOOGLE {
 #[repr(transparent)]
 pub struct BuildAccelerationStructureModeKHR(pub i32);
 impl BuildAccelerationStructureModeKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_MODE_BUILD_KHR")]
     pub const BUILD_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_AccelerationStructure`](Extension::KHR_AccelerationStructure)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_MODE_UPDATE_KHR")]
     pub const UPDATE_KHR: Self = Self(1);
 }
@@ -35086,36 +31830,12 @@ impl Default for BuildAccelerationStructureModeKHR {
 #[repr(transparent)]
 pub struct ShaderGroupShaderKHR(pub i32);
 impl ShaderGroupShaderKHR {
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADER_GROUP_SHADER_GENERAL_KHR")]
     pub const GENERAL_KHR: Self = Self(0);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADER_GROUP_SHADER_CLOSEST_HIT_KHR")]
     pub const CLOSEST_HIT_KHR: Self = Self(1);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADER_GROUP_SHADER_ANY_HIT_KHR")]
     pub const ANY_HIT_KHR: Self = Self(2);
-    /// # Requirements
-    /// This requires _at least_ one of the following:
-    /// - Extension [`KHR_RayTracingPipeline`](Extension::KHR_RayTracingPipeline)
-    ///
-    /// Note this list might not be exhaustive. For more information check vulkan documentation.
-    ///
     #[doc(alias = "VK_SHADER_GROUP_SHADER_INTERSECTION_KHR")]
     pub const INTERSECTION_KHR: Self = Self(3);
 }

@@ -137,7 +137,7 @@ impl App {
         let validation_layer_available = Self::check_instance(&instance_extensions);
 
         // create the instance
-        let instance_extensions = vkx::Extension::to_ptrs(instance_extensions);
+        let instance_extensions = vkx::Extension::name_ptrs(instance_extensions);
         let instance_layers: &[_] = if validation_layer_available {
             &[VALIDATION_LAYER_NAME.as_ptr()]
         } else {
@@ -256,7 +256,7 @@ impl App {
         };
 
         // setup creation info
-        let device_extensions_names = vkx::Extension::to_ptrs(device_extensions);
+        let device_extensions_names = vkx::Extension::name_ptrs(device_extensions);
         let mut device_create_info = vkx::DeviceCreateInfo {
             queue_create_info_count: 1,
             p_queue_create_infos: queue_create_info.as_ptr(),

@@ -240,13 +240,20 @@ impl From<Result<crate::SuccessCode, crate::ErrorCode>> for crate::ResultCode {
 }
 
 impl crate::Extension {
-    pub fn to_ptrs(extensions: impl IntoIterator<Item = Self>) -> Vec<*const std::ffi::c_char> {
+    /// Returns a [`Vec`] of pointers to the name of each extension. The names are static, you do
+    /// not have to worry about their lifetime.
+    pub fn name_ptrs(extensions: impl IntoIterator<Item = Self>) -> Vec<*const std::ffi::c_char> {
         extensions
             .into_iter()
             .map(|e| e.name().as_ptr())
             .collect::<Vec<_>>()
     }
 
+    /// Builds a set of extensions from an iterator over
+    /// [`ExtensionProperties`](crate::ExtensionProperties).
+    ///
+    /// # Note
+    /// Unknown extensions are ignored.
     pub fn from_ext_properties(
         extensions: impl IntoIterator<Item = crate::ExtensionProperties>,
     ) -> HashSet<Self> {
@@ -254,7 +261,7 @@ impl crate::Extension {
         for ext in extensions {
             let name = chars_as_cstr(&ext.extension_name).unwrap();
             let Some(variant) = Self::from_name(name) else {
-                panic!("unknown extension '{name:?}'");
+                continue;
             };
 
             result.insert(variant);
@@ -267,7 +274,7 @@ impl crate::Extension {
 /// Helper function that creates a [`CStr`] from a slice of [`c_char`](std::ffi::c_char)s.
 #[inline(always)]
 pub fn chars_as_cstr(slice: &[std::ffi::c_char]) -> Option<&CStr> {
-    CStr::from_bytes_until_nul(zerocopy::transmute_ref!(slice)).ok()
+    CStr::from_bytes_until_nul(unsafe { std::mem::transmute(slice) }).ok()
 }
 
 #[macro_export]

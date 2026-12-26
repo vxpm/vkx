@@ -1519,7 +1519,6 @@ dependencies = [
  "thiserror 2.0.24",
  "winit",
  "x11-dl",
- "zerocopy",
 ]
 
 [[package]]

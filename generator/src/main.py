@@ -810,18 +810,28 @@ class Context:
 
         first_variant = True
         first_variant_name = None
-        variant_aliases: list[tuple[str, str]] = []
+        variant_aliases: list[tuple[vkobj.EnumField, str]] = []
         for variant in x.fields:
             name = names.enum_variant(variant_prefix, variant.name)
 
             for alias in variant.aliases:
-                variant_aliases.append((name, alias))
+                variant_aliases.append((variant, alias))
 
             if first_variant:
                 first_variant = False
                 first_variant_name = name
 
-            self.requirements_doc_header(out, None, variant.extensions, None)
+            variant_only_extensions = list(
+                filter(
+                    lambda ext: ext not in x.extensions,
+                    variant.extensions,
+                )
+            )
+            variant_protect = variant.protect if variant.protect != x.protect else None
+
+            self.requirements_doc_header(
+                out, None, variant_only_extensions, variant_protect
+            )
             out.writeln(f'#[doc(alias = "{variant.name}")]')
             out.writeln(f"pub const {name}: Self = Self({variant.value});")
 
@@ -832,6 +842,8 @@ class Context:
         for alias in x.aliases:
             alias_name = names.enum(alias)
             self.vulkan_doc_header(out, "Enum", alias)
+            self.requirements_doc_header(out, None, x.extensions, x.protect)
+            self.returned_only_doc_header(out, x.returnedOnly)
             out.writeln(f'#[doc(alias = "{alias}")]')
             out.writeln(f"pub type {alias_name} = {enum_name};")
 
@@ -840,9 +852,21 @@ class Context:
             out.indent()
 
             for variant, alias in variant_aliases:
+                variant_name = names.enum_variant(variant_prefix, variant.name)
                 alias_name = names.enum_variant(variant_prefix, alias)
+
+                variant_only_extensions = list(
+                    filter(
+                        lambda ext: ext not in x.extensions,
+                        variant.extensions,
+                    )
+                )
+                variant_protect = (
+                    variant.protect if variant.protect != x.protect else None
+                )
+
                 out.writeln(f'#[doc(alias = "{alias}")]')
-                out.writeln(f"pub const {alias_name}: Self = Self::{variant};")
+                out.writeln(f"pub const {alias_name}: Self = Self::{variant_name};")
 
             out.deindent()
             out.writeln("}")
@@ -898,8 +922,9 @@ class Context:
                     flag.extensions,
                 )
             )
+            flag_protect = flag.protect if flag.protect != x.protect else None
 
-            self.requirements_doc_header(out, None, flag_only_extensions, None)
+            self.requirements_doc_header(out, None, flag_only_extensions, flag_protect)
             out.writeln(f'#[doc(alias = "{flag.name}")]')
             out.writeln(f"{name} = {flag.value},")
 
@@ -936,8 +961,11 @@ class Context:
                         flag.extensions,
                     )
                 )
+                flag_protect = flag.protect if flag.protect != x.protect else None
 
-                self.requirements_doc_header(out, None, flag_only_extensions, None)
+                self.requirements_doc_header(
+                    out, None, flag_only_extensions, flag_protect
+                )
                 out.writeln(f'#[doc(alias = "{alias}")]')
                 out.writeln(f"pub const {alias_name}: Self = Self::{flag_name};")
 
@@ -1220,6 +1248,14 @@ class Context:
         split.indent()
         split.writeln(
             "/// Splits this result code into a [`Result`] containing either a [`SuccessCode`] or an [`ErrorCode`]."
+        )
+        split.writeln("///")
+        split.writeln("/// # Unknown codes")
+        split.writeln(
+            "/// If an unknown [`ResultCode`] is found, this method **always** returns [`ErrorCode::Unknown`],"
+        )
+        split.writeln(
+            "/// even if the result is positive (i.e. a success code). It is up to the user to deal with this case."
         )
         split.writeln("pub fn split(self) -> Result<SuccessCode, ErrorCode> {")
         split.indent()

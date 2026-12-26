@@ -1724,6 +1724,8 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_BUFFER_USAGE_CONDITIONAL_RENDERING_BIT_EXT")]
         CONDITIONAL_RENDERING_EXT = 512,
+        /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+        ///
         /// # Requirements
         /// This requires _at least_ one of the following:
         /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -2542,6 +2544,8 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_PIPELINE_CREATE_DEPTH_STENCIL_ATTACHMENT_FEEDBACK_LOOP_BIT_EXT")]
         DEPTH_STENCIL_ATTACHMENT_FEEDBACK_LOOP_EXT = 67108864,
+        /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+        ///
         /// # Requirements
         /// This requires _at least_ one of the following:
         /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
@@ -5288,6 +5292,8 @@ crate::__vkx_internal_flags! {
         INDIRECT_BUFFER = 256,
         #[doc(alias = "VK_BUFFER_USAGE_2_SHADER_DEVICE_ADDRESS_BIT")]
         SHADER_DEVICE_ADDRESS = 131072,
+        /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+        ///
         /// # Requirements
         /// This requires _at least_ one of the following:
         /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -5348,6 +5354,8 @@ crate::__vkx_internal_flags! {
         RESOURCE_DESCRIPTOR_BUFFER_EXT = 4194304,
         #[doc(alias = "VK_BUFFER_USAGE_2_PUSH_DESCRIPTORS_DESCRIPTOR_BUFFER_BIT_EXT")]
         PUSH_DESCRIPTORS_DESCRIPTOR_BUFFER_EXT = 67108864,
+        /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+        ///
         /// # Requirements
         /// This requires _at least_ one of the following:
         /// - Extension [`AMDX_DenseGeometryFormat`](Extension::AMDX_DenseGeometryFormat)
@@ -5479,6 +5487,8 @@ crate::__vkx_internal_flags! {
         NO_PROTECTED_ACCESS = 134217728,
         #[doc(alias = "VK_PIPELINE_CREATE_2_PROTECTED_ACCESS_ONLY_BIT")]
         PROTECTED_ACCESS_ONLY = 1073741824,
+        /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+        ///
         /// # Requirements
         /// This requires _at least_ one of the following:
         /// - Extension [`AMDX_ShaderEnqueue`](Extension::AMDX_ShaderEnqueue)
@@ -5555,6 +5565,8 @@ crate::__vkx_internal_flags! {
         COLOR_ATTACHMENT_FEEDBACK_LOOP_EXT = 33554432,
         #[doc(alias = "VK_PIPELINE_CREATE_2_DEPTH_STENCIL_ATTACHMENT_FEEDBACK_LOOP_BIT_EXT")]
         DEPTH_STENCIL_ATTACHMENT_FEEDBACK_LOOP_EXT = 67108864,
+        /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+        ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_RAY_TRACING_DISPLACEMENT_MICROMAP_BIT_NV")]
         RAY_TRACING_DISPLACEMENT_MICROMAP_NV = 268435456,
         #[doc(alias = "VK_PIPELINE_CREATE_2_DESCRIPTOR_BUFFER_BIT_EXT")]
@@ -5624,6 +5636,8 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_PIPELINE_CREATE_2_64_BIT_INDEXING_BIT_EXT")]
         _64_INDEXING_EXT = 8796093022208,
+        /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+        ///
         /// # Requirements
         /// This requires _at least_ one of the following:
         /// - Extension [`AMDX_MultiLevelAccelerationStructure`](Extension::AMDX_MultiLevelAccelerationStructure)
@@ -7707,6 +7721,8 @@ crate::__vkx_internal_flags! {
         ///
         #[doc(alias = "VK_BUILD_ACCELERATION_STRUCTURE_ALLOW_OPACITY_MICROMAP_DATA_UPDATE_BIT_EXT")]
         ALLOW_OPACITY_MICROMAP_DATA_UPDATE_EXT = 256,
+        /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
+        ///
         /// # Requirements
         /// This requires _at least_ one of the following:
         /// - Extension [`NV_DisplacementMicromap`](Extension::NV_DisplacementMicromap)
