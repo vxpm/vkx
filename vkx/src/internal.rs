@@ -522,7 +522,7 @@ macro_rules! __vkx_internal_flags {
         }
     ) => {
         $(#[$ty_meta])*
-        #[derive(Copy, Clone, PartialEq, Eq, Default)]
+        #[derive(Copy, Clone, PartialEq, Eq, PartialOrd, Ord, Hash, Default)]
         #[repr(transparent)]
         $vis struct $name(pub $inner);
 

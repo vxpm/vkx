@@ -871,9 +871,6 @@ class Context:
         flags_name = names.flags(x.name)
         flag_prefix = self.remove_vendor_tag(names.flags_prefix(x.name))
 
-        if flags_name == "CompositeAlphaFlagsKHR":
-            print(x.name, x.flagName, flags_name, flag_prefix)
-
         repr_type = "u32" if x.bitWidth == 32 else "u64"
 
         out.writeln("crate::__vkx_internal_flags! {")
