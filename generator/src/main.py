@@ -814,7 +814,7 @@ class Context:
 
         # definition
         out.writeln(f'#[doc(alias = "{x.name}")]')
-        out.writeln("#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]")
+        out.writeln("#[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]")
         out.writeln("#[repr(transparent)]")
         out.writeln(f"pub struct {enum_name}(pub {repr_type});")
 
@@ -885,6 +885,7 @@ class Context:
             out.writeln("}")
 
         # default impl
+        assert first_variant_name is not None
         out.writeln(f"impl Default for {enum_name} {{")
         out.indent()
         out.writeln("fn default() -> Self {")
@@ -895,6 +896,34 @@ class Context:
         out.deindent()
         out.writeln("}")
 
+        # debug impl
+        out.writeln(f"impl std::fmt::Debug for {enum_name} {{")
+        out.indent()
+        out.writeln(
+            "fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {"
+        )
+        out.indent()
+
+        out.writeln("let variant_name = match *self {")
+        out.indent()
+
+        for variant in x.fields:
+            name = names.enum_variant(variant_prefix, variant.name)
+            out.writeln(f'Self::{name} => "{name}",')
+
+        out.writeln('_ => "<unknown>"')
+
+        out.deindent()
+        out.writeln("};")
+
+        out.writeln(f'write!(f, "{enum_name}::{{variant_name}}")')
+
+        out.deindent()
+        out.writeln("}")
+        out.deindent()
+        out.writeln("}")
+
+        # format custom methods
         if x.name == "VkFormat":
             methods = self.generate_format_methods()
             out.writeln(methods)
@@ -1262,7 +1291,7 @@ class Context:
         split.writeln("///")
         split.writeln("/// # Unknown codes")
         split.writeln(
-            "/// If an unknown [`ResultCode`] is found, this method **always** returns [`ErrorCode::Unknown`],"
+            "/// If an unknown [`ResultCode`] is found, this method **always** returns [`ErrorCode::UNKNOWN`],"
         )
         split.writeln(
             "/// even if the result is positive (i.e. a success code). It is up to the user to deal with this case."

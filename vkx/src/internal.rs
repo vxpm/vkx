@@ -198,8 +198,8 @@ impl From<Version> for u32 {
 }
 
 impl crate::ResultCode {
-    /// Like [`Self::split`], except it panics if the success code is anything other than
-    /// [`SuccessCode::SUCCESS`](crate::SuccessCode::SUCCESS).
+    /// Like [`Self::split`], except it panics if the result code is anything other than
+    /// [`ResultCode::SUCCESS`](crate::SuccessCode::SUCCESS).
     #[track_caller]
     #[inline(always)]
     pub fn success(self) -> Result<(), crate::ErrorCode> {
