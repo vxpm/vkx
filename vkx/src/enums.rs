@@ -9529,7 +9529,7 @@ impl DeviceCommand {
     }
 }
 
-/// [`VkResult`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResult.html)
+/// Enum [`VkResult`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResult.html)
 ///
 #[doc(alias = "VkResult")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -9871,7 +9871,7 @@ impl Default for ResultCode {
     }
 }
 
-/// [`VkStructureType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStructureType.html)
+/// Enum [`VkStructureType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStructureType.html)
 ///
 #[doc(alias = "VkStructureType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -20900,7 +20900,7 @@ impl Default for StructureType {
     }
 }
 
-/// [`VkObjectType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkObjectType.html)
+/// Enum [`VkObjectType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkObjectType.html)
 ///
 #[doc(alias = "VkObjectType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -21252,7 +21252,7 @@ impl Default for ObjectType {
     }
 }
 
-/// [`VkVendorId`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVendorId.html)
+/// Enum [`VkVendorId`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVendorId.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -21288,7 +21288,7 @@ impl Default for VendorId {
     }
 }
 
-/// [`VkSystemAllocationScope`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSystemAllocationScope.html)
+/// Enum [`VkSystemAllocationScope`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSystemAllocationScope.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -21314,7 +21314,7 @@ impl Default for SystemAllocationScope {
     }
 }
 
-/// [`VkInternalAllocationType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInternalAllocationType.html)
+/// Enum [`VkInternalAllocationType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInternalAllocationType.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -21332,7 +21332,7 @@ impl Default for InternalAllocationType {
     }
 }
 
-/// [`VkFormat`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormat.html)
+/// Enum [`VkFormat`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormat.html)
 ///
 #[doc(alias = "VkFormat")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -24470,7 +24470,7 @@ impl Format {
     }
 }
 
-/// [`VkImageTiling`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageTiling.html)
+/// Enum [`VkImageTiling`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageTiling.html)
 ///
 #[doc(alias = "VkImageTiling")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -24496,7 +24496,7 @@ impl Default for ImageTiling {
     }
 }
 
-/// [`VkImageType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageType.html)
+/// Enum [`VkImageType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageType.html)
 ///
 #[doc(alias = "VkImageType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -24516,7 +24516,7 @@ impl Default for ImageType {
     }
 }
 
-/// [`VkPhysicalDeviceType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceType.html)
+/// Enum [`VkPhysicalDeviceType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceType.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -24542,7 +24542,7 @@ impl Default for PhysicalDeviceType {
     }
 }
 
-/// [`VkQueryType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryType.html)
+/// Enum [`VkQueryType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryType.html)
 ///
 #[doc(alias = "VkQueryType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -24686,7 +24686,7 @@ impl Default for QueryType {
     }
 }
 
-/// [`VkSharingMode`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSharingMode.html)
+/// Enum [`VkSharingMode`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSharingMode.html)
 ///
 #[doc(alias = "VkSharingMode")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -24704,7 +24704,7 @@ impl Default for SharingMode {
     }
 }
 
-/// [`VkImageLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageLayout.html)
+/// Enum [`VkImageLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageLayout.html)
 ///
 #[doc(alias = "VkImageLayout")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -24954,7 +24954,7 @@ impl Default for ImageLayout {
     }
 }
 
-/// [`VkComponentSwizzle`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComponentSwizzle.html)
+/// Enum [`VkComponentSwizzle`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComponentSwizzle.html)
 ///
 #[doc(alias = "VkComponentSwizzle")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -24982,7 +24982,7 @@ impl Default for ComponentSwizzle {
     }
 }
 
-/// [`VkImageViewType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewType.html)
+/// Enum [`VkImageViewType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewType.html)
 ///
 #[doc(alias = "VkImageViewType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25010,7 +25010,7 @@ impl Default for ImageViewType {
     }
 }
 
-/// [`VkCommandBufferLevel`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferLevel.html)
+/// Enum [`VkCommandBufferLevel`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferLevel.html)
 ///
 #[doc(alias = "VkCommandBufferLevel")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25028,7 +25028,7 @@ impl Default for CommandBufferLevel {
     }
 }
 
-/// [`VkIndexType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndexType.html)
+/// Enum [`VkIndexType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndexType.html)
 ///
 #[doc(alias = "VkIndexType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25074,7 +25074,7 @@ impl Default for IndexType {
     }
 }
 
-/// [`VkPipelineCacheHeaderVersion`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCacheHeaderVersion.html)
+/// Enum [`VkPipelineCacheHeaderVersion`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCacheHeaderVersion.html)
 ///
 #[doc(alias = "VkPipelineCacheHeaderVersion")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25098,7 +25098,7 @@ impl Default for PipelineCacheHeaderVersion {
     }
 }
 
-/// [`VkBorderColor`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBorderColor.html)
+/// Enum [`VkBorderColor`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBorderColor.html)
 ///
 #[doc(alias = "VkBorderColor")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25140,7 +25140,7 @@ impl Default for BorderColor {
     }
 }
 
-/// [`VkFilter`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFilter.html)
+/// Enum [`VkFilter`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFilter.html)
 ///
 #[doc(alias = "VkFilter")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25171,7 +25171,7 @@ impl Default for Filter {
     }
 }
 
-/// [`VkSamplerAddressMode`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerAddressMode.html)
+/// Enum [`VkSamplerAddressMode`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerAddressMode.html)
 ///
 #[doc(alias = "VkSamplerAddressMode")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25206,7 +25206,7 @@ impl Default for SamplerAddressMode {
     }
 }
 
-/// [`VkCompareOp`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCompareOp.html)
+/// Enum [`VkCompareOp`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCompareOp.html)
 ///
 #[doc(alias = "VkCompareOp")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25236,7 +25236,7 @@ impl Default for CompareOp {
     }
 }
 
-/// [`VkSamplerMipmapMode`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerMipmapMode.html)
+/// Enum [`VkSamplerMipmapMode`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerMipmapMode.html)
 ///
 #[doc(alias = "VkSamplerMipmapMode")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25254,7 +25254,7 @@ impl Default for SamplerMipmapMode {
     }
 }
 
-/// [`VkDescriptorType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorType.html)
+/// Enum [`VkDescriptorType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorType.html)
 ///
 #[doc(alias = "VkDescriptorType")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25363,7 +25363,7 @@ impl Default for DescriptorType {
     }
 }
 
-/// [`VkPipelineBindPoint`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBindPoint.html)
+/// Enum [`VkPipelineBindPoint`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBindPoint.html)
 ///
 #[doc(alias = "VkPipelineBindPoint")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25418,7 +25418,7 @@ impl Default for PipelineBindPoint {
     }
 }
 
-/// [`VkBlendFactor`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlendFactor.html)
+/// Enum [`VkBlendFactor`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlendFactor.html)
 ///
 #[doc(alias = "VkBlendFactor")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25470,7 +25470,7 @@ impl Default for BlendFactor {
     }
 }
 
-/// [`VkBlendOp`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlendOp.html)
+/// Enum [`VkBlendOp`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlendOp.html)
 ///
 #[doc(alias = "VkBlendOp")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -25862,7 +25862,7 @@ impl Default for BlendOp {
     }
 }
 
-/// [`VkDynamicState`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDynamicState.html)
+/// Enum [`VkDynamicState`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDynamicState.html)
 ///
 #[doc(alias = "VkDynamicState")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -26461,7 +26461,7 @@ impl Default for DynamicState {
     }
 }
 
-/// [`VkFrontFace`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFrontFace.html)
+/// Enum [`VkFrontFace`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFrontFace.html)
 ///
 #[doc(alias = "VkFrontFace")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -26479,7 +26479,7 @@ impl Default for FrontFace {
     }
 }
 
-/// [`VkLogicOp`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLogicOp.html)
+/// Enum [`VkLogicOp`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLogicOp.html)
 ///
 #[doc(alias = "VkLogicOp")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -26525,7 +26525,7 @@ impl Default for LogicOp {
     }
 }
 
-/// [`VkStencilOp`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStencilOp.html)
+/// Enum [`VkStencilOp`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStencilOp.html)
 ///
 #[doc(alias = "VkStencilOp")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -26555,7 +26555,7 @@ impl Default for StencilOp {
     }
 }
 
-/// [`VkVertexInputRate`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputRate.html)
+/// Enum [`VkVertexInputRate`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputRate.html)
 ///
 #[doc(alias = "VkVertexInputRate")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -26573,7 +26573,7 @@ impl Default for VertexInputRate {
     }
 }
 
-/// [`VkPrimitiveTopology`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrimitiveTopology.html)
+/// Enum [`VkPrimitiveTopology`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrimitiveTopology.html)
 ///
 #[doc(alias = "VkPrimitiveTopology")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -26609,7 +26609,7 @@ impl Default for PrimitiveTopology {
     }
 }
 
-/// [`VkPolygonMode`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPolygonMode.html)
+/// Enum [`VkPolygonMode`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPolygonMode.html)
 ///
 #[doc(alias = "VkPolygonMode")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -26637,7 +26637,7 @@ impl Default for PolygonMode {
     }
 }
 
-/// [`VkAttachmentLoadOp`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentLoadOp.html)
+/// Enum [`VkAttachmentLoadOp`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentLoadOp.html)
 ///
 #[doc(alias = "VkAttachmentLoadOp")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -26673,7 +26673,7 @@ impl Default for AttachmentLoadOp {
     }
 }
 
-/// [`VkAttachmentStoreOp`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentStoreOp.html)
+/// Enum [`VkAttachmentStoreOp`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentStoreOp.html)
 ///
 #[doc(alias = "VkAttachmentStoreOp")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -26711,7 +26711,7 @@ impl Default for AttachmentStoreOp {
     }
 }
 
-/// [`VkSubpassContents`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassContents.html)
+/// Enum [`VkSubpassContents`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassContents.html)
 ///
 #[doc(alias = "VkSubpassContents")]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
@@ -26743,7 +26743,7 @@ impl Default for SubpassContents {
     }
 }
 
-/// [`VkPointClippingBehavior`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPointClippingBehavior.html)
+/// Enum [`VkPointClippingBehavior`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPointClippingBehavior.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26778,7 +26778,7 @@ impl PointClippingBehavior {
     #[doc(alias = "VK_POINT_CLIPPING_BEHAVIOR_USER_CLIP_PLANES_ONLY")]
     pub const USER_CLIP_PLANES_ONLY: Self = Self(1);
 }
-/// [`VkPointClippingBehaviorKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPointClippingBehaviorKHR.html)
+/// Enum [`VkPointClippingBehaviorKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPointClippingBehaviorKHR.html)
 ///
 #[doc(alias = "VkPointClippingBehaviorKHR")]
 pub type PointClippingBehaviorKHR = PointClippingBehavior;
@@ -26794,7 +26794,7 @@ impl Default for PointClippingBehavior {
     }
 }
 
-/// [`VkDescriptorUpdateTemplateType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateType.html)
+/// Enum [`VkDescriptorUpdateTemplateType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateType.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26828,7 +26828,7 @@ impl DescriptorUpdateTemplateType {
     #[doc(alias = "VK_DESCRIPTOR_UPDATE_TEMPLATE_TYPE_PUSH_DESCRIPTORS")]
     pub const PUSH_DESCRIPTORS: Self = Self(1);
 }
-/// [`VkDescriptorUpdateTemplateTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateTypeKHR.html)
+/// Enum [`VkDescriptorUpdateTemplateTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateTypeKHR.html)
 ///
 #[doc(alias = "VkDescriptorUpdateTemplateTypeKHR")]
 pub type DescriptorUpdateTemplateTypeKHR = DescriptorUpdateTemplateType;
@@ -26844,7 +26844,7 @@ impl Default for DescriptorUpdateTemplateType {
     }
 }
 
-/// [`VkSamplerYcbcrModelConversion`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrModelConversion.html)
+/// Enum [`VkSamplerYcbcrModelConversion`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrModelConversion.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26904,7 +26904,7 @@ impl SamplerYcbcrModelConversion {
     #[doc(alias = "VK_SAMPLER_YCBCR_MODEL_CONVERSION_YCBCR_2020")]
     pub const YCBCR_2020: Self = Self(4);
 }
-/// [`VkSamplerYcbcrModelConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrModelConversionKHR.html)
+/// Enum [`VkSamplerYcbcrModelConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrModelConversionKHR.html)
 ///
 #[doc(alias = "VkSamplerYcbcrModelConversionKHR")]
 pub type SamplerYcbcrModelConversionKHR = SamplerYcbcrModelConversion;
@@ -26926,7 +26926,7 @@ impl Default for SamplerYcbcrModelConversion {
     }
 }
 
-/// [`VkSamplerYcbcrRange`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrRange.html)
+/// Enum [`VkSamplerYcbcrRange`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrRange.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26959,7 +26959,7 @@ impl SamplerYcbcrRange {
     #[doc(alias = "VK_SAMPLER_YCBCR_RANGE_ITU_NARROW")]
     pub const ITU_NARROW: Self = Self(1);
 }
-/// [`VkSamplerYcbcrRangeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrRangeKHR.html)
+/// Enum [`VkSamplerYcbcrRangeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrRangeKHR.html)
 ///
 #[doc(alias = "VkSamplerYcbcrRangeKHR")]
 pub type SamplerYcbcrRangeKHR = SamplerYcbcrRange;
@@ -26975,7 +26975,7 @@ impl Default for SamplerYcbcrRange {
     }
 }
 
-/// [`VkChromaLocation`](https://docs.vulkan.org/refpages/latest/refpages/source/VkChromaLocation.html)
+/// Enum [`VkChromaLocation`](https://docs.vulkan.org/refpages/latest/refpages/source/VkChromaLocation.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27008,7 +27008,7 @@ impl ChromaLocation {
     #[doc(alias = "VK_CHROMA_LOCATION_MIDPOINT")]
     pub const MIDPOINT: Self = Self(1);
 }
-/// [`VkChromaLocationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkChromaLocationKHR.html)
+/// Enum [`VkChromaLocationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkChromaLocationKHR.html)
 ///
 #[doc(alias = "VkChromaLocationKHR")]
 pub type ChromaLocationKHR = ChromaLocation;
@@ -27024,7 +27024,7 @@ impl Default for ChromaLocation {
     }
 }
 
-/// [`VkTessellationDomainOrigin`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTessellationDomainOrigin.html)
+/// Enum [`VkTessellationDomainOrigin`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTessellationDomainOrigin.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27057,7 +27057,7 @@ impl TessellationDomainOrigin {
     #[doc(alias = "VK_TESSELLATION_DOMAIN_ORIGIN_LOWER_LEFT")]
     pub const LOWER_LEFT: Self = Self(1);
 }
-/// [`VkTessellationDomainOriginKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTessellationDomainOriginKHR.html)
+/// Enum [`VkTessellationDomainOriginKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTessellationDomainOriginKHR.html)
 ///
 #[doc(alias = "VkTessellationDomainOriginKHR")]
 pub type TessellationDomainOriginKHR = TessellationDomainOrigin;
@@ -27073,7 +27073,7 @@ impl Default for TessellationDomainOrigin {
     }
 }
 
-/// [`VkDriverId`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDriverId.html)
+/// Enum [`VkDriverId`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDriverId.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27248,7 +27248,7 @@ impl DriverId {
     #[doc(alias = "VK_DRIVER_ID_MESA_ETNAVK")]
     pub const MESA_ETNAVK: Self = Self(37);
 }
-/// [`VkDriverIdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDriverIdKHR.html)
+/// Enum [`VkDriverIdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDriverIdKHR.html)
 ///
 #[doc(alias = "VkDriverIdKHR")]
 pub type DriverIdKHR = DriverId;
@@ -27284,7 +27284,7 @@ impl Default for DriverId {
     }
 }
 
-/// [`VkShaderFloatControlsIndependence`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderFloatControlsIndependence.html)
+/// Enum [`VkShaderFloatControlsIndependence`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderFloatControlsIndependence.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27328,7 +27328,7 @@ impl ShaderFloatControlsIndependence {
     #[doc(alias = "VK_SHADER_FLOAT_CONTROLS_INDEPENDENCE_NONE")]
     pub const NONE: Self = Self(2);
 }
-/// [`VkShaderFloatControlsIndependenceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderFloatControlsIndependenceKHR.html)
+/// Enum [`VkShaderFloatControlsIndependenceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderFloatControlsIndependenceKHR.html)
 ///
 #[doc(alias = "VkShaderFloatControlsIndependenceKHR")]
 pub type ShaderFloatControlsIndependenceKHR = ShaderFloatControlsIndependence;
@@ -27346,7 +27346,7 @@ impl Default for ShaderFloatControlsIndependence {
     }
 }
 
-/// [`VkSemaphoreType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreType.html)
+/// Enum [`VkSemaphoreType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreType.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27379,7 +27379,7 @@ impl SemaphoreType {
     #[doc(alias = "VK_SEMAPHORE_TYPE_TIMELINE")]
     pub const TIMELINE: Self = Self(1);
 }
-/// [`VkSemaphoreTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreTypeKHR.html)
+/// Enum [`VkSemaphoreTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreTypeKHR.html)
 ///
 #[doc(alias = "VkSemaphoreTypeKHR")]
 pub type SemaphoreTypeKHR = SemaphoreType;
@@ -27395,7 +27395,7 @@ impl Default for SemaphoreType {
     }
 }
 
-/// [`VkSamplerReductionMode`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerReductionMode.html)
+/// Enum [`VkSamplerReductionMode`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerReductionMode.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27445,7 +27445,7 @@ impl SamplerReductionMode {
     #[doc(alias = "VK_SAMPLER_REDUCTION_MODE_WEIGHTED_AVERAGE_RANGECLAMP_QCOM")]
     pub const WEIGHTED_AVERAGE_RANGECLAMP_QCOM: Self = Self(1000521000);
 }
-/// [`VkSamplerReductionModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerReductionModeEXT.html)
+/// Enum [`VkSamplerReductionModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerReductionModeEXT.html)
 ///
 #[doc(alias = "VkSamplerReductionModeEXT")]
 pub type SamplerReductionModeEXT = SamplerReductionMode;
@@ -27463,7 +27463,7 @@ impl Default for SamplerReductionMode {
     }
 }
 
-/// [`VkPipelineRobustnessBufferBehavior`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessBufferBehavior.html)
+/// Enum [`VkPipelineRobustnessBufferBehavior`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessBufferBehavior.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27514,7 +27514,7 @@ impl PipelineRobustnessBufferBehavior {
     #[doc(alias = "VK_PIPELINE_ROBUSTNESS_BUFFER_BEHAVIOR_ROBUST_BUFFER_ACCESS_2")]
     pub const ROBUST_BUFFER_ACCESS_2: Self = Self(3);
 }
-/// [`VkPipelineRobustnessBufferBehaviorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessBufferBehaviorEXT.html)
+/// Enum [`VkPipelineRobustnessBufferBehaviorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessBufferBehaviorEXT.html)
 ///
 #[doc(alias = "VkPipelineRobustnessBufferBehaviorEXT")]
 pub type PipelineRobustnessBufferBehaviorEXT = PipelineRobustnessBufferBehavior;
@@ -27534,7 +27534,7 @@ impl Default for PipelineRobustnessBufferBehavior {
     }
 }
 
-/// [`VkPipelineRobustnessImageBehavior`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessImageBehavior.html)
+/// Enum [`VkPipelineRobustnessImageBehavior`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessImageBehavior.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27585,7 +27585,7 @@ impl PipelineRobustnessImageBehavior {
     #[doc(alias = "VK_PIPELINE_ROBUSTNESS_IMAGE_BEHAVIOR_ROBUST_IMAGE_ACCESS_2")]
     pub const ROBUST_IMAGE_ACCESS_2: Self = Self(3);
 }
-/// [`VkPipelineRobustnessImageBehaviorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessImageBehaviorEXT.html)
+/// Enum [`VkPipelineRobustnessImageBehaviorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessImageBehaviorEXT.html)
 ///
 #[doc(alias = "VkPipelineRobustnessImageBehaviorEXT")]
 pub type PipelineRobustnessImageBehaviorEXT = PipelineRobustnessImageBehavior;
@@ -27605,7 +27605,7 @@ impl Default for PipelineRobustnessImageBehavior {
     }
 }
 
-/// [`VkQueueGlobalPriority`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueGlobalPriority.html)
+/// Enum [`VkQueueGlobalPriority`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueGlobalPriority.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27661,11 +27661,11 @@ impl QueueGlobalPriority {
     #[doc(alias = "VK_QUEUE_GLOBAL_PRIORITY_REALTIME")]
     pub const REALTIME: Self = Self(1024);
 }
-/// [`VkQueueGlobalPriorityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueGlobalPriorityKHR.html)
+/// Enum [`VkQueueGlobalPriorityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueGlobalPriorityKHR.html)
 ///
 #[doc(alias = "VkQueueGlobalPriorityKHR")]
 pub type QueueGlobalPriorityKHR = QueueGlobalPriority;
-/// [`VkQueueGlobalPriorityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueGlobalPriorityEXT.html)
+/// Enum [`VkQueueGlobalPriorityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueGlobalPriorityEXT.html)
 ///
 #[doc(alias = "VkQueueGlobalPriorityEXT")]
 pub type QueueGlobalPriorityEXT = QueueGlobalPriority;
@@ -27693,7 +27693,7 @@ impl Default for QueueGlobalPriority {
     }
 }
 
-/// [`VkLineRasterizationMode`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLineRasterizationMode.html)
+/// Enum [`VkLineRasterizationMode`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLineRasterizationMode.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27749,11 +27749,11 @@ impl LineRasterizationMode {
     #[doc(alias = "VK_LINE_RASTERIZATION_MODE_RECTANGULAR_SMOOTH")]
     pub const RECTANGULAR_SMOOTH: Self = Self(3);
 }
-/// [`VkLineRasterizationModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLineRasterizationModeKHR.html)
+/// Enum [`VkLineRasterizationModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLineRasterizationModeKHR.html)
 ///
 #[doc(alias = "VkLineRasterizationModeKHR")]
 pub type LineRasterizationModeKHR = LineRasterizationMode;
-/// [`VkLineRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLineRasterizationModeEXT.html)
+/// Enum [`VkLineRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLineRasterizationModeEXT.html)
 ///
 #[doc(alias = "VkLineRasterizationModeEXT")]
 pub type LineRasterizationModeEXT = LineRasterizationMode;
@@ -27781,7 +27781,7 @@ impl Default for LineRasterizationMode {
     }
 }
 
-/// [`VkPresentModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentModeKHR.html)
+/// Enum [`VkPresentModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentModeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27862,7 +27862,7 @@ impl Default for PresentModeKHR {
     }
 }
 
-/// [`VkColorSpaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkColorSpaceKHR.html)
+/// Enum [`VkColorSpaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkColorSpaceKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28016,7 +28016,7 @@ impl Default for ColorSpaceKHR {
     }
 }
 
-/// [`VkQueryResultStatusKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryResultStatusKHR.html)
+/// Enum [`VkQueryResultStatusKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryResultStatusKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28070,7 +28070,7 @@ impl Default for QueryResultStatusKHR {
     }
 }
 
-/// [`VkPerformanceCounterUnitKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterUnitKHR.html)
+/// Enum [`VkPerformanceCounterUnitKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterUnitKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28180,7 +28180,7 @@ impl Default for PerformanceCounterUnitKHR {
     }
 }
 
-/// [`VkPerformanceCounterScopeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterScopeKHR.html)
+/// Enum [`VkPerformanceCounterScopeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterScopeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28234,7 +28234,7 @@ impl Default for PerformanceCounterScopeKHR {
     }
 }
 
-/// [`VkPerformanceCounterStorageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterStorageKHR.html)
+/// Enum [`VkPerformanceCounterStorageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterStorageKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28304,7 +28304,7 @@ impl Default for PerformanceCounterStorageKHR {
     }
 }
 
-/// [`VkFragmentShadingRateCombinerOpKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFragmentShadingRateCombinerOpKHR.html)
+/// Enum [`VkFragmentShadingRateCombinerOpKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFragmentShadingRateCombinerOpKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28364,7 +28364,7 @@ impl Default for FragmentShadingRateCombinerOpKHR {
     }
 }
 
-/// [`VkPipelineExecutableStatisticFormatKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutableStatisticFormatKHR.html)
+/// Enum [`VkPipelineExecutableStatisticFormatKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutableStatisticFormatKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28418,7 +28418,7 @@ impl Default for PipelineExecutableStatisticFormatKHR {
     }
 }
 
-/// [`VkVideoEncodeTuningModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeTuningModeKHR.html)
+/// Enum [`VkVideoEncodeTuningModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeTuningModeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28478,7 +28478,7 @@ impl Default for VideoEncodeTuningModeKHR {
     }
 }
 
-/// [`VkAccelerationStructureTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTypeKHR.html)
+/// Enum [`VkAccelerationStructureTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTypeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28538,7 +28538,7 @@ impl AccelerationStructureTypeKHR {
     #[doc(alias = "VK_ACCELERATION_STRUCTURE_TYPE_MID_LEVEL_AMDX")]
     pub const MID_LEVEL_AMDX: Self = Self(1000648000);
 }
-/// [`VkAccelerationStructureTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTypeNV.html)
+/// Enum [`VkAccelerationStructureTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTypeNV.html)
 ///
 #[doc(alias = "VkAccelerationStructureTypeNV")]
 pub type AccelerationStructureTypeNV = AccelerationStructureTypeKHR;
@@ -28554,7 +28554,7 @@ impl Default for AccelerationStructureTypeKHR {
     }
 }
 
-/// [`VkComponentTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComponentTypeKHR.html)
+/// Enum [`VkComponentTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComponentTypeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28767,7 +28767,7 @@ impl ComponentTypeKHR {
     #[doc(alias = "VK_COMPONENT_TYPE_UINT8_PACKED_EXT")]
     pub const UINT8_PACKED_EXT: Self = Self(1000491001);
 }
-/// [`VkComponentTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComponentTypeNV.html)
+/// Enum [`VkComponentTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComponentTypeNV.html)
 ///
 #[doc(alias = "VkComponentTypeNV")]
 pub type ComponentTypeNV = ComponentTypeKHR;
@@ -28809,7 +28809,7 @@ impl Default for ComponentTypeKHR {
     }
 }
 
-/// [`VkScopeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScopeKHR.html)
+/// Enum [`VkScopeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScopeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28856,7 +28856,7 @@ impl ScopeKHR {
     #[doc(alias = "VK_SCOPE_QUEUE_FAMILY_KHR")]
     pub const QUEUE_FAMILY_KHR: Self = Self(5);
 }
-/// [`VkScopeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScopeNV.html)
+/// Enum [`VkScopeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScopeNV.html)
 ///
 #[doc(alias = "VkScopeNV")]
 pub type ScopeNV = ScopeKHR;
@@ -28876,7 +28876,7 @@ impl Default for ScopeKHR {
     }
 }
 
-/// [`VkVideoEncodeAV1PredictionModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1PredictionModeKHR.html)
+/// Enum [`VkVideoEncodeAV1PredictionModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1PredictionModeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28928,7 +28928,7 @@ impl Default for VideoEncodeAV1PredictionModeKHR {
     }
 }
 
-/// [`VkVideoEncodeAV1RateControlGroupKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1RateControlGroupKHR.html)
+/// Enum [`VkVideoEncodeAV1RateControlGroupKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1RateControlGroupKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28972,7 +28972,7 @@ impl Default for VideoEncodeAV1RateControlGroupKHR {
     }
 }
 
-/// [`VkTimeDomainKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTimeDomainKHR.html)
+/// Enum [`VkTimeDomainKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTimeDomainKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29039,7 +29039,7 @@ impl TimeDomainKHR {
     #[doc(alias = "VK_TIME_DOMAIN_SWAPCHAIN_LOCAL_EXT")]
     pub const SWAPCHAIN_LOCAL_EXT: Self = Self(1000208001);
 }
-/// [`VkTimeDomainEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTimeDomainEXT.html)
+/// Enum [`VkTimeDomainEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTimeDomainEXT.html)
 ///
 #[doc(alias = "VkTimeDomainEXT")]
 pub type TimeDomainEXT = TimeDomainKHR;
@@ -29059,7 +29059,7 @@ impl Default for TimeDomainKHR {
     }
 }
 
-/// [`VkPhysicalDeviceLayeredApiKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLayeredApiKHR.html)
+/// Enum [`VkPhysicalDeviceLayeredApiKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLayeredApiKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29121,7 +29121,7 @@ impl Default for PhysicalDeviceLayeredApiKHR {
     }
 }
 
-/// [`VkDeviceFaultAddressTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultAddressTypeKHR.html)
+/// Enum [`VkDeviceFaultAddressTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultAddressTypeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29201,7 +29201,7 @@ impl DeviceFaultAddressTypeKHR {
     #[doc(alias = "VK_DEVICE_FAULT_ADDRESS_TYPE_INSTRUCTION_POINTER_FAULT_KHR")]
     pub const INSTRUCTION_POINTER_FAULT_KHR: Self = Self(6);
 }
-/// [`VkDeviceFaultAddressTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultAddressTypeEXT.html)
+/// Enum [`VkDeviceFaultAddressTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultAddressTypeEXT.html)
 ///
 #[doc(alias = "VkDeviceFaultAddressTypeEXT")]
 pub type DeviceFaultAddressTypeEXT = DeviceFaultAddressTypeKHR;
@@ -29227,7 +29227,7 @@ impl Default for DeviceFaultAddressTypeKHR {
     }
 }
 
-/// [`VkDeviceFaultVendorBinaryHeaderVersionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorBinaryHeaderVersionKHR.html)
+/// Enum [`VkDeviceFaultVendorBinaryHeaderVersionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorBinaryHeaderVersionKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29250,7 +29250,7 @@ impl DeviceFaultVendorBinaryHeaderVersionKHR {
     #[doc(alias = "VK_DEVICE_FAULT_VENDOR_BINARY_HEADER_VERSION_ONE_KHR")]
     pub const ONE_KHR: Self = Self(1);
 }
-/// [`VkDeviceFaultVendorBinaryHeaderVersionEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorBinaryHeaderVersionEXT.html)
+/// Enum [`VkDeviceFaultVendorBinaryHeaderVersionEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorBinaryHeaderVersionEXT.html)
 ///
 #[doc(alias = "VkDeviceFaultVendorBinaryHeaderVersionEXT")]
 pub type DeviceFaultVendorBinaryHeaderVersionEXT = DeviceFaultVendorBinaryHeaderVersionKHR;
@@ -29264,7 +29264,7 @@ impl Default for DeviceFaultVendorBinaryHeaderVersionKHR {
     }
 }
 
-/// [`VkDefaultVertexAttributeValueKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDefaultVertexAttributeValueKHR.html)
+/// Enum [`VkDefaultVertexAttributeValueKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDefaultVertexAttributeValueKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29302,7 +29302,7 @@ impl Default for DefaultVertexAttributeValueKHR {
     }
 }
 
-/// [`VkOpacityMicromapFormatKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapFormatKHR.html)
+/// Enum [`VkOpacityMicromapFormatKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapFormatKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29335,7 +29335,7 @@ impl OpacityMicromapFormatKHR {
     #[doc(alias = "VK_OPACITY_MICROMAP_FORMAT_4_STATE_KHR")]
     pub const _4_STATE_KHR: Self = Self(2);
 }
-/// [`VkOpacityMicromapFormatEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapFormatEXT.html)
+/// Enum [`VkOpacityMicromapFormatEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapFormatEXT.html)
 ///
 #[doc(alias = "VkOpacityMicromapFormatEXT")]
 pub type OpacityMicromapFormatEXT = OpacityMicromapFormatKHR;
@@ -29351,7 +29351,7 @@ impl Default for OpacityMicromapFormatKHR {
     }
 }
 
-/// [`VkOpacityMicromapSpecialIndexKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapSpecialIndexKHR.html)
+/// Enum [`VkOpacityMicromapSpecialIndexKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapSpecialIndexKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29412,7 +29412,7 @@ impl OpacityMicromapSpecialIndexKHR {
     #[doc(alias = "VK_OPACITY_MICROMAP_SPECIAL_INDEX_CLUSTER_GEOMETRY_DISABLE_OPACITY_MICROMAP_NV")]
     pub const CLUSTER_GEOMETRY_DISABLE_OPACITY_MICROMAP_NV: Self = Self(-5);
 }
-/// [`VkOpacityMicromapSpecialIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapSpecialIndexEXT.html)
+/// Enum [`VkOpacityMicromapSpecialIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpacityMicromapSpecialIndexEXT.html)
 ///
 #[doc(alias = "VkOpacityMicromapSpecialIndexEXT")]
 pub type OpacityMicromapSpecialIndexEXT = OpacityMicromapSpecialIndexKHR;
@@ -29432,7 +29432,7 @@ impl Default for OpacityMicromapSpecialIndexKHR {
     }
 }
 
-/// [`VkAccelerationStructureSerializedBlockTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureSerializedBlockTypeKHR.html)
+/// Enum [`VkAccelerationStructureSerializedBlockTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureSerializedBlockTypeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29462,7 +29462,7 @@ impl Default for AccelerationStructureSerializedBlockTypeKHR {
     }
 }
 
-/// [`VkDebugReportObjectTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugReportObjectTypeEXT.html)
+/// Enum [`VkDebugReportObjectTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugReportObjectTypeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29893,7 +29893,7 @@ impl Default for DebugReportObjectTypeEXT {
     }
 }
 
-/// [`VkRasterizationOrderAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRasterizationOrderAMD.html)
+/// Enum [`VkRasterizationOrderAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRasterizationOrderAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29929,7 +29929,7 @@ impl Default for RasterizationOrderAMD {
     }
 }
 
-/// [`VkShaderInfoTypeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInfoTypeAMD.html)
+/// Enum [`VkShaderInfoTypeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInfoTypeAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29973,7 +29973,7 @@ impl Default for ShaderInfoTypeAMD {
     }
 }
 
-/// [`VkValidationCheckEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationCheckEXT.html)
+/// Enum [`VkValidationCheckEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationCheckEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30012,7 +30012,7 @@ impl Default for ValidationCheckEXT {
     }
 }
 
-/// [`VkDisplayPowerStateEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPowerStateEXT.html)
+/// Enum [`VkDisplayPowerStateEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPowerStateEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30056,7 +30056,7 @@ impl Default for DisplayPowerStateEXT {
     }
 }
 
-/// [`VkDeviceEventTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceEventTypeEXT.html)
+/// Enum [`VkDeviceEventTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceEventTypeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30084,7 +30084,7 @@ impl Default for DeviceEventTypeEXT {
     }
 }
 
-/// [`VkDisplayEventTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayEventTypeEXT.html)
+/// Enum [`VkDisplayEventTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayEventTypeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30112,7 +30112,7 @@ impl Default for DisplayEventTypeEXT {
     }
 }
 
-/// [`VkViewportCoordinateSwizzleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViewportCoordinateSwizzleNV.html)
+/// Enum [`VkViewportCoordinateSwizzleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViewportCoordinateSwizzleNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30196,7 +30196,7 @@ impl Default for ViewportCoordinateSwizzleNV {
     }
 }
 
-/// [`VkDiscardRectangleModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDiscardRectangleModeEXT.html)
+/// Enum [`VkDiscardRectangleModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDiscardRectangleModeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30232,7 +30232,7 @@ impl Default for DiscardRectangleModeEXT {
     }
 }
 
-/// [`VkConservativeRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConservativeRasterizationModeEXT.html)
+/// Enum [`VkConservativeRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConservativeRasterizationModeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30276,7 +30276,7 @@ impl Default for ConservativeRasterizationModeEXT {
     }
 }
 
-/// [`VkGpaPerfBlockAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaPerfBlockAMD.html)
+/// Enum [`VkGpaPerfBlockAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaPerfBlockAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30758,7 +30758,7 @@ impl Default for GpaPerfBlockAMD {
     }
 }
 
-/// [`VkGpaSampleTypeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaSampleTypeAMD.html)
+/// Enum [`VkGpaSampleTypeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaSampleTypeAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30802,7 +30802,7 @@ impl Default for GpaSampleTypeAMD {
     }
 }
 
-/// [`VkGpaDeviceClockModeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaDeviceClockModeAMD.html)
+/// Enum [`VkGpaDeviceClockModeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaDeviceClockModeAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30870,7 +30870,7 @@ impl Default for GpaDeviceClockModeAMD {
     }
 }
 
-/// [`VkDescriptorMappingSourceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceEXT.html)
+/// Enum [`VkDescriptorMappingSourceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30978,7 +30978,7 @@ impl Default for DescriptorMappingSourceEXT {
     }
 }
 
-/// [`VkBlendOverlapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlendOverlapEXT.html)
+/// Enum [`VkBlendOverlapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlendOverlapEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31022,7 +31022,7 @@ impl Default for BlendOverlapEXT {
     }
 }
 
-/// [`VkCoverageModulationModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoverageModulationModeNV.html)
+/// Enum [`VkCoverageModulationModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoverageModulationModeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31074,7 +31074,7 @@ impl Default for CoverageModulationModeNV {
     }
 }
 
-/// [`VkValidationCacheHeaderVersionEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationCacheHeaderVersionEXT.html)
+/// Enum [`VkValidationCacheHeaderVersionEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationCacheHeaderVersionEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31104,7 +31104,7 @@ impl Default for ValidationCacheHeaderVersionEXT {
     }
 }
 
-/// [`VkShadingRatePaletteEntryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShadingRatePaletteEntryNV.html)
+/// Enum [`VkShadingRatePaletteEntryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShadingRatePaletteEntryNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31220,7 +31220,7 @@ impl Default for ShadingRatePaletteEntryNV {
     }
 }
 
-/// [`VkCoarseSampleOrderTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoarseSampleOrderTypeNV.html)
+/// Enum [`VkCoarseSampleOrderTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoarseSampleOrderTypeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31272,7 +31272,7 @@ impl Default for CoarseSampleOrderTypeNV {
     }
 }
 
-/// [`VkRayTracingShaderGroupTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingShaderGroupTypeKHR.html)
+/// Enum [`VkRayTracingShaderGroupTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingShaderGroupTypeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31314,7 +31314,7 @@ impl RayTracingShaderGroupTypeKHR {
     #[doc(alias = "VK_RAY_TRACING_SHADER_GROUP_TYPE_PROCEDURAL_HIT_GROUP_KHR")]
     pub const PROCEDURAL_HIT_GROUP_KHR: Self = Self(2);
 }
-/// [`VkRayTracingShaderGroupTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingShaderGroupTypeNV.html)
+/// Enum [`VkRayTracingShaderGroupTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingShaderGroupTypeNV.html)
 ///
 #[doc(alias = "VkRayTracingShaderGroupTypeNV")]
 pub type RayTracingShaderGroupTypeNV = RayTracingShaderGroupTypeKHR;
@@ -31332,7 +31332,7 @@ impl Default for RayTracingShaderGroupTypeKHR {
     }
 }
 
-/// [`VkGeometryTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryTypeKHR.html)
+/// Enum [`VkGeometryTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryTypeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31408,7 +31408,7 @@ impl GeometryTypeKHR {
     #[doc(alias = "VK_GEOMETRY_TYPE_MICROMAP_KHR")]
     pub const MICROMAP_KHR: Self = Self(1000623000);
 }
-/// [`VkGeometryTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryTypeNV.html)
+/// Enum [`VkGeometryTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryTypeNV.html)
 ///
 #[doc(alias = "VkGeometryTypeNV")]
 pub type GeometryTypeNV = GeometryTypeKHR;
@@ -31424,7 +31424,7 @@ impl Default for GeometryTypeKHR {
     }
 }
 
-/// [`VkCopyAccelerationStructureModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyAccelerationStructureModeKHR.html)
+/// Enum [`VkCopyAccelerationStructureModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyAccelerationStructureModeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31476,7 +31476,7 @@ impl CopyAccelerationStructureModeKHR {
     #[doc(alias = "VK_COPY_ACCELERATION_STRUCTURE_MODE_DESERIALIZE_KHR")]
     pub const DESERIALIZE_KHR: Self = Self(3);
 }
-/// [`VkCopyAccelerationStructureModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyAccelerationStructureModeNV.html)
+/// Enum [`VkCopyAccelerationStructureModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyAccelerationStructureModeNV.html)
 ///
 #[doc(alias = "VkCopyAccelerationStructureModeNV")]
 pub type CopyAccelerationStructureModeNV = CopyAccelerationStructureModeKHR;
@@ -31492,7 +31492,7 @@ impl Default for CopyAccelerationStructureModeKHR {
     }
 }
 
-/// [`VkAccelerationStructureMemoryRequirementsTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMemoryRequirementsTypeNV.html)
+/// Enum [`VkAccelerationStructureMemoryRequirementsTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMemoryRequirementsTypeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31540,7 +31540,7 @@ impl Default for AccelerationStructureMemoryRequirementsTypeNV {
     }
 }
 
-/// [`VkMemoryOverallocationBehaviorAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryOverallocationBehaviorAMD.html)
+/// Enum [`VkMemoryOverallocationBehaviorAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryOverallocationBehaviorAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31584,7 +31584,7 @@ impl Default for MemoryOverallocationBehaviorAMD {
     }
 }
 
-/// [`VkPerformanceConfigurationTypeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceConfigurationTypeINTEL.html)
+/// Enum [`VkPerformanceConfigurationTypeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceConfigurationTypeINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31614,7 +31614,7 @@ impl Default for PerformanceConfigurationTypeINTEL {
     }
 }
 
-/// [`VkQueryPoolSamplingModeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolSamplingModeINTEL.html)
+/// Enum [`VkQueryPoolSamplingModeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolSamplingModeINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31642,7 +31642,7 @@ impl Default for QueryPoolSamplingModeINTEL {
     }
 }
 
-/// [`VkPerformanceOverrideTypeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceOverrideTypeINTEL.html)
+/// Enum [`VkPerformanceOverrideTypeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceOverrideTypeINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31678,7 +31678,7 @@ impl Default for PerformanceOverrideTypeINTEL {
     }
 }
 
-/// [`VkPerformanceParameterTypeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceParameterTypeINTEL.html)
+/// Enum [`VkPerformanceParameterTypeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceParameterTypeINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31714,7 +31714,7 @@ impl Default for PerformanceParameterTypeINTEL {
     }
 }
 
-/// [`VkPerformanceValueTypeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceValueTypeINTEL.html)
+/// Enum [`VkPerformanceValueTypeINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceValueTypeINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31776,7 +31776,7 @@ impl Default for PerformanceValueTypeINTEL {
     }
 }
 
-/// [`VkValidationFeatureEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationFeatureEnableEXT.html)
+/// Enum [`VkValidationFeatureEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationFeatureEnableEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31842,7 +31842,7 @@ impl Default for ValidationFeatureEnableEXT {
     }
 }
 
-/// [`VkValidationFeatureDisableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationFeatureDisableEXT.html)
+/// Enum [`VkValidationFeatureDisableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationFeatureDisableEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31935,7 +31935,7 @@ impl Default for ValidationFeatureDisableEXT {
     }
 }
 
-/// [`VkCoverageReductionModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoverageReductionModeNV.html)
+/// Enum [`VkCoverageReductionModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoverageReductionModeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31971,7 +31971,7 @@ impl Default for CoverageReductionModeNV {
     }
 }
 
-/// [`VkProvokingVertexModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkProvokingVertexModeEXT.html)
+/// Enum [`VkProvokingVertexModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkProvokingVertexModeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32007,7 +32007,7 @@ impl Default for ProvokingVertexModeEXT {
     }
 }
 
-/// [`VkFullScreenExclusiveEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFullScreenExclusiveEXT.html)
+/// Enum [`VkFullScreenExclusiveEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFullScreenExclusiveEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32059,7 +32059,7 @@ impl Default for FullScreenExclusiveEXT {
     }
 }
 
-/// [`VkIndirectCommandsTokenTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsTokenTypeNV.html)
+/// Enum [`VkIndirectCommandsTokenTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsTokenTypeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32175,7 +32175,7 @@ impl Default for IndirectCommandsTokenTypeNV {
     }
 }
 
-/// [`VkDepthBiasRepresentationEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDepthBiasRepresentationEXT.html)
+/// Enum [`VkDepthBiasRepresentationEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDepthBiasRepresentationEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32219,7 +32219,7 @@ impl Default for DepthBiasRepresentationEXT {
     }
 }
 
-/// [`VkDeviceMemoryReportEventTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryReportEventTypeEXT.html)
+/// Enum [`VkDeviceMemoryReportEventTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryReportEventTypeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32281,7 +32281,7 @@ impl Default for DeviceMemoryReportEventTypeEXT {
     }
 }
 
-/// [`VkPerfHintTypeQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerfHintTypeQCOM.html)
+/// Enum [`VkPerfHintTypeQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerfHintTypeQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32333,7 +32333,7 @@ impl Default for PerfHintTypeQCOM {
     }
 }
 
-/// [`VkFragmentShadingRateTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFragmentShadingRateTypeNV.html)
+/// Enum [`VkFragmentShadingRateTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFragmentShadingRateTypeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32369,7 +32369,7 @@ impl Default for FragmentShadingRateTypeNV {
     }
 }
 
-/// [`VkFragmentShadingRateNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFragmentShadingRateNV.html)
+/// Enum [`VkFragmentShadingRateNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFragmentShadingRateNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32485,7 +32485,7 @@ impl Default for FragmentShadingRateNV {
     }
 }
 
-/// [`VkAccelerationStructureMotionInstanceTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInstanceTypeNV.html)
+/// Enum [`VkAccelerationStructureMotionInstanceTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInstanceTypeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32529,7 +32529,7 @@ impl Default for AccelerationStructureMotionInstanceTypeNV {
     }
 }
 
-/// [`VkDeviceAddressBindingTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceAddressBindingTypeEXT.html)
+/// Enum [`VkDeviceAddressBindingTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceAddressBindingTypeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32565,7 +32565,7 @@ impl Default for DeviceAddressBindingTypeEXT {
     }
 }
 
-/// [`VkMicromapTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapTypeEXT.html)
+/// Enum [`VkMicromapTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapTypeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32604,7 +32604,7 @@ impl Default for MicromapTypeEXT {
     }
 }
 
-/// [`VkBuildMicromapModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildMicromapModeEXT.html)
+/// Enum [`VkBuildMicromapModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildMicromapModeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32634,7 +32634,7 @@ impl Default for BuildMicromapModeEXT {
     }
 }
 
-/// [`VkCopyMicromapModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMicromapModeEXT.html)
+/// Enum [`VkCopyMicromapModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMicromapModeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32691,7 +32691,7 @@ impl Default for CopyMicromapModeEXT {
     }
 }
 
-/// [`VkAccelerationStructureCompatibilityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCompatibilityKHR.html)
+/// Enum [`VkAccelerationStructureCompatibilityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCompatibilityKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32727,7 +32727,7 @@ impl Default for AccelerationStructureCompatibilityKHR {
     }
 }
 
-/// [`VkAccelerationStructureBuildTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureBuildTypeKHR.html)
+/// Enum [`VkAccelerationStructureBuildTypeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureBuildTypeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32771,7 +32771,7 @@ impl Default for AccelerationStructureBuildTypeKHR {
     }
 }
 
-/// [`VkDisplacementMicromapFormatNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplacementMicromapFormatNV.html)
+/// Enum [`VkDisplacementMicromapFormatNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplacementMicromapFormatNV.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -32829,7 +32829,7 @@ impl Default for DisplacementMicromapFormatNV {
     }
 }
 
-/// [`VkRayTracingLssIndexingModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingLssIndexingModeNV.html)
+/// Enum [`VkRayTracingLssIndexingModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingLssIndexingModeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32865,7 +32865,7 @@ impl Default for RayTracingLssIndexingModeNV {
     }
 }
 
-/// [`VkRayTracingLssPrimitiveEndCapsModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingLssPrimitiveEndCapsModeNV.html)
+/// Enum [`VkRayTracingLssPrimitiveEndCapsModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingLssPrimitiveEndCapsModeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32901,7 +32901,7 @@ impl Default for RayTracingLssPrimitiveEndCapsModeNV {
     }
 }
 
-/// [`VkSubpassMergeStatusEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassMergeStatusEXT.html)
+/// Enum [`VkSubpassMergeStatusEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassMergeStatusEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33035,7 +33035,7 @@ impl Default for SubpassMergeStatusEXT {
     }
 }
 
-/// [`VkDirectDriverLoadingModeLUNARG`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectDriverLoadingModeLUNARG.html)
+/// Enum [`VkDirectDriverLoadingModeLUNARG`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectDriverLoadingModeLUNARG.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33071,7 +33071,7 @@ impl Default for DirectDriverLoadingModeLUNARG {
     }
 }
 
-/// [`VkTensorTilingARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorTilingARM.html)
+/// Enum [`VkTensorTilingARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorTilingARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33147,7 +33147,7 @@ impl Default for TensorTilingARM {
     }
 }
 
-/// [`VkOpticalFlowPerformanceLevelNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowPerformanceLevelNV.html)
+/// Enum [`VkOpticalFlowPerformanceLevelNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowPerformanceLevelNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33199,7 +33199,7 @@ impl Default for OpticalFlowPerformanceLevelNV {
     }
 }
 
-/// [`VkOpticalFlowSessionBindingPointNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowSessionBindingPointNV.html)
+/// Enum [`VkOpticalFlowSessionBindingPointNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowSessionBindingPointNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33291,7 +33291,7 @@ impl Default for OpticalFlowSessionBindingPointNV {
     }
 }
 
-/// [`VkAntiLagModeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAntiLagModeAMD.html)
+/// Enum [`VkAntiLagModeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAntiLagModeAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33335,7 +33335,7 @@ impl Default for AntiLagModeAMD {
     }
 }
 
-/// [`VkAntiLagStageAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAntiLagStageAMD.html)
+/// Enum [`VkAntiLagStageAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAntiLagStageAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33371,7 +33371,7 @@ impl Default for AntiLagStageAMD {
     }
 }
 
-/// [`VkCompressedTriangleFormatAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCompressedTriangleFormatAMDX.html)
+/// Enum [`VkCompressedTriangleFormatAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCompressedTriangleFormatAMDX.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -33403,7 +33403,7 @@ impl Default for CompressedTriangleFormatAMDX {
     }
 }
 
-/// [`VkShaderCodeTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderCodeTypeEXT.html)
+/// Enum [`VkShaderCodeTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderCodeTypeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33439,7 +33439,7 @@ impl Default for ShaderCodeTypeEXT {
     }
 }
 
-/// [`VkDepthClampModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDepthClampModeEXT.html)
+/// Enum [`VkDepthClampModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDepthClampModeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33475,7 +33475,7 @@ impl Default for DepthClampModeEXT {
     }
 }
 
-/// [`VkRayTracingInvocationReorderModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingInvocationReorderModeEXT.html)
+/// Enum [`VkRayTracingInvocationReorderModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingInvocationReorderModeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33510,7 +33510,7 @@ impl RayTracingInvocationReorderModeEXT {
     #[doc(alias = "VK_RAY_TRACING_INVOCATION_REORDER_MODE_REORDER_EXT")]
     pub const REORDER_EXT: Self = Self(1);
 }
-/// [`VkRayTracingInvocationReorderModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingInvocationReorderModeNV.html)
+/// Enum [`VkRayTracingInvocationReorderModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingInvocationReorderModeNV.html)
 ///
 #[doc(alias = "VkRayTracingInvocationReorderModeNV")]
 pub type RayTracingInvocationReorderModeNV = RayTracingInvocationReorderModeEXT;
@@ -33526,7 +33526,7 @@ impl Default for RayTracingInvocationReorderModeEXT {
     }
 }
 
-/// [`VkCooperativeVectorMatrixLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorMatrixLayoutEXT.html)
+/// Enum [`VkCooperativeVectorMatrixLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorMatrixLayoutEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33577,7 +33577,7 @@ impl CooperativeVectorMatrixLayoutEXT {
     #[doc(alias = "VK_COOPERATIVE_VECTOR_MATRIX_LAYOUT_TRAINING_OPTIMAL_EXT")]
     pub const TRAINING_OPTIMAL_EXT: Self = Self(3);
 }
-/// [`VkCooperativeVectorMatrixLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorMatrixLayoutNV.html)
+/// Enum [`VkCooperativeVectorMatrixLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorMatrixLayoutNV.html)
 ///
 #[doc(alias = "VkCooperativeVectorMatrixLayoutNV")]
 pub type CooperativeVectorMatrixLayoutNV = CooperativeVectorMatrixLayoutEXT;
@@ -33597,7 +33597,7 @@ impl Default for CooperativeVectorMatrixLayoutEXT {
     }
 }
 
-/// [`VkLayerSettingTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayerSettingTypeEXT.html)
+/// Enum [`VkLayerSettingTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayerSettingTypeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33681,7 +33681,7 @@ impl Default for LayerSettingTypeEXT {
     }
 }
 
-/// [`VkLatencyMarkerNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencyMarkerNV.html)
+/// Enum [`VkLatencyMarkerNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencyMarkerNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33797,7 +33797,7 @@ impl Default for LatencyMarkerNV {
     }
 }
 
-/// [`VkOutOfBandQueueTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOutOfBandQueueTypeNV.html)
+/// Enum [`VkOutOfBandQueueTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOutOfBandQueueTypeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33833,7 +33833,7 @@ impl Default for OutOfBandQueueTypeNV {
     }
 }
 
-/// [`VkDataGraphPipelineSessionBindPointARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionBindPointARM.html)
+/// Enum [`VkDataGraphPipelineSessionBindPointARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionBindPointARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33877,7 +33877,7 @@ impl Default for DataGraphPipelineSessionBindPointARM {
     }
 }
 
-/// [`VkDataGraphPipelineSessionBindPointTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionBindPointTypeARM.html)
+/// Enum [`VkDataGraphPipelineSessionBindPointTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionBindPointTypeARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33907,7 +33907,7 @@ impl Default for DataGraphPipelineSessionBindPointTypeARM {
     }
 }
 
-/// [`VkDataGraphPipelinePropertyARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelinePropertyARM.html)
+/// Enum [`VkDataGraphPipelinePropertyARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelinePropertyARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33959,7 +33959,7 @@ impl Default for DataGraphPipelinePropertyARM {
     }
 }
 
-/// [`VkPhysicalDeviceDataGraphProcessingEngineTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphProcessingEngineTypeARM.html)
+/// Enum [`VkPhysicalDeviceDataGraphProcessingEngineTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphProcessingEngineTypeARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34003,7 +34003,7 @@ impl Default for PhysicalDeviceDataGraphProcessingEngineTypeARM {
     }
 }
 
-/// [`VkPhysicalDeviceDataGraphOperationTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphOperationTypeARM.html)
+/// Enum [`VkPhysicalDeviceDataGraphOperationTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphOperationTypeARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34057,7 +34057,7 @@ impl Default for PhysicalDeviceDataGraphOperationTypeARM {
     }
 }
 
-/// [`VkDataGraphTOSALevelARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphTOSALevelARM.html)
+/// Enum [`VkDataGraphTOSALevelARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphTOSALevelARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34095,7 +34095,7 @@ impl Default for DataGraphTOSALevelARM {
     }
 }
 
-/// [`VkBlockMatchWindowCompareModeQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlockMatchWindowCompareModeQCOM.html)
+/// Enum [`VkBlockMatchWindowCompareModeQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlockMatchWindowCompareModeQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34131,7 +34131,7 @@ impl Default for BlockMatchWindowCompareModeQCOM {
     }
 }
 
-/// [`VkCubicFilterWeightsQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCubicFilterWeightsQCOM.html)
+/// Enum [`VkCubicFilterWeightsQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCubicFilterWeightsQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34183,7 +34183,7 @@ impl Default for CubicFilterWeightsQCOM {
     }
 }
 
-/// [`VkLayeredDriverUnderlyingApiMSFT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayeredDriverUnderlyingApiMSFT.html)
+/// Enum [`VkLayeredDriverUnderlyingApiMSFT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayeredDriverUnderlyingApiMSFT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34221,7 +34221,7 @@ impl Default for LayeredDriverUnderlyingApiMSFT {
     }
 }
 
-/// [`VkDisplaySurfaceStereoTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplaySurfaceStereoTypeNV.html)
+/// Enum [`VkDisplaySurfaceStereoTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplaySurfaceStereoTypeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34273,7 +34273,7 @@ impl Default for DisplaySurfaceStereoTypeNV {
     }
 }
 
-/// [`VkClusterAccelerationStructureTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureTypeNV.html)
+/// Enum [`VkClusterAccelerationStructureTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureTypeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34317,7 +34317,7 @@ impl Default for ClusterAccelerationStructureTypeNV {
     }
 }
 
-/// [`VkClusterAccelerationStructureOpTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureOpTypeNV.html)
+/// Enum [`VkClusterAccelerationStructureOpTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureOpTypeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34385,7 +34385,7 @@ impl Default for ClusterAccelerationStructureOpTypeNV {
     }
 }
 
-/// [`VkClusterAccelerationStructureOpModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureOpModeNV.html)
+/// Enum [`VkClusterAccelerationStructureOpModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureOpModeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34429,7 +34429,7 @@ impl Default for ClusterAccelerationStructureOpModeNV {
     }
 }
 
-/// [`VkPartitionedAccelerationStructureOpTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureOpTypeNV.html)
+/// Enum [`VkPartitionedAccelerationStructureOpTypeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureOpTypeNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34473,7 +34473,7 @@ impl Default for PartitionedAccelerationStructureOpTypeNV {
     }
 }
 
-/// [`VkIndirectExecutionSetInfoTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetInfoTypeEXT.html)
+/// Enum [`VkIndirectExecutionSetInfoTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetInfoTypeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34509,7 +34509,7 @@ impl Default for IndirectExecutionSetInfoTypeEXT {
     }
 }
 
-/// [`VkIndirectCommandsTokenTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsTokenTypeEXT.html)
+/// Enum [`VkIndirectCommandsTokenTypeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsTokenTypeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34665,7 +34665,7 @@ impl Default for IndirectCommandsTokenTypeEXT {
     }
 }
 
-/// [`VkDataGraphModelCacheTypeQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphModelCacheTypeQCOM.html)
+/// Enum [`VkDataGraphModelCacheTypeQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphModelCacheTypeQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34693,7 +34693,7 @@ impl Default for DataGraphModelCacheTypeQCOM {
     }
 }
 
-/// [`VkDataGraphOpticalFlowPerformanceLevelARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowPerformanceLevelARM.html)
+/// Enum [`VkDataGraphOpticalFlowPerformanceLevelARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowPerformanceLevelARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34745,7 +34745,7 @@ impl Default for DataGraphOpticalFlowPerformanceLevelARM {
     }
 }
 
-/// [`VkDataGraphPipelineNodeTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineNodeTypeARM.html)
+/// Enum [`VkDataGraphPipelineNodeTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineNodeTypeARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34773,7 +34773,7 @@ impl Default for DataGraphPipelineNodeTypeARM {
     }
 }
 
-/// [`VkDataGraphPipelineNodeConnectionTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineNodeConnectionTypeARM.html)
+/// Enum [`VkDataGraphPipelineNodeConnectionTypeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineNodeConnectionTypeARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34833,7 +34833,7 @@ impl Default for DataGraphPipelineNodeConnectionTypeARM {
     }
 }
 
-/// [`VkThrottleHintTypeSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkThrottleHintTypeSEC.html)
+/// Enum [`VkThrottleHintTypeSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkThrottleHintTypeSEC.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34877,7 +34877,7 @@ impl Default for ThrottleHintTypeSEC {
     }
 }
 
-/// [`VkNeuralAcceleratorStatisticsModeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkNeuralAcceleratorStatisticsModeARM.html)
+/// Enum [`VkNeuralAcceleratorStatisticsModeARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkNeuralAcceleratorStatisticsModeARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34921,7 +34921,7 @@ impl Default for NeuralAcceleratorStatisticsModeARM {
     }
 }
 
-/// [`VkImageTilingControlEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageTilingControlEXT.html)
+/// Enum [`VkImageTilingControlEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageTilingControlEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34965,7 +34965,7 @@ impl Default for ImageTilingControlEXT {
     }
 }
 
-/// [`VkVideoEncodeDownsamplingFilterClassNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsamplingFilterClassNV.html)
+/// Enum [`VkVideoEncodeDownsamplingFilterClassNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsamplingFilterClassNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35001,7 +35001,7 @@ impl Default for VideoEncodeDownsamplingFilterClassNV {
     }
 }
 
-/// [`VkHdrSmpteSt209450PowerPreferenceGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHdrSmpteSt209450PowerPreferenceGOOGLE.html)
+/// Enum [`VkHdrSmpteSt209450PowerPreferenceGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHdrSmpteSt209450PowerPreferenceGOOGLE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35037,7 +35037,7 @@ impl Default for HdrSmpteSt209450PowerPreferenceGOOGLE {
     }
 }
 
-/// [`VkBuildAccelerationStructureModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildAccelerationStructureModeKHR.html)
+/// Enum [`VkBuildAccelerationStructureModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildAccelerationStructureModeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35073,7 +35073,7 @@ impl Default for BuildAccelerationStructureModeKHR {
     }
 }
 
-/// [`VkShaderGroupShaderKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderGroupShaderKHR.html)
+/// Enum [`VkShaderGroupShaderKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderGroupShaderKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35125,7 +35125,7 @@ impl Default for ShaderGroupShaderKHR {
     }
 }
 
-/// [`StdVideoH264ChromaFormatIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264ChromaFormatIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35151,7 +35151,7 @@ impl Default for H264ChromaFormatIdc {
     }
 }
 
-/// [`StdVideoH264ProfileIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264ProfileIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35181,7 +35181,7 @@ impl Default for H264ProfileIdc {
     }
 }
 
-/// [`StdVideoH264LevelIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264LevelIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35237,7 +35237,7 @@ impl Default for H264LevelIdc {
     }
 }
 
-/// [`StdVideoH264PocType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264PocType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35261,7 +35261,7 @@ impl Default for H264PocType {
     }
 }
 
-/// [`StdVideoH264AspectRatioIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264AspectRatioIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35315,7 +35315,7 @@ impl Default for H264AspectRatioIdc {
     }
 }
 
-/// [`StdVideoH264WeightedBipredIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264WeightedBipredIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35339,7 +35339,7 @@ impl Default for H264WeightedBipredIdc {
     }
 }
 
-/// [`StdVideoH264ModificationOfPicNumsIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264ModificationOfPicNumsIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35365,7 +35365,7 @@ impl Default for H264ModificationOfPicNumsIdc {
     }
 }
 
-/// [`StdVideoH264MemMgmtControlOp`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264MemMgmtControlOp`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35397,7 +35397,7 @@ impl Default for H264MemMgmtControlOp {
     }
 }
 
-/// [`StdVideoH264CabacInitIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264CabacInitIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35421,7 +35421,7 @@ impl Default for H264CabacInitIdc {
     }
 }
 
-/// [`StdVideoH264DisableDeblockingFilterIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264DisableDeblockingFilterIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35445,7 +35445,7 @@ impl Default for H264DisableDeblockingFilterIdc {
     }
 }
 
-/// [`StdVideoH264SliceType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264SliceType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35469,7 +35469,7 @@ impl Default for H264SliceType {
     }
 }
 
-/// [`StdVideoH264PictureType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264PictureType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35495,7 +35495,7 @@ impl Default for H264PictureType {
     }
 }
 
-/// [`StdVideoH264NonVclNaluType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH264NonVclNaluType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35527,7 +35527,7 @@ impl Default for H264NonVclNaluType {
     }
 }
 
-/// [`StdVideoDecodeH264FieldOrderCount`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoDecodeH264FieldOrderCount`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35549,7 +35549,7 @@ impl Default for DecodeH264FieldOrderCount {
     }
 }
 
-/// [`StdVideoH265ChromaFormatIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH265ChromaFormatIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35575,7 +35575,7 @@ impl Default for H265ChromaFormatIdc {
     }
 }
 
-/// [`StdVideoH265ProfileIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH265ProfileIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35603,7 +35603,7 @@ impl Default for H265ProfileIdc {
     }
 }
 
-/// [`StdVideoH265LevelIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH265LevelIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35647,7 +35647,7 @@ impl Default for H265LevelIdc {
     }
 }
 
-/// [`StdVideoH265SliceType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH265SliceType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35671,7 +35671,7 @@ impl Default for H265SliceType {
     }
 }
 
-/// [`StdVideoH265PictureType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH265PictureType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35697,7 +35697,7 @@ impl Default for H265PictureType {
     }
 }
 
-/// [`StdVideoH265AspectRatioIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoH265AspectRatioIdc`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35751,7 +35751,7 @@ impl Default for H265AspectRatioIdc {
     }
 }
 
-/// [`StdVideoAV1Profile`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoAV1Profile`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35775,7 +35775,7 @@ impl Default for AV1Profile {
     }
 }
 
-/// [`StdVideoAV1Level`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoAV1Level`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35841,7 +35841,7 @@ impl Default for AV1Level {
     }
 }
 
-/// [`StdVideoAV1FrameType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoAV1FrameType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35867,7 +35867,7 @@ impl Default for AV1FrameType {
     }
 }
 
-/// [`StdVideoAV1ReferenceName`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoAV1ReferenceName`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35901,7 +35901,7 @@ impl Default for AV1ReferenceName {
     }
 }
 
-/// [`StdVideoAV1InterpolationFilter`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoAV1InterpolationFilter`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35929,7 +35929,7 @@ impl Default for AV1InterpolationFilter {
     }
 }
 
-/// [`StdVideoAV1TxMode`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoAV1TxMode`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35953,7 +35953,7 @@ impl Default for AV1TxMode {
     }
 }
 
-/// [`StdVideoAV1FrameRestorationType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoAV1FrameRestorationType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -35979,7 +35979,7 @@ impl Default for AV1FrameRestorationType {
     }
 }
 
-/// [`StdVideoAV1ColorPrimaries`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoAV1ColorPrimaries`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -36021,7 +36021,7 @@ impl Default for AV1ColorPrimaries {
     }
 }
 
-/// [`StdVideoAV1TransferCharacteristics`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoAV1TransferCharacteristics`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -36077,7 +36077,7 @@ impl Default for AV1TransferCharacteristics {
     }
 }
 
-/// [`StdVideoAV1MatrixCoefficients`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoAV1MatrixCoefficients`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -36125,7 +36125,7 @@ impl Default for AV1MatrixCoefficients {
     }
 }
 
-/// [`StdVideoAV1ChromaSamplePosition`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoAV1ChromaSamplePosition`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -36151,7 +36151,7 @@ impl Default for AV1ChromaSamplePosition {
     }
 }
 
-/// [`StdVideoVP9Profile`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoVP9Profile`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -36177,7 +36177,7 @@ impl Default for VP9Profile {
     }
 }
 
-/// [`StdVideoVP9Level`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoVP9Level`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -36223,7 +36223,7 @@ impl Default for VP9Level {
     }
 }
 
-/// [`StdVideoVP9FrameType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoVP9FrameType`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -36245,7 +36245,7 @@ impl Default for VP9FrameType {
     }
 }
 
-/// [`StdVideoVP9ReferenceName`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoVP9ReferenceName`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -36271,7 +36271,7 @@ impl Default for VP9ReferenceName {
     }
 }
 
-/// [`StdVideoVP9InterpolationFilter`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoVP9InterpolationFilter`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -36299,7 +36299,7 @@ impl Default for VP9InterpolationFilter {
     }
 }
 
-/// [`StdVideoVP9ColorSpace`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Enum [`StdVideoVP9ColorSpace`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.

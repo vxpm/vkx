@@ -10,7 +10,7 @@ use std::ffi::{c_char, c_int, c_uint, c_void};
 use crate::enums::*;
 use crate::internal::*;
 
-/// [`VkInstance`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInstance.html)
+/// Handle [`VkInstance`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInstance.html)
 ///
 /// # About
 /// Dispatchable handle.
@@ -31,7 +31,7 @@ impl std::fmt::Debug for InstanceHandle {
     }
 }
 
-/// [`VkPhysicalDevice`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevice.html)
+/// Handle [`VkPhysicalDevice`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevice.html)
 ///
 /// # About
 /// Dispatchable handle.
@@ -53,7 +53,7 @@ impl std::fmt::Debug for PhysicalDeviceHandle {
     }
 }
 
-/// [`VkDevice`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDevice.html)
+/// Handle [`VkDevice`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDevice.html)
 ///
 /// # About
 /// Dispatchable handle.
@@ -75,7 +75,7 @@ impl std::fmt::Debug for DeviceHandle {
     }
 }
 
-/// [`VkQueue`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueue.html)
+/// Handle [`VkQueue`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueue.html)
 ///
 /// # About
 /// Dispatchable handle.
@@ -97,7 +97,7 @@ impl std::fmt::Debug for QueueHandle {
     }
 }
 
-/// [`VkSemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphore.html)
+/// Handle [`VkSemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphore.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -119,7 +119,7 @@ impl std::fmt::Debug for Semaphore {
     }
 }
 
-/// [`VkCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBuffer.html)
+/// Handle [`VkCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBuffer.html)
 ///
 /// # About
 /// Dispatchable handle.
@@ -141,7 +141,7 @@ impl std::fmt::Debug for CommandBufferHandle {
     }
 }
 
-/// [`VkFence`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFence.html)
+/// Handle [`VkFence`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFence.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -163,7 +163,7 @@ impl std::fmt::Debug for Fence {
     }
 }
 
-/// [`VkDeviceMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemory.html)
+/// Handle [`VkDeviceMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemory.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -185,7 +185,7 @@ impl std::fmt::Debug for DeviceMemory {
     }
 }
 
-/// [`VkBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuffer.html)
+/// Handle [`VkBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuffer.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -207,7 +207,7 @@ impl std::fmt::Debug for Buffer {
     }
 }
 
-/// [`VkImage`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImage.html)
+/// Handle [`VkImage`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImage.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -229,7 +229,7 @@ impl std::fmt::Debug for Image {
     }
 }
 
-/// [`VkQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPool.html)
+/// Handle [`VkQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPool.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -251,7 +251,7 @@ impl std::fmt::Debug for QueryPool {
     }
 }
 
-/// [`VkImageView`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageView.html)
+/// Handle [`VkImageView`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageView.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -273,7 +273,7 @@ impl std::fmt::Debug for ImageView {
     }
 }
 
-/// [`VkCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandPool.html)
+/// Handle [`VkCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandPool.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -295,7 +295,7 @@ impl std::fmt::Debug for CommandPool {
     }
 }
 
-/// [`VkRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPass.html)
+/// Handle [`VkRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPass.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -317,7 +317,7 @@ impl std::fmt::Debug for RenderPass {
     }
 }
 
-/// [`VkFramebuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebuffer.html)
+/// Handle [`VkFramebuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebuffer.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -339,7 +339,7 @@ impl std::fmt::Debug for Framebuffer {
     }
 }
 
-/// [`VkEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/VkEvent.html)
+/// Handle [`VkEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/VkEvent.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -361,7 +361,7 @@ impl std::fmt::Debug for Event {
     }
 }
 
-/// [`VkBufferView`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferView.html)
+/// Handle [`VkBufferView`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferView.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -383,7 +383,7 @@ impl std::fmt::Debug for BufferView {
     }
 }
 
-/// [`VkShaderModule`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderModule.html)
+/// Handle [`VkShaderModule`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderModule.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -405,7 +405,7 @@ impl std::fmt::Debug for ShaderModule {
     }
 }
 
-/// [`VkPipelineCache`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCache.html)
+/// Handle [`VkPipelineCache`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCache.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -427,7 +427,7 @@ impl std::fmt::Debug for PipelineCache {
     }
 }
 
-/// [`VkPipeline`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipeline.html)
+/// Handle [`VkPipeline`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipeline.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -449,7 +449,7 @@ impl std::fmt::Debug for Pipeline {
     }
 }
 
-/// [`VkPipelineLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineLayout.html)
+/// Handle [`VkPipelineLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineLayout.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -471,7 +471,7 @@ impl std::fmt::Debug for PipelineLayout {
     }
 }
 
-/// [`VkDescriptorSetLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayout.html)
+/// Handle [`VkDescriptorSetLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayout.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -493,7 +493,7 @@ impl std::fmt::Debug for DescriptorSetLayout {
     }
 }
 
-/// [`VkSampler`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSampler.html)
+/// Handle [`VkSampler`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSampler.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -515,7 +515,7 @@ impl std::fmt::Debug for Sampler {
     }
 }
 
-/// [`VkDescriptorSet`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSet.html)
+/// Handle [`VkDescriptorSet`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSet.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -537,7 +537,7 @@ impl std::fmt::Debug for DescriptorSet {
     }
 }
 
-/// [`VkDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPool.html)
+/// Handle [`VkDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPool.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -559,7 +559,7 @@ impl std::fmt::Debug for DescriptorPool {
     }
 }
 
-/// [`VkDescriptorUpdateTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplate.html)
+/// Handle [`VkDescriptorUpdateTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplate.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -580,12 +580,12 @@ impl std::fmt::Debug for DescriptorUpdateTemplate {
         write!(f, "DescriptorUpdateTemplate({:016X})", self.0)
     }
 }
-/// [`VkDescriptorUpdateTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateKHR.html)
+/// Handle [`VkDescriptorUpdateTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateKHR.html)
 ///
 #[doc(alias = "VkDescriptorUpdateTemplateKHR")]
 pub type DescriptorUpdateTemplateKHR = DescriptorUpdateTemplate;
 
-/// [`VkSamplerYcbcrConversion`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversion.html)
+/// Handle [`VkSamplerYcbcrConversion`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversion.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -606,12 +606,12 @@ impl std::fmt::Debug for SamplerYcbcrConversion {
         write!(f, "SamplerYcbcrConversion({:016X})", self.0)
     }
 }
-/// [`VkSamplerYcbcrConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionKHR.html)
+/// Handle [`VkSamplerYcbcrConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionKHR.html)
 ///
 #[doc(alias = "VkSamplerYcbcrConversionKHR")]
 pub type SamplerYcbcrConversionKHR = SamplerYcbcrConversion;
 
-/// [`VkPrivateDataSlot`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrivateDataSlot.html)
+/// Handle [`VkPrivateDataSlot`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrivateDataSlot.html)
 ///
 /// # About
 /// Non-dispatchable handle.
@@ -632,12 +632,12 @@ impl std::fmt::Debug for PrivateDataSlot {
         write!(f, "PrivateDataSlot({:016X})", self.0)
     }
 }
-/// [`VkPrivateDataSlotEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrivateDataSlotEXT.html)
+/// Handle [`VkPrivateDataSlotEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrivateDataSlotEXT.html)
 ///
 #[doc(alias = "VkPrivateDataSlotEXT")]
 pub type PrivateDataSlotEXT = PrivateDataSlot;
 
-/// [`VkSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceKHR.html)
+/// Handle [`VkSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -665,7 +665,7 @@ impl std::fmt::Debug for SurfaceKHR {
     }
 }
 
-/// [`VkSwapchainKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainKHR.html)
+/// Handle [`VkSwapchainKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -693,7 +693,7 @@ impl std::fmt::Debug for SwapchainKHR {
     }
 }
 
-/// [`VkDisplayKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayKHR.html)
+/// Handle [`VkDisplayKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -721,7 +721,7 @@ impl std::fmt::Debug for DisplayKHR {
     }
 }
 
-/// [`VkDisplayModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModeKHR.html)
+/// Handle [`VkDisplayModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -749,7 +749,7 @@ impl std::fmt::Debug for DisplayModeKHR {
     }
 }
 
-/// [`VkVideoSessionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionKHR.html)
+/// Handle [`VkVideoSessionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -777,7 +777,7 @@ impl std::fmt::Debug for VideoSessionKHR {
     }
 }
 
-/// [`VkVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionParametersKHR.html)
+/// Handle [`VkVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionParametersKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -805,7 +805,7 @@ impl std::fmt::Debug for VideoSessionParametersKHR {
     }
 }
 
-/// [`VkDeferredOperationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeferredOperationKHR.html)
+/// Handle [`VkDeferredOperationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeferredOperationKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -833,7 +833,7 @@ impl std::fmt::Debug for DeferredOperationKHR {
     }
 }
 
-/// [`VkAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureKHR.html)
+/// Handle [`VkAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -862,7 +862,7 @@ impl std::fmt::Debug for AccelerationStructureKHR {
     }
 }
 
-/// [`VkPipelineBinaryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryKHR.html)
+/// Handle [`VkPipelineBinaryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -890,7 +890,7 @@ impl std::fmt::Debug for PipelineBinaryKHR {
     }
 }
 
-/// [`VkDebugReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugReportCallbackEXT.html)
+/// Handle [`VkDebugReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugReportCallbackEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -919,7 +919,7 @@ impl std::fmt::Debug for DebugReportCallbackEXT {
     }
 }
 
-/// [`VkCuModuleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCuModuleNVX.html)
+/// Handle [`VkCuModuleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCuModuleNVX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -947,7 +947,7 @@ impl std::fmt::Debug for CuModuleNVX {
     }
 }
 
-/// [`VkCuFunctionNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCuFunctionNVX.html)
+/// Handle [`VkCuFunctionNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCuFunctionNVX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -975,7 +975,7 @@ impl std::fmt::Debug for CuFunctionNVX {
     }
 }
 
-/// [`VkDebugUtilsMessengerEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessengerEXT.html)
+/// Handle [`VkDebugUtilsMessengerEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessengerEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1003,7 +1003,7 @@ impl std::fmt::Debug for DebugUtilsMessengerEXT {
     }
 }
 
-/// [`VkGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaSessionAMD.html)
+/// Handle [`VkGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaSessionAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1031,7 +1031,7 @@ impl std::fmt::Debug for GpaSessionAMD {
     }
 }
 
-/// [`VkTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorARM.html)
+/// Handle [`VkTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1060,7 +1060,7 @@ impl std::fmt::Debug for TensorARM {
     }
 }
 
-/// [`VkValidationCacheEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationCacheEXT.html)
+/// Handle [`VkValidationCacheEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationCacheEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1088,7 +1088,7 @@ impl std::fmt::Debug for ValidationCacheEXT {
     }
 }
 
-/// [`VkAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureNV.html)
+/// Handle [`VkAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1117,7 +1117,7 @@ impl std::fmt::Debug for AccelerationStructureNV {
     }
 }
 
-/// [`VkPerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceConfigurationINTEL.html)
+/// Handle [`VkPerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceConfigurationINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1145,7 +1145,7 @@ impl std::fmt::Debug for PerformanceConfigurationINTEL {
     }
 }
 
-/// [`VkIndirectCommandsLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutNV.html)
+/// Handle [`VkIndirectCommandsLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1173,7 +1173,7 @@ impl std::fmt::Debug for IndirectCommandsLayoutNV {
     }
 }
 
-/// [`VkCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaModuleNV.html)
+/// Handle [`VkCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaModuleNV.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -1203,7 +1203,7 @@ impl std::fmt::Debug for CudaModuleNV {
     }
 }
 
-/// [`VkCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaFunctionNV.html)
+/// Handle [`VkCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaFunctionNV.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -1233,7 +1233,7 @@ impl std::fmt::Debug for CudaFunctionNV {
     }
 }
 
-/// [`VkBufferCollectionFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCollectionFUCHSIA.html)
+/// Handle [`VkBufferCollectionFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCollectionFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1261,7 +1261,7 @@ impl std::fmt::Debug for BufferCollectionFUCHSIA {
     }
 }
 
-/// [`VkMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapEXT.html)
+/// Handle [`VkMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1290,7 +1290,7 @@ impl std::fmt::Debug for MicromapEXT {
     }
 }
 
-/// [`VkTensorViewARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorViewARM.html)
+/// Handle [`VkTensorViewARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorViewARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1318,7 +1318,7 @@ impl std::fmt::Debug for TensorViewARM {
     }
 }
 
-/// [`VkOpticalFlowSessionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowSessionNV.html)
+/// Handle [`VkOpticalFlowSessionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowSessionNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1346,7 +1346,7 @@ impl std::fmt::Debug for OpticalFlowSessionNV {
     }
 }
 
-/// [`VkShaderEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderEXT.html)
+/// Handle [`VkShaderEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1374,7 +1374,7 @@ impl std::fmt::Debug for ShaderEXT {
     }
 }
 
-/// [`VkDataGraphPipelineSessionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionARM.html)
+/// Handle [`VkDataGraphPipelineSessionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1402,7 +1402,7 @@ impl std::fmt::Debug for DataGraphPipelineSessionARM {
     }
 }
 
-/// [`VkExternalComputeQueueNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalComputeQueueNV.html)
+/// Handle [`VkExternalComputeQueueNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalComputeQueueNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1430,7 +1430,7 @@ impl std::fmt::Debug for ExternalComputeQueueNV {
     }
 }
 
-/// [`VkIndirectExecutionSetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetEXT.html)
+/// Handle [`VkIndirectExecutionSetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1458,7 +1458,7 @@ impl std::fmt::Debug for IndirectExecutionSetEXT {
     }
 }
 
-/// [`VkIndirectCommandsLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutEXT.html)
+/// Handle [`VkIndirectCommandsLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -1486,7 +1486,7 @@ impl std::fmt::Debug for IndirectCommandsLayoutEXT {
     }
 }
 
-/// [`VkShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInstrumentationARM.html)
+/// Handle [`VkShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInstrumentationARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:

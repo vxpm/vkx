@@ -14,7 +14,7 @@ use crate::fn_ptrs::*;
 use crate::handles::*;
 use crate::internal::*;
 
-/// [`VkExtent2D`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExtent2D.html)
+/// Struct [`VkExtent2D`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExtent2D.html)
 ///
 #[doc(alias = "VkExtent2D")]
 #[repr(C)]
@@ -43,7 +43,7 @@ where
     }
 }
 
-/// [`VkExtent3D`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExtent3D.html)
+/// Struct [`VkExtent3D`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExtent3D.html)
 ///
 #[doc(alias = "VkExtent3D")]
 #[repr(C)]
@@ -74,7 +74,7 @@ where
     }
 }
 
-/// [`VkOffset2D`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOffset2D.html)
+/// Struct [`VkOffset2D`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOffset2D.html)
 ///
 #[doc(alias = "VkOffset2D")]
 #[repr(C)]
@@ -103,7 +103,7 @@ where
     }
 }
 
-/// [`VkOffset3D`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOffset3D.html)
+/// Struct [`VkOffset3D`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOffset3D.html)
 ///
 #[doc(alias = "VkOffset3D")]
 #[repr(C)]
@@ -134,7 +134,7 @@ where
     }
 }
 
-/// [`VkRect2D`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRect2D.html)
+/// Struct [`VkRect2D`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRect2D.html)
 ///
 #[doc(alias = "VkRect2D")]
 #[repr(C)]
@@ -164,7 +164,7 @@ where
     }
 }
 
-/// [`VkBaseInStructure`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBaseInStructure.html)
+/// Struct [`VkBaseInStructure`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBaseInStructure.html)
 ///
 #[doc(alias = "VkBaseInStructure")]
 #[repr(C)]
@@ -195,7 +195,7 @@ where
     }
 }
 
-/// [`VkBaseOutStructure`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBaseOutStructure.html)
+/// Struct [`VkBaseOutStructure`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBaseOutStructure.html)
 ///
 #[doc(alias = "VkBaseOutStructure")]
 #[repr(C)]
@@ -226,7 +226,7 @@ where
     }
 }
 
-/// [`VkAllocationCallbacks`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAllocationCallbacks.html)
+/// Struct [`VkAllocationCallbacks`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAllocationCallbacks.html)
 ///
 #[doc(alias = "VkAllocationCallbacks")]
 #[repr(C)]
@@ -294,7 +294,7 @@ where
     }
 }
 
-/// [`VkApplicationInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkApplicationInfo.html)
+/// Struct [`VkApplicationInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkApplicationInfo.html)
 ///
 #[doc(alias = "VkApplicationInfo")]
 #[repr(C)]
@@ -350,7 +350,7 @@ unsafe impl Extendable for ApplicationInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::APPLICATION_INFO;
 }
 
-/// [`VkFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties.html)
+/// Struct [`VkFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -388,7 +388,7 @@ where
     }
 }
 
-/// [`VkImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatProperties.html)
+/// Struct [`VkImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatProperties.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -433,7 +433,7 @@ where
     }
 }
 
-/// [`VkInstanceCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInstanceCreateInfo.html)
+/// Struct [`VkInstanceCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInstanceCreateInfo.html)
 ///
 /// # Extended by
 /// - [`DebugReportCallbackCreateInfoEXT`]
@@ -504,7 +504,7 @@ unsafe impl Extendable for InstanceCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::INSTANCE_CREATE_INFO;
 }
 
-/// [`VkMemoryHeap`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryHeap.html)
+/// Struct [`VkMemoryHeap`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryHeap.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -537,7 +537,7 @@ where
     }
 }
 
-/// [`VkMemoryType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryType.html)
+/// Struct [`VkMemoryType`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryType.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -570,7 +570,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFeatures.html)
+/// Struct [`VkPhysicalDeviceFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFeatures.html)
 ///
 #[doc(alias = "VkPhysicalDeviceFeatures")]
 #[repr(C)]
@@ -767,7 +767,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceLimits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLimits.html)
+/// Struct [`VkPhysicalDeviceLimits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLimits.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -1146,7 +1146,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceMemoryProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryProperties.html)
+/// Struct [`VkPhysicalDeviceMemoryProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryProperties.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -1186,7 +1186,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceSparseProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSparseProperties.html)
+/// Struct [`VkPhysicalDeviceSparseProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSparseProperties.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -1228,7 +1228,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProperties.html)
+/// Struct [`VkPhysicalDeviceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProperties.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -1287,7 +1287,7 @@ where
     }
 }
 
-/// [`VkQueueFamilyProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyProperties.html)
+/// Struct [`VkQueueFamilyProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyProperties.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -1328,7 +1328,7 @@ where
     }
 }
 
-/// [`VkDeviceQueueCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueCreateInfo.html)
+/// Struct [`VkDeviceQueueCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueCreateInfo.html)
 ///
 /// # Extended by
 /// - [`DeviceQueueGlobalPriorityCreateInfo`]
@@ -1383,7 +1383,7 @@ unsafe impl Extendable for DeviceQueueCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_QUEUE_CREATE_INFO;
 }
 
-/// [`VkDeviceCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceCreateInfo.html)
+/// Struct [`VkDeviceCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceCreateInfo.html)
 ///
 /// # Extended by
 /// - [`DeviceDeviceMemoryReportCreateInfoEXT`]
@@ -1752,7 +1752,7 @@ unsafe impl Extendable for DeviceCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_CREATE_INFO;
 }
 
-/// [`VkExtensionProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExtensionProperties.html)
+/// Struct [`VkExtensionProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExtensionProperties.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -1785,7 +1785,7 @@ where
     }
 }
 
-/// [`VkLayerProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayerProperties.html)
+/// Struct [`VkLayerProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayerProperties.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -1826,7 +1826,7 @@ where
     }
 }
 
-/// [`VkSubmitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubmitInfo.html)
+/// Struct [`VkSubmitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubmitInfo.html)
 ///
 /// # Extended by
 /// - [`AmigoProfilingSubmitInfoSEC`]
@@ -1902,7 +1902,7 @@ unsafe impl Extendable for SubmitInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::SUBMIT_INFO;
 }
 
-/// [`VkMappedMemoryRange`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMappedMemoryRange.html)
+/// Struct [`VkMappedMemoryRange`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMappedMemoryRange.html)
 ///
 #[doc(alias = "VkMappedMemoryRange")]
 #[repr(C)]
@@ -1948,7 +1948,7 @@ unsafe impl Extendable for MappedMemoryRange {
     const STRUCTURE_TYPE: StructureType = StructureType::MAPPED_MEMORY_RANGE;
 }
 
-/// [`VkMemoryAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryAllocateInfo.html)
+/// Struct [`VkMemoryAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryAllocateInfo.html)
 ///
 /// # Extended by
 /// - [`BufferDeviceAddressAlignmentAllocateInfoVALVE`]
@@ -2015,7 +2015,7 @@ unsafe impl Extendable for MemoryAllocateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_ALLOCATE_INFO;
 }
 
-/// [`VkMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryRequirements.html)
+/// Struct [`VkMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryRequirements.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -2051,7 +2051,7 @@ where
     }
 }
 
-/// [`VkImageSubresource`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSubresource.html)
+/// Struct [`VkImageSubresource`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSubresource.html)
 ///
 #[doc(alias = "VkImageSubresource")]
 #[repr(C)]
@@ -2085,7 +2085,7 @@ where
     }
 }
 
-/// [`VkSparseImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageFormatProperties.html)
+/// Struct [`VkSparseImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageFormatProperties.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -2124,7 +2124,7 @@ where
     }
 }
 
-/// [`VkSparseImageMemoryBind`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageMemoryBind.html)
+/// Struct [`VkSparseImageMemoryBind`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageMemoryBind.html)
 ///
 #[doc(alias = "VkSparseImageMemoryBind")]
 #[repr(C)]
@@ -2173,7 +2173,7 @@ where
     }
 }
 
-/// [`VkSparseImageMemoryBindInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageMemoryBindInfo.html)
+/// Struct [`VkSparseImageMemoryBindInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageMemoryBindInfo.html)
 ///
 #[doc(alias = "VkSparseImageMemoryBindInfo")]
 #[repr(C)]
@@ -2208,7 +2208,7 @@ where
     }
 }
 
-/// [`VkSparseImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageMemoryRequirements.html)
+/// Struct [`VkSparseImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageMemoryRequirements.html)
 ///
 /// # Returned only
 /// This type is only returned by Vulkan, never constructed by the API user.
@@ -2251,7 +2251,7 @@ where
     }
 }
 
-/// [`VkSparseMemoryBind`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseMemoryBind.html)
+/// Struct [`VkSparseMemoryBind`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseMemoryBind.html)
 ///
 #[doc(alias = "VkSparseMemoryBind")]
 #[repr(C)]
@@ -2294,7 +2294,7 @@ where
     }
 }
 
-/// [`VkSparseBufferMemoryBindInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseBufferMemoryBindInfo.html)
+/// Struct [`VkSparseBufferMemoryBindInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseBufferMemoryBindInfo.html)
 ///
 #[doc(alias = "VkSparseBufferMemoryBindInfo")]
 #[repr(C)]
@@ -2329,7 +2329,7 @@ where
     }
 }
 
-/// [`VkSparseImageOpaqueMemoryBindInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageOpaqueMemoryBindInfo.html)
+/// Struct [`VkSparseImageOpaqueMemoryBindInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageOpaqueMemoryBindInfo.html)
 ///
 #[doc(alias = "VkSparseImageOpaqueMemoryBindInfo")]
 #[repr(C)]
@@ -2364,7 +2364,7 @@ where
     }
 }
 
-/// [`VkBindSparseInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindSparseInfo.html)
+/// Struct [`VkBindSparseInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindSparseInfo.html)
 ///
 /// # Extended by
 /// - [`DeviceGroupBindSparseInfo`]
@@ -2444,7 +2444,7 @@ unsafe impl Extendable for BindSparseInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_SPARSE_INFO;
 }
 
-/// [`VkFenceCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFenceCreateInfo.html)
+/// Struct [`VkFenceCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFenceCreateInfo.html)
 ///
 /// # Extended by
 /// - [`ExportFenceCreateInfo`]
@@ -2485,7 +2485,7 @@ unsafe impl Extendable for FenceCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::FENCE_CREATE_INFO;
 }
 
-/// [`VkSemaphoreCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreCreateInfo.html)
+/// Struct [`VkSemaphoreCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreCreateInfo.html)
 ///
 /// # Extended by
 /// - [`ExportMetalObjectCreateInfoEXT`]
@@ -2530,7 +2530,7 @@ unsafe impl Extendable for SemaphoreCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::SEMAPHORE_CREATE_INFO;
 }
 
-/// [`VkQueryPoolCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolCreateInfo.html)
+/// Struct [`VkQueryPoolCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolCreateInfo.html)
 ///
 /// # Extended by
 /// - [`QueryPoolPerformanceCreateInfoKHR`]
@@ -2598,7 +2598,7 @@ unsafe impl Extendable for QueryPoolCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::QUERY_POOL_CREATE_INFO;
 }
 
-/// [`VkBufferCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCreateInfo.html)
+/// Struct [`VkBufferCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCreateInfo.html)
 ///
 /// # Extended by
 /// - [`BufferCollectionBufferCreateInfoFUCHSIA`]
@@ -2669,7 +2669,7 @@ unsafe impl Extendable for BufferCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_CREATE_INFO;
 }
 
-/// [`VkImageCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCreateInfo.html)
+/// Struct [`VkImageCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCreateInfo.html)
 ///
 /// # Extended by
 /// - [`BufferCollectionImageCreateInfoFUCHSIA`]
@@ -2784,7 +2784,7 @@ unsafe impl Extendable for ImageCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_CREATE_INFO;
 }
 
-/// [`VkSubresourceLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubresourceLayout.html)
+/// Struct [`VkSubresourceLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubresourceLayout.html)
 ///
 #[doc(alias = "VkSubresourceLayout")]
 #[repr(C)]
@@ -2823,7 +2823,7 @@ where
     }
 }
 
-/// [`VkComponentMapping`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComponentMapping.html)
+/// Struct [`VkComponentMapping`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComponentMapping.html)
 ///
 #[doc(alias = "VkComponentMapping")]
 #[repr(C)]
@@ -2856,7 +2856,7 @@ where
     }
 }
 
-/// [`VkImageSubresourceRange`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSubresourceRange.html)
+/// Struct [`VkImageSubresourceRange`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSubresourceRange.html)
 ///
 #[doc(alias = "VkImageSubresourceRange")]
 #[repr(C)]
@@ -2896,7 +2896,7 @@ where
     }
 }
 
-/// [`VkImageViewCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewCreateInfo.html)
+/// Struct [`VkImageViewCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewCreateInfo.html)
 ///
 /// # Extended by
 /// - [`ExportMetalObjectCreateInfoEXT`]
@@ -2966,7 +2966,7 @@ unsafe impl Extendable for ImageViewCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_VIEW_CREATE_INFO;
 }
 
-/// [`VkCommandPoolCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandPoolCreateInfo.html)
+/// Struct [`VkCommandPoolCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandPoolCreateInfo.html)
 ///
 /// # Extended by
 /// - [`DataGraphProcessingEngineCreateInfoARM`]
@@ -3012,7 +3012,7 @@ unsafe impl Extendable for CommandPoolCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::COMMAND_POOL_CREATE_INFO;
 }
 
-/// [`VkCommandBufferAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferAllocateInfo.html)
+/// Struct [`VkCommandBufferAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferAllocateInfo.html)
 ///
 #[doc(alias = "VkCommandBufferAllocateInfo")]
 #[repr(C)]
@@ -3059,7 +3059,7 @@ unsafe impl Extendable for CommandBufferAllocateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::COMMAND_BUFFER_ALLOCATE_INFO;
 }
 
-/// [`VkCommandBufferInheritanceInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceInfo.html)
+/// Struct [`VkCommandBufferInheritanceInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceInfo.html)
 ///
 /// # Extended by
 /// - [`AttachmentSampleCountInfoAMD`]
@@ -3137,7 +3137,7 @@ unsafe impl Extendable for CommandBufferInheritanceInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::COMMAND_BUFFER_INHERITANCE_INFO;
 }
 
-/// [`VkCommandBufferBeginInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferBeginInfo.html)
+/// Struct [`VkCommandBufferBeginInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferBeginInfo.html)
 ///
 /// # Extended by
 /// - [`DeviceGroupCommandBufferBeginInfo`]
@@ -3184,7 +3184,7 @@ unsafe impl Extendable for CommandBufferBeginInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::COMMAND_BUFFER_BEGIN_INFO;
 }
 
-/// [`VkBufferCopy`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCopy.html)
+/// Struct [`VkBufferCopy`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCopy.html)
 ///
 #[doc(alias = "VkBufferCopy")]
 #[repr(C)]
@@ -3217,7 +3217,7 @@ where
     }
 }
 
-/// [`VkImageSubresourceLayers`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSubresourceLayers.html)
+/// Struct [`VkImageSubresourceLayers`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSubresourceLayers.html)
 ///
 #[doc(alias = "VkImageSubresourceLayers")]
 #[repr(C)]
@@ -3254,7 +3254,7 @@ where
     }
 }
 
-/// [`VkBufferImageCopy`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferImageCopy.html)
+/// Struct [`VkBufferImageCopy`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferImageCopy.html)
 ///
 #[doc(alias = "VkBufferImageCopy")]
 #[repr(C)]
@@ -3300,7 +3300,7 @@ where
     }
 }
 
-/// [`VkImageCopy`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCopy.html)
+/// Struct [`VkImageCopy`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCopy.html)
 ///
 #[doc(alias = "VkImageCopy")]
 #[repr(C)]
@@ -3341,7 +3341,7 @@ where
     }
 }
 
-/// [`VkBufferMemoryBarrier`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferMemoryBarrier.html)
+/// Struct [`VkBufferMemoryBarrier`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferMemoryBarrier.html)
 ///
 /// # Extended by
 /// - [`ExternalMemoryAcquireUnmodifiedEXT`]
@@ -3403,7 +3403,7 @@ unsafe impl Extendable for BufferMemoryBarrier {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_MEMORY_BARRIER;
 }
 
-/// [`VkImageMemoryBarrier`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageMemoryBarrier.html)
+/// Struct [`VkImageMemoryBarrier`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageMemoryBarrier.html)
 ///
 /// # Extended by
 /// - [`ExternalMemoryAcquireUnmodifiedEXT`]
@@ -3470,7 +3470,7 @@ unsafe impl Extendable for ImageMemoryBarrier {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_MEMORY_BARRIER;
 }
 
-/// [`VkMemoryBarrier`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryBarrier.html)
+/// Struct [`VkMemoryBarrier`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryBarrier.html)
 ///
 #[doc(alias = "VkMemoryBarrier")]
 #[repr(C)]
@@ -3514,7 +3514,7 @@ unsafe impl Extendable for MemoryBarrier {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_BARRIER;
 }
 
-/// [`VkDispatchIndirectCommand`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchIndirectCommand.html)
+/// Struct [`VkDispatchIndirectCommand`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchIndirectCommand.html)
 ///
 #[doc(alias = "VkDispatchIndirectCommand")]
 #[repr(C)]
@@ -3545,7 +3545,7 @@ where
     }
 }
 
-/// [`VkPipelineCacheHeaderVersionOne`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCacheHeaderVersionOne.html)
+/// Struct [`VkPipelineCacheHeaderVersionOne`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCacheHeaderVersionOne.html)
 ///
 #[doc(alias = "VkPipelineCacheHeaderVersionOne")]
 #[repr(C)]
@@ -3586,7 +3586,7 @@ where
     }
 }
 
-/// [`VkEventCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkEventCreateInfo.html)
+/// Struct [`VkEventCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkEventCreateInfo.html)
 ///
 /// # Extended by
 /// - [`ExportMetalObjectCreateInfoEXT`]
@@ -3627,7 +3627,7 @@ unsafe impl Extendable for EventCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::EVENT_CREATE_INFO;
 }
 
-/// [`VkBufferViewCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferViewCreateInfo.html)
+/// Struct [`VkBufferViewCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferViewCreateInfo.html)
 ///
 /// # Extended by
 /// - [`BufferUsageFlags2CreateInfo`]
@@ -3685,7 +3685,7 @@ unsafe impl Extendable for BufferViewCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_VIEW_CREATE_INFO;
 }
 
-/// [`VkShaderModuleCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderModuleCreateInfo.html)
+/// Struct [`VkShaderModuleCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderModuleCreateInfo.html)
 ///
 /// # Extends
 /// - [`PipelineShaderStageCreateInfo`]
@@ -3741,7 +3741,7 @@ unsafe impl Extendable for ShaderModuleCreateInfo {
 unsafe impl Extends<PipelineShaderStageCreateInfo> for ShaderModuleCreateInfo {}
 unsafe impl Extends<DataGraphPipelineCreateInfoARM> for ShaderModuleCreateInfo {}
 
-/// [`VkPipelineCacheCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCacheCreateInfo.html)
+/// Struct [`VkPipelineCacheCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCacheCreateInfo.html)
 ///
 #[doc(alias = "VkPipelineCacheCreateInfo")]
 #[repr(C)]
@@ -3789,7 +3789,7 @@ unsafe impl Extendable for PipelineCacheCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_CACHE_CREATE_INFO;
 }
 
-/// [`VkSpecializationMapEntry`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSpecializationMapEntry.html)
+/// Struct [`VkSpecializationMapEntry`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSpecializationMapEntry.html)
 ///
 #[doc(alias = "VkSpecializationMapEntry")]
 #[repr(C)]
@@ -3823,7 +3823,7 @@ where
     }
 }
 
-/// [`VkSpecializationInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSpecializationInfo.html)
+/// Struct [`VkSpecializationInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSpecializationInfo.html)
 ///
 #[doc(alias = "VkSpecializationInfo")]
 #[repr(C)]
@@ -3864,7 +3864,7 @@ where
     }
 }
 
-/// [`VkPipelineShaderStageCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageCreateInfo.html)
+/// Struct [`VkPipelineShaderStageCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageCreateInfo.html)
 ///
 /// # Extended by
 /// - [`DebugUtilsObjectNameInfoEXT`]
@@ -3933,7 +3933,7 @@ unsafe impl Extendable for PipelineShaderStageCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_SHADER_STAGE_CREATE_INFO;
 }
 
-/// [`VkComputePipelineCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComputePipelineCreateInfo.html)
+/// Struct [`VkComputePipelineCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComputePipelineCreateInfo.html)
 ///
 /// # Extends
 /// - [`PipelineCreateInfoKHR`]
@@ -4003,7 +4003,7 @@ unsafe impl Extendable for ComputePipelineCreateInfo {
 }
 unsafe impl Extends<PipelineCreateInfoKHR> for ComputePipelineCreateInfo {}
 
-/// [`VkPushConstantRange`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushConstantRange.html)
+/// Struct [`VkPushConstantRange`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushConstantRange.html)
 ///
 #[doc(alias = "VkPushConstantRange")]
 #[repr(C)]
@@ -4037,7 +4037,7 @@ where
     }
 }
 
-/// [`VkPipelineLayoutCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineLayoutCreateInfo.html)
+/// Struct [`VkPipelineLayoutCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineLayoutCreateInfo.html)
 ///
 /// # Extends
 /// - [`BindDescriptorSetsInfo`]
@@ -4109,7 +4109,7 @@ unsafe impl Extends<SetDescriptorBufferOffsetsInfoEXT> for PipelineLayoutCreateI
 unsafe impl Extends<BindDescriptorBufferEmbeddedSamplersInfoEXT> for PipelineLayoutCreateInfo {}
 unsafe impl Extends<IndirectCommandsLayoutCreateInfoEXT> for PipelineLayoutCreateInfo {}
 
-/// [`VkSamplerCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerCreateInfo.html)
+/// Struct [`VkSamplerCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerCreateInfo.html)
 ///
 /// # Extended by
 /// - [`DebugUtilsObjectNameInfoEXT`]
@@ -4211,7 +4211,7 @@ unsafe impl Extendable for SamplerCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::SAMPLER_CREATE_INFO;
 }
 
-/// [`VkCopyDescriptorSet`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyDescriptorSet.html)
+/// Struct [`VkCopyDescriptorSet`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyDescriptorSet.html)
 ///
 #[doc(alias = "VkCopyDescriptorSet")]
 #[repr(C)]
@@ -4269,7 +4269,7 @@ unsafe impl Extendable for CopyDescriptorSet {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_DESCRIPTOR_SET;
 }
 
-/// [`VkDescriptorBufferInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorBufferInfo.html)
+/// Struct [`VkDescriptorBufferInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorBufferInfo.html)
 ///
 #[doc(alias = "VkDescriptorBufferInfo")]
 #[repr(C)]
@@ -4302,7 +4302,7 @@ where
     }
 }
 
-/// [`VkDescriptorImageInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorImageInfo.html)
+/// Struct [`VkDescriptorImageInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorImageInfo.html)
 ///
 #[doc(alias = "VkDescriptorImageInfo")]
 #[repr(C)]
@@ -4337,7 +4337,7 @@ where
     }
 }
 
-/// [`VkDescriptorPoolSize`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPoolSize.html)
+/// Struct [`VkDescriptorPoolSize`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPoolSize.html)
 ///
 #[doc(alias = "VkDescriptorPoolSize")]
 #[repr(C)]
@@ -4367,7 +4367,7 @@ where
     }
 }
 
-/// [`VkDescriptorPoolCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPoolCreateInfo.html)
+/// Struct [`VkDescriptorPoolCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPoolCreateInfo.html)
 ///
 /// # Extended by
 /// - [`DataGraphProcessingEngineCreateInfoARM`]
@@ -4423,7 +4423,7 @@ unsafe impl Extendable for DescriptorPoolCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DESCRIPTOR_POOL_CREATE_INFO;
 }
 
-/// [`VkDescriptorSetAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetAllocateInfo.html)
+/// Struct [`VkDescriptorSetAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetAllocateInfo.html)
 ///
 /// # Extended by
 /// - [`DescriptorSetVariableDescriptorCountAllocateInfo`]
@@ -4472,7 +4472,7 @@ unsafe impl Extendable for DescriptorSetAllocateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DESCRIPTOR_SET_ALLOCATE_INFO;
 }
 
-/// [`VkDescriptorSetLayoutBinding`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutBinding.html)
+/// Struct [`VkDescriptorSetLayoutBinding`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutBinding.html)
 ///
 #[doc(alias = "VkDescriptorSetLayoutBinding")]
 #[repr(C)]
@@ -4516,7 +4516,7 @@ where
     }
 }
 
-/// [`VkDescriptorSetLayoutCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutCreateInfo.html)
+/// Struct [`VkDescriptorSetLayoutCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutCreateInfo.html)
 ///
 /// # Extended by
 /// - [`DescriptorSetLayoutBindingFlagsCreateInfo`]
@@ -4568,7 +4568,7 @@ unsafe impl Extendable for DescriptorSetLayoutCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DESCRIPTOR_SET_LAYOUT_CREATE_INFO;
 }
 
-/// [`VkWriteDescriptorSet`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSet.html)
+/// Struct [`VkWriteDescriptorSet`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSet.html)
 ///
 /// # Extended by
 /// - [`WriteDescriptorSetAccelerationStructureKHR`]
@@ -4639,7 +4639,7 @@ unsafe impl Extendable for WriteDescriptorSet {
     const STRUCTURE_TYPE: StructureType = StructureType::WRITE_DESCRIPTOR_SET;
 }
 
-/// [`VkClearColorValue`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClearColorValue.html)
+/// Struct [`VkClearColorValue`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClearColorValue.html)
 ///
 #[doc(alias = "VkClearColorValue")]
 #[repr(C)]
@@ -4664,7 +4664,7 @@ impl Default for ClearColorValue {
     }
 }
 
-/// [`VkDrawIndexedIndirectCommand`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawIndexedIndirectCommand.html)
+/// Struct [`VkDrawIndexedIndirectCommand`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawIndexedIndirectCommand.html)
 ///
 #[doc(alias = "VkDrawIndexedIndirectCommand")]
 #[repr(C)]
@@ -4704,7 +4704,7 @@ where
     }
 }
 
-/// [`VkDrawIndirectCommand`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawIndirectCommand.html)
+/// Struct [`VkDrawIndirectCommand`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawIndirectCommand.html)
 ///
 #[doc(alias = "VkDrawIndirectCommand")]
 #[repr(C)]
@@ -4740,7 +4740,7 @@ where
     }
 }
 
-/// [`VkStencilOpState`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStencilOpState.html)
+/// Struct [`VkStencilOpState`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStencilOpState.html)
 ///
 #[doc(alias = "VkStencilOpState")]
 #[repr(C)]
@@ -4787,7 +4787,7 @@ where
     }
 }
 
-/// [`VkVertexInputAttributeDescription`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputAttributeDescription.html)
+/// Struct [`VkVertexInputAttributeDescription`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputAttributeDescription.html)
 ///
 #[doc(alias = "VkVertexInputAttributeDescription")]
 #[repr(C)]
@@ -4824,7 +4824,7 @@ where
     }
 }
 
-/// [`VkVertexInputBindingDescription`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputBindingDescription.html)
+/// Struct [`VkVertexInputBindingDescription`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputBindingDescription.html)
 ///
 #[doc(alias = "VkVertexInputBindingDescription")]
 #[repr(C)]
@@ -4858,7 +4858,7 @@ where
     }
 }
 
-/// [`VkViewport`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViewport.html)
+/// Struct [`VkViewport`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViewport.html)
 ///
 #[doc(alias = "VkViewport")]
 #[repr(C)]
@@ -4900,7 +4900,7 @@ where
     }
 }
 
-/// [`VkPipelineColorBlendAttachmentState`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineColorBlendAttachmentState.html)
+/// Struct [`VkPipelineColorBlendAttachmentState`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineColorBlendAttachmentState.html)
 ///
 #[doc(alias = "VkPipelineColorBlendAttachmentState")]
 #[repr(C)]
@@ -4952,7 +4952,7 @@ where
     }
 }
 
-/// [`VkPipelineColorBlendStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineColorBlendStateCreateInfo.html)
+/// Struct [`VkPipelineColorBlendStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineColorBlendStateCreateInfo.html)
 ///
 /// # Extended by
 /// - [`PipelineColorBlendAdvancedStateCreateInfoEXT`]
@@ -5017,7 +5017,7 @@ unsafe impl Extendable for PipelineColorBlendStateCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_COLOR_BLEND_STATE_CREATE_INFO;
 }
 
-/// [`VkPipelineDepthStencilStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineDepthStencilStateCreateInfo.html)
+/// Struct [`VkPipelineDepthStencilStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineDepthStencilStateCreateInfo.html)
 ///
 #[doc(alias = "VkPipelineDepthStencilStateCreateInfo")]
 #[repr(C)]
@@ -5088,7 +5088,7 @@ unsafe impl Extendable for PipelineDepthStencilStateCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_DEPTH_STENCIL_STATE_CREATE_INFO;
 }
 
-/// [`VkPipelineDynamicStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineDynamicStateCreateInfo.html)
+/// Struct [`VkPipelineDynamicStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineDynamicStateCreateInfo.html)
 ///
 #[doc(alias = "VkPipelineDynamicStateCreateInfo")]
 #[repr(C)]
@@ -5137,7 +5137,7 @@ unsafe impl Extendable for PipelineDynamicStateCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_DYNAMIC_STATE_CREATE_INFO;
 }
 
-/// [`VkPipelineInputAssemblyStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineInputAssemblyStateCreateInfo.html)
+/// Struct [`VkPipelineInputAssemblyStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineInputAssemblyStateCreateInfo.html)
 ///
 #[doc(alias = "VkPipelineInputAssemblyStateCreateInfo")]
 #[repr(C)]
@@ -5185,7 +5185,7 @@ unsafe impl Extendable for PipelineInputAssemblyStateCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_INPUT_ASSEMBLY_STATE_CREATE_INFO;
 }
 
-/// [`VkPipelineMultisampleStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineMultisampleStateCreateInfo.html)
+/// Struct [`VkPipelineMultisampleStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineMultisampleStateCreateInfo.html)
 ///
 /// # Extended by
 /// - [`PipelineCoverageModulationStateCreateInfoNV`]
@@ -5253,7 +5253,7 @@ unsafe impl Extendable for PipelineMultisampleStateCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_MULTISAMPLE_STATE_CREATE_INFO;
 }
 
-/// [`VkPipelineRasterizationStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationStateCreateInfo.html)
+/// Struct [`VkPipelineRasterizationStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationStateCreateInfo.html)
 ///
 /// # Extended by
 /// - [`DepthBiasRepresentationInfoEXT`]
@@ -5337,7 +5337,7 @@ unsafe impl Extendable for PipelineRasterizationStateCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_RASTERIZATION_STATE_CREATE_INFO;
 }
 
-/// [`VkPipelineTessellationStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineTessellationStateCreateInfo.html)
+/// Struct [`VkPipelineTessellationStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineTessellationStateCreateInfo.html)
 ///
 /// # Extended by
 /// - [`PipelineTessellationDomainOriginStateCreateInfo`]
@@ -5383,7 +5383,7 @@ unsafe impl Extendable for PipelineTessellationStateCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_TESSELLATION_STATE_CREATE_INFO;
 }
 
-/// [`VkPipelineVertexInputStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineVertexInputStateCreateInfo.html)
+/// Struct [`VkPipelineVertexInputStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineVertexInputStateCreateInfo.html)
 ///
 /// # Extended by
 /// - [`PipelineVertexInputDivisorStateCreateInfo`]
@@ -5442,7 +5442,7 @@ unsafe impl Extendable for PipelineVertexInputStateCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_VERTEX_INPUT_STATE_CREATE_INFO;
 }
 
-/// [`VkPipelineViewportStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportStateCreateInfo.html)
+/// Struct [`VkPipelineViewportStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportStateCreateInfo.html)
 ///
 /// # Extended by
 /// - [`PipelineViewportCoarseSampleOrderStateCreateInfoNV`]
@@ -5509,7 +5509,7 @@ unsafe impl Extendable for PipelineViewportStateCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_VIEWPORT_STATE_CREATE_INFO;
 }
 
-/// [`VkGraphicsPipelineCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGraphicsPipelineCreateInfo.html)
+/// Struct [`VkGraphicsPipelineCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGraphicsPipelineCreateInfo.html)
 ///
 /// # Extends
 /// - [`PipelineCreateInfoKHR`]
@@ -5652,7 +5652,7 @@ unsafe impl Extendable for GraphicsPipelineCreateInfo {
 }
 unsafe impl Extends<PipelineCreateInfoKHR> for GraphicsPipelineCreateInfo {}
 
-/// [`VkAttachmentDescription`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescription.html)
+/// Struct [`VkAttachmentDescription`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescription.html)
 ///
 #[doc(alias = "VkAttachmentDescription")]
 #[repr(C)]
@@ -5709,7 +5709,7 @@ where
     }
 }
 
-/// [`VkAttachmentReference`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentReference.html)
+/// Struct [`VkAttachmentReference`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentReference.html)
 ///
 #[doc(alias = "VkAttachmentReference")]
 #[repr(C)]
@@ -5739,7 +5739,7 @@ where
     }
 }
 
-/// [`VkFramebufferCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferCreateInfo.html)
+/// Struct [`VkFramebufferCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferCreateInfo.html)
 ///
 /// # Extended by
 /// - [`FramebufferAttachmentsCreateInfo`]
@@ -5803,7 +5803,7 @@ unsafe impl Extendable for FramebufferCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::FRAMEBUFFER_CREATE_INFO;
 }
 
-/// [`VkSubpassDependency`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDependency.html)
+/// Struct [`VkSubpassDependency`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDependency.html)
 ///
 #[doc(alias = "VkSubpassDependency")]
 #[repr(C)]
@@ -5856,7 +5856,7 @@ where
     }
 }
 
-/// [`VkSubpassDescription`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDescription.html)
+/// Struct [`VkSubpassDescription`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDescription.html)
 ///
 #[doc(alias = "VkSubpassDescription")]
 #[repr(C)]
@@ -5920,7 +5920,7 @@ where
     }
 }
 
-/// [`VkRenderPassCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreateInfo.html)
+/// Struct [`VkRenderPassCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreateInfo.html)
 ///
 /// # Extended by
 /// - [`RenderPassFragmentDensityMapCreateInfoEXT`]
@@ -5990,7 +5990,7 @@ unsafe impl Extendable for RenderPassCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::RENDER_PASS_CREATE_INFO;
 }
 
-/// [`VkClearDepthStencilValue`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClearDepthStencilValue.html)
+/// Struct [`VkClearDepthStencilValue`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClearDepthStencilValue.html)
 ///
 #[doc(alias = "VkClearDepthStencilValue")]
 #[repr(C)]
@@ -6020,7 +6020,7 @@ where
     }
 }
 
-/// [`VkClearRect`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClearRect.html)
+/// Struct [`VkClearRect`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClearRect.html)
 ///
 #[doc(alias = "VkClearRect")]
 #[repr(C)]
@@ -6054,7 +6054,7 @@ where
     }
 }
 
-/// [`VkClearValue`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClearValue.html)
+/// Struct [`VkClearValue`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClearValue.html)
 ///
 #[doc(alias = "VkClearValue")]
 #[repr(C)]
@@ -6078,7 +6078,7 @@ impl Default for ClearValue {
     }
 }
 
-/// [`VkClearAttachment`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClearAttachment.html)
+/// Struct [`VkClearAttachment`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClearAttachment.html)
 ///
 #[doc(alias = "VkClearAttachment")]
 #[repr(C)]
@@ -6113,7 +6113,7 @@ where
     }
 }
 
-/// [`VkImageBlit`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageBlit.html)
+/// Struct [`VkImageBlit`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageBlit.html)
 ///
 #[doc(alias = "VkImageBlit")]
 #[repr(C)]
@@ -6150,7 +6150,7 @@ where
     }
 }
 
-/// [`VkImageResolve`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageResolve.html)
+/// Struct [`VkImageResolve`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageResolve.html)
 ///
 #[doc(alias = "VkImageResolve")]
 #[repr(C)]
@@ -6191,7 +6191,7 @@ where
     }
 }
 
-/// [`VkRenderPassBeginInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassBeginInfo.html)
+/// Struct [`VkRenderPassBeginInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassBeginInfo.html)
 ///
 /// # Extended by
 /// - [`DeviceGroupRenderPassBeginInfo`]
@@ -6255,7 +6255,7 @@ unsafe impl Extendable for RenderPassBeginInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::RENDER_PASS_BEGIN_INFO;
 }
 
-/// [`VkBindBufferMemoryInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindBufferMemoryInfo.html)
+/// Struct [`VkBindBufferMemoryInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindBufferMemoryInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -6311,12 +6311,12 @@ where
 unsafe impl Extendable for BindBufferMemoryInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_BUFFER_MEMORY_INFO;
 }
-/// [`VkBindBufferMemoryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindBufferMemoryInfoKHR.html)
+/// Struct [`VkBindBufferMemoryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindBufferMemoryInfoKHR.html)
 ///
 #[doc(alias = "VkBindBufferMemoryInfoKHR")]
 pub type BindBufferMemoryInfoKHR = BindBufferMemoryInfo;
 
-/// [`VkBindImageMemoryInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImageMemoryInfo.html)
+/// Struct [`VkBindImageMemoryInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImageMemoryInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -6374,12 +6374,12 @@ where
 unsafe impl Extendable for BindImageMemoryInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_IMAGE_MEMORY_INFO;
 }
-/// [`VkBindImageMemoryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImageMemoryInfoKHR.html)
+/// Struct [`VkBindImageMemoryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImageMemoryInfoKHR.html)
 ///
 #[doc(alias = "VkBindImageMemoryInfoKHR")]
 pub type BindImageMemoryInfoKHR = BindImageMemoryInfo;
 
-/// [`VkMemoryDedicatedRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDedicatedRequirements.html)
+/// Struct [`VkMemoryDedicatedRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDedicatedRequirements.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -6432,12 +6432,12 @@ unsafe impl Extendable for MemoryDedicatedRequirements {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_DEDICATED_REQUIREMENTS;
 }
 unsafe impl Extends<MemoryRequirements2> for MemoryDedicatedRequirements {}
-/// [`VkMemoryDedicatedRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDedicatedRequirementsKHR.html)
+/// Struct [`VkMemoryDedicatedRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDedicatedRequirementsKHR.html)
 ///
 #[doc(alias = "VkMemoryDedicatedRequirementsKHR")]
 pub type MemoryDedicatedRequirementsKHR = MemoryDedicatedRequirements;
 
-/// [`VkMemoryDedicatedAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDedicatedAllocateInfo.html)
+/// Struct [`VkMemoryDedicatedAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDedicatedAllocateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -6491,12 +6491,12 @@ unsafe impl Extendable for MemoryDedicatedAllocateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_DEDICATED_ALLOCATE_INFO;
 }
 unsafe impl Extends<MemoryAllocateInfo> for MemoryDedicatedAllocateInfo {}
-/// [`VkMemoryDedicatedAllocateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDedicatedAllocateInfoKHR.html)
+/// Struct [`VkMemoryDedicatedAllocateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDedicatedAllocateInfoKHR.html)
 ///
 #[doc(alias = "VkMemoryDedicatedAllocateInfoKHR")]
 pub type MemoryDedicatedAllocateInfoKHR = MemoryDedicatedAllocateInfo;
 
-/// [`VkMemoryAllocateFlagsInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryAllocateFlagsInfo.html)
+/// Struct [`VkMemoryAllocateFlagsInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryAllocateFlagsInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -6549,12 +6549,12 @@ unsafe impl Extendable for MemoryAllocateFlagsInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_ALLOCATE_FLAGS_INFO;
 }
 unsafe impl Extends<MemoryAllocateInfo> for MemoryAllocateFlagsInfo {}
-/// [`VkMemoryAllocateFlagsInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryAllocateFlagsInfoKHR.html)
+/// Struct [`VkMemoryAllocateFlagsInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryAllocateFlagsInfoKHR.html)
 ///
 #[doc(alias = "VkMemoryAllocateFlagsInfoKHR")]
 pub type MemoryAllocateFlagsInfoKHR = MemoryAllocateFlagsInfo;
 
-/// [`VkDeviceGroupCommandBufferBeginInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupCommandBufferBeginInfo.html)
+/// Struct [`VkDeviceGroupCommandBufferBeginInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupCommandBufferBeginInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -6602,12 +6602,12 @@ unsafe impl Extendable for DeviceGroupCommandBufferBeginInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_GROUP_COMMAND_BUFFER_BEGIN_INFO;
 }
 unsafe impl Extends<CommandBufferBeginInfo> for DeviceGroupCommandBufferBeginInfo {}
-/// [`VkDeviceGroupCommandBufferBeginInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupCommandBufferBeginInfoKHR.html)
+/// Struct [`VkDeviceGroupCommandBufferBeginInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupCommandBufferBeginInfoKHR.html)
 ///
 #[doc(alias = "VkDeviceGroupCommandBufferBeginInfoKHR")]
 pub type DeviceGroupCommandBufferBeginInfoKHR = DeviceGroupCommandBufferBeginInfo;
 
-/// [`VkDeviceGroupSubmitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupSubmitInfo.html)
+/// Struct [`VkDeviceGroupSubmitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupSubmitInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -6676,12 +6676,12 @@ unsafe impl Extendable for DeviceGroupSubmitInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_GROUP_SUBMIT_INFO;
 }
 unsafe impl Extends<SubmitInfo> for DeviceGroupSubmitInfo {}
-/// [`VkDeviceGroupSubmitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupSubmitInfoKHR.html)
+/// Struct [`VkDeviceGroupSubmitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupSubmitInfoKHR.html)
 ///
 #[doc(alias = "VkDeviceGroupSubmitInfoKHR")]
 pub type DeviceGroupSubmitInfoKHR = DeviceGroupSubmitInfo;
 
-/// [`VkDeviceGroupBindSparseInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupBindSparseInfo.html)
+/// Struct [`VkDeviceGroupBindSparseInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupBindSparseInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -6732,12 +6732,12 @@ unsafe impl Extendable for DeviceGroupBindSparseInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_GROUP_BIND_SPARSE_INFO;
 }
 unsafe impl Extends<BindSparseInfo> for DeviceGroupBindSparseInfo {}
-/// [`VkDeviceGroupBindSparseInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupBindSparseInfoKHR.html)
+/// Struct [`VkDeviceGroupBindSparseInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupBindSparseInfoKHR.html)
 ///
 #[doc(alias = "VkDeviceGroupBindSparseInfoKHR")]
 pub type DeviceGroupBindSparseInfoKHR = DeviceGroupBindSparseInfo;
 
-/// [`VkBindBufferMemoryDeviceGroupInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindBufferMemoryDeviceGroupInfo.html)
+/// Struct [`VkBindBufferMemoryDeviceGroupInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindBufferMemoryDeviceGroupInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -6790,12 +6790,12 @@ unsafe impl Extendable for BindBufferMemoryDeviceGroupInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_BUFFER_MEMORY_DEVICE_GROUP_INFO;
 }
 unsafe impl Extends<BindBufferMemoryInfo> for BindBufferMemoryDeviceGroupInfo {}
-/// [`VkBindBufferMemoryDeviceGroupInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindBufferMemoryDeviceGroupInfoKHR.html)
+/// Struct [`VkBindBufferMemoryDeviceGroupInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindBufferMemoryDeviceGroupInfoKHR.html)
 ///
 #[doc(alias = "VkBindBufferMemoryDeviceGroupInfoKHR")]
 pub type BindBufferMemoryDeviceGroupInfoKHR = BindBufferMemoryDeviceGroupInfo;
 
-/// [`VkBindImageMemoryDeviceGroupInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImageMemoryDeviceGroupInfo.html)
+/// Struct [`VkBindImageMemoryDeviceGroupInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImageMemoryDeviceGroupInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -6856,12 +6856,12 @@ unsafe impl Extendable for BindImageMemoryDeviceGroupInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_IMAGE_MEMORY_DEVICE_GROUP_INFO;
 }
 unsafe impl Extends<BindImageMemoryInfo> for BindImageMemoryDeviceGroupInfo {}
-/// [`VkBindImageMemoryDeviceGroupInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImageMemoryDeviceGroupInfoKHR.html)
+/// Struct [`VkBindImageMemoryDeviceGroupInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImageMemoryDeviceGroupInfoKHR.html)
 ///
 #[doc(alias = "VkBindImageMemoryDeviceGroupInfoKHR")]
 pub type BindImageMemoryDeviceGroupInfoKHR = BindImageMemoryDeviceGroupInfo;
 
-/// [`VkPhysicalDeviceGroupProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGroupProperties.html)
+/// Struct [`VkPhysicalDeviceGroupProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGroupProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -6916,12 +6916,12 @@ where
 unsafe impl Extendable for PhysicalDeviceGroupProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_GROUP_PROPERTIES;
 }
-/// [`VkPhysicalDeviceGroupPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGroupPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceGroupPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGroupPropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceGroupPropertiesKHR")]
 pub type PhysicalDeviceGroupPropertiesKHR = PhysicalDeviceGroupProperties;
 
-/// [`VkDeviceGroupDeviceCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupDeviceCreateInfo.html)
+/// Struct [`VkDeviceGroupDeviceCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupDeviceCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -6974,12 +6974,12 @@ unsafe impl Extendable for DeviceGroupDeviceCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_GROUP_DEVICE_CREATE_INFO;
 }
 unsafe impl Extends<DeviceCreateInfo> for DeviceGroupDeviceCreateInfo {}
-/// [`VkDeviceGroupDeviceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupDeviceCreateInfoKHR.html)
+/// Struct [`VkDeviceGroupDeviceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupDeviceCreateInfoKHR.html)
 ///
 #[doc(alias = "VkDeviceGroupDeviceCreateInfoKHR")]
 pub type DeviceGroupDeviceCreateInfoKHR = DeviceGroupDeviceCreateInfo;
 
-/// [`VkBufferMemoryRequirementsInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferMemoryRequirementsInfo2.html)
+/// Struct [`VkBufferMemoryRequirementsInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferMemoryRequirementsInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -7022,12 +7022,12 @@ where
 unsafe impl Extendable for BufferMemoryRequirementsInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_MEMORY_REQUIREMENTS_INFO_2;
 }
-/// [`VkBufferMemoryRequirementsInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferMemoryRequirementsInfo2KHR.html)
+/// Struct [`VkBufferMemoryRequirementsInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferMemoryRequirementsInfo2KHR.html)
 ///
 #[doc(alias = "VkBufferMemoryRequirementsInfo2KHR")]
 pub type BufferMemoryRequirementsInfo2KHR = BufferMemoryRequirementsInfo2;
 
-/// [`VkImageMemoryRequirementsInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageMemoryRequirementsInfo2.html)
+/// Struct [`VkImageMemoryRequirementsInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageMemoryRequirementsInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -7072,12 +7072,12 @@ where
 unsafe impl Extendable for ImageMemoryRequirementsInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_MEMORY_REQUIREMENTS_INFO_2;
 }
-/// [`VkImageMemoryRequirementsInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageMemoryRequirementsInfo2KHR.html)
+/// Struct [`VkImageMemoryRequirementsInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageMemoryRequirementsInfo2KHR.html)
 ///
 #[doc(alias = "VkImageMemoryRequirementsInfo2KHR")]
 pub type ImageMemoryRequirementsInfo2KHR = ImageMemoryRequirementsInfo2;
 
-/// [`VkImageSparseMemoryRequirementsInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSparseMemoryRequirementsInfo2.html)
+/// Struct [`VkImageSparseMemoryRequirementsInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSparseMemoryRequirementsInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -7120,12 +7120,12 @@ where
 unsafe impl Extendable for ImageSparseMemoryRequirementsInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_SPARSE_MEMORY_REQUIREMENTS_INFO_2;
 }
-/// [`VkImageSparseMemoryRequirementsInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSparseMemoryRequirementsInfo2KHR.html)
+/// Struct [`VkImageSparseMemoryRequirementsInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSparseMemoryRequirementsInfo2KHR.html)
 ///
 #[doc(alias = "VkImageSparseMemoryRequirementsInfo2KHR")]
 pub type ImageSparseMemoryRequirementsInfo2KHR = ImageSparseMemoryRequirementsInfo2;
 
-/// [`VkMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryRequirements2.html)
+/// Struct [`VkMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryRequirements2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -7177,12 +7177,12 @@ where
 unsafe impl Extendable for MemoryRequirements2 {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_REQUIREMENTS_2;
 }
-/// [`VkMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryRequirements2KHR.html)
+/// Struct [`VkMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryRequirements2KHR.html)
 ///
 #[doc(alias = "VkMemoryRequirements2KHR")]
 pub type MemoryRequirements2KHR = MemoryRequirements2;
 
-/// [`VkSparseImageMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageMemoryRequirements2.html)
+/// Struct [`VkSparseImageMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageMemoryRequirements2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -7229,12 +7229,12 @@ where
 unsafe impl Extendable for SparseImageMemoryRequirements2 {
     const STRUCTURE_TYPE: StructureType = StructureType::SPARSE_IMAGE_MEMORY_REQUIREMENTS_2;
 }
-/// [`VkSparseImageMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageMemoryRequirements2KHR.html)
+/// Struct [`VkSparseImageMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageMemoryRequirements2KHR.html)
 ///
 #[doc(alias = "VkSparseImageMemoryRequirements2KHR")]
 pub type SparseImageMemoryRequirements2KHR = SparseImageMemoryRequirements2;
 
-/// [`VkPhysicalDeviceFeatures2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFeatures2.html)
+/// Struct [`VkPhysicalDeviceFeatures2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFeatures2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -7571,12 +7571,12 @@ unsafe impl Extendable for PhysicalDeviceFeatures2 {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_FEATURES_2;
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFeatures2 {}
-/// [`VkPhysicalDeviceFeatures2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFeatures2KHR.html)
+/// Struct [`VkPhysicalDeviceFeatures2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFeatures2KHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceFeatures2KHR")]
 pub type PhysicalDeviceFeatures2KHR = PhysicalDeviceFeatures2;
 
-/// [`VkPhysicalDeviceProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProperties2.html)
+/// Struct [`VkPhysicalDeviceProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProperties2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -7752,12 +7752,12 @@ where
 unsafe impl Extendable for PhysicalDeviceProperties2 {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_PROPERTIES_2;
 }
-/// [`VkPhysicalDeviceProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProperties2KHR.html)
+/// Struct [`VkPhysicalDeviceProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProperties2KHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceProperties2KHR")]
 pub type PhysicalDeviceProperties2KHR = PhysicalDeviceProperties2;
 
-/// [`VkFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties2.html)
+/// Struct [`VkFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -7812,12 +7812,12 @@ where
 unsafe impl Extendable for FormatProperties2 {
     const STRUCTURE_TYPE: StructureType = StructureType::FORMAT_PROPERTIES_2;
 }
-/// [`VkFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties2KHR.html)
+/// Struct [`VkFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties2KHR.html)
 ///
 #[doc(alias = "VkFormatProperties2KHR")]
 pub type FormatProperties2KHR = FormatProperties2;
 
-/// [`VkImageFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatProperties2.html)
+/// Struct [`VkImageFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatProperties2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -7875,12 +7875,12 @@ where
 unsafe impl Extendable for ImageFormatProperties2 {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_FORMAT_PROPERTIES_2;
 }
-/// [`VkImageFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatProperties2KHR.html)
+/// Struct [`VkImageFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatProperties2KHR.html)
 ///
 #[doc(alias = "VkImageFormatProperties2KHR")]
 pub type ImageFormatProperties2KHR = ImageFormatProperties2;
 
-/// [`VkPhysicalDeviceImageFormatInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageFormatInfo2.html)
+/// Struct [`VkPhysicalDeviceImageFormatInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageFormatInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -7956,12 +7956,12 @@ where
 unsafe impl Extendable for PhysicalDeviceImageFormatInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_IMAGE_FORMAT_INFO_2;
 }
-/// [`VkPhysicalDeviceImageFormatInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageFormatInfo2KHR.html)
+/// Struct [`VkPhysicalDeviceImageFormatInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageFormatInfo2KHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceImageFormatInfo2KHR")]
 pub type PhysicalDeviceImageFormatInfo2KHR = PhysicalDeviceImageFormatInfo2;
 
-/// [`VkQueueFamilyProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyProperties2.html)
+/// Struct [`VkQueueFamilyProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyProperties2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8016,12 +8016,12 @@ where
 unsafe impl Extendable for QueueFamilyProperties2 {
     const STRUCTURE_TYPE: StructureType = StructureType::QUEUE_FAMILY_PROPERTIES_2;
 }
-/// [`VkQueueFamilyProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyProperties2KHR.html)
+/// Struct [`VkQueueFamilyProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyProperties2KHR.html)
 ///
 #[doc(alias = "VkQueueFamilyProperties2KHR")]
 pub type QueueFamilyProperties2KHR = QueueFamilyProperties2;
 
-/// [`VkPhysicalDeviceMemoryProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryProperties2.html)
+/// Struct [`VkPhysicalDeviceMemoryProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryProperties2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8070,12 +8070,12 @@ where
 unsafe impl Extendable for PhysicalDeviceMemoryProperties2 {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_MEMORY_PROPERTIES_2;
 }
-/// [`VkPhysicalDeviceMemoryProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryProperties2KHR.html)
+/// Struct [`VkPhysicalDeviceMemoryProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryProperties2KHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMemoryProperties2KHR")]
 pub type PhysicalDeviceMemoryProperties2KHR = PhysicalDeviceMemoryProperties2;
 
-/// [`VkSparseImageFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageFormatProperties2.html)
+/// Struct [`VkSparseImageFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageFormatProperties2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8122,12 +8122,12 @@ where
 unsafe impl Extendable for SparseImageFormatProperties2 {
     const STRUCTURE_TYPE: StructureType = StructureType::SPARSE_IMAGE_FORMAT_PROPERTIES_2;
 }
-/// [`VkSparseImageFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageFormatProperties2KHR.html)
+/// Struct [`VkSparseImageFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageFormatProperties2KHR.html)
 ///
 #[doc(alias = "VkSparseImageFormatProperties2KHR")]
 pub type SparseImageFormatProperties2KHR = SparseImageFormatProperties2;
 
-/// [`VkPhysicalDeviceSparseImageFormatInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSparseImageFormatInfo2.html)
+/// Struct [`VkPhysicalDeviceSparseImageFormatInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSparseImageFormatInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8190,12 +8190,12 @@ where
 unsafe impl Extendable for PhysicalDeviceSparseImageFormatInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_SPARSE_IMAGE_FORMAT_INFO_2;
 }
-/// [`VkPhysicalDeviceSparseImageFormatInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSparseImageFormatInfo2KHR.html)
+/// Struct [`VkPhysicalDeviceSparseImageFormatInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSparseImageFormatInfo2KHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceSparseImageFormatInfo2KHR")]
 pub type PhysicalDeviceSparseImageFormatInfo2KHR = PhysicalDeviceSparseImageFormatInfo2;
 
-/// [`VkImageViewUsageCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewUsageCreateInfo.html)
+/// Struct [`VkImageViewUsageCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewUsageCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8241,12 +8241,12 @@ unsafe impl Extendable for ImageViewUsageCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_VIEW_USAGE_CREATE_INFO;
 }
 unsafe impl Extends<ImageViewCreateInfo> for ImageViewUsageCreateInfo {}
-/// [`VkImageViewUsageCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewUsageCreateInfoKHR.html)
+/// Struct [`VkImageViewUsageCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewUsageCreateInfoKHR.html)
 ///
 #[doc(alias = "VkImageViewUsageCreateInfoKHR")]
 pub type ImageViewUsageCreateInfoKHR = ImageViewUsageCreateInfo;
 
-/// [`VkPhysicalDeviceProtectedMemoryFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProtectedMemoryFeatures.html)
+/// Struct [`VkPhysicalDeviceProtectedMemoryFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProtectedMemoryFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8296,7 +8296,7 @@ unsafe impl Extendable for PhysicalDeviceProtectedMemoryFeatures {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceProtectedMemoryFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceProtectedMemoryFeatures {}
 
-/// [`VkPhysicalDeviceProtectedMemoryProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProtectedMemoryProperties.html)
+/// Struct [`VkPhysicalDeviceProtectedMemoryProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProtectedMemoryProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8347,7 +8347,7 @@ unsafe impl Extendable for PhysicalDeviceProtectedMemoryProperties {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceProtectedMemoryProperties {}
 
-/// [`VkDeviceQueueInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueInfo2.html)
+/// Struct [`VkDeviceQueueInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8400,7 +8400,7 @@ unsafe impl Extendable for DeviceQueueInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_QUEUE_INFO_2;
 }
 
-/// [`VkProtectedSubmitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkProtectedSubmitInfo.html)
+/// Struct [`VkProtectedSubmitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkProtectedSubmitInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8448,7 +8448,7 @@ unsafe impl Extendable for ProtectedSubmitInfo {
 }
 unsafe impl Extends<SubmitInfo> for ProtectedSubmitInfo {}
 
-/// [`VkBindImagePlaneMemoryInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImagePlaneMemoryInfo.html)
+/// Struct [`VkBindImagePlaneMemoryInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImagePlaneMemoryInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8496,12 +8496,12 @@ unsafe impl Extendable for BindImagePlaneMemoryInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_IMAGE_PLANE_MEMORY_INFO;
 }
 unsafe impl Extends<BindImageMemoryInfo> for BindImagePlaneMemoryInfo {}
-/// [`VkBindImagePlaneMemoryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImagePlaneMemoryInfoKHR.html)
+/// Struct [`VkBindImagePlaneMemoryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImagePlaneMemoryInfoKHR.html)
 ///
 #[doc(alias = "VkBindImagePlaneMemoryInfoKHR")]
 pub type BindImagePlaneMemoryInfoKHR = BindImagePlaneMemoryInfo;
 
-/// [`VkImagePlaneMemoryRequirementsInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImagePlaneMemoryRequirementsInfo.html)
+/// Struct [`VkImagePlaneMemoryRequirementsInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImagePlaneMemoryRequirementsInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8549,12 +8549,12 @@ unsafe impl Extendable for ImagePlaneMemoryRequirementsInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_PLANE_MEMORY_REQUIREMENTS_INFO;
 }
 unsafe impl Extends<ImageMemoryRequirementsInfo2> for ImagePlaneMemoryRequirementsInfo {}
-/// [`VkImagePlaneMemoryRequirementsInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImagePlaneMemoryRequirementsInfoKHR.html)
+/// Struct [`VkImagePlaneMemoryRequirementsInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImagePlaneMemoryRequirementsInfoKHR.html)
 ///
 #[doc(alias = "VkImagePlaneMemoryRequirementsInfoKHR")]
 pub type ImagePlaneMemoryRequirementsInfoKHR = ImagePlaneMemoryRequirementsInfo;
 
-/// [`VkExternalMemoryProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryProperties.html)
+/// Struct [`VkExternalMemoryProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8597,12 +8597,12 @@ where
             && self.compatible_handle_types == other.compatible_handle_types
     }
 }
-/// [`VkExternalMemoryPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryPropertiesKHR.html)
+/// Struct [`VkExternalMemoryPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryPropertiesKHR.html)
 ///
 #[doc(alias = "VkExternalMemoryPropertiesKHR")]
 pub type ExternalMemoryPropertiesKHR = ExternalMemoryProperties;
 
-/// [`VkPhysicalDeviceExternalImageFormatInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalImageFormatInfo.html)
+/// Struct [`VkPhysicalDeviceExternalImageFormatInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalImageFormatInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8651,12 +8651,12 @@ unsafe impl Extendable for PhysicalDeviceExternalImageFormatInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_EXTERNAL_IMAGE_FORMAT_INFO;
 }
 unsafe impl Extends<PhysicalDeviceImageFormatInfo2> for PhysicalDeviceExternalImageFormatInfo {}
-/// [`VkPhysicalDeviceExternalImageFormatInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalImageFormatInfoKHR.html)
+/// Struct [`VkPhysicalDeviceExternalImageFormatInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalImageFormatInfoKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceExternalImageFormatInfoKHR")]
 pub type PhysicalDeviceExternalImageFormatInfoKHR = PhysicalDeviceExternalImageFormatInfo;
 
-/// [`VkExternalImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalImageFormatProperties.html)
+/// Struct [`VkExternalImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalImageFormatProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8706,12 +8706,12 @@ unsafe impl Extendable for ExternalImageFormatProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::EXTERNAL_IMAGE_FORMAT_PROPERTIES;
 }
 unsafe impl Extends<ImageFormatProperties2> for ExternalImageFormatProperties {}
-/// [`VkExternalImageFormatPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalImageFormatPropertiesKHR.html)
+/// Struct [`VkExternalImageFormatPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalImageFormatPropertiesKHR.html)
 ///
 #[doc(alias = "VkExternalImageFormatPropertiesKHR")]
 pub type ExternalImageFormatPropertiesKHR = ExternalImageFormatProperties;
 
-/// [`VkPhysicalDeviceExternalBufferInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalBufferInfo.html)
+/// Struct [`VkPhysicalDeviceExternalBufferInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalBufferInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8768,12 +8768,12 @@ where
 unsafe impl Extendable for PhysicalDeviceExternalBufferInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_EXTERNAL_BUFFER_INFO;
 }
-/// [`VkPhysicalDeviceExternalBufferInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalBufferInfoKHR.html)
+/// Struct [`VkPhysicalDeviceExternalBufferInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalBufferInfoKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceExternalBufferInfoKHR")]
 pub type PhysicalDeviceExternalBufferInfoKHR = PhysicalDeviceExternalBufferInfo;
 
-/// [`VkExternalBufferProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalBufferProperties.html)
+/// Struct [`VkExternalBufferProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalBufferProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8820,12 +8820,12 @@ where
 unsafe impl Extendable for ExternalBufferProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::EXTERNAL_BUFFER_PROPERTIES;
 }
-/// [`VkExternalBufferPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalBufferPropertiesKHR.html)
+/// Struct [`VkExternalBufferPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalBufferPropertiesKHR.html)
 ///
 #[doc(alias = "VkExternalBufferPropertiesKHR")]
 pub type ExternalBufferPropertiesKHR = ExternalBufferProperties;
 
-/// [`VkPhysicalDeviceIDProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceIDProperties.html)
+/// Struct [`VkPhysicalDeviceIDProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceIDProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8891,12 +8891,12 @@ unsafe impl Extendable for PhysicalDeviceIDProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_ID_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceIDProperties {}
-/// [`VkPhysicalDeviceIDPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceIDPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceIDPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceIDPropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceIDPropertiesKHR")]
 pub type PhysicalDeviceIDPropertiesKHR = PhysicalDeviceIDProperties;
 
-/// [`VkExternalMemoryImageCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryImageCreateInfo.html)
+/// Struct [`VkExternalMemoryImageCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryImageCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8945,12 +8945,12 @@ unsafe impl Extendable for ExternalMemoryImageCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::EXTERNAL_MEMORY_IMAGE_CREATE_INFO;
 }
 unsafe impl Extends<ImageCreateInfo> for ExternalMemoryImageCreateInfo {}
-/// [`VkExternalMemoryImageCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryImageCreateInfoKHR.html)
+/// Struct [`VkExternalMemoryImageCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryImageCreateInfoKHR.html)
 ///
 #[doc(alias = "VkExternalMemoryImageCreateInfoKHR")]
 pub type ExternalMemoryImageCreateInfoKHR = ExternalMemoryImageCreateInfo;
 
-/// [`VkExternalMemoryBufferCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryBufferCreateInfo.html)
+/// Struct [`VkExternalMemoryBufferCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryBufferCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -8999,12 +8999,12 @@ unsafe impl Extendable for ExternalMemoryBufferCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::EXTERNAL_MEMORY_BUFFER_CREATE_INFO;
 }
 unsafe impl Extends<BufferCreateInfo> for ExternalMemoryBufferCreateInfo {}
-/// [`VkExternalMemoryBufferCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryBufferCreateInfoKHR.html)
+/// Struct [`VkExternalMemoryBufferCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryBufferCreateInfoKHR.html)
 ///
 #[doc(alias = "VkExternalMemoryBufferCreateInfoKHR")]
 pub type ExternalMemoryBufferCreateInfoKHR = ExternalMemoryBufferCreateInfo;
 
-/// [`VkExportMemoryAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMemoryAllocateInfo.html)
+/// Struct [`VkExportMemoryAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMemoryAllocateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9053,12 +9053,12 @@ unsafe impl Extendable for ExportMemoryAllocateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::EXPORT_MEMORY_ALLOCATE_INFO;
 }
 unsafe impl Extends<MemoryAllocateInfo> for ExportMemoryAllocateInfo {}
-/// [`VkExportMemoryAllocateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMemoryAllocateInfoKHR.html)
+/// Struct [`VkExportMemoryAllocateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMemoryAllocateInfoKHR.html)
 ///
 #[doc(alias = "VkExportMemoryAllocateInfoKHR")]
 pub type ExportMemoryAllocateInfoKHR = ExportMemoryAllocateInfo;
 
-/// [`VkPhysicalDeviceExternalFenceInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalFenceInfo.html)
+/// Struct [`VkPhysicalDeviceExternalFenceInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalFenceInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9103,12 +9103,12 @@ where
 unsafe impl Extendable for PhysicalDeviceExternalFenceInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_EXTERNAL_FENCE_INFO;
 }
-/// [`VkPhysicalDeviceExternalFenceInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalFenceInfoKHR.html)
+/// Struct [`VkPhysicalDeviceExternalFenceInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalFenceInfoKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceExternalFenceInfoKHR")]
 pub type PhysicalDeviceExternalFenceInfoKHR = PhysicalDeviceExternalFenceInfo;
 
-/// [`VkExternalFenceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFenceProperties.html)
+/// Struct [`VkExternalFenceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFenceProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9163,12 +9163,12 @@ where
 unsafe impl Extendable for ExternalFenceProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::EXTERNAL_FENCE_PROPERTIES;
 }
-/// [`VkExternalFencePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFencePropertiesKHR.html)
+/// Struct [`VkExternalFencePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFencePropertiesKHR.html)
 ///
 #[doc(alias = "VkExternalFencePropertiesKHR")]
 pub type ExternalFencePropertiesKHR = ExternalFenceProperties;
 
-/// [`VkExportFenceCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportFenceCreateInfo.html)
+/// Struct [`VkExportFenceCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportFenceCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9217,12 +9217,12 @@ unsafe impl Extendable for ExportFenceCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::EXPORT_FENCE_CREATE_INFO;
 }
 unsafe impl Extends<FenceCreateInfo> for ExportFenceCreateInfo {}
-/// [`VkExportFenceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportFenceCreateInfoKHR.html)
+/// Struct [`VkExportFenceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportFenceCreateInfoKHR.html)
 ///
 #[doc(alias = "VkExportFenceCreateInfoKHR")]
 pub type ExportFenceCreateInfoKHR = ExportFenceCreateInfo;
 
-/// [`VkExportSemaphoreCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportSemaphoreCreateInfo.html)
+/// Struct [`VkExportSemaphoreCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportSemaphoreCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9271,12 +9271,12 @@ unsafe impl Extendable for ExportSemaphoreCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::EXPORT_SEMAPHORE_CREATE_INFO;
 }
 unsafe impl Extends<SemaphoreCreateInfo> for ExportSemaphoreCreateInfo {}
-/// [`VkExportSemaphoreCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportSemaphoreCreateInfoKHR.html)
+/// Struct [`VkExportSemaphoreCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportSemaphoreCreateInfoKHR.html)
 ///
 #[doc(alias = "VkExportSemaphoreCreateInfoKHR")]
 pub type ExportSemaphoreCreateInfoKHR = ExportSemaphoreCreateInfo;
 
-/// [`VkPhysicalDeviceExternalSemaphoreInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalSemaphoreInfo.html)
+/// Struct [`VkPhysicalDeviceExternalSemaphoreInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalSemaphoreInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9323,12 +9323,12 @@ where
 unsafe impl Extendable for PhysicalDeviceExternalSemaphoreInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_EXTERNAL_SEMAPHORE_INFO;
 }
-/// [`VkPhysicalDeviceExternalSemaphoreInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalSemaphoreInfoKHR.html)
+/// Struct [`VkPhysicalDeviceExternalSemaphoreInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalSemaphoreInfoKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceExternalSemaphoreInfoKHR")]
 pub type PhysicalDeviceExternalSemaphoreInfoKHR = PhysicalDeviceExternalSemaphoreInfo;
 
-/// [`VkExternalSemaphoreProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphoreProperties.html)
+/// Struct [`VkExternalSemaphoreProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphoreProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9383,12 +9383,12 @@ where
 unsafe impl Extendable for ExternalSemaphoreProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::EXTERNAL_SEMAPHORE_PROPERTIES;
 }
-/// [`VkExternalSemaphorePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphorePropertiesKHR.html)
+/// Struct [`VkExternalSemaphorePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphorePropertiesKHR.html)
 ///
 #[doc(alias = "VkExternalSemaphorePropertiesKHR")]
 pub type ExternalSemaphorePropertiesKHR = ExternalSemaphoreProperties;
 
-/// [`VkPhysicalDeviceSubgroupProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubgroupProperties.html)
+/// Struct [`VkPhysicalDeviceSubgroupProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubgroupProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9450,7 +9450,7 @@ unsafe impl Extendable for PhysicalDeviceSubgroupProperties {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceSubgroupProperties {}
 
-/// [`VkPhysicalDevice16BitStorageFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevice16BitStorageFeatures.html)
+/// Struct [`VkPhysicalDevice16BitStorageFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevice16BitStorageFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9510,12 +9510,12 @@ unsafe impl Extendable for PhysicalDevice16BitStorageFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevice16BitStorageFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevice16BitStorageFeatures {}
-/// [`VkPhysicalDevice16BitStorageFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevice16BitStorageFeaturesKHR.html)
+/// Struct [`VkPhysicalDevice16BitStorageFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevice16BitStorageFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDevice16BitStorageFeaturesKHR")]
 pub type PhysicalDevice16BitStorageFeaturesKHR = PhysicalDevice16BitStorageFeatures;
 
-/// [`VkPhysicalDeviceVariablePointersFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVariablePointersFeatures.html)
+/// Struct [`VkPhysicalDeviceVariablePointersFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVariablePointersFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9568,20 +9568,20 @@ unsafe impl Extendable for PhysicalDeviceVariablePointersFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVariablePointersFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVariablePointersFeatures {}
-/// [`VkPhysicalDeviceVariablePointerFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVariablePointerFeatures.html)
+/// Struct [`VkPhysicalDeviceVariablePointerFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVariablePointerFeatures.html)
 ///
 #[doc(alias = "VkPhysicalDeviceVariablePointerFeatures")]
 pub type PhysicalDeviceVariablePointerFeatures = PhysicalDeviceVariablePointersFeatures;
-/// [`VkPhysicalDeviceVariablePointerFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVariablePointerFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceVariablePointerFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVariablePointerFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceVariablePointerFeaturesKHR")]
 pub type PhysicalDeviceVariablePointerFeaturesKHR = PhysicalDeviceVariablePointersFeatures;
-/// [`VkPhysicalDeviceVariablePointersFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVariablePointersFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceVariablePointersFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVariablePointersFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceVariablePointersFeaturesKHR")]
 pub type PhysicalDeviceVariablePointersFeaturesKHR = PhysicalDeviceVariablePointersFeatures;
 
-/// [`VkDescriptorUpdateTemplateEntry`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateEntry.html)
+/// Struct [`VkDescriptorUpdateTemplateEntry`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateEntry.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9631,12 +9631,12 @@ where
             && self.stride == other.stride
     }
 }
-/// [`VkDescriptorUpdateTemplateEntryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateEntryKHR.html)
+/// Struct [`VkDescriptorUpdateTemplateEntryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateEntryKHR.html)
 ///
 #[doc(alias = "VkDescriptorUpdateTemplateEntryKHR")]
 pub type DescriptorUpdateTemplateEntryKHR = DescriptorUpdateTemplateEntry;
 
-/// [`VkDescriptorUpdateTemplateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateCreateInfo.html)
+/// Struct [`VkDescriptorUpdateTemplateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9709,12 +9709,12 @@ where
 unsafe impl Extendable for DescriptorUpdateTemplateCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DESCRIPTOR_UPDATE_TEMPLATE_CREATE_INFO;
 }
-/// [`VkDescriptorUpdateTemplateCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateCreateInfoKHR.html)
+/// Struct [`VkDescriptorUpdateTemplateCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateCreateInfoKHR.html)
 ///
 #[doc(alias = "VkDescriptorUpdateTemplateCreateInfoKHR")]
 pub type DescriptorUpdateTemplateCreateInfoKHR = DescriptorUpdateTemplateCreateInfo;
 
-/// [`VkPhysicalDeviceMaintenance3Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance3Properties.html)
+/// Struct [`VkPhysicalDeviceMaintenance3Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance3Properties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9768,12 +9768,12 @@ unsafe impl Extendable for PhysicalDeviceMaintenance3Properties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_MAINTENANCE_3_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMaintenance3Properties {}
-/// [`VkPhysicalDeviceMaintenance3PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance3PropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance3PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance3PropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMaintenance3PropertiesKHR")]
 pub type PhysicalDeviceMaintenance3PropertiesKHR = PhysicalDeviceMaintenance3Properties;
 
-/// [`VkDescriptorSetLayoutSupport`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutSupport.html)
+/// Struct [`VkDescriptorSetLayoutSupport`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutSupport.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9822,12 +9822,12 @@ where
 unsafe impl Extendable for DescriptorSetLayoutSupport {
     const STRUCTURE_TYPE: StructureType = StructureType::DESCRIPTOR_SET_LAYOUT_SUPPORT;
 }
-/// [`VkDescriptorSetLayoutSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutSupportKHR.html)
+/// Struct [`VkDescriptorSetLayoutSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutSupportKHR.html)
 ///
 #[doc(alias = "VkDescriptorSetLayoutSupportKHR")]
 pub type DescriptorSetLayoutSupportKHR = DescriptorSetLayoutSupport;
 
-/// [`VkSamplerYcbcrConversionCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionCreateInfo.html)
+/// Struct [`VkSamplerYcbcrConversionCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9904,12 +9904,12 @@ where
 unsafe impl Extendable for SamplerYcbcrConversionCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::SAMPLER_YCBCR_CONVERSION_CREATE_INFO;
 }
-/// [`VkSamplerYcbcrConversionCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionCreateInfoKHR.html)
+/// Struct [`VkSamplerYcbcrConversionCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionCreateInfoKHR.html)
 ///
 #[doc(alias = "VkSamplerYcbcrConversionCreateInfoKHR")]
 pub type SamplerYcbcrConversionCreateInfoKHR = SamplerYcbcrConversionCreateInfo;
 
-/// [`VkSamplerYcbcrConversionInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionInfo.html)
+/// Struct [`VkSamplerYcbcrConversionInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -9959,12 +9959,12 @@ unsafe impl Extendable for SamplerYcbcrConversionInfo {
 }
 unsafe impl Extends<SamplerCreateInfo> for SamplerYcbcrConversionInfo {}
 unsafe impl Extends<ImageViewCreateInfo> for SamplerYcbcrConversionInfo {}
-/// [`VkSamplerYcbcrConversionInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionInfoKHR.html)
+/// Struct [`VkSamplerYcbcrConversionInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionInfoKHR.html)
 ///
 #[doc(alias = "VkSamplerYcbcrConversionInfoKHR")]
 pub type SamplerYcbcrConversionInfoKHR = SamplerYcbcrConversionInfo;
 
-/// [`VkPhysicalDeviceSamplerYcbcrConversionFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSamplerYcbcrConversionFeatures.html)
+/// Struct [`VkPhysicalDeviceSamplerYcbcrConversionFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSamplerYcbcrConversionFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10015,13 +10015,13 @@ unsafe impl Extendable for PhysicalDeviceSamplerYcbcrConversionFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceSamplerYcbcrConversionFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceSamplerYcbcrConversionFeatures {}
-/// [`VkPhysicalDeviceSamplerYcbcrConversionFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSamplerYcbcrConversionFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceSamplerYcbcrConversionFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSamplerYcbcrConversionFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceSamplerYcbcrConversionFeaturesKHR")]
 pub type PhysicalDeviceSamplerYcbcrConversionFeaturesKHR =
     PhysicalDeviceSamplerYcbcrConversionFeatures;
 
-/// [`VkSamplerYcbcrConversionImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionImageFormatProperties.html)
+/// Struct [`VkSamplerYcbcrConversionImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionImageFormatProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10073,13 +10073,13 @@ unsafe impl Extendable for SamplerYcbcrConversionImageFormatProperties {
         StructureType::SAMPLER_YCBCR_CONVERSION_IMAGE_FORMAT_PROPERTIES;
 }
 unsafe impl Extends<ImageFormatProperties2> for SamplerYcbcrConversionImageFormatProperties {}
-/// [`VkSamplerYcbcrConversionImageFormatPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionImageFormatPropertiesKHR.html)
+/// Struct [`VkSamplerYcbcrConversionImageFormatPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionImageFormatPropertiesKHR.html)
 ///
 #[doc(alias = "VkSamplerYcbcrConversionImageFormatPropertiesKHR")]
 pub type SamplerYcbcrConversionImageFormatPropertiesKHR =
     SamplerYcbcrConversionImageFormatProperties;
 
-/// [`VkDeviceGroupRenderPassBeginInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupRenderPassBeginInfo.html)
+/// Struct [`VkDeviceGroupRenderPassBeginInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupRenderPassBeginInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10137,12 +10137,12 @@ unsafe impl Extendable for DeviceGroupRenderPassBeginInfo {
 }
 unsafe impl Extends<RenderPassBeginInfo> for DeviceGroupRenderPassBeginInfo {}
 unsafe impl Extends<RenderingInfo> for DeviceGroupRenderPassBeginInfo {}
-/// [`VkDeviceGroupRenderPassBeginInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupRenderPassBeginInfoKHR.html)
+/// Struct [`VkDeviceGroupRenderPassBeginInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupRenderPassBeginInfoKHR.html)
 ///
 #[doc(alias = "VkDeviceGroupRenderPassBeginInfoKHR")]
 pub type DeviceGroupRenderPassBeginInfoKHR = DeviceGroupRenderPassBeginInfo;
 
-/// [`VkPhysicalDevicePointClippingProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePointClippingProperties.html)
+/// Struct [`VkPhysicalDevicePointClippingProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePointClippingProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10192,12 +10192,12 @@ unsafe impl Extendable for PhysicalDevicePointClippingProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_POINT_CLIPPING_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDevicePointClippingProperties {}
-/// [`VkPhysicalDevicePointClippingPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePointClippingPropertiesKHR.html)
+/// Struct [`VkPhysicalDevicePointClippingPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePointClippingPropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDevicePointClippingPropertiesKHR")]
 pub type PhysicalDevicePointClippingPropertiesKHR = PhysicalDevicePointClippingProperties;
 
-/// [`VkInputAttachmentAspectReference`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInputAttachmentAspectReference.html)
+/// Struct [`VkInputAttachmentAspectReference`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInputAttachmentAspectReference.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10237,12 +10237,12 @@ where
             && self.aspect_mask == other.aspect_mask
     }
 }
-/// [`VkInputAttachmentAspectReferenceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInputAttachmentAspectReferenceKHR.html)
+/// Struct [`VkInputAttachmentAspectReferenceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInputAttachmentAspectReferenceKHR.html)
 ///
 #[doc(alias = "VkInputAttachmentAspectReferenceKHR")]
 pub type InputAttachmentAspectReferenceKHR = InputAttachmentAspectReference;
 
-/// [`VkRenderPassInputAttachmentAspectCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassInputAttachmentAspectCreateInfo.html)
+/// Struct [`VkRenderPassInputAttachmentAspectCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassInputAttachmentAspectCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10295,12 +10295,12 @@ unsafe impl Extendable for RenderPassInputAttachmentAspectCreateInfo {
         StructureType::RENDER_PASS_INPUT_ATTACHMENT_ASPECT_CREATE_INFO;
 }
 unsafe impl Extends<RenderPassCreateInfo> for RenderPassInputAttachmentAspectCreateInfo {}
-/// [`VkRenderPassInputAttachmentAspectCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassInputAttachmentAspectCreateInfoKHR.html)
+/// Struct [`VkRenderPassInputAttachmentAspectCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassInputAttachmentAspectCreateInfoKHR.html)
 ///
 #[doc(alias = "VkRenderPassInputAttachmentAspectCreateInfoKHR")]
 pub type RenderPassInputAttachmentAspectCreateInfoKHR = RenderPassInputAttachmentAspectCreateInfo;
 
-/// [`VkPipelineTessellationDomainOriginStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineTessellationDomainOriginStateCreateInfo.html)
+/// Struct [`VkPipelineTessellationDomainOriginStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineTessellationDomainOriginStateCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10352,13 +10352,13 @@ unsafe impl Extends<PipelineTessellationStateCreateInfo>
     for PipelineTessellationDomainOriginStateCreateInfo
 {
 }
-/// [`VkPipelineTessellationDomainOriginStateCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineTessellationDomainOriginStateCreateInfoKHR.html)
+/// Struct [`VkPipelineTessellationDomainOriginStateCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineTessellationDomainOriginStateCreateInfoKHR.html)
 ///
 #[doc(alias = "VkPipelineTessellationDomainOriginStateCreateInfoKHR")]
 pub type PipelineTessellationDomainOriginStateCreateInfoKHR =
     PipelineTessellationDomainOriginStateCreateInfo;
 
-/// [`VkRenderPassMultiviewCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassMultiviewCreateInfo.html)
+/// Struct [`VkRenderPassMultiviewCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassMultiviewCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10426,12 +10426,12 @@ unsafe impl Extendable for RenderPassMultiviewCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::RENDER_PASS_MULTIVIEW_CREATE_INFO;
 }
 unsafe impl Extends<RenderPassCreateInfo> for RenderPassMultiviewCreateInfo {}
-/// [`VkRenderPassMultiviewCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassMultiviewCreateInfoKHR.html)
+/// Struct [`VkRenderPassMultiviewCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassMultiviewCreateInfoKHR.html)
 ///
 #[doc(alias = "VkRenderPassMultiviewCreateInfoKHR")]
 pub type RenderPassMultiviewCreateInfoKHR = RenderPassMultiviewCreateInfo;
 
-/// [`VkPhysicalDeviceMultiviewFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewFeatures.html)
+/// Struct [`VkPhysicalDeviceMultiviewFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10487,12 +10487,12 @@ unsafe impl Extendable for PhysicalDeviceMultiviewFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMultiviewFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMultiviewFeatures {}
-/// [`VkPhysicalDeviceMultiviewFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceMultiviewFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMultiviewFeaturesKHR")]
 pub type PhysicalDeviceMultiviewFeaturesKHR = PhysicalDeviceMultiviewFeatures;
 
-/// [`VkPhysicalDeviceMultiviewProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewProperties.html)
+/// Struct [`VkPhysicalDeviceMultiviewProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10545,12 +10545,12 @@ unsafe impl Extendable for PhysicalDeviceMultiviewProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_MULTIVIEW_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMultiviewProperties {}
-/// [`VkPhysicalDeviceMultiviewPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceMultiviewPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewPropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMultiviewPropertiesKHR")]
 pub type PhysicalDeviceMultiviewPropertiesKHR = PhysicalDeviceMultiviewProperties;
 
-/// [`VkPhysicalDeviceShaderDrawParametersFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderDrawParametersFeatures.html)
+/// Struct [`VkPhysicalDeviceShaderDrawParametersFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderDrawParametersFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10600,12 +10600,12 @@ unsafe impl Extendable for PhysicalDeviceShaderDrawParametersFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderDrawParametersFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderDrawParametersFeatures {}
-/// [`VkPhysicalDeviceShaderDrawParameterFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderDrawParameterFeatures.html)
+/// Struct [`VkPhysicalDeviceShaderDrawParameterFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderDrawParameterFeatures.html)
 ///
 #[doc(alias = "VkPhysicalDeviceShaderDrawParameterFeatures")]
 pub type PhysicalDeviceShaderDrawParameterFeatures = PhysicalDeviceShaderDrawParametersFeatures;
 
-/// [`VkConformanceVersion`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConformanceVersion.html)
+/// Struct [`VkConformanceVersion`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConformanceVersion.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10647,12 +10647,12 @@ where
             && self.patch == other.patch
     }
 }
-/// [`VkConformanceVersionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConformanceVersionKHR.html)
+/// Struct [`VkConformanceVersionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConformanceVersionKHR.html)
 ///
 #[doc(alias = "VkConformanceVersionKHR")]
 pub type ConformanceVersionKHR = ConformanceVersion;
 
-/// [`VkPhysicalDeviceDriverProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDriverProperties.html)
+/// Struct [`VkPhysicalDeviceDriverProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDriverProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10715,12 +10715,12 @@ unsafe impl Extendable for PhysicalDeviceDriverProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_DRIVER_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceDriverProperties {}
-/// [`VkPhysicalDeviceDriverPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDriverPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceDriverPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDriverPropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceDriverPropertiesKHR")]
 pub type PhysicalDeviceDriverPropertiesKHR = PhysicalDeviceDriverProperties;
 
-/// [`VkPhysicalDeviceVulkan11Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan11Features.html)
+/// Struct [`VkPhysicalDeviceVulkan11Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan11Features.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10804,7 +10804,7 @@ unsafe impl Extendable for PhysicalDeviceVulkan11Features {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVulkan11Features {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVulkan11Features {}
 
-/// [`VkPhysicalDeviceVulkan11Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan11Properties.html)
+/// Struct [`VkPhysicalDeviceVulkan11Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan11Properties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -10903,7 +10903,7 @@ unsafe impl Extendable for PhysicalDeviceVulkan11Properties {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceVulkan11Properties {}
 
-/// [`VkPhysicalDeviceVulkan12Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan12Features.html)
+/// Struct [`VkPhysicalDeviceVulkan12Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan12Features.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -11112,7 +11112,7 @@ unsafe impl Extendable for PhysicalDeviceVulkan12Features {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVulkan12Features {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVulkan12Features {}
 
-/// [`VkPhysicalDeviceVulkan12Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan12Properties.html)
+/// Struct [`VkPhysicalDeviceVulkan12Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan12Properties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -11358,7 +11358,7 @@ unsafe impl Extendable for PhysicalDeviceVulkan12Properties {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceVulkan12Properties {}
 
-/// [`VkImageFormatListCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatListCreateInfo.html)
+/// Struct [`VkImageFormatListCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatListCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -11415,12 +11415,12 @@ unsafe impl Extendable for ImageFormatListCreateInfo {
 unsafe impl Extends<ImageCreateInfo> for ImageFormatListCreateInfo {}
 unsafe impl Extends<SwapchainCreateInfoKHR> for ImageFormatListCreateInfo {}
 unsafe impl Extends<PhysicalDeviceImageFormatInfo2> for ImageFormatListCreateInfo {}
-/// [`VkImageFormatListCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatListCreateInfoKHR.html)
+/// Struct [`VkImageFormatListCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatListCreateInfoKHR.html)
 ///
 #[doc(alias = "VkImageFormatListCreateInfoKHR")]
 pub type ImageFormatListCreateInfoKHR = ImageFormatListCreateInfo;
 
-/// [`VkPhysicalDeviceVulkanMemoryModelFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkanMemoryModelFeatures.html)
+/// Struct [`VkPhysicalDeviceVulkanMemoryModelFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkanMemoryModelFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -11478,12 +11478,12 @@ unsafe impl Extendable for PhysicalDeviceVulkanMemoryModelFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVulkanMemoryModelFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVulkanMemoryModelFeatures {}
-/// [`VkPhysicalDeviceVulkanMemoryModelFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkanMemoryModelFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceVulkanMemoryModelFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkanMemoryModelFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceVulkanMemoryModelFeaturesKHR")]
 pub type PhysicalDeviceVulkanMemoryModelFeaturesKHR = PhysicalDeviceVulkanMemoryModelFeatures;
 
-/// [`VkPhysicalDeviceHostQueryResetFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHostQueryResetFeatures.html)
+/// Struct [`VkPhysicalDeviceHostQueryResetFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHostQueryResetFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -11533,12 +11533,12 @@ unsafe impl Extendable for PhysicalDeviceHostQueryResetFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceHostQueryResetFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceHostQueryResetFeatures {}
-/// [`VkPhysicalDeviceHostQueryResetFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHostQueryResetFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceHostQueryResetFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHostQueryResetFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceHostQueryResetFeaturesEXT")]
 pub type PhysicalDeviceHostQueryResetFeaturesEXT = PhysicalDeviceHostQueryResetFeatures;
 
-/// [`VkPhysicalDeviceTimelineSemaphoreFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTimelineSemaphoreFeatures.html)
+/// Struct [`VkPhysicalDeviceTimelineSemaphoreFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTimelineSemaphoreFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -11589,12 +11589,12 @@ unsafe impl Extendable for PhysicalDeviceTimelineSemaphoreFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceTimelineSemaphoreFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceTimelineSemaphoreFeatures {}
-/// [`VkPhysicalDeviceTimelineSemaphoreFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTimelineSemaphoreFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceTimelineSemaphoreFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTimelineSemaphoreFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceTimelineSemaphoreFeaturesKHR")]
 pub type PhysicalDeviceTimelineSemaphoreFeaturesKHR = PhysicalDeviceTimelineSemaphoreFeatures;
 
-/// [`VkPhysicalDeviceTimelineSemaphoreProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTimelineSemaphoreProperties.html)
+/// Struct [`VkPhysicalDeviceTimelineSemaphoreProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTimelineSemaphoreProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -11646,12 +11646,12 @@ unsafe impl Extendable for PhysicalDeviceTimelineSemaphoreProperties {
         StructureType::PHYSICAL_DEVICE_TIMELINE_SEMAPHORE_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceTimelineSemaphoreProperties {}
-/// [`VkPhysicalDeviceTimelineSemaphorePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTimelineSemaphorePropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceTimelineSemaphorePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTimelineSemaphorePropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceTimelineSemaphorePropertiesKHR")]
 pub type PhysicalDeviceTimelineSemaphorePropertiesKHR = PhysicalDeviceTimelineSemaphoreProperties;
 
-/// [`VkSemaphoreTypeCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreTypeCreateInfo.html)
+/// Struct [`VkSemaphoreTypeCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreTypeCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -11705,12 +11705,12 @@ unsafe impl Extendable for SemaphoreTypeCreateInfo {
 }
 unsafe impl Extends<SemaphoreCreateInfo> for SemaphoreTypeCreateInfo {}
 unsafe impl Extends<PhysicalDeviceExternalSemaphoreInfo> for SemaphoreTypeCreateInfo {}
-/// [`VkSemaphoreTypeCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreTypeCreateInfoKHR.html)
+/// Struct [`VkSemaphoreTypeCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreTypeCreateInfoKHR.html)
 ///
 #[doc(alias = "VkSemaphoreTypeCreateInfoKHR")]
 pub type SemaphoreTypeCreateInfoKHR = SemaphoreTypeCreateInfo;
 
-/// [`VkTimelineSemaphoreSubmitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTimelineSemaphoreSubmitInfo.html)
+/// Struct [`VkTimelineSemaphoreSubmitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTimelineSemaphoreSubmitInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -11772,12 +11772,12 @@ unsafe impl Extendable for TimelineSemaphoreSubmitInfo {
 }
 unsafe impl Extends<SubmitInfo> for TimelineSemaphoreSubmitInfo {}
 unsafe impl Extends<BindSparseInfo> for TimelineSemaphoreSubmitInfo {}
-/// [`VkTimelineSemaphoreSubmitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTimelineSemaphoreSubmitInfoKHR.html)
+/// Struct [`VkTimelineSemaphoreSubmitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTimelineSemaphoreSubmitInfoKHR.html)
 ///
 #[doc(alias = "VkTimelineSemaphoreSubmitInfoKHR")]
 pub type TimelineSemaphoreSubmitInfoKHR = TimelineSemaphoreSubmitInfo;
 
-/// [`VkSemaphoreWaitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreWaitInfo.html)
+/// Struct [`VkSemaphoreWaitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreWaitInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -11835,12 +11835,12 @@ where
 unsafe impl Extendable for SemaphoreWaitInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::SEMAPHORE_WAIT_INFO;
 }
-/// [`VkSemaphoreWaitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreWaitInfoKHR.html)
+/// Struct [`VkSemaphoreWaitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreWaitInfoKHR.html)
 ///
 #[doc(alias = "VkSemaphoreWaitInfoKHR")]
 pub type SemaphoreWaitInfoKHR = SemaphoreWaitInfo;
 
-/// [`VkSemaphoreSignalInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreSignalInfo.html)
+/// Struct [`VkSemaphoreSignalInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreSignalInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -11889,12 +11889,12 @@ where
 unsafe impl Extendable for SemaphoreSignalInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::SEMAPHORE_SIGNAL_INFO;
 }
-/// [`VkSemaphoreSignalInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreSignalInfoKHR.html)
+/// Struct [`VkSemaphoreSignalInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreSignalInfoKHR.html)
 ///
 #[doc(alias = "VkSemaphoreSignalInfoKHR")]
 pub type SemaphoreSignalInfoKHR = SemaphoreSignalInfo;
 
-/// [`VkPhysicalDeviceBufferDeviceAddressFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferDeviceAddressFeatures.html)
+/// Struct [`VkPhysicalDeviceBufferDeviceAddressFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferDeviceAddressFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -11952,12 +11952,12 @@ unsafe impl Extendable for PhysicalDeviceBufferDeviceAddressFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceBufferDeviceAddressFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceBufferDeviceAddressFeatures {}
-/// [`VkPhysicalDeviceBufferDeviceAddressFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferDeviceAddressFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceBufferDeviceAddressFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferDeviceAddressFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceBufferDeviceAddressFeaturesKHR")]
 pub type PhysicalDeviceBufferDeviceAddressFeaturesKHR = PhysicalDeviceBufferDeviceAddressFeatures;
 
-/// [`VkBufferDeviceAddressInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferDeviceAddressInfo.html)
+/// Struct [`VkBufferDeviceAddressInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferDeviceAddressInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12001,16 +12001,16 @@ where
 unsafe impl Extendable for BufferDeviceAddressInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_DEVICE_ADDRESS_INFO;
 }
-/// [`VkBufferDeviceAddressInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferDeviceAddressInfoKHR.html)
+/// Struct [`VkBufferDeviceAddressInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferDeviceAddressInfoKHR.html)
 ///
 #[doc(alias = "VkBufferDeviceAddressInfoKHR")]
 pub type BufferDeviceAddressInfoKHR = BufferDeviceAddressInfo;
-/// [`VkBufferDeviceAddressInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferDeviceAddressInfoEXT.html)
+/// Struct [`VkBufferDeviceAddressInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferDeviceAddressInfoEXT.html)
 ///
 #[doc(alias = "VkBufferDeviceAddressInfoEXT")]
 pub type BufferDeviceAddressInfoEXT = BufferDeviceAddressInfo;
 
-/// [`VkBufferOpaqueCaptureAddressCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferOpaqueCaptureAddressCreateInfo.html)
+/// Struct [`VkBufferOpaqueCaptureAddressCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferOpaqueCaptureAddressCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12058,12 +12058,12 @@ unsafe impl Extendable for BufferOpaqueCaptureAddressCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_OPAQUE_CAPTURE_ADDRESS_CREATE_INFO;
 }
 unsafe impl Extends<BufferCreateInfo> for BufferOpaqueCaptureAddressCreateInfo {}
-/// [`VkBufferOpaqueCaptureAddressCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferOpaqueCaptureAddressCreateInfoKHR.html)
+/// Struct [`VkBufferOpaqueCaptureAddressCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferOpaqueCaptureAddressCreateInfoKHR.html)
 ///
 #[doc(alias = "VkBufferOpaqueCaptureAddressCreateInfoKHR")]
 pub type BufferOpaqueCaptureAddressCreateInfoKHR = BufferOpaqueCaptureAddressCreateInfo;
 
-/// [`VkMemoryOpaqueCaptureAddressAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryOpaqueCaptureAddressAllocateInfo.html)
+/// Struct [`VkMemoryOpaqueCaptureAddressAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryOpaqueCaptureAddressAllocateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12112,12 +12112,12 @@ unsafe impl Extendable for MemoryOpaqueCaptureAddressAllocateInfo {
         StructureType::MEMORY_OPAQUE_CAPTURE_ADDRESS_ALLOCATE_INFO;
 }
 unsafe impl Extends<MemoryAllocateInfo> for MemoryOpaqueCaptureAddressAllocateInfo {}
-/// [`VkMemoryOpaqueCaptureAddressAllocateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryOpaqueCaptureAddressAllocateInfoKHR.html)
+/// Struct [`VkMemoryOpaqueCaptureAddressAllocateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryOpaqueCaptureAddressAllocateInfoKHR.html)
 ///
 #[doc(alias = "VkMemoryOpaqueCaptureAddressAllocateInfoKHR")]
 pub type MemoryOpaqueCaptureAddressAllocateInfoKHR = MemoryOpaqueCaptureAddressAllocateInfo;
 
-/// [`VkDeviceMemoryOpaqueCaptureAddressInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryOpaqueCaptureAddressInfo.html)
+/// Struct [`VkDeviceMemoryOpaqueCaptureAddressInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryOpaqueCaptureAddressInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12160,12 +12160,12 @@ where
 unsafe impl Extendable for DeviceMemoryOpaqueCaptureAddressInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_MEMORY_OPAQUE_CAPTURE_ADDRESS_INFO;
 }
-/// [`VkDeviceMemoryOpaqueCaptureAddressInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryOpaqueCaptureAddressInfoKHR.html)
+/// Struct [`VkDeviceMemoryOpaqueCaptureAddressInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryOpaqueCaptureAddressInfoKHR.html)
 ///
 #[doc(alias = "VkDeviceMemoryOpaqueCaptureAddressInfoKHR")]
 pub type DeviceMemoryOpaqueCaptureAddressInfoKHR = DeviceMemoryOpaqueCaptureAddressInfo;
 
-/// [`VkPhysicalDevice8BitStorageFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevice8BitStorageFeatures.html)
+/// Struct [`VkPhysicalDevice8BitStorageFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevice8BitStorageFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12222,12 +12222,12 @@ unsafe impl Extendable for PhysicalDevice8BitStorageFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevice8BitStorageFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevice8BitStorageFeatures {}
-/// [`VkPhysicalDevice8BitStorageFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevice8BitStorageFeaturesKHR.html)
+/// Struct [`VkPhysicalDevice8BitStorageFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevice8BitStorageFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDevice8BitStorageFeaturesKHR")]
 pub type PhysicalDevice8BitStorageFeaturesKHR = PhysicalDevice8BitStorageFeatures;
 
-/// [`VkPhysicalDeviceShaderAtomicInt64Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAtomicInt64Features.html)
+/// Struct [`VkPhysicalDeviceShaderAtomicInt64Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAtomicInt64Features.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12281,12 +12281,12 @@ unsafe impl Extendable for PhysicalDeviceShaderAtomicInt64Features {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderAtomicInt64Features {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderAtomicInt64Features {}
-/// [`VkPhysicalDeviceShaderAtomicInt64FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAtomicInt64FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderAtomicInt64FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAtomicInt64FeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceShaderAtomicInt64FeaturesKHR")]
 pub type PhysicalDeviceShaderAtomicInt64FeaturesKHR = PhysicalDeviceShaderAtomicInt64Features;
 
-/// [`VkPhysicalDeviceShaderFloat16Int8Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderFloat16Int8Features.html)
+/// Struct [`VkPhysicalDeviceShaderFloat16Int8Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderFloat16Int8Features.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12340,16 +12340,16 @@ unsafe impl Extendable for PhysicalDeviceShaderFloat16Int8Features {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderFloat16Int8Features {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderFloat16Int8Features {}
-/// [`VkPhysicalDeviceShaderFloat16Int8FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderFloat16Int8FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderFloat16Int8FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderFloat16Int8FeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceShaderFloat16Int8FeaturesKHR")]
 pub type PhysicalDeviceShaderFloat16Int8FeaturesKHR = PhysicalDeviceShaderFloat16Int8Features;
-/// [`VkPhysicalDeviceFloat16Int8FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFloat16Int8FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceFloat16Int8FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFloat16Int8FeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceFloat16Int8FeaturesKHR")]
 pub type PhysicalDeviceFloat16Int8FeaturesKHR = PhysicalDeviceShaderFloat16Int8Features;
 
-/// [`VkPhysicalDeviceFloatControlsProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFloatControlsProperties.html)
+/// Struct [`VkPhysicalDeviceFloatControlsProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFloatControlsProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12454,12 +12454,12 @@ unsafe impl Extendable for PhysicalDeviceFloatControlsProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_FLOAT_CONTROLS_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceFloatControlsProperties {}
-/// [`VkPhysicalDeviceFloatControlsPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFloatControlsPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceFloatControlsPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFloatControlsPropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceFloatControlsPropertiesKHR")]
 pub type PhysicalDeviceFloatControlsPropertiesKHR = PhysicalDeviceFloatControlsProperties;
 
-/// [`VkDescriptorSetLayoutBindingFlagsCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutBindingFlagsCreateInfo.html)
+/// Struct [`VkDescriptorSetLayoutBindingFlagsCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutBindingFlagsCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12513,12 +12513,12 @@ unsafe impl Extendable for DescriptorSetLayoutBindingFlagsCreateInfo {
         StructureType::DESCRIPTOR_SET_LAYOUT_BINDING_FLAGS_CREATE_INFO;
 }
 unsafe impl Extends<DescriptorSetLayoutCreateInfo> for DescriptorSetLayoutBindingFlagsCreateInfo {}
-/// [`VkDescriptorSetLayoutBindingFlagsCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutBindingFlagsCreateInfoEXT.html)
+/// Struct [`VkDescriptorSetLayoutBindingFlagsCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutBindingFlagsCreateInfoEXT.html)
 ///
 #[doc(alias = "VkDescriptorSetLayoutBindingFlagsCreateInfoEXT")]
 pub type DescriptorSetLayoutBindingFlagsCreateInfoEXT = DescriptorSetLayoutBindingFlagsCreateInfo;
 
-/// [`VkPhysicalDeviceDescriptorIndexingFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorIndexingFeatures.html)
+/// Struct [`VkPhysicalDeviceDescriptorIndexingFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorIndexingFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12644,12 +12644,12 @@ unsafe impl Extendable for PhysicalDeviceDescriptorIndexingFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDescriptorIndexingFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDescriptorIndexingFeatures {}
-/// [`VkPhysicalDeviceDescriptorIndexingFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorIndexingFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceDescriptorIndexingFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorIndexingFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceDescriptorIndexingFeaturesEXT")]
 pub type PhysicalDeviceDescriptorIndexingFeaturesEXT = PhysicalDeviceDescriptorIndexingFeatures;
 
-/// [`VkPhysicalDeviceDescriptorIndexingProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorIndexingProperties.html)
+/// Struct [`VkPhysicalDeviceDescriptorIndexingProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorIndexingProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12789,12 +12789,12 @@ unsafe impl Extendable for PhysicalDeviceDescriptorIndexingProperties {
         StructureType::PHYSICAL_DEVICE_DESCRIPTOR_INDEXING_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceDescriptorIndexingProperties {}
-/// [`VkPhysicalDeviceDescriptorIndexingPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorIndexingPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceDescriptorIndexingPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorIndexingPropertiesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceDescriptorIndexingPropertiesEXT")]
 pub type PhysicalDeviceDescriptorIndexingPropertiesEXT = PhysicalDeviceDescriptorIndexingProperties;
 
-/// [`VkDescriptorSetVariableDescriptorCountAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetVariableDescriptorCountAllocateInfo.html)
+/// Struct [`VkDescriptorSetVariableDescriptorCountAllocateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetVariableDescriptorCountAllocateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12851,13 +12851,13 @@ unsafe impl Extends<DescriptorSetAllocateInfo>
     for DescriptorSetVariableDescriptorCountAllocateInfo
 {
 }
-/// [`VkDescriptorSetVariableDescriptorCountAllocateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetVariableDescriptorCountAllocateInfoEXT.html)
+/// Struct [`VkDescriptorSetVariableDescriptorCountAllocateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetVariableDescriptorCountAllocateInfoEXT.html)
 ///
 #[doc(alias = "VkDescriptorSetVariableDescriptorCountAllocateInfoEXT")]
 pub type DescriptorSetVariableDescriptorCountAllocateInfoEXT =
     DescriptorSetVariableDescriptorCountAllocateInfo;
 
-/// [`VkDescriptorSetVariableDescriptorCountLayoutSupport`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetVariableDescriptorCountLayoutSupport.html)
+/// Struct [`VkDescriptorSetVariableDescriptorCountLayoutSupport`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetVariableDescriptorCountLayoutSupport.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12911,13 +12911,13 @@ unsafe impl Extends<DescriptorSetLayoutSupport>
     for DescriptorSetVariableDescriptorCountLayoutSupport
 {
 }
-/// [`VkDescriptorSetVariableDescriptorCountLayoutSupportEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetVariableDescriptorCountLayoutSupportEXT.html)
+/// Struct [`VkDescriptorSetVariableDescriptorCountLayoutSupportEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetVariableDescriptorCountLayoutSupportEXT.html)
 ///
 #[doc(alias = "VkDescriptorSetVariableDescriptorCountLayoutSupportEXT")]
 pub type DescriptorSetVariableDescriptorCountLayoutSupportEXT =
     DescriptorSetVariableDescriptorCountLayoutSupport;
 
-/// [`VkPhysicalDeviceScalarBlockLayoutFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceScalarBlockLayoutFeatures.html)
+/// Struct [`VkPhysicalDeviceScalarBlockLayoutFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceScalarBlockLayoutFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -12968,12 +12968,12 @@ unsafe impl Extendable for PhysicalDeviceScalarBlockLayoutFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceScalarBlockLayoutFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceScalarBlockLayoutFeatures {}
-/// [`VkPhysicalDeviceScalarBlockLayoutFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceScalarBlockLayoutFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceScalarBlockLayoutFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceScalarBlockLayoutFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceScalarBlockLayoutFeaturesEXT")]
 pub type PhysicalDeviceScalarBlockLayoutFeaturesEXT = PhysicalDeviceScalarBlockLayoutFeatures;
 
-/// [`VkSamplerReductionModeCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerReductionModeCreateInfo.html)
+/// Struct [`VkSamplerReductionModeCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerReductionModeCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13021,12 +13021,12 @@ unsafe impl Extendable for SamplerReductionModeCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::SAMPLER_REDUCTION_MODE_CREATE_INFO;
 }
 unsafe impl Extends<SamplerCreateInfo> for SamplerReductionModeCreateInfo {}
-/// [`VkSamplerReductionModeCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerReductionModeCreateInfoEXT.html)
+/// Struct [`VkSamplerReductionModeCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerReductionModeCreateInfoEXT.html)
 ///
 #[doc(alias = "VkSamplerReductionModeCreateInfoEXT")]
 pub type SamplerReductionModeCreateInfoEXT = SamplerReductionModeCreateInfo;
 
-/// [`VkPhysicalDeviceSamplerFilterMinmaxProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSamplerFilterMinmaxProperties.html)
+/// Struct [`VkPhysicalDeviceSamplerFilterMinmaxProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSamplerFilterMinmaxProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13082,13 +13082,13 @@ unsafe impl Extendable for PhysicalDeviceSamplerFilterMinmaxProperties {
         StructureType::PHYSICAL_DEVICE_SAMPLER_FILTER_MINMAX_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceSamplerFilterMinmaxProperties {}
-/// [`VkPhysicalDeviceSamplerFilterMinmaxPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSamplerFilterMinmaxPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceSamplerFilterMinmaxPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSamplerFilterMinmaxPropertiesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceSamplerFilterMinmaxPropertiesEXT")]
 pub type PhysicalDeviceSamplerFilterMinmaxPropertiesEXT =
     PhysicalDeviceSamplerFilterMinmaxProperties;
 
-/// [`VkPhysicalDeviceUniformBufferStandardLayoutFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceUniformBufferStandardLayoutFeatures.html)
+/// Struct [`VkPhysicalDeviceUniformBufferStandardLayoutFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceUniformBufferStandardLayoutFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13139,13 +13139,13 @@ unsafe impl Extendable for PhysicalDeviceUniformBufferStandardLayoutFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceUniformBufferStandardLayoutFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceUniformBufferStandardLayoutFeatures {}
-/// [`VkPhysicalDeviceUniformBufferStandardLayoutFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceUniformBufferStandardLayoutFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceUniformBufferStandardLayoutFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceUniformBufferStandardLayoutFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceUniformBufferStandardLayoutFeaturesKHR")]
 pub type PhysicalDeviceUniformBufferStandardLayoutFeaturesKHR =
     PhysicalDeviceUniformBufferStandardLayoutFeatures;
 
-/// [`VkPhysicalDeviceShaderSubgroupExtendedTypesFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSubgroupExtendedTypesFeatures.html)
+/// Struct [`VkPhysicalDeviceShaderSubgroupExtendedTypesFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSubgroupExtendedTypesFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13196,13 +13196,13 @@ unsafe impl Extendable for PhysicalDeviceShaderSubgroupExtendedTypesFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderSubgroupExtendedTypesFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderSubgroupExtendedTypesFeatures {}
-/// [`VkPhysicalDeviceShaderSubgroupExtendedTypesFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSubgroupExtendedTypesFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderSubgroupExtendedTypesFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSubgroupExtendedTypesFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceShaderSubgroupExtendedTypesFeaturesKHR")]
 pub type PhysicalDeviceShaderSubgroupExtendedTypesFeaturesKHR =
     PhysicalDeviceShaderSubgroupExtendedTypesFeatures;
 
-/// [`VkAttachmentDescription2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescription2.html)
+/// Struct [`VkAttachmentDescription2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescription2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13281,12 +13281,12 @@ where
 unsafe impl Extendable for AttachmentDescription2 {
     const STRUCTURE_TYPE: StructureType = StructureType::ATTACHMENT_DESCRIPTION_2;
 }
-/// [`VkAttachmentDescription2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescription2KHR.html)
+/// Struct [`VkAttachmentDescription2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescription2KHR.html)
 ///
 #[doc(alias = "VkAttachmentDescription2KHR")]
 pub type AttachmentDescription2KHR = AttachmentDescription2;
 
-/// [`VkAttachmentReference2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentReference2.html)
+/// Struct [`VkAttachmentReference2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentReference2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13341,12 +13341,12 @@ where
 unsafe impl Extendable for AttachmentReference2 {
     const STRUCTURE_TYPE: StructureType = StructureType::ATTACHMENT_REFERENCE_2;
 }
-/// [`VkAttachmentReference2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentReference2KHR.html)
+/// Struct [`VkAttachmentReference2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentReference2KHR.html)
 ///
 #[doc(alias = "VkAttachmentReference2KHR")]
 pub type AttachmentReference2KHR = AttachmentReference2;
 
-/// [`VkSubpassDescription2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDescription2.html)
+/// Struct [`VkSubpassDescription2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDescription2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13437,12 +13437,12 @@ where
 unsafe impl Extendable for SubpassDescription2 {
     const STRUCTURE_TYPE: StructureType = StructureType::SUBPASS_DESCRIPTION_2;
 }
-/// [`VkSubpassDescription2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDescription2KHR.html)
+/// Struct [`VkSubpassDescription2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDescription2KHR.html)
 ///
 #[doc(alias = "VkSubpassDescription2KHR")]
 pub type SubpassDescription2KHR = SubpassDescription2;
 
-/// [`VkSubpassDependency2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDependency2.html)
+/// Struct [`VkSubpassDependency2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDependency2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13520,12 +13520,12 @@ where
 unsafe impl Extendable for SubpassDependency2 {
     const STRUCTURE_TYPE: StructureType = StructureType::SUBPASS_DEPENDENCY_2;
 }
-/// [`VkSubpassDependency2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDependency2KHR.html)
+/// Struct [`VkSubpassDependency2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDependency2KHR.html)
 ///
 #[doc(alias = "VkSubpassDependency2KHR")]
 pub type SubpassDependency2KHR = SubpassDependency2;
 
-/// [`VkSubpassBeginInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassBeginInfo.html)
+/// Struct [`VkSubpassBeginInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassBeginInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13570,12 +13570,12 @@ where
 unsafe impl Extendable for SubpassBeginInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::SUBPASS_BEGIN_INFO;
 }
-/// [`VkSubpassBeginInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassBeginInfoKHR.html)
+/// Struct [`VkSubpassBeginInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassBeginInfoKHR.html)
 ///
 #[doc(alias = "VkSubpassBeginInfoKHR")]
 pub type SubpassBeginInfoKHR = SubpassBeginInfo;
 
-/// [`VkSubpassEndInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassEndInfo.html)
+/// Struct [`VkSubpassEndInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassEndInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13617,12 +13617,12 @@ where
 unsafe impl Extendable for SubpassEndInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::SUBPASS_END_INFO;
 }
-/// [`VkSubpassEndInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassEndInfoKHR.html)
+/// Struct [`VkSubpassEndInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassEndInfoKHR.html)
 ///
 #[doc(alias = "VkSubpassEndInfoKHR")]
 pub type SubpassEndInfoKHR = SubpassEndInfo;
 
-/// [`VkRenderPassCreateInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreateInfo2.html)
+/// Struct [`VkRenderPassCreateInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreateInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13706,12 +13706,12 @@ where
 unsafe impl Extendable for RenderPassCreateInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::RENDER_PASS_CREATE_INFO_2;
 }
-/// [`VkRenderPassCreateInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreateInfo2KHR.html)
+/// Struct [`VkRenderPassCreateInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreateInfo2KHR.html)
 ///
 #[doc(alias = "VkRenderPassCreateInfo2KHR")]
 pub type RenderPassCreateInfo2KHR = RenderPassCreateInfo2;
 
-/// [`VkSubpassDescriptionDepthStencilResolve`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDescriptionDepthStencilResolve.html)
+/// Struct [`VkSubpassDescriptionDepthStencilResolve`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDescriptionDepthStencilResolve.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13769,12 +13769,12 @@ unsafe impl Extendable for SubpassDescriptionDepthStencilResolve {
     const STRUCTURE_TYPE: StructureType = StructureType::SUBPASS_DESCRIPTION_DEPTH_STENCIL_RESOLVE;
 }
 unsafe impl Extends<SubpassDescription2> for SubpassDescriptionDepthStencilResolve {}
-/// [`VkSubpassDescriptionDepthStencilResolveKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDescriptionDepthStencilResolveKHR.html)
+/// Struct [`VkSubpassDescriptionDepthStencilResolveKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDescriptionDepthStencilResolveKHR.html)
 ///
 #[doc(alias = "VkSubpassDescriptionDepthStencilResolveKHR")]
 pub type SubpassDescriptionDepthStencilResolveKHR = SubpassDescriptionDepthStencilResolve;
 
-/// [`VkPhysicalDeviceDepthStencilResolveProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthStencilResolveProperties.html)
+/// Struct [`VkPhysicalDeviceDepthStencilResolveProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthStencilResolveProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13835,13 +13835,13 @@ unsafe impl Extendable for PhysicalDeviceDepthStencilResolveProperties {
         StructureType::PHYSICAL_DEVICE_DEPTH_STENCIL_RESOLVE_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceDepthStencilResolveProperties {}
-/// [`VkPhysicalDeviceDepthStencilResolvePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthStencilResolvePropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceDepthStencilResolvePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthStencilResolvePropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceDepthStencilResolvePropertiesKHR")]
 pub type PhysicalDeviceDepthStencilResolvePropertiesKHR =
     PhysicalDeviceDepthStencilResolveProperties;
 
-/// [`VkImageStencilUsageCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageStencilUsageCreateInfo.html)
+/// Struct [`VkImageStencilUsageCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageStencilUsageCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13891,12 +13891,12 @@ unsafe impl Extendable for ImageStencilUsageCreateInfo {
 }
 unsafe impl Extends<ImageCreateInfo> for ImageStencilUsageCreateInfo {}
 unsafe impl Extends<PhysicalDeviceImageFormatInfo2> for ImageStencilUsageCreateInfo {}
-/// [`VkImageStencilUsageCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageStencilUsageCreateInfoEXT.html)
+/// Struct [`VkImageStencilUsageCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageStencilUsageCreateInfoEXT.html)
 ///
 #[doc(alias = "VkImageStencilUsageCreateInfoEXT")]
 pub type ImageStencilUsageCreateInfoEXT = ImageStencilUsageCreateInfo;
 
-/// [`VkPhysicalDeviceImagelessFramebufferFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImagelessFramebufferFeatures.html)
+/// Struct [`VkPhysicalDeviceImagelessFramebufferFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImagelessFramebufferFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -13947,12 +13947,12 @@ unsafe impl Extendable for PhysicalDeviceImagelessFramebufferFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceImagelessFramebufferFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImagelessFramebufferFeatures {}
-/// [`VkPhysicalDeviceImagelessFramebufferFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImagelessFramebufferFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceImagelessFramebufferFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImagelessFramebufferFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceImagelessFramebufferFeaturesKHR")]
 pub type PhysicalDeviceImagelessFramebufferFeaturesKHR = PhysicalDeviceImagelessFramebufferFeatures;
 
-/// [`VkFramebufferAttachmentImageInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferAttachmentImageInfo.html)
+/// Struct [`VkFramebufferAttachmentImageInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferAttachmentImageInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14023,12 +14023,12 @@ where
 unsafe impl Extendable for FramebufferAttachmentImageInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::FRAMEBUFFER_ATTACHMENT_IMAGE_INFO;
 }
-/// [`VkFramebufferAttachmentImageInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferAttachmentImageInfoKHR.html)
+/// Struct [`VkFramebufferAttachmentImageInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferAttachmentImageInfoKHR.html)
 ///
 #[doc(alias = "VkFramebufferAttachmentImageInfoKHR")]
 pub type FramebufferAttachmentImageInfoKHR = FramebufferAttachmentImageInfo;
 
-/// [`VkRenderPassAttachmentBeginInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassAttachmentBeginInfo.html)
+/// Struct [`VkRenderPassAttachmentBeginInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassAttachmentBeginInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14081,12 +14081,12 @@ unsafe impl Extendable for RenderPassAttachmentBeginInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::RENDER_PASS_ATTACHMENT_BEGIN_INFO;
 }
 unsafe impl Extends<RenderPassBeginInfo> for RenderPassAttachmentBeginInfo {}
-/// [`VkRenderPassAttachmentBeginInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassAttachmentBeginInfoKHR.html)
+/// Struct [`VkRenderPassAttachmentBeginInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassAttachmentBeginInfoKHR.html)
 ///
 #[doc(alias = "VkRenderPassAttachmentBeginInfoKHR")]
 pub type RenderPassAttachmentBeginInfoKHR = RenderPassAttachmentBeginInfo;
 
-/// [`VkFramebufferAttachmentsCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferAttachmentsCreateInfo.html)
+/// Struct [`VkFramebufferAttachmentsCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferAttachmentsCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14139,12 +14139,12 @@ unsafe impl Extendable for FramebufferAttachmentsCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::FRAMEBUFFER_ATTACHMENTS_CREATE_INFO;
 }
 unsafe impl Extends<FramebufferCreateInfo> for FramebufferAttachmentsCreateInfo {}
-/// [`VkFramebufferAttachmentsCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferAttachmentsCreateInfoKHR.html)
+/// Struct [`VkFramebufferAttachmentsCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferAttachmentsCreateInfoKHR.html)
 ///
 #[doc(alias = "VkFramebufferAttachmentsCreateInfoKHR")]
 pub type FramebufferAttachmentsCreateInfoKHR = FramebufferAttachmentsCreateInfo;
 
-/// [`VkPhysicalDeviceSeparateDepthStencilLayoutsFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSeparateDepthStencilLayoutsFeatures.html)
+/// Struct [`VkPhysicalDeviceSeparateDepthStencilLayoutsFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSeparateDepthStencilLayoutsFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14195,13 +14195,13 @@ unsafe impl Extendable for PhysicalDeviceSeparateDepthStencilLayoutsFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceSeparateDepthStencilLayoutsFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceSeparateDepthStencilLayoutsFeatures {}
-/// [`VkPhysicalDeviceSeparateDepthStencilLayoutsFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSeparateDepthStencilLayoutsFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceSeparateDepthStencilLayoutsFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSeparateDepthStencilLayoutsFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceSeparateDepthStencilLayoutsFeaturesKHR")]
 pub type PhysicalDeviceSeparateDepthStencilLayoutsFeaturesKHR =
     PhysicalDeviceSeparateDepthStencilLayoutsFeatures;
 
-/// [`VkAttachmentReferenceStencilLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentReferenceStencilLayout.html)
+/// Struct [`VkAttachmentReferenceStencilLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentReferenceStencilLayout.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14249,12 +14249,12 @@ unsafe impl Extendable for AttachmentReferenceStencilLayout {
     const STRUCTURE_TYPE: StructureType = StructureType::ATTACHMENT_REFERENCE_STENCIL_LAYOUT;
 }
 unsafe impl Extends<AttachmentReference2> for AttachmentReferenceStencilLayout {}
-/// [`VkAttachmentReferenceStencilLayoutKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentReferenceStencilLayoutKHR.html)
+/// Struct [`VkAttachmentReferenceStencilLayoutKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentReferenceStencilLayoutKHR.html)
 ///
 #[doc(alias = "VkAttachmentReferenceStencilLayoutKHR")]
 pub type AttachmentReferenceStencilLayoutKHR = AttachmentReferenceStencilLayout;
 
-/// [`VkAttachmentDescriptionStencilLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescriptionStencilLayout.html)
+/// Struct [`VkAttachmentDescriptionStencilLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescriptionStencilLayout.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14305,12 +14305,12 @@ unsafe impl Extendable for AttachmentDescriptionStencilLayout {
     const STRUCTURE_TYPE: StructureType = StructureType::ATTACHMENT_DESCRIPTION_STENCIL_LAYOUT;
 }
 unsafe impl Extends<AttachmentDescription2> for AttachmentDescriptionStencilLayout {}
-/// [`VkAttachmentDescriptionStencilLayoutKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescriptionStencilLayoutKHR.html)
+/// Struct [`VkAttachmentDescriptionStencilLayoutKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescriptionStencilLayoutKHR.html)
 ///
 #[doc(alias = "VkAttachmentDescriptionStencilLayoutKHR")]
 pub type AttachmentDescriptionStencilLayoutKHR = AttachmentDescriptionStencilLayout;
 
-/// [`VkPhysicalDeviceVulkan13Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan13Features.html)
+/// Struct [`VkPhysicalDeviceVulkan13Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan13Features.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14404,7 +14404,7 @@ unsafe impl Extendable for PhysicalDeviceVulkan13Features {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVulkan13Features {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVulkan13Features {}
 
-/// [`VkPhysicalDeviceVulkan13Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan13Properties.html)
+/// Struct [`VkPhysicalDeviceVulkan13Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan13Properties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14590,7 +14590,7 @@ unsafe impl Extendable for PhysicalDeviceVulkan13Properties {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceVulkan13Properties {}
 
-/// [`VkPhysicalDeviceToolProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceToolProperties.html)
+/// Struct [`VkPhysicalDeviceToolProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceToolProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14654,12 +14654,12 @@ where
 unsafe impl Extendable for PhysicalDeviceToolProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_TOOL_PROPERTIES;
 }
-/// [`VkPhysicalDeviceToolPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceToolPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceToolPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceToolPropertiesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceToolPropertiesEXT")]
 pub type PhysicalDeviceToolPropertiesEXT = PhysicalDeviceToolProperties;
 
-/// [`VkPhysicalDevicePrivateDataFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrivateDataFeatures.html)
+/// Struct [`VkPhysicalDevicePrivateDataFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrivateDataFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14709,12 +14709,12 @@ unsafe impl Extendable for PhysicalDevicePrivateDataFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePrivateDataFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePrivateDataFeatures {}
-/// [`VkPhysicalDevicePrivateDataFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrivateDataFeaturesEXT.html)
+/// Struct [`VkPhysicalDevicePrivateDataFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrivateDataFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDevicePrivateDataFeaturesEXT")]
 pub type PhysicalDevicePrivateDataFeaturesEXT = PhysicalDevicePrivateDataFeatures;
 
-/// [`VkDevicePrivateDataCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDevicePrivateDataCreateInfo.html)
+/// Struct [`VkDevicePrivateDataCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDevicePrivateDataCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14763,12 +14763,12 @@ unsafe impl Extendable for DevicePrivateDataCreateInfo {
 }
 unsafe impl Extends<DeviceCreateInfo> for DevicePrivateDataCreateInfo {}
 unsafe impl Extends<DevicePrivateDataCreateInfo> for DevicePrivateDataCreateInfo {}
-/// [`VkDevicePrivateDataCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDevicePrivateDataCreateInfoEXT.html)
+/// Struct [`VkDevicePrivateDataCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDevicePrivateDataCreateInfoEXT.html)
 ///
 #[doc(alias = "VkDevicePrivateDataCreateInfoEXT")]
 pub type DevicePrivateDataCreateInfoEXT = DevicePrivateDataCreateInfo;
 
-/// [`VkPrivateDataSlotCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrivateDataSlotCreateInfo.html)
+/// Struct [`VkPrivateDataSlotCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrivateDataSlotCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14812,12 +14812,12 @@ where
 unsafe impl Extendable for PrivateDataSlotCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PRIVATE_DATA_SLOT_CREATE_INFO;
 }
-/// [`VkPrivateDataSlotCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrivateDataSlotCreateInfoEXT.html)
+/// Struct [`VkPrivateDataSlotCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrivateDataSlotCreateInfoEXT.html)
 ///
 #[doc(alias = "VkPrivateDataSlotCreateInfoEXT")]
 pub type PrivateDataSlotCreateInfoEXT = PrivateDataSlotCreateInfo;
 
-/// [`VkMemoryBarrier2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryBarrier2.html)
+/// Struct [`VkMemoryBarrier2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryBarrier2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14881,12 +14881,12 @@ unsafe impl Extendable for MemoryBarrier2 {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_BARRIER_2;
 }
 unsafe impl Extends<SubpassDependency2> for MemoryBarrier2 {}
-/// [`VkMemoryBarrier2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryBarrier2KHR.html)
+/// Struct [`VkMemoryBarrier2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryBarrier2KHR.html)
 ///
 #[doc(alias = "VkMemoryBarrier2KHR")]
 pub type MemoryBarrier2KHR = MemoryBarrier2;
 
-/// [`VkBufferMemoryBarrier2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferMemoryBarrier2.html)
+/// Struct [`VkBufferMemoryBarrier2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferMemoryBarrier2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14966,12 +14966,12 @@ where
 unsafe impl Extendable for BufferMemoryBarrier2 {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_MEMORY_BARRIER_2;
 }
-/// [`VkBufferMemoryBarrier2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferMemoryBarrier2KHR.html)
+/// Struct [`VkBufferMemoryBarrier2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferMemoryBarrier2KHR.html)
 ///
 #[doc(alias = "VkBufferMemoryBarrier2KHR")]
 pub type BufferMemoryBarrier2KHR = BufferMemoryBarrier2;
 
-/// [`VkImageMemoryBarrier2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageMemoryBarrier2.html)
+/// Struct [`VkImageMemoryBarrier2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageMemoryBarrier2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15056,12 +15056,12 @@ where
 unsafe impl Extendable for ImageMemoryBarrier2 {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_MEMORY_BARRIER_2;
 }
-/// [`VkImageMemoryBarrier2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageMemoryBarrier2KHR.html)
+/// Struct [`VkImageMemoryBarrier2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageMemoryBarrier2KHR.html)
 ///
 #[doc(alias = "VkImageMemoryBarrier2KHR")]
 pub type ImageMemoryBarrier2KHR = ImageMemoryBarrier2;
 
-/// [`VkDependencyInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDependencyInfo.html)
+/// Struct [`VkDependencyInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDependencyInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15136,12 +15136,12 @@ where
 unsafe impl Extendable for DependencyInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DEPENDENCY_INFO;
 }
-/// [`VkDependencyInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDependencyInfoKHR.html)
+/// Struct [`VkDependencyInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDependencyInfoKHR.html)
 ///
 #[doc(alias = "VkDependencyInfoKHR")]
 pub type DependencyInfoKHR = DependencyInfo;
 
-/// [`VkSemaphoreSubmitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreSubmitInfo.html)
+/// Struct [`VkSemaphoreSubmitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreSubmitInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15199,12 +15199,12 @@ where
 unsafe impl Extendable for SemaphoreSubmitInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::SEMAPHORE_SUBMIT_INFO;
 }
-/// [`VkSemaphoreSubmitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreSubmitInfoKHR.html)
+/// Struct [`VkSemaphoreSubmitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreSubmitInfoKHR.html)
 ///
 #[doc(alias = "VkSemaphoreSubmitInfoKHR")]
 pub type SemaphoreSubmitInfoKHR = SemaphoreSubmitInfo;
 
-/// [`VkCommandBufferSubmitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferSubmitInfo.html)
+/// Struct [`VkCommandBufferSubmitInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferSubmitInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15255,12 +15255,12 @@ where
 unsafe impl Extendable for CommandBufferSubmitInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::COMMAND_BUFFER_SUBMIT_INFO;
 }
-/// [`VkCommandBufferSubmitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferSubmitInfoKHR.html)
+/// Struct [`VkCommandBufferSubmitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferSubmitInfoKHR.html)
 ///
 #[doc(alias = "VkCommandBufferSubmitInfoKHR")]
 pub type CommandBufferSubmitInfoKHR = CommandBufferSubmitInfo;
 
-/// [`VkSubmitInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubmitInfo2.html)
+/// Struct [`VkSubmitInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubmitInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15337,12 +15337,12 @@ where
 unsafe impl Extendable for SubmitInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::SUBMIT_INFO_2;
 }
-/// [`VkSubmitInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubmitInfo2KHR.html)
+/// Struct [`VkSubmitInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubmitInfo2KHR.html)
 ///
 #[doc(alias = "VkSubmitInfo2KHR")]
 pub type SubmitInfo2KHR = SubmitInfo2;
 
-/// [`VkPhysicalDeviceSynchronization2Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSynchronization2Features.html)
+/// Struct [`VkPhysicalDeviceSynchronization2Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSynchronization2Features.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15392,12 +15392,12 @@ unsafe impl Extendable for PhysicalDeviceSynchronization2Features {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceSynchronization2Features {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceSynchronization2Features {}
-/// [`VkPhysicalDeviceSynchronization2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSynchronization2FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceSynchronization2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSynchronization2FeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceSynchronization2FeaturesKHR")]
 pub type PhysicalDeviceSynchronization2FeaturesKHR = PhysicalDeviceSynchronization2Features;
 
-/// [`VkBufferCopy2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCopy2.html)
+/// Struct [`VkBufferCopy2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCopy2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15448,12 +15448,12 @@ where
 unsafe impl Extendable for BufferCopy2 {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_COPY_2;
 }
-/// [`VkBufferCopy2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCopy2KHR.html)
+/// Struct [`VkBufferCopy2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCopy2KHR.html)
 ///
 #[doc(alias = "VkBufferCopy2KHR")]
 pub type BufferCopy2KHR = BufferCopy2;
 
-/// [`VkCopyBufferInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyBufferInfo2.html)
+/// Struct [`VkCopyBufferInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyBufferInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15509,12 +15509,12 @@ where
 unsafe impl Extendable for CopyBufferInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_BUFFER_INFO_2;
 }
-/// [`VkCopyBufferInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyBufferInfo2KHR.html)
+/// Struct [`VkCopyBufferInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyBufferInfo2KHR.html)
 ///
 #[doc(alias = "VkCopyBufferInfo2KHR")]
 pub type CopyBufferInfo2KHR = CopyBufferInfo2;
 
-/// [`VkImageCopy2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCopy2.html)
+/// Struct [`VkImageCopy2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCopy2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15573,12 +15573,12 @@ where
 unsafe impl Extendable for ImageCopy2 {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_COPY_2;
 }
-/// [`VkImageCopy2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCopy2KHR.html)
+/// Struct [`VkImageCopy2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCopy2KHR.html)
 ///
 #[doc(alias = "VkImageCopy2KHR")]
 pub type ImageCopy2KHR = ImageCopy2;
 
-/// [`VkCopyImageInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageInfo2.html)
+/// Struct [`VkCopyImageInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15641,12 +15641,12 @@ where
 unsafe impl Extendable for CopyImageInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_IMAGE_INFO_2;
 }
-/// [`VkCopyImageInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageInfo2KHR.html)
+/// Struct [`VkCopyImageInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageInfo2KHR.html)
 ///
 #[doc(alias = "VkCopyImageInfo2KHR")]
 pub type CopyImageInfo2KHR = CopyImageInfo2;
 
-/// [`VkBufferImageCopy2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferImageCopy2.html)
+/// Struct [`VkBufferImageCopy2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferImageCopy2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15712,12 +15712,12 @@ where
 unsafe impl Extendable for BufferImageCopy2 {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_IMAGE_COPY_2;
 }
-/// [`VkBufferImageCopy2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferImageCopy2KHR.html)
+/// Struct [`VkBufferImageCopy2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferImageCopy2KHR.html)
 ///
 #[doc(alias = "VkBufferImageCopy2KHR")]
 pub type BufferImageCopy2KHR = BufferImageCopy2;
 
-/// [`VkCopyBufferToImageInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyBufferToImageInfo2.html)
+/// Struct [`VkCopyBufferToImageInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyBufferToImageInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15778,12 +15778,12 @@ where
 unsafe impl Extendable for CopyBufferToImageInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_BUFFER_TO_IMAGE_INFO_2;
 }
-/// [`VkCopyBufferToImageInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyBufferToImageInfo2KHR.html)
+/// Struct [`VkCopyBufferToImageInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyBufferToImageInfo2KHR.html)
 ///
 #[doc(alias = "VkCopyBufferToImageInfo2KHR")]
 pub type CopyBufferToImageInfo2KHR = CopyBufferToImageInfo2;
 
-/// [`VkCopyImageToBufferInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageToBufferInfo2.html)
+/// Struct [`VkCopyImageToBufferInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageToBufferInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15844,12 +15844,12 @@ where
 unsafe impl Extendable for CopyImageToBufferInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_IMAGE_TO_BUFFER_INFO_2;
 }
-/// [`VkCopyImageToBufferInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageToBufferInfo2KHR.html)
+/// Struct [`VkCopyImageToBufferInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageToBufferInfo2KHR.html)
 ///
 #[doc(alias = "VkCopyImageToBufferInfo2KHR")]
 pub type CopyImageToBufferInfo2KHR = CopyImageToBufferInfo2;
 
-/// [`VkPhysicalDeviceTextureCompressionASTCHDRFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTextureCompressionASTCHDRFeatures.html)
+/// Struct [`VkPhysicalDeviceTextureCompressionASTCHDRFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTextureCompressionASTCHDRFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15900,13 +15900,13 @@ unsafe impl Extendable for PhysicalDeviceTextureCompressionASTCHDRFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceTextureCompressionASTCHDRFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceTextureCompressionASTCHDRFeatures {}
-/// [`VkPhysicalDeviceTextureCompressionASTCHDRFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTextureCompressionASTCHDRFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceTextureCompressionASTCHDRFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTextureCompressionASTCHDRFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceTextureCompressionASTCHDRFeaturesEXT")]
 pub type PhysicalDeviceTextureCompressionASTCHDRFeaturesEXT =
     PhysicalDeviceTextureCompressionASTCHDRFeatures;
 
-/// [`VkFormatProperties3`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties3.html)
+/// Struct [`VkFormatProperties3`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties3.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15965,12 +15965,12 @@ unsafe impl Extendable for FormatProperties3 {
     const STRUCTURE_TYPE: StructureType = StructureType::FORMAT_PROPERTIES_3;
 }
 unsafe impl Extends<FormatProperties2> for FormatProperties3 {}
-/// [`VkFormatProperties3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties3KHR.html)
+/// Struct [`VkFormatProperties3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties3KHR.html)
 ///
 #[doc(alias = "VkFormatProperties3KHR")]
 pub type FormatProperties3KHR = FormatProperties3;
 
-/// [`VkPhysicalDeviceMaintenance4Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance4Features.html)
+/// Struct [`VkPhysicalDeviceMaintenance4Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance4Features.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16020,12 +16020,12 @@ unsafe impl Extendable for PhysicalDeviceMaintenance4Features {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMaintenance4Features {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance4Features {}
-/// [`VkPhysicalDeviceMaintenance4FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance4FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance4FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance4FeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMaintenance4FeaturesKHR")]
 pub type PhysicalDeviceMaintenance4FeaturesKHR = PhysicalDeviceMaintenance4Features;
 
-/// [`VkPhysicalDeviceMaintenance4Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance4Properties.html)
+/// Struct [`VkPhysicalDeviceMaintenance4Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance4Properties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16075,12 +16075,12 @@ unsafe impl Extendable for PhysicalDeviceMaintenance4Properties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_MAINTENANCE_4_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMaintenance4Properties {}
-/// [`VkPhysicalDeviceMaintenance4PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance4PropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance4PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance4PropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMaintenance4PropertiesKHR")]
 pub type PhysicalDeviceMaintenance4PropertiesKHR = PhysicalDeviceMaintenance4Properties;
 
-/// [`VkDeviceBufferMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceBufferMemoryRequirements.html)
+/// Struct [`VkDeviceBufferMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceBufferMemoryRequirements.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16125,12 +16125,12 @@ where
 unsafe impl Extendable for DeviceBufferMemoryRequirements {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_BUFFER_MEMORY_REQUIREMENTS;
 }
-/// [`VkDeviceBufferMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceBufferMemoryRequirementsKHR.html)
+/// Struct [`VkDeviceBufferMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceBufferMemoryRequirementsKHR.html)
 ///
 #[doc(alias = "VkDeviceBufferMemoryRequirementsKHR")]
 pub type DeviceBufferMemoryRequirementsKHR = DeviceBufferMemoryRequirements;
 
-/// [`VkDeviceImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceImageMemoryRequirements.html)
+/// Struct [`VkDeviceImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceImageMemoryRequirements.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16180,12 +16180,12 @@ where
 unsafe impl Extendable for DeviceImageMemoryRequirements {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_IMAGE_MEMORY_REQUIREMENTS;
 }
-/// [`VkDeviceImageMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceImageMemoryRequirementsKHR.html)
+/// Struct [`VkDeviceImageMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceImageMemoryRequirementsKHR.html)
 ///
 #[doc(alias = "VkDeviceImageMemoryRequirementsKHR")]
 pub type DeviceImageMemoryRequirementsKHR = DeviceImageMemoryRequirements;
 
-/// [`VkPipelineCreationFeedback`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreationFeedback.html)
+/// Struct [`VkPipelineCreationFeedback`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreationFeedback.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16223,12 +16223,12 @@ where
         self.flags == other.flags && self.duration == other.duration
     }
 }
-/// [`VkPipelineCreationFeedbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreationFeedbackEXT.html)
+/// Struct [`VkPipelineCreationFeedbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreationFeedbackEXT.html)
 ///
 #[doc(alias = "VkPipelineCreationFeedbackEXT")]
 pub type PipelineCreationFeedbackEXT = PipelineCreationFeedback;
 
-/// [`VkPipelineCreationFeedbackCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreationFeedbackCreateInfo.html)
+/// Struct [`VkPipelineCreationFeedbackCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreationFeedbackCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16297,12 +16297,12 @@ unsafe impl Extends<RayTracingPipelineCreateInfoNV> for PipelineCreationFeedback
 unsafe impl Extends<RayTracingPipelineCreateInfoKHR> for PipelineCreationFeedbackCreateInfo {}
 unsafe impl Extends<ExecutionGraphPipelineCreateInfoAMDX> for PipelineCreationFeedbackCreateInfo {}
 unsafe impl Extends<DataGraphPipelineCreateInfoARM> for PipelineCreationFeedbackCreateInfo {}
-/// [`VkPipelineCreationFeedbackCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreationFeedbackCreateInfoEXT.html)
+/// Struct [`VkPipelineCreationFeedbackCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreationFeedbackCreateInfoEXT.html)
 ///
 #[doc(alias = "VkPipelineCreationFeedbackCreateInfoEXT")]
 pub type PipelineCreationFeedbackCreateInfoEXT = PipelineCreationFeedbackCreateInfo;
 
-/// [`VkPhysicalDeviceShaderTerminateInvocationFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderTerminateInvocationFeatures.html)
+/// Struct [`VkPhysicalDeviceShaderTerminateInvocationFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderTerminateInvocationFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16353,13 +16353,13 @@ unsafe impl Extendable for PhysicalDeviceShaderTerminateInvocationFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderTerminateInvocationFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderTerminateInvocationFeatures {}
-/// [`VkPhysicalDeviceShaderTerminateInvocationFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderTerminateInvocationFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderTerminateInvocationFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderTerminateInvocationFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceShaderTerminateInvocationFeaturesKHR")]
 pub type PhysicalDeviceShaderTerminateInvocationFeaturesKHR =
     PhysicalDeviceShaderTerminateInvocationFeatures;
 
-/// [`VkPhysicalDeviceShaderDemoteToHelperInvocationFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderDemoteToHelperInvocationFeatures.html)
+/// Struct [`VkPhysicalDeviceShaderDemoteToHelperInvocationFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderDemoteToHelperInvocationFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16413,13 +16413,13 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 {
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderDemoteToHelperInvocationFeatures {}
-/// [`VkPhysicalDeviceShaderDemoteToHelperInvocationFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderDemoteToHelperInvocationFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderDemoteToHelperInvocationFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderDemoteToHelperInvocationFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceShaderDemoteToHelperInvocationFeaturesEXT")]
 pub type PhysicalDeviceShaderDemoteToHelperInvocationFeaturesEXT =
     PhysicalDeviceShaderDemoteToHelperInvocationFeatures;
 
-/// [`VkPhysicalDevicePipelineCreationCacheControlFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineCreationCacheControlFeatures.html)
+/// Struct [`VkPhysicalDevicePipelineCreationCacheControlFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineCreationCacheControlFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16473,13 +16473,13 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 {
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePipelineCreationCacheControlFeatures {}
-/// [`VkPhysicalDevicePipelineCreationCacheControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineCreationCacheControlFeaturesEXT.html)
+/// Struct [`VkPhysicalDevicePipelineCreationCacheControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineCreationCacheControlFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDevicePipelineCreationCacheControlFeaturesEXT")]
 pub type PhysicalDevicePipelineCreationCacheControlFeaturesEXT =
     PhysicalDevicePipelineCreationCacheControlFeatures;
 
-/// [`VkPhysicalDeviceZeroInitializeWorkgroupMemoryFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceZeroInitializeWorkgroupMemoryFeatures.html)
+/// Struct [`VkPhysicalDeviceZeroInitializeWorkgroupMemoryFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceZeroInitializeWorkgroupMemoryFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16534,13 +16534,13 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 {
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceZeroInitializeWorkgroupMemoryFeatures {}
-/// [`VkPhysicalDeviceZeroInitializeWorkgroupMemoryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceZeroInitializeWorkgroupMemoryFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceZeroInitializeWorkgroupMemoryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceZeroInitializeWorkgroupMemoryFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceZeroInitializeWorkgroupMemoryFeaturesKHR")]
 pub type PhysicalDeviceZeroInitializeWorkgroupMemoryFeaturesKHR =
     PhysicalDeviceZeroInitializeWorkgroupMemoryFeatures;
 
-/// [`VkPhysicalDeviceImageRobustnessFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageRobustnessFeatures.html)
+/// Struct [`VkPhysicalDeviceImageRobustnessFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageRobustnessFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16590,12 +16590,12 @@ unsafe impl Extendable for PhysicalDeviceImageRobustnessFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceImageRobustnessFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImageRobustnessFeatures {}
-/// [`VkPhysicalDeviceImageRobustnessFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageRobustnessFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceImageRobustnessFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageRobustnessFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceImageRobustnessFeaturesEXT")]
 pub type PhysicalDeviceImageRobustnessFeaturesEXT = PhysicalDeviceImageRobustnessFeatures;
 
-/// [`VkPhysicalDeviceSubgroupSizeControlFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubgroupSizeControlFeatures.html)
+/// Struct [`VkPhysicalDeviceSubgroupSizeControlFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubgroupSizeControlFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16649,12 +16649,12 @@ unsafe impl Extendable for PhysicalDeviceSubgroupSizeControlFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceSubgroupSizeControlFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceSubgroupSizeControlFeatures {}
-/// [`VkPhysicalDeviceSubgroupSizeControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubgroupSizeControlFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceSubgroupSizeControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubgroupSizeControlFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceSubgroupSizeControlFeaturesEXT")]
 pub type PhysicalDeviceSubgroupSizeControlFeaturesEXT = PhysicalDeviceSubgroupSizeControlFeatures;
 
-/// [`VkPhysicalDeviceSubgroupSizeControlProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubgroupSizeControlProperties.html)
+/// Struct [`VkPhysicalDeviceSubgroupSizeControlProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubgroupSizeControlProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16715,13 +16715,13 @@ unsafe impl Extendable for PhysicalDeviceSubgroupSizeControlProperties {
         StructureType::PHYSICAL_DEVICE_SUBGROUP_SIZE_CONTROL_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceSubgroupSizeControlProperties {}
-/// [`VkPhysicalDeviceSubgroupSizeControlPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubgroupSizeControlPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceSubgroupSizeControlPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubgroupSizeControlPropertiesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceSubgroupSizeControlPropertiesEXT")]
 pub type PhysicalDeviceSubgroupSizeControlPropertiesEXT =
     PhysicalDeviceSubgroupSizeControlProperties;
 
-/// [`VkPipelineShaderStageRequiredSubgroupSizeCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageRequiredSubgroupSizeCreateInfo.html)
+/// Struct [`VkPipelineShaderStageRequiredSubgroupSizeCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageRequiredSubgroupSizeCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16776,18 +16776,18 @@ unsafe impl Extends<PipelineShaderStageCreateInfo>
 {
 }
 unsafe impl Extends<ShaderCreateInfoEXT> for PipelineShaderStageRequiredSubgroupSizeCreateInfo {}
-/// [`VkPipelineShaderStageRequiredSubgroupSizeCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageRequiredSubgroupSizeCreateInfoEXT.html)
+/// Struct [`VkPipelineShaderStageRequiredSubgroupSizeCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageRequiredSubgroupSizeCreateInfoEXT.html)
 ///
 #[doc(alias = "VkPipelineShaderStageRequiredSubgroupSizeCreateInfoEXT")]
 pub type PipelineShaderStageRequiredSubgroupSizeCreateInfoEXT =
     PipelineShaderStageRequiredSubgroupSizeCreateInfo;
-/// [`VkShaderRequiredSubgroupSizeCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderRequiredSubgroupSizeCreateInfoEXT.html)
+/// Struct [`VkShaderRequiredSubgroupSizeCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderRequiredSubgroupSizeCreateInfoEXT.html)
 ///
 #[doc(alias = "VkShaderRequiredSubgroupSizeCreateInfoEXT")]
 pub type ShaderRequiredSubgroupSizeCreateInfoEXT =
     PipelineShaderStageRequiredSubgroupSizeCreateInfo;
 
-/// [`VkPhysicalDeviceInlineUniformBlockFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInlineUniformBlockFeatures.html)
+/// Struct [`VkPhysicalDeviceInlineUniformBlockFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInlineUniformBlockFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16842,12 +16842,12 @@ unsafe impl Extendable for PhysicalDeviceInlineUniformBlockFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceInlineUniformBlockFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceInlineUniformBlockFeatures {}
-/// [`VkPhysicalDeviceInlineUniformBlockFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInlineUniformBlockFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceInlineUniformBlockFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInlineUniformBlockFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceInlineUniformBlockFeaturesEXT")]
 pub type PhysicalDeviceInlineUniformBlockFeaturesEXT = PhysicalDeviceInlineUniformBlockFeatures;
 
-/// [`VkPhysicalDeviceInlineUniformBlockProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInlineUniformBlockProperties.html)
+/// Struct [`VkPhysicalDeviceInlineUniformBlockProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInlineUniformBlockProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16914,12 +16914,12 @@ unsafe impl Extendable for PhysicalDeviceInlineUniformBlockProperties {
         StructureType::PHYSICAL_DEVICE_INLINE_UNIFORM_BLOCK_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceInlineUniformBlockProperties {}
-/// [`VkPhysicalDeviceInlineUniformBlockPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInlineUniformBlockPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceInlineUniformBlockPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInlineUniformBlockPropertiesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceInlineUniformBlockPropertiesEXT")]
 pub type PhysicalDeviceInlineUniformBlockPropertiesEXT = PhysicalDeviceInlineUniformBlockProperties;
 
-/// [`VkWriteDescriptorSetInlineUniformBlock`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSetInlineUniformBlock.html)
+/// Struct [`VkWriteDescriptorSetInlineUniformBlock`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSetInlineUniformBlock.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -16970,12 +16970,12 @@ unsafe impl Extendable for WriteDescriptorSetInlineUniformBlock {
     const STRUCTURE_TYPE: StructureType = StructureType::WRITE_DESCRIPTOR_SET_INLINE_UNIFORM_BLOCK;
 }
 unsafe impl Extends<WriteDescriptorSet> for WriteDescriptorSetInlineUniformBlock {}
-/// [`VkWriteDescriptorSetInlineUniformBlockEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSetInlineUniformBlockEXT.html)
+/// Struct [`VkWriteDescriptorSetInlineUniformBlockEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSetInlineUniformBlockEXT.html)
 ///
 #[doc(alias = "VkWriteDescriptorSetInlineUniformBlockEXT")]
 pub type WriteDescriptorSetInlineUniformBlockEXT = WriteDescriptorSetInlineUniformBlock;
 
-/// [`VkDescriptorPoolInlineUniformBlockCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPoolInlineUniformBlockCreateInfo.html)
+/// Struct [`VkDescriptorPoolInlineUniformBlockCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPoolInlineUniformBlockCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17024,12 +17024,12 @@ unsafe impl Extendable for DescriptorPoolInlineUniformBlockCreateInfo {
         StructureType::DESCRIPTOR_POOL_INLINE_UNIFORM_BLOCK_CREATE_INFO;
 }
 unsafe impl Extends<DescriptorPoolCreateInfo> for DescriptorPoolInlineUniformBlockCreateInfo {}
-/// [`VkDescriptorPoolInlineUniformBlockCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPoolInlineUniformBlockCreateInfoEXT.html)
+/// Struct [`VkDescriptorPoolInlineUniformBlockCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPoolInlineUniformBlockCreateInfoEXT.html)
 ///
 #[doc(alias = "VkDescriptorPoolInlineUniformBlockCreateInfoEXT")]
 pub type DescriptorPoolInlineUniformBlockCreateInfoEXT = DescriptorPoolInlineUniformBlockCreateInfo;
 
-/// [`VkPhysicalDeviceShaderIntegerDotProductFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderIntegerDotProductFeatures.html)
+/// Struct [`VkPhysicalDeviceShaderIntegerDotProductFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderIntegerDotProductFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17080,13 +17080,13 @@ unsafe impl Extendable for PhysicalDeviceShaderIntegerDotProductFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderIntegerDotProductFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderIntegerDotProductFeatures {}
-/// [`VkPhysicalDeviceShaderIntegerDotProductFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderIntegerDotProductFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderIntegerDotProductFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderIntegerDotProductFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceShaderIntegerDotProductFeaturesKHR")]
 pub type PhysicalDeviceShaderIntegerDotProductFeaturesKHR =
     PhysicalDeviceShaderIntegerDotProductFeatures;
 
-/// [`VkPhysicalDeviceShaderIntegerDotProductProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderIntegerDotProductProperties.html)
+/// Struct [`VkPhysicalDeviceShaderIntegerDotProductProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderIntegerDotProductProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17225,13 +17225,13 @@ unsafe impl Extendable for PhysicalDeviceShaderIntegerDotProductProperties {
         StructureType::PHYSICAL_DEVICE_SHADER_INTEGER_DOT_PRODUCT_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderIntegerDotProductProperties {}
-/// [`VkPhysicalDeviceShaderIntegerDotProductPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderIntegerDotProductPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderIntegerDotProductPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderIntegerDotProductPropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceShaderIntegerDotProductPropertiesKHR")]
 pub type PhysicalDeviceShaderIntegerDotProductPropertiesKHR =
     PhysicalDeviceShaderIntegerDotProductProperties;
 
-/// [`VkPhysicalDeviceTexelBufferAlignmentProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTexelBufferAlignmentProperties.html)
+/// Struct [`VkPhysicalDeviceTexelBufferAlignmentProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTexelBufferAlignmentProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17296,13 +17296,13 @@ unsafe impl Extendable for PhysicalDeviceTexelBufferAlignmentProperties {
         StructureType::PHYSICAL_DEVICE_TEXEL_BUFFER_ALIGNMENT_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceTexelBufferAlignmentProperties {}
-/// [`VkPhysicalDeviceTexelBufferAlignmentPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTexelBufferAlignmentPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceTexelBufferAlignmentPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTexelBufferAlignmentPropertiesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceTexelBufferAlignmentPropertiesEXT")]
 pub type PhysicalDeviceTexelBufferAlignmentPropertiesEXT =
     PhysicalDeviceTexelBufferAlignmentProperties;
 
-/// [`VkImageBlit2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageBlit2.html)
+/// Struct [`VkImageBlit2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageBlit2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17359,12 +17359,12 @@ where
 unsafe impl Extendable for ImageBlit2 {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_BLIT_2;
 }
-/// [`VkImageBlit2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageBlit2KHR.html)
+/// Struct [`VkImageBlit2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageBlit2KHR.html)
 ///
 #[doc(alias = "VkImageBlit2KHR")]
 pub type ImageBlit2KHR = ImageBlit2;
 
-/// [`VkBlitImageInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlitImageInfo2.html)
+/// Struct [`VkBlitImageInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlitImageInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17433,12 +17433,12 @@ where
 unsafe impl Extendable for BlitImageInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::BLIT_IMAGE_INFO_2;
 }
-/// [`VkBlitImageInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlitImageInfo2KHR.html)
+/// Struct [`VkBlitImageInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlitImageInfo2KHR.html)
 ///
 #[doc(alias = "VkBlitImageInfo2KHR")]
 pub type BlitImageInfo2KHR = BlitImageInfo2;
 
-/// [`VkImageResolve2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageResolve2.html)
+/// Struct [`VkImageResolve2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageResolve2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17497,12 +17497,12 @@ where
 unsafe impl Extendable for ImageResolve2 {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_RESOLVE_2;
 }
-/// [`VkImageResolve2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageResolve2KHR.html)
+/// Struct [`VkImageResolve2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageResolve2KHR.html)
 ///
 #[doc(alias = "VkImageResolve2KHR")]
 pub type ImageResolve2KHR = ImageResolve2;
 
-/// [`VkResolveImageInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResolveImageInfo2.html)
+/// Struct [`VkResolveImageInfo2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResolveImageInfo2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17567,12 +17567,12 @@ where
 unsafe impl Extendable for ResolveImageInfo2 {
     const STRUCTURE_TYPE: StructureType = StructureType::RESOLVE_IMAGE_INFO_2;
 }
-/// [`VkResolveImageInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResolveImageInfo2KHR.html)
+/// Struct [`VkResolveImageInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResolveImageInfo2KHR.html)
 ///
 #[doc(alias = "VkResolveImageInfo2KHR")]
 pub type ResolveImageInfo2KHR = ResolveImageInfo2;
 
-/// [`VkRenderingAttachmentInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAttachmentInfo.html)
+/// Struct [`VkRenderingAttachmentInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAttachmentInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17649,12 +17649,12 @@ where
 unsafe impl Extendable for RenderingAttachmentInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::RENDERING_ATTACHMENT_INFO;
 }
-/// [`VkRenderingAttachmentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAttachmentInfoKHR.html)
+/// Struct [`VkRenderingAttachmentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAttachmentInfoKHR.html)
 ///
 #[doc(alias = "VkRenderingAttachmentInfoKHR")]
 pub type RenderingAttachmentInfoKHR = RenderingAttachmentInfo;
 
-/// [`VkRenderingInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingInfo.html)
+/// Struct [`VkRenderingInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17739,12 +17739,12 @@ where
 unsafe impl Extendable for RenderingInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::RENDERING_INFO;
 }
-/// [`VkRenderingInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingInfoKHR.html)
+/// Struct [`VkRenderingInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingInfoKHR.html)
 ///
 #[doc(alias = "VkRenderingInfoKHR")]
 pub type RenderingInfoKHR = RenderingInfo;
 
-/// [`VkPipelineRenderingCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRenderingCreateInfo.html)
+/// Struct [`VkPipelineRenderingCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRenderingCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17807,12 +17807,12 @@ unsafe impl Extendable for PipelineRenderingCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_RENDERING_CREATE_INFO;
 }
 unsafe impl Extends<GraphicsPipelineCreateInfo> for PipelineRenderingCreateInfo {}
-/// [`VkPipelineRenderingCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRenderingCreateInfoKHR.html)
+/// Struct [`VkPipelineRenderingCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRenderingCreateInfoKHR.html)
 ///
 #[doc(alias = "VkPipelineRenderingCreateInfoKHR")]
 pub type PipelineRenderingCreateInfoKHR = PipelineRenderingCreateInfo;
 
-/// [`VkPhysicalDeviceDynamicRenderingFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDynamicRenderingFeatures.html)
+/// Struct [`VkPhysicalDeviceDynamicRenderingFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDynamicRenderingFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17862,12 +17862,12 @@ unsafe impl Extendable for PhysicalDeviceDynamicRenderingFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDynamicRenderingFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDynamicRenderingFeatures {}
-/// [`VkPhysicalDeviceDynamicRenderingFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDynamicRenderingFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceDynamicRenderingFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDynamicRenderingFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceDynamicRenderingFeaturesKHR")]
 pub type PhysicalDeviceDynamicRenderingFeaturesKHR = PhysicalDeviceDynamicRenderingFeatures;
 
-/// [`VkCommandBufferInheritanceRenderingInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceRenderingInfo.html)
+/// Struct [`VkCommandBufferInheritanceRenderingInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceRenderingInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -17940,12 +17940,12 @@ unsafe impl Extendable for CommandBufferInheritanceRenderingInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::COMMAND_BUFFER_INHERITANCE_RENDERING_INFO;
 }
 unsafe impl Extends<CommandBufferInheritanceInfo> for CommandBufferInheritanceRenderingInfo {}
-/// [`VkCommandBufferInheritanceRenderingInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceRenderingInfoKHR.html)
+/// Struct [`VkCommandBufferInheritanceRenderingInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceRenderingInfoKHR.html)
 ///
 #[doc(alias = "VkCommandBufferInheritanceRenderingInfoKHR")]
 pub type CommandBufferInheritanceRenderingInfoKHR = CommandBufferInheritanceRenderingInfo;
 
-/// [`VkPhysicalDeviceVulkan14Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan14Features.html)
+/// Struct [`VkPhysicalDeviceVulkan14Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan14Features.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18057,7 +18057,7 @@ unsafe impl Extendable for PhysicalDeviceVulkan14Features {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVulkan14Features {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVulkan14Features {}
 
-/// [`VkPhysicalDeviceVulkan14Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan14Properties.html)
+/// Struct [`VkPhysicalDeviceVulkan14Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVulkan14Properties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18198,7 +18198,7 @@ unsafe impl Extendable for PhysicalDeviceVulkan14Properties {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceVulkan14Properties {}
 
-/// [`VkDeviceQueueGlobalPriorityCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueGlobalPriorityCreateInfo.html)
+/// Struct [`VkDeviceQueueGlobalPriorityCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueGlobalPriorityCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18247,16 +18247,16 @@ unsafe impl Extendable for DeviceQueueGlobalPriorityCreateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_QUEUE_GLOBAL_PRIORITY_CREATE_INFO;
 }
 unsafe impl Extends<DeviceQueueCreateInfo> for DeviceQueueGlobalPriorityCreateInfo {}
-/// [`VkDeviceQueueGlobalPriorityCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueGlobalPriorityCreateInfoKHR.html)
+/// Struct [`VkDeviceQueueGlobalPriorityCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueGlobalPriorityCreateInfoKHR.html)
 ///
 #[doc(alias = "VkDeviceQueueGlobalPriorityCreateInfoKHR")]
 pub type DeviceQueueGlobalPriorityCreateInfoKHR = DeviceQueueGlobalPriorityCreateInfo;
-/// [`VkDeviceQueueGlobalPriorityCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueGlobalPriorityCreateInfoEXT.html)
+/// Struct [`VkDeviceQueueGlobalPriorityCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueGlobalPriorityCreateInfoEXT.html)
 ///
 #[doc(alias = "VkDeviceQueueGlobalPriorityCreateInfoEXT")]
 pub type DeviceQueueGlobalPriorityCreateInfoEXT = DeviceQueueGlobalPriorityCreateInfo;
 
-/// [`VkPhysicalDeviceGlobalPriorityQueryFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGlobalPriorityQueryFeatures.html)
+/// Struct [`VkPhysicalDeviceGlobalPriorityQueryFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGlobalPriorityQueryFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18308,16 +18308,16 @@ unsafe impl Extendable for PhysicalDeviceGlobalPriorityQueryFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceGlobalPriorityQueryFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceGlobalPriorityQueryFeatures {}
-/// [`VkPhysicalDeviceGlobalPriorityQueryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGlobalPriorityQueryFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceGlobalPriorityQueryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGlobalPriorityQueryFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceGlobalPriorityQueryFeaturesKHR")]
 pub type PhysicalDeviceGlobalPriorityQueryFeaturesKHR = PhysicalDeviceGlobalPriorityQueryFeatures;
-/// [`VkPhysicalDeviceGlobalPriorityQueryFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGlobalPriorityQueryFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceGlobalPriorityQueryFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGlobalPriorityQueryFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceGlobalPriorityQueryFeaturesEXT")]
 pub type PhysicalDeviceGlobalPriorityQueryFeaturesEXT = PhysicalDeviceGlobalPriorityQueryFeatures;
 
-/// [`VkQueueFamilyGlobalPriorityProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyGlobalPriorityProperties.html)
+/// Struct [`VkQueueFamilyGlobalPriorityProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyGlobalPriorityProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18372,16 +18372,16 @@ unsafe impl Extendable for QueueFamilyGlobalPriorityProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::QUEUE_FAMILY_GLOBAL_PRIORITY_PROPERTIES;
 }
 unsafe impl Extends<QueueFamilyProperties2> for QueueFamilyGlobalPriorityProperties {}
-/// [`VkQueueFamilyGlobalPriorityPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyGlobalPriorityPropertiesKHR.html)
+/// Struct [`VkQueueFamilyGlobalPriorityPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyGlobalPriorityPropertiesKHR.html)
 ///
 #[doc(alias = "VkQueueFamilyGlobalPriorityPropertiesKHR")]
 pub type QueueFamilyGlobalPriorityPropertiesKHR = QueueFamilyGlobalPriorityProperties;
-/// [`VkQueueFamilyGlobalPriorityPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyGlobalPriorityPropertiesEXT.html)
+/// Struct [`VkQueueFamilyGlobalPriorityPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyGlobalPriorityPropertiesEXT.html)
 ///
 #[doc(alias = "VkQueueFamilyGlobalPriorityPropertiesEXT")]
 pub type QueueFamilyGlobalPriorityPropertiesEXT = QueueFamilyGlobalPriorityProperties;
 
-/// [`VkPhysicalDeviceIndexTypeUint8Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceIndexTypeUint8Features.html)
+/// Struct [`VkPhysicalDeviceIndexTypeUint8Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceIndexTypeUint8Features.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18432,16 +18432,16 @@ unsafe impl Extendable for PhysicalDeviceIndexTypeUint8Features {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceIndexTypeUint8Features {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceIndexTypeUint8Features {}
-/// [`VkPhysicalDeviceIndexTypeUint8FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceIndexTypeUint8FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceIndexTypeUint8FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceIndexTypeUint8FeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceIndexTypeUint8FeaturesKHR")]
 pub type PhysicalDeviceIndexTypeUint8FeaturesKHR = PhysicalDeviceIndexTypeUint8Features;
-/// [`VkPhysicalDeviceIndexTypeUint8FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceIndexTypeUint8FeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceIndexTypeUint8FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceIndexTypeUint8FeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceIndexTypeUint8FeaturesEXT")]
 pub type PhysicalDeviceIndexTypeUint8FeaturesEXT = PhysicalDeviceIndexTypeUint8Features;
 
-/// [`VkMemoryMapInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryMapInfo.html)
+/// Struct [`VkMemoryMapInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryMapInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18500,12 +18500,12 @@ where
 unsafe impl Extendable for MemoryMapInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_MAP_INFO;
 }
-/// [`VkMemoryMapInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryMapInfoKHR.html)
+/// Struct [`VkMemoryMapInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryMapInfoKHR.html)
 ///
 #[doc(alias = "VkMemoryMapInfoKHR")]
 pub type MemoryMapInfoKHR = MemoryMapInfo;
 
-/// [`VkMemoryUnmapInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryUnmapInfo.html)
+/// Struct [`VkMemoryUnmapInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryUnmapInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18555,12 +18555,12 @@ where
 unsafe impl Extendable for MemoryUnmapInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_UNMAP_INFO;
 }
-/// [`VkMemoryUnmapInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryUnmapInfoKHR.html)
+/// Struct [`VkMemoryUnmapInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryUnmapInfoKHR.html)
 ///
 #[doc(alias = "VkMemoryUnmapInfoKHR")]
 pub type MemoryUnmapInfoKHR = MemoryUnmapInfo;
 
-/// [`VkPhysicalDeviceMaintenance5Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance5Features.html)
+/// Struct [`VkPhysicalDeviceMaintenance5Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance5Features.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18610,12 +18610,12 @@ unsafe impl Extendable for PhysicalDeviceMaintenance5Features {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMaintenance5Features {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance5Features {}
-/// [`VkPhysicalDeviceMaintenance5FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance5FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance5FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance5FeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMaintenance5FeaturesKHR")]
 pub type PhysicalDeviceMaintenance5FeaturesKHR = PhysicalDeviceMaintenance5Features;
 
-/// [`VkPhysicalDeviceMaintenance5Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance5Properties.html)
+/// Struct [`VkPhysicalDeviceMaintenance5Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance5Properties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18684,12 +18684,12 @@ unsafe impl Extendable for PhysicalDeviceMaintenance5Properties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_MAINTENANCE_5_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMaintenance5Properties {}
-/// [`VkPhysicalDeviceMaintenance5PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance5PropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance5PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance5PropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMaintenance5PropertiesKHR")]
 pub type PhysicalDeviceMaintenance5PropertiesKHR = PhysicalDeviceMaintenance5Properties;
 
-/// [`VkSubresourceLayout2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubresourceLayout2.html)
+/// Struct [`VkSubresourceLayout2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubresourceLayout2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18741,16 +18741,16 @@ where
 unsafe impl Extendable for SubresourceLayout2 {
     const STRUCTURE_TYPE: StructureType = StructureType::SUBRESOURCE_LAYOUT_2;
 }
-/// [`VkSubresourceLayout2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubresourceLayout2KHR.html)
+/// Struct [`VkSubresourceLayout2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubresourceLayout2KHR.html)
 ///
 #[doc(alias = "VkSubresourceLayout2KHR")]
 pub type SubresourceLayout2KHR = SubresourceLayout2;
-/// [`VkSubresourceLayout2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubresourceLayout2EXT.html)
+/// Struct [`VkSubresourceLayout2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubresourceLayout2EXT.html)
 ///
 #[doc(alias = "VkSubresourceLayout2EXT")]
 pub type SubresourceLayout2EXT = SubresourceLayout2;
 
-/// [`VkImageSubresource2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSubresource2.html)
+/// Struct [`VkImageSubresource2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSubresource2.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18797,16 +18797,16 @@ where
 unsafe impl Extendable for ImageSubresource2 {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_SUBRESOURCE_2;
 }
-/// [`VkImageSubresource2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSubresource2KHR.html)
+/// Struct [`VkImageSubresource2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSubresource2KHR.html)
 ///
 #[doc(alias = "VkImageSubresource2KHR")]
 pub type ImageSubresource2KHR = ImageSubresource2;
-/// [`VkImageSubresource2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSubresource2EXT.html)
+/// Struct [`VkImageSubresource2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSubresource2EXT.html)
 ///
 #[doc(alias = "VkImageSubresource2EXT")]
 pub type ImageSubresource2EXT = ImageSubresource2;
 
-/// [`VkDeviceImageSubresourceInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceImageSubresourceInfo.html)
+/// Struct [`VkDeviceImageSubresourceInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceImageSubresourceInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18855,12 +18855,12 @@ where
 unsafe impl Extendable for DeviceImageSubresourceInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_IMAGE_SUBRESOURCE_INFO;
 }
-/// [`VkDeviceImageSubresourceInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceImageSubresourceInfoKHR.html)
+/// Struct [`VkDeviceImageSubresourceInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceImageSubresourceInfoKHR.html)
 ///
 #[doc(alias = "VkDeviceImageSubresourceInfoKHR")]
 pub type DeviceImageSubresourceInfoKHR = DeviceImageSubresourceInfo;
 
-/// [`VkBufferUsageFlags2CreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferUsageFlags2CreateInfo.html)
+/// Struct [`VkBufferUsageFlags2CreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferUsageFlags2CreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18913,12 +18913,12 @@ unsafe impl Extends<BufferViewCreateInfo> for BufferUsageFlags2CreateInfo {}
 unsafe impl Extends<BufferCreateInfo> for BufferUsageFlags2CreateInfo {}
 unsafe impl Extends<PhysicalDeviceExternalBufferInfo> for BufferUsageFlags2CreateInfo {}
 unsafe impl Extends<DescriptorBufferBindingInfoEXT> for BufferUsageFlags2CreateInfo {}
-/// [`VkBufferUsageFlags2CreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferUsageFlags2CreateInfoKHR.html)
+/// Struct [`VkBufferUsageFlags2CreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferUsageFlags2CreateInfoKHR.html)
 ///
 #[doc(alias = "VkBufferUsageFlags2CreateInfoKHR")]
 pub type BufferUsageFlags2CreateInfoKHR = BufferUsageFlags2CreateInfo;
 
-/// [`VkPhysicalDeviceMaintenance6Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance6Features.html)
+/// Struct [`VkPhysicalDeviceMaintenance6Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance6Features.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -18968,12 +18968,12 @@ unsafe impl Extendable for PhysicalDeviceMaintenance6Features {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMaintenance6Features {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance6Features {}
-/// [`VkPhysicalDeviceMaintenance6FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance6FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance6FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance6FeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMaintenance6FeaturesKHR")]
 pub type PhysicalDeviceMaintenance6FeaturesKHR = PhysicalDeviceMaintenance6Features;
 
-/// [`VkPhysicalDeviceMaintenance6Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance6Properties.html)
+/// Struct [`VkPhysicalDeviceMaintenance6Properties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance6Properties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19033,12 +19033,12 @@ unsafe impl Extendable for PhysicalDeviceMaintenance6Properties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_MAINTENANCE_6_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMaintenance6Properties {}
-/// [`VkPhysicalDeviceMaintenance6PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance6PropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance6PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance6PropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMaintenance6PropertiesKHR")]
 pub type PhysicalDeviceMaintenance6PropertiesKHR = PhysicalDeviceMaintenance6Properties;
 
-/// [`VkBindMemoryStatus`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindMemoryStatus.html)
+/// Struct [`VkBindMemoryStatus`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindMemoryStatus.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19088,12 +19088,12 @@ unsafe impl Extendable for BindMemoryStatus {
 }
 unsafe impl Extends<BindBufferMemoryInfo> for BindMemoryStatus {}
 unsafe impl Extends<BindImageMemoryInfo> for BindMemoryStatus {}
-/// [`VkBindMemoryStatusKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindMemoryStatusKHR.html)
+/// Struct [`VkBindMemoryStatusKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindMemoryStatusKHR.html)
 ///
 #[doc(alias = "VkBindMemoryStatusKHR")]
 pub type BindMemoryStatusKHR = BindMemoryStatus;
 
-/// [`VkPhysicalDeviceHostImageCopyFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHostImageCopyFeatures.html)
+/// Struct [`VkPhysicalDeviceHostImageCopyFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHostImageCopyFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19143,12 +19143,12 @@ unsafe impl Extendable for PhysicalDeviceHostImageCopyFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceHostImageCopyFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceHostImageCopyFeatures {}
-/// [`VkPhysicalDeviceHostImageCopyFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHostImageCopyFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceHostImageCopyFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHostImageCopyFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceHostImageCopyFeaturesEXT")]
 pub type PhysicalDeviceHostImageCopyFeaturesEXT = PhysicalDeviceHostImageCopyFeatures;
 
-/// [`VkPhysicalDeviceHostImageCopyProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHostImageCopyProperties.html)
+/// Struct [`VkPhysicalDeviceHostImageCopyProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHostImageCopyProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19219,12 +19219,12 @@ unsafe impl Extendable for PhysicalDeviceHostImageCopyProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_HOST_IMAGE_COPY_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceHostImageCopyProperties {}
-/// [`VkPhysicalDeviceHostImageCopyPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHostImageCopyPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceHostImageCopyPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHostImageCopyPropertiesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceHostImageCopyPropertiesEXT")]
 pub type PhysicalDeviceHostImageCopyPropertiesEXT = PhysicalDeviceHostImageCopyProperties;
 
-/// [`VkMemoryToImageCopy`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryToImageCopy.html)
+/// Struct [`VkMemoryToImageCopy`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryToImageCopy.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19287,12 +19287,12 @@ where
 unsafe impl Extendable for MemoryToImageCopy {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_TO_IMAGE_COPY;
 }
-/// [`VkMemoryToImageCopyEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryToImageCopyEXT.html)
+/// Struct [`VkMemoryToImageCopyEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryToImageCopyEXT.html)
 ///
 #[doc(alias = "VkMemoryToImageCopyEXT")]
 pub type MemoryToImageCopyEXT = MemoryToImageCopy;
 
-/// [`VkImageToMemoryCopy`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageToMemoryCopy.html)
+/// Struct [`VkImageToMemoryCopy`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageToMemoryCopy.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19356,12 +19356,12 @@ where
 unsafe impl Extendable for ImageToMemoryCopy {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_TO_MEMORY_COPY;
 }
-/// [`VkImageToMemoryCopyEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageToMemoryCopyEXT.html)
+/// Struct [`VkImageToMemoryCopyEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageToMemoryCopyEXT.html)
 ///
 #[doc(alias = "VkImageToMemoryCopyEXT")]
 pub type ImageToMemoryCopyEXT = ImageToMemoryCopy;
 
-/// [`VkCopyMemoryToImageInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToImageInfo.html)
+/// Struct [`VkCopyMemoryToImageInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToImageInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19423,12 +19423,12 @@ where
 unsafe impl Extendable for CopyMemoryToImageInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_MEMORY_TO_IMAGE_INFO;
 }
-/// [`VkCopyMemoryToImageInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToImageInfoEXT.html)
+/// Struct [`VkCopyMemoryToImageInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToImageInfoEXT.html)
 ///
 #[doc(alias = "VkCopyMemoryToImageInfoEXT")]
 pub type CopyMemoryToImageInfoEXT = CopyMemoryToImageInfo;
 
-/// [`VkCopyImageToMemoryInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageToMemoryInfo.html)
+/// Struct [`VkCopyImageToMemoryInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageToMemoryInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19490,12 +19490,12 @@ where
 unsafe impl Extendable for CopyImageToMemoryInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_IMAGE_TO_MEMORY_INFO;
 }
-/// [`VkCopyImageToMemoryInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageToMemoryInfoEXT.html)
+/// Struct [`VkCopyImageToMemoryInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageToMemoryInfoEXT.html)
 ///
 #[doc(alias = "VkCopyImageToMemoryInfoEXT")]
 pub type CopyImageToMemoryInfoEXT = CopyImageToMemoryInfo;
 
-/// [`VkCopyImageToImageInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageToImageInfo.html)
+/// Struct [`VkCopyImageToImageInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageToImageInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19563,12 +19563,12 @@ where
 unsafe impl Extendable for CopyImageToImageInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_IMAGE_TO_IMAGE_INFO;
 }
-/// [`VkCopyImageToImageInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageToImageInfoEXT.html)
+/// Struct [`VkCopyImageToImageInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyImageToImageInfoEXT.html)
 ///
 #[doc(alias = "VkCopyImageToImageInfoEXT")]
 pub type CopyImageToImageInfoEXT = CopyImageToImageInfo;
 
-/// [`VkHostImageLayoutTransitionInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostImageLayoutTransitionInfo.html)
+/// Struct [`VkHostImageLayoutTransitionInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostImageLayoutTransitionInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19624,12 +19624,12 @@ where
 unsafe impl Extendable for HostImageLayoutTransitionInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::HOST_IMAGE_LAYOUT_TRANSITION_INFO;
 }
-/// [`VkHostImageLayoutTransitionInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostImageLayoutTransitionInfoEXT.html)
+/// Struct [`VkHostImageLayoutTransitionInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostImageLayoutTransitionInfoEXT.html)
 ///
 #[doc(alias = "VkHostImageLayoutTransitionInfoEXT")]
 pub type HostImageLayoutTransitionInfoEXT = HostImageLayoutTransitionInfo;
 
-/// [`VkSubresourceHostMemcpySize`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubresourceHostMemcpySize.html)
+/// Struct [`VkSubresourceHostMemcpySize`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubresourceHostMemcpySize.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19677,12 +19677,12 @@ unsafe impl Extendable for SubresourceHostMemcpySize {
     const STRUCTURE_TYPE: StructureType = StructureType::SUBRESOURCE_HOST_MEMCPY_SIZE;
 }
 unsafe impl Extends<SubresourceLayout2> for SubresourceHostMemcpySize {}
-/// [`VkSubresourceHostMemcpySizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubresourceHostMemcpySizeEXT.html)
+/// Struct [`VkSubresourceHostMemcpySizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubresourceHostMemcpySizeEXT.html)
 ///
 #[doc(alias = "VkSubresourceHostMemcpySizeEXT")]
 pub type SubresourceHostMemcpySizeEXT = SubresourceHostMemcpySize;
 
-/// [`VkHostImageCopyDevicePerformanceQuery`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostImageCopyDevicePerformanceQuery.html)
+/// Struct [`VkHostImageCopyDevicePerformanceQuery`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostImageCopyDevicePerformanceQuery.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19735,12 +19735,12 @@ unsafe impl Extendable for HostImageCopyDevicePerformanceQuery {
     const STRUCTURE_TYPE: StructureType = StructureType::HOST_IMAGE_COPY_DEVICE_PERFORMANCE_QUERY;
 }
 unsafe impl Extends<ImageFormatProperties2> for HostImageCopyDevicePerformanceQuery {}
-/// [`VkHostImageCopyDevicePerformanceQueryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostImageCopyDevicePerformanceQueryEXT.html)
+/// Struct [`VkHostImageCopyDevicePerformanceQueryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostImageCopyDevicePerformanceQueryEXT.html)
 ///
 #[doc(alias = "VkHostImageCopyDevicePerformanceQueryEXT")]
 pub type HostImageCopyDevicePerformanceQueryEXT = HostImageCopyDevicePerformanceQuery;
 
-/// [`VkPhysicalDeviceShaderSubgroupRotateFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSubgroupRotateFeatures.html)
+/// Struct [`VkPhysicalDeviceShaderSubgroupRotateFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSubgroupRotateFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19794,12 +19794,12 @@ unsafe impl Extendable for PhysicalDeviceShaderSubgroupRotateFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderSubgroupRotateFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderSubgroupRotateFeatures {}
-/// [`VkPhysicalDeviceShaderSubgroupRotateFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSubgroupRotateFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderSubgroupRotateFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSubgroupRotateFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceShaderSubgroupRotateFeaturesKHR")]
 pub type PhysicalDeviceShaderSubgroupRotateFeaturesKHR = PhysicalDeviceShaderSubgroupRotateFeatures;
 
-/// [`VkPhysicalDeviceShaderFloatControls2Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderFloatControls2Features.html)
+/// Struct [`VkPhysicalDeviceShaderFloatControls2Features`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderFloatControls2Features.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19850,12 +19850,12 @@ unsafe impl Extendable for PhysicalDeviceShaderFloatControls2Features {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderFloatControls2Features {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderFloatControls2Features {}
-/// [`VkPhysicalDeviceShaderFloatControls2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderFloatControls2FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderFloatControls2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderFloatControls2FeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceShaderFloatControls2FeaturesKHR")]
 pub type PhysicalDeviceShaderFloatControls2FeaturesKHR = PhysicalDeviceShaderFloatControls2Features;
 
-/// [`VkPhysicalDeviceShaderExpectAssumeFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderExpectAssumeFeatures.html)
+/// Struct [`VkPhysicalDeviceShaderExpectAssumeFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderExpectAssumeFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19906,12 +19906,12 @@ unsafe impl Extendable for PhysicalDeviceShaderExpectAssumeFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderExpectAssumeFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderExpectAssumeFeatures {}
-/// [`VkPhysicalDeviceShaderExpectAssumeFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderExpectAssumeFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderExpectAssumeFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderExpectAssumeFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceShaderExpectAssumeFeaturesKHR")]
 pub type PhysicalDeviceShaderExpectAssumeFeaturesKHR = PhysicalDeviceShaderExpectAssumeFeatures;
 
-/// [`VkPipelineCreateFlags2CreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateFlags2CreateInfo.html)
+/// Struct [`VkPipelineCreateFlags2CreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateFlags2CreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -19965,12 +19965,12 @@ unsafe impl Extends<ComputePipelineCreateInfo> for PipelineCreateFlags2CreateInf
 unsafe impl Extends<GraphicsPipelineCreateInfo> for PipelineCreateFlags2CreateInfo {}
 unsafe impl Extends<RayTracingPipelineCreateInfoNV> for PipelineCreateFlags2CreateInfo {}
 unsafe impl Extends<RayTracingPipelineCreateInfoKHR> for PipelineCreateFlags2CreateInfo {}
-/// [`VkPipelineCreateFlags2CreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateFlags2CreateInfoKHR.html)
+/// Struct [`VkPipelineCreateFlags2CreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateFlags2CreateInfoKHR.html)
 ///
 #[doc(alias = "VkPipelineCreateFlags2CreateInfoKHR")]
 pub type PipelineCreateFlags2CreateInfoKHR = PipelineCreateFlags2CreateInfo;
 
-/// [`VkPhysicalDevicePushDescriptorProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePushDescriptorProperties.html)
+/// Struct [`VkPhysicalDevicePushDescriptorProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePushDescriptorProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20020,12 +20020,12 @@ unsafe impl Extendable for PhysicalDevicePushDescriptorProperties {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_PUSH_DESCRIPTOR_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDevicePushDescriptorProperties {}
-/// [`VkPhysicalDevicePushDescriptorPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePushDescriptorPropertiesKHR.html)
+/// Struct [`VkPhysicalDevicePushDescriptorPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePushDescriptorPropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDevicePushDescriptorPropertiesKHR")]
 pub type PhysicalDevicePushDescriptorPropertiesKHR = PhysicalDevicePushDescriptorProperties;
 
-/// [`VkBindDescriptorSetsInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindDescriptorSetsInfo.html)
+/// Struct [`VkBindDescriptorSetsInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindDescriptorSetsInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20097,12 +20097,12 @@ where
 unsafe impl Extendable for BindDescriptorSetsInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_DESCRIPTOR_SETS_INFO;
 }
-/// [`VkBindDescriptorSetsInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindDescriptorSetsInfoKHR.html)
+/// Struct [`VkBindDescriptorSetsInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindDescriptorSetsInfoKHR.html)
 ///
 #[doc(alias = "VkBindDescriptorSetsInfoKHR")]
 pub type BindDescriptorSetsInfoKHR = BindDescriptorSetsInfo;
 
-/// [`VkPushConstantsInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushConstantsInfo.html)
+/// Struct [`VkPushConstantsInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushConstantsInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20166,12 +20166,12 @@ where
 unsafe impl Extendable for PushConstantsInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PUSH_CONSTANTS_INFO;
 }
-/// [`VkPushConstantsInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushConstantsInfoKHR.html)
+/// Struct [`VkPushConstantsInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushConstantsInfoKHR.html)
 ///
 #[doc(alias = "VkPushConstantsInfoKHR")]
 pub type PushConstantsInfoKHR = PushConstantsInfo;
 
-/// [`VkPushDescriptorSetInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushDescriptorSetInfo.html)
+/// Struct [`VkPushDescriptorSetInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushDescriptorSetInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20235,12 +20235,12 @@ where
 unsafe impl Extendable for PushDescriptorSetInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PUSH_DESCRIPTOR_SET_INFO;
 }
-/// [`VkPushDescriptorSetInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushDescriptorSetInfoKHR.html)
+/// Struct [`VkPushDescriptorSetInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushDescriptorSetInfoKHR.html)
 ///
 #[doc(alias = "VkPushDescriptorSetInfoKHR")]
 pub type PushDescriptorSetInfoKHR = PushDescriptorSetInfo;
 
-/// [`VkPushDescriptorSetWithTemplateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushDescriptorSetWithTemplateInfo.html)
+/// Struct [`VkPushDescriptorSetWithTemplateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushDescriptorSetWithTemplateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20300,12 +20300,12 @@ where
 unsafe impl Extendable for PushDescriptorSetWithTemplateInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::PUSH_DESCRIPTOR_SET_WITH_TEMPLATE_INFO;
 }
-/// [`VkPushDescriptorSetWithTemplateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushDescriptorSetWithTemplateInfoKHR.html)
+/// Struct [`VkPushDescriptorSetWithTemplateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushDescriptorSetWithTemplateInfoKHR.html)
 ///
 #[doc(alias = "VkPushDescriptorSetWithTemplateInfoKHR")]
 pub type PushDescriptorSetWithTemplateInfoKHR = PushDescriptorSetWithTemplateInfo;
 
-/// [`VkPhysicalDevicePipelineProtectedAccessFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineProtectedAccessFeatures.html)
+/// Struct [`VkPhysicalDevicePipelineProtectedAccessFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineProtectedAccessFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20356,13 +20356,13 @@ unsafe impl Extendable for PhysicalDevicePipelineProtectedAccessFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePipelineProtectedAccessFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePipelineProtectedAccessFeatures {}
-/// [`VkPhysicalDevicePipelineProtectedAccessFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineProtectedAccessFeaturesEXT.html)
+/// Struct [`VkPhysicalDevicePipelineProtectedAccessFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineProtectedAccessFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDevicePipelineProtectedAccessFeaturesEXT")]
 pub type PhysicalDevicePipelineProtectedAccessFeaturesEXT =
     PhysicalDevicePipelineProtectedAccessFeatures;
 
-/// [`VkPhysicalDevicePipelineRobustnessFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineRobustnessFeatures.html)
+/// Struct [`VkPhysicalDevicePipelineRobustnessFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineRobustnessFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20413,12 +20413,12 @@ unsafe impl Extendable for PhysicalDevicePipelineRobustnessFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePipelineRobustnessFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePipelineRobustnessFeatures {}
-/// [`VkPhysicalDevicePipelineRobustnessFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineRobustnessFeaturesEXT.html)
+/// Struct [`VkPhysicalDevicePipelineRobustnessFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineRobustnessFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDevicePipelineRobustnessFeaturesEXT")]
 pub type PhysicalDevicePipelineRobustnessFeaturesEXT = PhysicalDevicePipelineRobustnessFeatures;
 
-/// [`VkPhysicalDevicePipelineRobustnessProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineRobustnessProperties.html)
+/// Struct [`VkPhysicalDevicePipelineRobustnessProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineRobustnessProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20479,12 +20479,12 @@ unsafe impl Extendable for PhysicalDevicePipelineRobustnessProperties {
         StructureType::PHYSICAL_DEVICE_PIPELINE_ROBUSTNESS_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDevicePipelineRobustnessProperties {}
-/// [`VkPhysicalDevicePipelineRobustnessPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineRobustnessPropertiesEXT.html)
+/// Struct [`VkPhysicalDevicePipelineRobustnessPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineRobustnessPropertiesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDevicePipelineRobustnessPropertiesEXT")]
 pub type PhysicalDevicePipelineRobustnessPropertiesEXT = PhysicalDevicePipelineRobustnessProperties;
 
-/// [`VkPipelineRobustnessCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessCreateInfo.html)
+/// Struct [`VkPipelineRobustnessCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20548,12 +20548,12 @@ unsafe impl Extends<GraphicsPipelineCreateInfo> for PipelineRobustnessCreateInfo
 unsafe impl Extends<ComputePipelineCreateInfo> for PipelineRobustnessCreateInfo {}
 unsafe impl Extends<PipelineShaderStageCreateInfo> for PipelineRobustnessCreateInfo {}
 unsafe impl Extends<RayTracingPipelineCreateInfoKHR> for PipelineRobustnessCreateInfo {}
-/// [`VkPipelineRobustnessCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessCreateInfoEXT.html)
+/// Struct [`VkPipelineRobustnessCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRobustnessCreateInfoEXT.html)
 ///
 #[doc(alias = "VkPipelineRobustnessCreateInfoEXT")]
 pub type PipelineRobustnessCreateInfoEXT = PipelineRobustnessCreateInfo;
 
-/// [`VkPhysicalDeviceLineRasterizationFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLineRasterizationFeatures.html)
+/// Struct [`VkPhysicalDeviceLineRasterizationFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLineRasterizationFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20620,16 +20620,16 @@ unsafe impl Extendable for PhysicalDeviceLineRasterizationFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceLineRasterizationFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceLineRasterizationFeatures {}
-/// [`VkPhysicalDeviceLineRasterizationFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLineRasterizationFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceLineRasterizationFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLineRasterizationFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceLineRasterizationFeaturesKHR")]
 pub type PhysicalDeviceLineRasterizationFeaturesKHR = PhysicalDeviceLineRasterizationFeatures;
-/// [`VkPhysicalDeviceLineRasterizationFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLineRasterizationFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceLineRasterizationFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLineRasterizationFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceLineRasterizationFeaturesEXT")]
 pub type PhysicalDeviceLineRasterizationFeaturesEXT = PhysicalDeviceLineRasterizationFeatures;
 
-/// [`VkPhysicalDeviceLineRasterizationProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLineRasterizationProperties.html)
+/// Struct [`VkPhysicalDeviceLineRasterizationProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLineRasterizationProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20681,16 +20681,16 @@ unsafe impl Extendable for PhysicalDeviceLineRasterizationProperties {
         StructureType::PHYSICAL_DEVICE_LINE_RASTERIZATION_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceLineRasterizationProperties {}
-/// [`VkPhysicalDeviceLineRasterizationPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLineRasterizationPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceLineRasterizationPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLineRasterizationPropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceLineRasterizationPropertiesKHR")]
 pub type PhysicalDeviceLineRasterizationPropertiesKHR = PhysicalDeviceLineRasterizationProperties;
-/// [`VkPhysicalDeviceLineRasterizationPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLineRasterizationPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceLineRasterizationPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLineRasterizationPropertiesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceLineRasterizationPropertiesEXT")]
 pub type PhysicalDeviceLineRasterizationPropertiesEXT = PhysicalDeviceLineRasterizationProperties;
 
-/// [`VkPipelineRasterizationLineStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationLineStateCreateInfo.html)
+/// Struct [`VkPipelineRasterizationLineStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationLineStateCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20755,16 +20755,16 @@ unsafe impl Extends<PipelineRasterizationStateCreateInfo>
     for PipelineRasterizationLineStateCreateInfo
 {
 }
-/// [`VkPipelineRasterizationLineStateCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationLineStateCreateInfoKHR.html)
+/// Struct [`VkPipelineRasterizationLineStateCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationLineStateCreateInfoKHR.html)
 ///
 #[doc(alias = "VkPipelineRasterizationLineStateCreateInfoKHR")]
 pub type PipelineRasterizationLineStateCreateInfoKHR = PipelineRasterizationLineStateCreateInfo;
-/// [`VkPipelineRasterizationLineStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationLineStateCreateInfoEXT.html)
+/// Struct [`VkPipelineRasterizationLineStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationLineStateCreateInfoEXT.html)
 ///
 #[doc(alias = "VkPipelineRasterizationLineStateCreateInfoEXT")]
 pub type PipelineRasterizationLineStateCreateInfoEXT = PipelineRasterizationLineStateCreateInfo;
 
-/// [`VkPhysicalDeviceVertexAttributeDivisorProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeDivisorProperties.html)
+/// Struct [`VkPhysicalDeviceVertexAttributeDivisorProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeDivisorProperties.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20819,13 +20819,13 @@ unsafe impl Extendable for PhysicalDeviceVertexAttributeDivisorProperties {
         StructureType::PHYSICAL_DEVICE_VERTEX_ATTRIBUTE_DIVISOR_PROPERTIES;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceVertexAttributeDivisorProperties {}
-/// [`VkPhysicalDeviceVertexAttributeDivisorPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeDivisorPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceVertexAttributeDivisorPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeDivisorPropertiesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceVertexAttributeDivisorPropertiesKHR")]
 pub type PhysicalDeviceVertexAttributeDivisorPropertiesKHR =
     PhysicalDeviceVertexAttributeDivisorProperties;
 
-/// [`VkVertexInputBindingDivisorDescription`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputBindingDivisorDescription.html)
+/// Struct [`VkVertexInputBindingDivisorDescription`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputBindingDivisorDescription.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20861,16 +20861,16 @@ where
         self.binding == other.binding && self.divisor == other.divisor
     }
 }
-/// [`VkVertexInputBindingDivisorDescriptionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputBindingDivisorDescriptionKHR.html)
+/// Struct [`VkVertexInputBindingDivisorDescriptionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputBindingDivisorDescriptionKHR.html)
 ///
 #[doc(alias = "VkVertexInputBindingDivisorDescriptionKHR")]
 pub type VertexInputBindingDivisorDescriptionKHR = VertexInputBindingDivisorDescription;
-/// [`VkVertexInputBindingDivisorDescriptionEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputBindingDivisorDescriptionEXT.html)
+/// Struct [`VkVertexInputBindingDivisorDescriptionEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputBindingDivisorDescriptionEXT.html)
 ///
 #[doc(alias = "VkVertexInputBindingDivisorDescriptionEXT")]
 pub type VertexInputBindingDivisorDescriptionEXT = VertexInputBindingDivisorDescription;
 
-/// [`VkPipelineVertexInputDivisorStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineVertexInputDivisorStateCreateInfo.html)
+/// Struct [`VkPipelineVertexInputDivisorStateCreateInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineVertexInputDivisorStateCreateInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20927,16 +20927,16 @@ unsafe impl Extends<PipelineVertexInputStateCreateInfo>
     for PipelineVertexInputDivisorStateCreateInfo
 {
 }
-/// [`VkPipelineVertexInputDivisorStateCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineVertexInputDivisorStateCreateInfoKHR.html)
+/// Struct [`VkPipelineVertexInputDivisorStateCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineVertexInputDivisorStateCreateInfoKHR.html)
 ///
 #[doc(alias = "VkPipelineVertexInputDivisorStateCreateInfoKHR")]
 pub type PipelineVertexInputDivisorStateCreateInfoKHR = PipelineVertexInputDivisorStateCreateInfo;
-/// [`VkPipelineVertexInputDivisorStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineVertexInputDivisorStateCreateInfoEXT.html)
+/// Struct [`VkPipelineVertexInputDivisorStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineVertexInputDivisorStateCreateInfoEXT.html)
 ///
 #[doc(alias = "VkPipelineVertexInputDivisorStateCreateInfoEXT")]
 pub type PipelineVertexInputDivisorStateCreateInfoEXT = PipelineVertexInputDivisorStateCreateInfo;
 
-/// [`VkPhysicalDeviceVertexAttributeDivisorFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeDivisorFeatures.html)
+/// Struct [`VkPhysicalDeviceVertexAttributeDivisorFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeDivisorFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -20993,18 +20993,18 @@ unsafe impl Extendable for PhysicalDeviceVertexAttributeDivisorFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVertexAttributeDivisorFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVertexAttributeDivisorFeatures {}
-/// [`VkPhysicalDeviceVertexAttributeDivisorFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeDivisorFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceVertexAttributeDivisorFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeDivisorFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceVertexAttributeDivisorFeaturesKHR")]
 pub type PhysicalDeviceVertexAttributeDivisorFeaturesKHR =
     PhysicalDeviceVertexAttributeDivisorFeatures;
-/// [`VkPhysicalDeviceVertexAttributeDivisorFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeDivisorFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceVertexAttributeDivisorFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeDivisorFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceVertexAttributeDivisorFeaturesEXT")]
 pub type PhysicalDeviceVertexAttributeDivisorFeaturesEXT =
     PhysicalDeviceVertexAttributeDivisorFeatures;
 
-/// [`VkRenderingAreaInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAreaInfo.html)
+/// Struct [`VkRenderingAreaInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAreaInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21064,12 +21064,12 @@ where
 unsafe impl Extendable for RenderingAreaInfo {
     const STRUCTURE_TYPE: StructureType = StructureType::RENDERING_AREA_INFO;
 }
-/// [`VkRenderingAreaInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAreaInfoKHR.html)
+/// Struct [`VkRenderingAreaInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAreaInfoKHR.html)
 ///
 #[doc(alias = "VkRenderingAreaInfoKHR")]
 pub type RenderingAreaInfoKHR = RenderingAreaInfo;
 
-/// [`VkPhysicalDeviceDynamicRenderingLocalReadFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDynamicRenderingLocalReadFeatures.html)
+/// Struct [`VkPhysicalDeviceDynamicRenderingLocalReadFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDynamicRenderingLocalReadFeatures.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21120,13 +21120,13 @@ unsafe impl Extendable for PhysicalDeviceDynamicRenderingLocalReadFeatures {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDynamicRenderingLocalReadFeatures {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDynamicRenderingLocalReadFeatures {}
-/// [`VkPhysicalDeviceDynamicRenderingLocalReadFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDynamicRenderingLocalReadFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceDynamicRenderingLocalReadFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDynamicRenderingLocalReadFeaturesKHR.html)
 ///
 #[doc(alias = "VkPhysicalDeviceDynamicRenderingLocalReadFeaturesKHR")]
 pub type PhysicalDeviceDynamicRenderingLocalReadFeaturesKHR =
     PhysicalDeviceDynamicRenderingLocalReadFeatures;
 
-/// [`VkRenderingAttachmentLocationInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAttachmentLocationInfo.html)
+/// Struct [`VkRenderingAttachmentLocationInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAttachmentLocationInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21181,12 +21181,12 @@ unsafe impl Extendable for RenderingAttachmentLocationInfo {
 }
 unsafe impl Extends<GraphicsPipelineCreateInfo> for RenderingAttachmentLocationInfo {}
 unsafe impl Extends<CommandBufferInheritanceInfo> for RenderingAttachmentLocationInfo {}
-/// [`VkRenderingAttachmentLocationInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAttachmentLocationInfoKHR.html)
+/// Struct [`VkRenderingAttachmentLocationInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAttachmentLocationInfoKHR.html)
 ///
 #[doc(alias = "VkRenderingAttachmentLocationInfoKHR")]
 pub type RenderingAttachmentLocationInfoKHR = RenderingAttachmentLocationInfo;
 
-/// [`VkRenderingInputAttachmentIndexInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingInputAttachmentIndexInfo.html)
+/// Struct [`VkRenderingInputAttachmentIndexInfo`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingInputAttachmentIndexInfo.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21254,12 +21254,12 @@ unsafe impl Extendable for RenderingInputAttachmentIndexInfo {
 }
 unsafe impl Extends<GraphicsPipelineCreateInfo> for RenderingInputAttachmentIndexInfo {}
 unsafe impl Extends<CommandBufferInheritanceInfo> for RenderingInputAttachmentIndexInfo {}
-/// [`VkRenderingInputAttachmentIndexInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingInputAttachmentIndexInfoKHR.html)
+/// Struct [`VkRenderingInputAttachmentIndexInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingInputAttachmentIndexInfoKHR.html)
 ///
 #[doc(alias = "VkRenderingInputAttachmentIndexInfoKHR")]
 pub type RenderingInputAttachmentIndexInfoKHR = RenderingInputAttachmentIndexInfo;
 
-/// [`VkSurfaceCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesKHR.html)
+/// Struct [`VkSurfaceCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21325,7 +21325,7 @@ where
     }
 }
 
-/// [`VkSurfaceFormatKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceFormatKHR.html)
+/// Struct [`VkSurfaceFormatKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceFormatKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21363,7 +21363,7 @@ where
     }
 }
 
-/// [`VkSwapchainCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainCreateInfoKHR.html)
+/// Struct [`VkSwapchainCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21482,7 +21482,7 @@ unsafe impl Extendable for SwapchainCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SWAPCHAIN_CREATE_INFO_KHR;
 }
 
-/// [`VkPresentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentInfoKHR.html)
+/// Struct [`VkPresentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21562,7 +21562,7 @@ unsafe impl Extendable for PresentInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PRESENT_INFO_KHR;
 }
 
-/// [`VkImageSwapchainCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSwapchainCreateInfoKHR.html)
+/// Struct [`VkImageSwapchainCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageSwapchainCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21613,7 +21613,7 @@ unsafe impl Extendable for ImageSwapchainCreateInfoKHR {
 }
 unsafe impl Extends<ImageCreateInfo> for ImageSwapchainCreateInfoKHR {}
 
-/// [`VkBindImageMemorySwapchainInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImageMemorySwapchainInfoKHR.html)
+/// Struct [`VkBindImageMemorySwapchainInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindImageMemorySwapchainInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21667,7 +21667,7 @@ unsafe impl Extendable for BindImageMemorySwapchainInfoKHR {
 }
 unsafe impl Extends<BindImageMemoryInfo> for BindImageMemorySwapchainInfoKHR {}
 
-/// [`VkAcquireNextImageInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAcquireNextImageInfoKHR.html)
+/// Struct [`VkAcquireNextImageInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAcquireNextImageInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21732,7 +21732,7 @@ unsafe impl Extendable for AcquireNextImageInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::ACQUIRE_NEXT_IMAGE_INFO_KHR;
 }
 
-/// [`VkDeviceGroupPresentCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupPresentCapabilitiesKHR.html)
+/// Struct [`VkDeviceGroupPresentCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupPresentCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21785,7 +21785,7 @@ unsafe impl Extendable for DeviceGroupPresentCapabilitiesKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_GROUP_PRESENT_CAPABILITIES_KHR;
 }
 
-/// [`VkDeviceGroupPresentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupPresentInfoKHR.html)
+/// Struct [`VkDeviceGroupPresentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupPresentInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21844,7 +21844,7 @@ unsafe impl Extendable for DeviceGroupPresentInfoKHR {
 }
 unsafe impl Extends<PresentInfoKHR> for DeviceGroupPresentInfoKHR {}
 
-/// [`VkDeviceGroupSwapchainCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupSwapchainCreateInfoKHR.html)
+/// Struct [`VkDeviceGroupSwapchainCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupSwapchainCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21892,7 +21892,7 @@ unsafe impl Extendable for DeviceGroupSwapchainCreateInfoKHR {
 }
 unsafe impl Extends<SwapchainCreateInfoKHR> for DeviceGroupSwapchainCreateInfoKHR {}
 
-/// [`VkDisplayModeParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModeParametersKHR.html)
+/// Struct [`VkDisplayModeParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModeParametersKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21928,7 +21928,7 @@ where
     }
 }
 
-/// [`VkDisplayModeCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModeCreateInfoKHR.html)
+/// Struct [`VkDisplayModeCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModeCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -21978,7 +21978,7 @@ unsafe impl Extendable for DisplayModeCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DISPLAY_MODE_CREATE_INFO_KHR;
 }
 
-/// [`VkDisplayModePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModePropertiesKHR.html)
+/// Struct [`VkDisplayModePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModePropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22016,7 +22016,7 @@ where
     }
 }
 
-/// [`VkDisplayPlaneCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPlaneCapabilitiesKHR.html)
+/// Struct [`VkDisplayPlaneCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPlaneCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22078,7 +22078,7 @@ where
     }
 }
 
-/// [`VkDisplayPlanePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPlanePropertiesKHR.html)
+/// Struct [`VkDisplayPlanePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPlanePropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22117,7 +22117,7 @@ where
     }
 }
 
-/// [`VkDisplayPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPropertiesKHR.html)
+/// Struct [`VkDisplayPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22176,7 +22176,7 @@ where
     }
 }
 
-/// [`VkDisplaySurfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplaySurfaceCreateInfoKHR.html)
+/// Struct [`VkDisplaySurfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplaySurfaceCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22251,7 +22251,7 @@ unsafe impl Extendable for DisplaySurfaceCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DISPLAY_SURFACE_CREATE_INFO_KHR;
 }
 
-/// [`VkDisplayPresentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPresentInfoKHR.html)
+/// Struct [`VkDisplayPresentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPresentInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22306,7 +22306,7 @@ unsafe impl Extendable for DisplayPresentInfoKHR {
 }
 unsafe impl Extends<PresentInfoKHR> for DisplayPresentInfoKHR {}
 
-/// [`VkXlibSurfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkXlibSurfaceCreateInfoKHR.html)
+/// Struct [`VkXlibSurfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkXlibSurfaceCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22360,7 +22360,7 @@ unsafe impl Extendable for XlibSurfaceCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::XLIB_SURFACE_CREATE_INFO_KHR;
 }
 
-/// [`VkXcbSurfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkXcbSurfaceCreateInfoKHR.html)
+/// Struct [`VkXcbSurfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkXcbSurfaceCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22414,7 +22414,7 @@ unsafe impl Extendable for XcbSurfaceCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::XCB_SURFACE_CREATE_INFO_KHR;
 }
 
-/// [`VkWaylandSurfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWaylandSurfaceCreateInfoKHR.html)
+/// Struct [`VkWaylandSurfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWaylandSurfaceCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22468,7 +22468,7 @@ unsafe impl Extendable for WaylandSurfaceCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::WAYLAND_SURFACE_CREATE_INFO_KHR;
 }
 
-/// [`VkAndroidSurfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidSurfaceCreateInfoKHR.html)
+/// Struct [`VkAndroidSurfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidSurfaceCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22518,7 +22518,7 @@ unsafe impl Extendable for AndroidSurfaceCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::ANDROID_SURFACE_CREATE_INFO_KHR;
 }
 
-/// [`VkWin32SurfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWin32SurfaceCreateInfoKHR.html)
+/// Struct [`VkWin32SurfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWin32SurfaceCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22572,7 +22572,7 @@ unsafe impl Extendable for Win32SurfaceCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::WIN32_SURFACE_CREATE_INFO_KHR;
 }
 
-/// [`VkQueueFamilyQueryResultStatusPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyQueryResultStatusPropertiesKHR.html)
+/// Struct [`VkQueueFamilyQueryResultStatusPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyQueryResultStatusPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22623,7 +22623,7 @@ unsafe impl Extendable for QueueFamilyQueryResultStatusPropertiesKHR {
 }
 unsafe impl Extends<QueueFamilyProperties2> for QueueFamilyQueryResultStatusPropertiesKHR {}
 
-/// [`VkQueueFamilyVideoPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyVideoPropertiesKHR.html)
+/// Struct [`VkQueueFamilyVideoPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyVideoPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22673,7 +22673,7 @@ unsafe impl Extendable for QueueFamilyVideoPropertiesKHR {
 }
 unsafe impl Extends<QueueFamilyProperties2> for QueueFamilyVideoPropertiesKHR {}
 
-/// [`VkVideoProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoProfileInfoKHR.html)
+/// Struct [`VkVideoProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoProfileInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22744,7 +22744,7 @@ unsafe impl Extendable for VideoProfileInfoKHR {
 }
 unsafe impl Extends<QueryPoolCreateInfo> for VideoProfileInfoKHR {}
 
-/// [`VkVideoProfileListInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoProfileListInfoKHR.html)
+/// Struct [`VkVideoProfileListInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoProfileListInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22803,7 +22803,7 @@ unsafe impl Extends<PhysicalDeviceVideoFormatInfoKHR> for VideoProfileListInfoKH
 unsafe impl Extends<ImageCreateInfo> for VideoProfileListInfoKHR {}
 unsafe impl Extends<BufferCreateInfo> for VideoProfileListInfoKHR {}
 
-/// [`VkVideoCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoCapabilitiesKHR.html)
+/// Struct [`VkVideoCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22898,7 +22898,7 @@ unsafe impl Extendable for VideoCapabilitiesKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_CAPABILITIES_KHR;
 }
 
-/// [`VkPhysicalDeviceVideoFormatInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoFormatInfoKHR.html)
+/// Struct [`VkPhysicalDeviceVideoFormatInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoFormatInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -22946,7 +22946,7 @@ unsafe impl Extendable for PhysicalDeviceVideoFormatInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_VIDEO_FORMAT_INFO_KHR;
 }
 
-/// [`VkVideoFormatPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoFormatPropertiesKHR.html)
+/// Struct [`VkVideoFormatPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoFormatPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23019,7 +23019,7 @@ unsafe impl Extendable for VideoFormatPropertiesKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_FORMAT_PROPERTIES_KHR;
 }
 
-/// [`VkVideoPictureResourceInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoPictureResourceInfoKHR.html)
+/// Struct [`VkVideoPictureResourceInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoPictureResourceInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23076,7 +23076,7 @@ unsafe impl Extendable for VideoPictureResourceInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_PICTURE_RESOURCE_INFO_KHR;
 }
 
-/// [`VkVideoReferenceSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoReferenceSlotInfoKHR.html)
+/// Struct [`VkVideoReferenceSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoReferenceSlotInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23134,7 +23134,7 @@ unsafe impl Extendable for VideoReferenceSlotInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_REFERENCE_SLOT_INFO_KHR;
 }
 
-/// [`VkVideoSessionMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionMemoryRequirementsKHR.html)
+/// Struct [`VkVideoSessionMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionMemoryRequirementsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23185,7 +23185,7 @@ unsafe impl Extendable for VideoSessionMemoryRequirementsKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_SESSION_MEMORY_REQUIREMENTS_KHR;
 }
 
-/// [`VkBindVideoSessionMemoryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindVideoSessionMemoryInfoKHR.html)
+/// Struct [`VkBindVideoSessionMemoryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindVideoSessionMemoryInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23241,7 +23241,7 @@ unsafe impl Extendable for BindVideoSessionMemoryInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_VIDEO_SESSION_MEMORY_INFO_KHR;
 }
 
-/// [`VkVideoSessionCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionCreateInfoKHR.html)
+/// Struct [`VkVideoSessionCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23323,7 +23323,7 @@ unsafe impl Extendable for VideoSessionCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_SESSION_CREATE_INFO_KHR;
 }
 
-/// [`VkVideoSessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionParametersCreateInfoKHR.html)
+/// Struct [`VkVideoSessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionParametersCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23387,7 +23387,7 @@ unsafe impl Extendable for VideoSessionParametersCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_SESSION_PARAMETERS_CREATE_INFO_KHR;
 }
 
-/// [`VkVideoSessionParametersUpdateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionParametersUpdateInfoKHR.html)
+/// Struct [`VkVideoSessionParametersUpdateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionParametersUpdateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23437,7 +23437,7 @@ unsafe impl Extendable for VideoSessionParametersUpdateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_SESSION_PARAMETERS_UPDATE_INFO_KHR;
 }
 
-/// [`VkVideoBeginCodingInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoBeginCodingInfoKHR.html)
+/// Struct [`VkVideoBeginCodingInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoBeginCodingInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23509,7 +23509,7 @@ unsafe impl Extendable for VideoBeginCodingInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_BEGIN_CODING_INFO_KHR;
 }
 
-/// [`VkVideoEndCodingInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEndCodingInfoKHR.html)
+/// Struct [`VkVideoEndCodingInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEndCodingInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23553,7 +23553,7 @@ unsafe impl Extendable for VideoEndCodingInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_END_CODING_INFO_KHR;
 }
 
-/// [`VkVideoCodingControlInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoCodingControlInfoKHR.html)
+/// Struct [`VkVideoCodingControlInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoCodingControlInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23602,7 +23602,7 @@ unsafe impl Extendable for VideoCodingControlInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_CODING_CONTROL_INFO_KHR;
 }
 
-/// [`VkVideoDecodeCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeCapabilitiesKHR.html)
+/// Struct [`VkVideoDecodeCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23650,7 +23650,7 @@ unsafe impl Extendable for VideoDecodeCapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoDecodeCapabilitiesKHR {}
 
-/// [`VkVideoDecodeUsageInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeUsageInfoKHR.html)
+/// Struct [`VkVideoDecodeUsageInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeUsageInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23701,7 +23701,7 @@ unsafe impl Extendable for VideoDecodeUsageInfoKHR {
 unsafe impl Extends<VideoProfileInfoKHR> for VideoDecodeUsageInfoKHR {}
 unsafe impl Extends<QueryPoolCreateInfo> for VideoDecodeUsageInfoKHR {}
 
-/// [`VkVideoDecodeInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeInfoKHR.html)
+/// Struct [`VkVideoDecodeInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23784,7 +23784,7 @@ unsafe impl Extendable for VideoDecodeInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_DECODE_INFO_KHR;
 }
 
-/// [`VkVideoEncodeH264CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264CapabilitiesKHR.html)
+/// Struct [`VkVideoEncodeH264CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264CapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23876,7 +23876,7 @@ unsafe impl Extendable for VideoEncodeH264CapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeH264CapabilitiesKHR {}
 
-/// [`VkVideoEncodeH264QpKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264QpKHR.html)
+/// Struct [`VkVideoEncodeH264QpKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264QpKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23913,7 +23913,7 @@ where
     }
 }
 
-/// [`VkVideoEncodeH264QualityLevelPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264QualityLevelPropertiesKHR.html)
+/// Struct [`VkVideoEncodeH264QualityLevelPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264QualityLevelPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -23995,7 +23995,7 @@ unsafe impl Extends<VideoEncodeQualityLevelPropertiesKHR>
 {
 }
 
-/// [`VkVideoEncodeH264SessionCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264SessionCreateInfoKHR.html)
+/// Struct [`VkVideoEncodeH264SessionCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264SessionCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24047,7 +24047,7 @@ unsafe impl Extendable for VideoEncodeH264SessionCreateInfoKHR {
 }
 unsafe impl Extends<VideoSessionCreateInfoKHR> for VideoEncodeH264SessionCreateInfoKHR {}
 
-/// [`VkVideoEncodeH264SessionParametersAddInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264SessionParametersAddInfoKHR.html)
+/// Struct [`VkVideoEncodeH264SessionParametersAddInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264SessionParametersAddInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24114,7 +24114,7 @@ unsafe impl Extends<VideoSessionParametersUpdateInfoKHR>
 {
 }
 
-/// [`VkVideoEncodeH264SessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264SessionParametersCreateInfoKHR.html)
+/// Struct [`VkVideoEncodeH264SessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264SessionParametersCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24174,7 +24174,7 @@ unsafe impl Extends<VideoSessionParametersCreateInfoKHR>
 {
 }
 
-/// [`VkVideoEncodeH264SessionParametersGetInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264SessionParametersGetInfoKHR.html)
+/// Struct [`VkVideoEncodeH264SessionParametersGetInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264SessionParametersGetInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24236,7 +24236,7 @@ unsafe impl Extends<VideoEncodeSessionParametersGetInfoKHR>
 {
 }
 
-/// [`VkVideoEncodeH264SessionParametersFeedbackInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264SessionParametersFeedbackInfoKHR.html)
+/// Struct [`VkVideoEncodeH264SessionParametersFeedbackInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264SessionParametersFeedbackInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24293,7 +24293,7 @@ unsafe impl Extends<VideoEncodeSessionParametersFeedbackInfoKHR>
 {
 }
 
-/// [`VkVideoEncodeH264NaluSliceInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264NaluSliceInfoKHR.html)
+/// Struct [`VkVideoEncodeH264NaluSliceInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264NaluSliceInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24342,7 +24342,7 @@ unsafe impl Extendable for VideoEncodeH264NaluSliceInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_ENCODE_H264_NALU_SLICE_INFO_KHR;
 }
 
-/// [`VkVideoEncodeH264PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264PictureInfoKHR.html)
+/// Struct [`VkVideoEncodeH264PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264PictureInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24402,7 +24402,7 @@ unsafe impl Extendable for VideoEncodeH264PictureInfoKHR {
 }
 unsafe impl Extends<VideoEncodeInfoKHR> for VideoEncodeH264PictureInfoKHR {}
 
-/// [`VkVideoEncodeH264DpbSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264DpbSlotInfoKHR.html)
+/// Struct [`VkVideoEncodeH264DpbSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264DpbSlotInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24450,7 +24450,7 @@ unsafe impl Extendable for VideoEncodeH264DpbSlotInfoKHR {
 }
 unsafe impl Extends<VideoReferenceSlotInfoKHR> for VideoEncodeH264DpbSlotInfoKHR {}
 
-/// [`VkVideoEncodeH264ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264ProfileInfoKHR.html)
+/// Struct [`VkVideoEncodeH264ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264ProfileInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24500,7 +24500,7 @@ unsafe impl Extendable for VideoEncodeH264ProfileInfoKHR {
 unsafe impl Extends<VideoProfileInfoKHR> for VideoEncodeH264ProfileInfoKHR {}
 unsafe impl Extends<QueryPoolCreateInfo> for VideoEncodeH264ProfileInfoKHR {}
 
-/// [`VkVideoEncodeH264RateControlInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264RateControlInfoKHR.html)
+/// Struct [`VkVideoEncodeH264RateControlInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264RateControlInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24564,7 +24564,7 @@ unsafe impl Extendable for VideoEncodeH264RateControlInfoKHR {
 unsafe impl Extends<VideoCodingControlInfoKHR> for VideoEncodeH264RateControlInfoKHR {}
 unsafe impl Extends<VideoBeginCodingInfoKHR> for VideoEncodeH264RateControlInfoKHR {}
 
-/// [`VkVideoEncodeH264FrameSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264FrameSizeKHR.html)
+/// Struct [`VkVideoEncodeH264FrameSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264FrameSizeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24603,7 +24603,7 @@ where
     }
 }
 
-/// [`VkVideoEncodeH264RateControlLayerInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264RateControlLayerInfoKHR.html)
+/// Struct [`VkVideoEncodeH264RateControlLayerInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264RateControlLayerInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24669,7 +24669,7 @@ unsafe impl Extendable for VideoEncodeH264RateControlLayerInfoKHR {
 }
 unsafe impl Extends<VideoEncodeRateControlLayerInfoKHR> for VideoEncodeH264RateControlLayerInfoKHR {}
 
-/// [`VkVideoEncodeH264GopRemainingFrameInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264GopRemainingFrameInfoKHR.html)
+/// Struct [`VkVideoEncodeH264GopRemainingFrameInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264GopRemainingFrameInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24728,7 +24728,7 @@ unsafe impl Extendable for VideoEncodeH264GopRemainingFrameInfoKHR {
 }
 unsafe impl Extends<VideoBeginCodingInfoKHR> for VideoEncodeH264GopRemainingFrameInfoKHR {}
 
-/// [`VkVideoEncodeH265CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265CapabilitiesKHR.html)
+/// Struct [`VkVideoEncodeH265CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265CapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24832,7 +24832,7 @@ unsafe impl Extendable for VideoEncodeH265CapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeH265CapabilitiesKHR {}
 
-/// [`VkVideoEncodeH265SessionCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265SessionCreateInfoKHR.html)
+/// Struct [`VkVideoEncodeH265SessionCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265SessionCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24884,7 +24884,7 @@ unsafe impl Extendable for VideoEncodeH265SessionCreateInfoKHR {
 }
 unsafe impl Extends<VideoSessionCreateInfoKHR> for VideoEncodeH265SessionCreateInfoKHR {}
 
-/// [`VkVideoEncodeH265QpKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265QpKHR.html)
+/// Struct [`VkVideoEncodeH265QpKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265QpKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24921,7 +24921,7 @@ where
     }
 }
 
-/// [`VkVideoEncodeH265QualityLevelPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265QualityLevelPropertiesKHR.html)
+/// Struct [`VkVideoEncodeH265QualityLevelPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265QualityLevelPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -24998,7 +24998,7 @@ unsafe impl Extends<VideoEncodeQualityLevelPropertiesKHR>
 {
 }
 
-/// [`VkVideoEncodeH265SessionParametersAddInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265SessionParametersAddInfoKHR.html)
+/// Struct [`VkVideoEncodeH265SessionParametersAddInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265SessionParametersAddInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25074,7 +25074,7 @@ unsafe impl Extends<VideoSessionParametersUpdateInfoKHR>
 {
 }
 
-/// [`VkVideoEncodeH265SessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265SessionParametersCreateInfoKHR.html)
+/// Struct [`VkVideoEncodeH265SessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265SessionParametersCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25137,7 +25137,7 @@ unsafe impl Extends<VideoSessionParametersCreateInfoKHR>
 {
 }
 
-/// [`VkVideoEncodeH265SessionParametersGetInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265SessionParametersGetInfoKHR.html)
+/// Struct [`VkVideoEncodeH265SessionParametersGetInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265SessionParametersGetInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25205,7 +25205,7 @@ unsafe impl Extends<VideoEncodeSessionParametersGetInfoKHR>
 {
 }
 
-/// [`VkVideoEncodeH265SessionParametersFeedbackInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265SessionParametersFeedbackInfoKHR.html)
+/// Struct [`VkVideoEncodeH265SessionParametersFeedbackInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265SessionParametersFeedbackInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25265,7 +25265,7 @@ unsafe impl Extends<VideoEncodeSessionParametersFeedbackInfoKHR>
 {
 }
 
-/// [`VkVideoEncodeH265NaluSliceSegmentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265NaluSliceSegmentInfoKHR.html)
+/// Struct [`VkVideoEncodeH265NaluSliceSegmentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265NaluSliceSegmentInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25315,7 +25315,7 @@ unsafe impl Extendable for VideoEncodeH265NaluSliceSegmentInfoKHR {
         StructureType::VIDEO_ENCODE_H265_NALU_SLICE_SEGMENT_INFO_KHR;
 }
 
-/// [`VkVideoEncodeH265PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265PictureInfoKHR.html)
+/// Struct [`VkVideoEncodeH265PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265PictureInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25371,7 +25371,7 @@ unsafe impl Extendable for VideoEncodeH265PictureInfoKHR {
 }
 unsafe impl Extends<VideoEncodeInfoKHR> for VideoEncodeH265PictureInfoKHR {}
 
-/// [`VkVideoEncodeH265DpbSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265DpbSlotInfoKHR.html)
+/// Struct [`VkVideoEncodeH265DpbSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265DpbSlotInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25419,7 +25419,7 @@ unsafe impl Extendable for VideoEncodeH265DpbSlotInfoKHR {
 }
 unsafe impl Extends<VideoReferenceSlotInfoKHR> for VideoEncodeH265DpbSlotInfoKHR {}
 
-/// [`VkVideoEncodeH265ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265ProfileInfoKHR.html)
+/// Struct [`VkVideoEncodeH265ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265ProfileInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25469,7 +25469,7 @@ unsafe impl Extendable for VideoEncodeH265ProfileInfoKHR {
 unsafe impl Extends<VideoProfileInfoKHR> for VideoEncodeH265ProfileInfoKHR {}
 unsafe impl Extends<QueryPoolCreateInfo> for VideoEncodeH265ProfileInfoKHR {}
 
-/// [`VkVideoEncodeH265RateControlInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265RateControlInfoKHR.html)
+/// Struct [`VkVideoEncodeH265RateControlInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265RateControlInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25533,7 +25533,7 @@ unsafe impl Extendable for VideoEncodeH265RateControlInfoKHR {
 unsafe impl Extends<VideoCodingControlInfoKHR> for VideoEncodeH265RateControlInfoKHR {}
 unsafe impl Extends<VideoBeginCodingInfoKHR> for VideoEncodeH265RateControlInfoKHR {}
 
-/// [`VkVideoEncodeH265FrameSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265FrameSizeKHR.html)
+/// Struct [`VkVideoEncodeH265FrameSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265FrameSizeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25572,7 +25572,7 @@ where
     }
 }
 
-/// [`VkVideoEncodeH265RateControlLayerInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265RateControlLayerInfoKHR.html)
+/// Struct [`VkVideoEncodeH265RateControlLayerInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265RateControlLayerInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25638,7 +25638,7 @@ unsafe impl Extendable for VideoEncodeH265RateControlLayerInfoKHR {
 }
 unsafe impl Extends<VideoEncodeRateControlLayerInfoKHR> for VideoEncodeH265RateControlLayerInfoKHR {}
 
-/// [`VkVideoEncodeH265GopRemainingFrameInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265GopRemainingFrameInfoKHR.html)
+/// Struct [`VkVideoEncodeH265GopRemainingFrameInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265GopRemainingFrameInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25697,7 +25697,7 @@ unsafe impl Extendable for VideoEncodeH265GopRemainingFrameInfoKHR {
 }
 unsafe impl Extends<VideoBeginCodingInfoKHR> for VideoEncodeH265GopRemainingFrameInfoKHR {}
 
-/// [`VkVideoDecodeH264ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264ProfileInfoKHR.html)
+/// Struct [`VkVideoDecodeH264ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264ProfileInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25752,7 +25752,7 @@ unsafe impl Extendable for VideoDecodeH264ProfileInfoKHR {
 unsafe impl Extends<VideoProfileInfoKHR> for VideoDecodeH264ProfileInfoKHR {}
 unsafe impl Extends<QueryPoolCreateInfo> for VideoDecodeH264ProfileInfoKHR {}
 
-/// [`VkVideoDecodeH264CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264CapabilitiesKHR.html)
+/// Struct [`VkVideoDecodeH264CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264CapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25806,7 +25806,7 @@ unsafe impl Extendable for VideoDecodeH264CapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoDecodeH264CapabilitiesKHR {}
 
-/// [`VkVideoDecodeH264SessionParametersAddInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264SessionParametersAddInfoKHR.html)
+/// Struct [`VkVideoDecodeH264SessionParametersAddInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264SessionParametersAddInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25871,7 +25871,7 @@ unsafe impl Extends<VideoSessionParametersUpdateInfoKHR>
 {
 }
 
-/// [`VkVideoDecodeH264SessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264SessionParametersCreateInfoKHR.html)
+/// Struct [`VkVideoDecodeH264SessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264SessionParametersCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25931,7 +25931,7 @@ unsafe impl Extends<VideoSessionParametersCreateInfoKHR>
 {
 }
 
-/// [`VkVideoDecodeH264PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264PictureInfoKHR.html)
+/// Struct [`VkVideoDecodeH264PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264PictureInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -25987,7 +25987,7 @@ unsafe impl Extendable for VideoDecodeH264PictureInfoKHR {
 }
 unsafe impl Extends<VideoDecodeInfoKHR> for VideoDecodeH264PictureInfoKHR {}
 
-/// [`VkVideoDecodeH264DpbSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264DpbSlotInfoKHR.html)
+/// Struct [`VkVideoDecodeH264DpbSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264DpbSlotInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26035,7 +26035,7 @@ unsafe impl Extendable for VideoDecodeH264DpbSlotInfoKHR {
 }
 unsafe impl Extends<VideoReferenceSlotInfoKHR> for VideoDecodeH264DpbSlotInfoKHR {}
 
-/// [`VkImportMemoryWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryWin32HandleInfoKHR.html)
+/// Struct [`VkImportMemoryWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryWin32HandleInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26094,7 +26094,7 @@ unsafe impl Extendable for ImportMemoryWin32HandleInfoKHR {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ImportMemoryWin32HandleInfoKHR {}
 
-/// [`VkExportMemoryWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMemoryWin32HandleInfoKHR.html)
+/// Struct [`VkExportMemoryWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMemoryWin32HandleInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26151,7 +26151,7 @@ unsafe impl Extendable for ExportMemoryWin32HandleInfoKHR {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ExportMemoryWin32HandleInfoKHR {}
 
-/// [`VkMemoryWin32HandlePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryWin32HandlePropertiesKHR.html)
+/// Struct [`VkMemoryWin32HandlePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryWin32HandlePropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26198,7 +26198,7 @@ unsafe impl Extendable for MemoryWin32HandlePropertiesKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_WIN32_HANDLE_PROPERTIES_KHR;
 }
 
-/// [`VkMemoryGetWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetWin32HandleInfoKHR.html)
+/// Struct [`VkMemoryGetWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetWin32HandleInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26247,7 +26247,7 @@ unsafe impl Extendable for MemoryGetWin32HandleInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_GET_WIN32_HANDLE_INFO_KHR;
 }
 
-/// [`VkImportMemoryFdInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryFdInfoKHR.html)
+/// Struct [`VkImportMemoryFdInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryFdInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26300,7 +26300,7 @@ unsafe impl Extendable for ImportMemoryFdInfoKHR {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ImportMemoryFdInfoKHR {}
 
-/// [`VkMemoryFdPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryFdPropertiesKHR.html)
+/// Struct [`VkMemoryFdPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryFdPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26347,7 +26347,7 @@ unsafe impl Extendable for MemoryFdPropertiesKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_FD_PROPERTIES_KHR;
 }
 
-/// [`VkMemoryGetFdInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetFdInfoKHR.html)
+/// Struct [`VkMemoryGetFdInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetFdInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26396,7 +26396,7 @@ unsafe impl Extendable for MemoryGetFdInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_GET_FD_INFO_KHR;
 }
 
-/// [`VkWin32KeyedMutexAcquireReleaseInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWin32KeyedMutexAcquireReleaseInfoKHR.html)
+/// Struct [`VkWin32KeyedMutexAcquireReleaseInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWin32KeyedMutexAcquireReleaseInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26469,7 +26469,7 @@ unsafe impl Extendable for Win32KeyedMutexAcquireReleaseInfoKHR {
 unsafe impl Extends<SubmitInfo> for Win32KeyedMutexAcquireReleaseInfoKHR {}
 unsafe impl Extends<SubmitInfo2> for Win32KeyedMutexAcquireReleaseInfoKHR {}
 
-/// [`VkImportSemaphoreWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportSemaphoreWin32HandleInfoKHR.html)
+/// Struct [`VkImportSemaphoreWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportSemaphoreWin32HandleInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26533,7 +26533,7 @@ unsafe impl Extendable for ImportSemaphoreWin32HandleInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::IMPORT_SEMAPHORE_WIN32_HANDLE_INFO_KHR;
 }
 
-/// [`VkExportSemaphoreWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportSemaphoreWin32HandleInfoKHR.html)
+/// Struct [`VkExportSemaphoreWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportSemaphoreWin32HandleInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26590,7 +26590,7 @@ unsafe impl Extendable for ExportSemaphoreWin32HandleInfoKHR {
 }
 unsafe impl Extends<SemaphoreCreateInfo> for ExportSemaphoreWin32HandleInfoKHR {}
 
-/// [`VkD3D12FenceSubmitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkD3D12FenceSubmitInfoKHR.html)
+/// Struct [`VkD3D12FenceSubmitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkD3D12FenceSubmitInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26652,7 +26652,7 @@ unsafe impl Extendable for D3D12FenceSubmitInfoKHR {
 }
 unsafe impl Extends<SubmitInfo> for D3D12FenceSubmitInfoKHR {}
 
-/// [`VkSemaphoreGetWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreGetWin32HandleInfoKHR.html)
+/// Struct [`VkSemaphoreGetWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreGetWin32HandleInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26701,7 +26701,7 @@ unsafe impl Extendable for SemaphoreGetWin32HandleInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SEMAPHORE_GET_WIN32_HANDLE_INFO_KHR;
 }
 
-/// [`VkImportSemaphoreFdInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportSemaphoreFdInfoKHR.html)
+/// Struct [`VkImportSemaphoreFdInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportSemaphoreFdInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26759,7 +26759,7 @@ unsafe impl Extendable for ImportSemaphoreFdInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::IMPORT_SEMAPHORE_FD_INFO_KHR;
 }
 
-/// [`VkSemaphoreGetFdInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreGetFdInfoKHR.html)
+/// Struct [`VkSemaphoreGetFdInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreGetFdInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26808,7 +26808,7 @@ unsafe impl Extendable for SemaphoreGetFdInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SEMAPHORE_GET_FD_INFO_KHR;
 }
 
-/// [`VkRectLayerKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRectLayerKHR.html)
+/// Struct [`VkRectLayerKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRectLayerKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26847,7 +26847,7 @@ where
     }
 }
 
-/// [`VkPresentRegionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentRegionKHR.html)
+/// Struct [`VkPresentRegionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentRegionKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26885,7 +26885,7 @@ where
     }
 }
 
-/// [`VkPresentRegionsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentRegionsKHR.html)
+/// Struct [`VkPresentRegionsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentRegionsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26938,7 +26938,7 @@ unsafe impl Extendable for PresentRegionsKHR {
 }
 unsafe impl Extends<PresentInfoKHR> for PresentRegionsKHR {}
 
-/// [`VkSharedPresentSurfaceCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSharedPresentSurfaceCapabilitiesKHR.html)
+/// Struct [`VkSharedPresentSurfaceCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSharedPresentSurfaceCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -26990,7 +26990,7 @@ unsafe impl Extendable for SharedPresentSurfaceCapabilitiesKHR {
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for SharedPresentSurfaceCapabilitiesKHR {}
 
-/// [`VkImportFenceWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportFenceWin32HandleInfoKHR.html)
+/// Struct [`VkImportFenceWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportFenceWin32HandleInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27054,7 +27054,7 @@ unsafe impl Extendable for ImportFenceWin32HandleInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::IMPORT_FENCE_WIN32_HANDLE_INFO_KHR;
 }
 
-/// [`VkExportFenceWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportFenceWin32HandleInfoKHR.html)
+/// Struct [`VkExportFenceWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportFenceWin32HandleInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27111,7 +27111,7 @@ unsafe impl Extendable for ExportFenceWin32HandleInfoKHR {
 }
 unsafe impl Extends<FenceCreateInfo> for ExportFenceWin32HandleInfoKHR {}
 
-/// [`VkFenceGetWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFenceGetWin32HandleInfoKHR.html)
+/// Struct [`VkFenceGetWin32HandleInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFenceGetWin32HandleInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27160,7 +27160,7 @@ unsafe impl Extendable for FenceGetWin32HandleInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::FENCE_GET_WIN32_HANDLE_INFO_KHR;
 }
 
-/// [`VkImportFenceFdInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportFenceFdInfoKHR.html)
+/// Struct [`VkImportFenceFdInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportFenceFdInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27218,7 +27218,7 @@ unsafe impl Extendable for ImportFenceFdInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::IMPORT_FENCE_FD_INFO_KHR;
 }
 
-/// [`VkFenceGetFdInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFenceGetFdInfoKHR.html)
+/// Struct [`VkFenceGetFdInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFenceGetFdInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27267,7 +27267,7 @@ unsafe impl Extendable for FenceGetFdInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::FENCE_GET_FD_INFO_KHR;
 }
 
-/// [`VkPhysicalDevicePerformanceQueryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePerformanceQueryFeaturesKHR.html)
+/// Struct [`VkPhysicalDevicePerformanceQueryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePerformanceQueryFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27322,7 +27322,7 @@ unsafe impl Extendable for PhysicalDevicePerformanceQueryFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePerformanceQueryFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePerformanceQueryFeaturesKHR {}
 
-/// [`VkPhysicalDevicePerformanceQueryPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePerformanceQueryPropertiesKHR.html)
+/// Struct [`VkPhysicalDevicePerformanceQueryPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePerformanceQueryPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27373,7 +27373,7 @@ unsafe impl Extendable for PhysicalDevicePerformanceQueryPropertiesKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDevicePerformanceQueryPropertiesKHR {}
 
-/// [`VkPerformanceCounterKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterKHR.html)
+/// Struct [`VkPerformanceCounterKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27432,7 +27432,7 @@ unsafe impl Extendable for PerformanceCounterKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PERFORMANCE_COUNTER_KHR;
 }
 
-/// [`VkPerformanceCounterDescriptionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterDescriptionKHR.html)
+/// Struct [`VkPerformanceCounterDescriptionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterDescriptionKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27493,7 +27493,7 @@ unsafe impl Extendable for PerformanceCounterDescriptionKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PERFORMANCE_COUNTER_DESCRIPTION_KHR;
 }
 
-/// [`VkQueryPoolPerformanceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolPerformanceCreateInfoKHR.html)
+/// Struct [`VkQueryPoolPerformanceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolPerformanceCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27548,7 +27548,7 @@ unsafe impl Extendable for QueryPoolPerformanceCreateInfoKHR {
 }
 unsafe impl Extends<QueryPoolCreateInfo> for QueryPoolPerformanceCreateInfoKHR {}
 
-/// [`VkPerformanceCounterResultKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterResultKHR.html)
+/// Struct [`VkPerformanceCounterResultKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterResultKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27582,7 +27582,7 @@ impl Default for PerformanceCounterResultKHR {
     }
 }
 
-/// [`VkAcquireProfilingLockInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAcquireProfilingLockInfoKHR.html)
+/// Struct [`VkAcquireProfilingLockInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAcquireProfilingLockInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27632,7 +27632,7 @@ unsafe impl Extendable for AcquireProfilingLockInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::ACQUIRE_PROFILING_LOCK_INFO_KHR;
 }
 
-/// [`VkPerformanceQuerySubmitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceQuerySubmitInfoKHR.html)
+/// Struct [`VkPerformanceQuerySubmitInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceQuerySubmitInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27682,7 +27682,7 @@ unsafe impl Extendable for PerformanceQuerySubmitInfoKHR {
 unsafe impl Extends<SubmitInfo> for PerformanceQuerySubmitInfoKHR {}
 unsafe impl Extends<SubmitInfo2> for PerformanceQuerySubmitInfoKHR {}
 
-/// [`VkPhysicalDeviceSurfaceInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSurfaceInfo2KHR.html)
+/// Struct [`VkPhysicalDeviceSurfaceInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSurfaceInfo2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27730,7 +27730,7 @@ unsafe impl Extendable for PhysicalDeviceSurfaceInfo2KHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_SURFACE_INFO_2_KHR;
 }
 
-/// [`VkSurfaceCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilities2KHR.html)
+/// Struct [`VkSurfaceCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilities2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27793,7 +27793,7 @@ unsafe impl Extendable for SurfaceCapabilities2KHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SURFACE_CAPABILITIES_2_KHR;
 }
 
-/// [`VkSurfaceFormat2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceFormat2KHR.html)
+/// Struct [`VkSurfaceFormat2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceFormat2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27842,7 +27842,7 @@ unsafe impl Extendable for SurfaceFormat2KHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SURFACE_FORMAT_2_KHR;
 }
 
-/// [`VkDisplayProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayProperties2KHR.html)
+/// Struct [`VkDisplayProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayProperties2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27889,7 +27889,7 @@ unsafe impl Extendable for DisplayProperties2KHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DISPLAY_PROPERTIES_2_KHR;
 }
 
-/// [`VkDisplayPlaneProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPlaneProperties2KHR.html)
+/// Struct [`VkDisplayPlaneProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPlaneProperties2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27936,7 +27936,7 @@ unsafe impl Extendable for DisplayPlaneProperties2KHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DISPLAY_PLANE_PROPERTIES_2_KHR;
 }
 
-/// [`VkDisplayModeProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModeProperties2KHR.html)
+/// Struct [`VkDisplayModeProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModeProperties2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -27985,7 +27985,7 @@ unsafe impl Extendable for DisplayModeProperties2KHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DISPLAY_MODE_PROPERTIES_2_KHR;
 }
 
-/// [`VkDisplayPlaneInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPlaneInfo2KHR.html)
+/// Struct [`VkDisplayPlaneInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPlaneInfo2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28034,7 +28034,7 @@ unsafe impl Extendable for DisplayPlaneInfo2KHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DISPLAY_PLANE_INFO_2_KHR;
 }
 
-/// [`VkDisplayPlaneCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPlaneCapabilities2KHR.html)
+/// Struct [`VkDisplayPlaneCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPlaneCapabilities2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28081,7 +28081,7 @@ unsafe impl Extendable for DisplayPlaneCapabilities2KHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DISPLAY_PLANE_CAPABILITIES_2_KHR;
 }
 
-/// [`VkPhysicalDeviceShaderBfloat16FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderBfloat16FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderBfloat16FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderBfloat16FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28139,7 +28139,7 @@ unsafe impl Extendable for PhysicalDeviceShaderBfloat16FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderBfloat16FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderBfloat16FeaturesKHR {}
 
-/// [`VkPhysicalDeviceShaderClockFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderClockFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderClockFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderClockFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28192,7 +28192,7 @@ unsafe impl Extendable for PhysicalDeviceShaderClockFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderClockFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderClockFeaturesKHR {}
 
-/// [`VkVideoDecodeH265ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265ProfileInfoKHR.html)
+/// Struct [`VkVideoDecodeH265ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265ProfileInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28242,7 +28242,7 @@ unsafe impl Extendable for VideoDecodeH265ProfileInfoKHR {
 unsafe impl Extends<VideoProfileInfoKHR> for VideoDecodeH265ProfileInfoKHR {}
 unsafe impl Extends<QueryPoolCreateInfo> for VideoDecodeH265ProfileInfoKHR {}
 
-/// [`VkVideoDecodeH265CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265CapabilitiesKHR.html)
+/// Struct [`VkVideoDecodeH265CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265CapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28292,7 +28292,7 @@ unsafe impl Extendable for VideoDecodeH265CapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoDecodeH265CapabilitiesKHR {}
 
-/// [`VkVideoDecodeH265SessionParametersAddInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265SessionParametersAddInfoKHR.html)
+/// Struct [`VkVideoDecodeH265SessionParametersAddInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265SessionParametersAddInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28365,7 +28365,7 @@ unsafe impl Extends<VideoSessionParametersUpdateInfoKHR>
 {
 }
 
-/// [`VkVideoDecodeH265SessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265SessionParametersCreateInfoKHR.html)
+/// Struct [`VkVideoDecodeH265SessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265SessionParametersCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28428,7 +28428,7 @@ unsafe impl Extends<VideoSessionParametersCreateInfoKHR>
 {
 }
 
-/// [`VkVideoDecodeH265PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265PictureInfoKHR.html)
+/// Struct [`VkVideoDecodeH265PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265PictureInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28484,7 +28484,7 @@ unsafe impl Extendable for VideoDecodeH265PictureInfoKHR {
 }
 unsafe impl Extends<VideoDecodeInfoKHR> for VideoDecodeH265PictureInfoKHR {}
 
-/// [`VkVideoDecodeH265DpbSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265DpbSlotInfoKHR.html)
+/// Struct [`VkVideoDecodeH265DpbSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265DpbSlotInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28532,7 +28532,7 @@ unsafe impl Extendable for VideoDecodeH265DpbSlotInfoKHR {
 }
 unsafe impl Extends<VideoReferenceSlotInfoKHR> for VideoDecodeH265DpbSlotInfoKHR {}
 
-/// [`VkFragmentShadingRateAttachmentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFragmentShadingRateAttachmentInfoKHR.html)
+/// Struct [`VkFragmentShadingRateAttachmentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFragmentShadingRateAttachmentInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28587,7 +28587,7 @@ unsafe impl Extendable for FragmentShadingRateAttachmentInfoKHR {
 }
 unsafe impl Extends<SubpassDescription2> for FragmentShadingRateAttachmentInfoKHR {}
 
-/// [`VkPipelineFragmentShadingRateStateCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineFragmentShadingRateStateCreateInfoKHR.html)
+/// Struct [`VkPipelineFragmentShadingRateStateCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineFragmentShadingRateStateCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28640,7 +28640,7 @@ unsafe impl Extendable for PipelineFragmentShadingRateStateCreateInfoKHR {
 }
 unsafe impl Extends<GraphicsPipelineCreateInfo> for PipelineFragmentShadingRateStateCreateInfoKHR {}
 
-/// [`VkPhysicalDeviceFragmentShadingRateFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShadingRateFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceFragmentShadingRateFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShadingRateFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28697,7 +28697,7 @@ unsafe impl Extendable for PhysicalDeviceFragmentShadingRateFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceFragmentShadingRateFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentShadingRateFeaturesKHR {}
 
-/// [`VkPhysicalDeviceFragmentShadingRatePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShadingRatePropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceFragmentShadingRatePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShadingRatePropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28813,7 +28813,7 @@ unsafe impl Extendable for PhysicalDeviceFragmentShadingRatePropertiesKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceFragmentShadingRatePropertiesKHR {}
 
-/// [`VkPhysicalDeviceFragmentShadingRateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShadingRateKHR.html)
+/// Struct [`VkPhysicalDeviceFragmentShadingRateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShadingRateKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28864,7 +28864,7 @@ unsafe impl Extendable for PhysicalDeviceFragmentShadingRateKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_FRAGMENT_SHADING_RATE_KHR;
 }
 
-/// [`VkRenderingFragmentShadingRateAttachmentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingFragmentShadingRateAttachmentInfoKHR.html)
+/// Struct [`VkRenderingFragmentShadingRateAttachmentInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingFragmentShadingRateAttachmentInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28922,7 +28922,7 @@ unsafe impl Extendable for RenderingFragmentShadingRateAttachmentInfoKHR {
 }
 unsafe impl Extends<RenderingInfo> for RenderingFragmentShadingRateAttachmentInfoKHR {}
 
-/// [`VkPhysicalDeviceShaderConstantDataFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderConstantDataFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderConstantDataFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderConstantDataFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -28973,7 +28973,7 @@ unsafe impl Extendable for PhysicalDeviceShaderConstantDataFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderConstantDataFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderConstantDataFeaturesKHR {}
 
-/// [`VkPhysicalDeviceShaderAbortFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAbortFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderAbortFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAbortFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29023,7 +29023,7 @@ unsafe impl Extendable for PhysicalDeviceShaderAbortFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderAbortFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderAbortFeaturesKHR {}
 
-/// [`VkDeviceFaultShaderAbortMessageInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultShaderAbortMessageInfoKHR.html)
+/// Struct [`VkDeviceFaultShaderAbortMessageInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultShaderAbortMessageInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29078,7 +29078,7 @@ unsafe impl Extendable for DeviceFaultShaderAbortMessageInfoKHR {
 }
 unsafe impl Extends<DeviceFaultDebugInfoKHR> for DeviceFaultShaderAbortMessageInfoKHR {}
 
-/// [`VkPhysicalDeviceShaderAbortPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAbortPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderAbortPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAbortPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29127,7 +29127,7 @@ unsafe impl Extendable for PhysicalDeviceShaderAbortPropertiesKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderAbortPropertiesKHR {}
 
-/// [`VkPhysicalDeviceShaderQuadControlFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderQuadControlFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderQuadControlFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderQuadControlFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29178,7 +29178,7 @@ unsafe impl Extendable for PhysicalDeviceShaderQuadControlFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderQuadControlFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderQuadControlFeaturesKHR {}
 
-/// [`VkSurfaceProtectedCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceProtectedCapabilitiesKHR.html)
+/// Struct [`VkSurfaceProtectedCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceProtectedCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29228,7 +29228,7 @@ unsafe impl Extendable for SurfaceProtectedCapabilitiesKHR {
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for SurfaceProtectedCapabilitiesKHR {}
 
-/// [`VkPhysicalDevicePresentWaitFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentWaitFeaturesKHR.html)
+/// Struct [`VkPhysicalDevicePresentWaitFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentWaitFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29278,7 +29278,7 @@ unsafe impl Extendable for PhysicalDevicePresentWaitFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePresentWaitFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePresentWaitFeaturesKHR {}
 
-/// [`VkPhysicalDevicePipelineExecutablePropertiesFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineExecutablePropertiesFeaturesKHR.html)
+/// Struct [`VkPhysicalDevicePipelineExecutablePropertiesFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineExecutablePropertiesFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29332,7 +29332,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePipelineExecutablePropertiesFeaturesKHR {}
 
-/// [`VkPipelineInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineInfoKHR.html)
+/// Struct [`VkPipelineInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29377,12 +29377,12 @@ where
 unsafe impl Extendable for PipelineInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_INFO_KHR;
 }
-/// [`VkPipelineInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineInfoEXT.html)
+/// Struct [`VkPipelineInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineInfoEXT.html)
 ///
 #[doc(alias = "VkPipelineInfoEXT")]
 pub type PipelineInfoEXT = PipelineInfoKHR;
 
-/// [`VkPipelineExecutablePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutablePropertiesKHR.html)
+/// Struct [`VkPipelineExecutablePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutablePropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29442,7 +29442,7 @@ unsafe impl Extendable for PipelineExecutablePropertiesKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_EXECUTABLE_PROPERTIES_KHR;
 }
 
-/// [`VkPipelineExecutableInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutableInfoKHR.html)
+/// Struct [`VkPipelineExecutableInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutableInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29491,7 +29491,7 @@ unsafe impl Extendable for PipelineExecutableInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_EXECUTABLE_INFO_KHR;
 }
 
-/// [`VkPipelineExecutableStatisticValueKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutableStatisticValueKHR.html)
+/// Struct [`VkPipelineExecutableStatisticValueKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutableStatisticValueKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29525,7 +29525,7 @@ impl Default for PipelineExecutableStatisticValueKHR {
     }
 }
 
-/// [`VkPipelineExecutableStatisticKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutableStatisticKHR.html)
+/// Struct [`VkPipelineExecutableStatisticKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutableStatisticKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29585,7 +29585,7 @@ unsafe impl Extendable for PipelineExecutableStatisticKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_EXECUTABLE_STATISTIC_KHR;
 }
 
-/// [`VkPipelineExecutableInternalRepresentationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutableInternalRepresentationKHR.html)
+/// Struct [`VkPipelineExecutableInternalRepresentationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineExecutableInternalRepresentationKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29650,7 +29650,7 @@ unsafe impl Extendable for PipelineExecutableInternalRepresentationKHR {
         StructureType::PIPELINE_EXECUTABLE_INTERNAL_REPRESENTATION_KHR;
 }
 
-/// [`VkPipelineLibraryCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineLibraryCreateInfoKHR.html)
+/// Struct [`VkPipelineLibraryCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineLibraryCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29703,7 +29703,7 @@ unsafe impl Extendable for PipelineLibraryCreateInfoKHR {
 }
 unsafe impl Extends<GraphicsPipelineCreateInfo> for PipelineLibraryCreateInfoKHR {}
 
-/// [`VkPresentIdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentIdKHR.html)
+/// Struct [`VkPresentIdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentIdKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29756,7 +29756,7 @@ unsafe impl Extendable for PresentIdKHR {
 }
 unsafe impl Extends<PresentInfoKHR> for PresentIdKHR {}
 
-/// [`VkPhysicalDevicePresentIdFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentIdFeaturesKHR.html)
+/// Struct [`VkPhysicalDevicePresentIdFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentIdFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29806,7 +29806,7 @@ unsafe impl Extendable for PhysicalDevicePresentIdFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePresentIdFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePresentIdFeaturesKHR {}
 
-/// [`VkVideoEncodeInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeInfoKHR.html)
+/// Struct [`VkVideoEncodeInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29892,7 +29892,7 @@ unsafe impl Extendable for VideoEncodeInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_ENCODE_INFO_KHR;
 }
 
-/// [`VkVideoEncodeCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeCapabilitiesKHR.html)
+/// Struct [`VkVideoEncodeCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -29965,7 +29965,7 @@ unsafe impl Extendable for VideoEncodeCapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeCapabilitiesKHR {}
 
-/// [`VkQueryPoolVideoEncodeFeedbackCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolVideoEncodeFeedbackCreateInfoKHR.html)
+/// Struct [`VkQueryPoolVideoEncodeFeedbackCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolVideoEncodeFeedbackCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30014,7 +30014,7 @@ unsafe impl Extendable for QueryPoolVideoEncodeFeedbackCreateInfoKHR {
 }
 unsafe impl Extends<QueryPoolCreateInfo> for QueryPoolVideoEncodeFeedbackCreateInfoKHR {}
 
-/// [`VkVideoEncodeUsageInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeUsageInfoKHR.html)
+/// Struct [`VkVideoEncodeUsageInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeUsageInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30075,7 +30075,7 @@ unsafe impl Extendable for VideoEncodeUsageInfoKHR {
 unsafe impl Extends<VideoProfileInfoKHR> for VideoEncodeUsageInfoKHR {}
 unsafe impl Extends<QueryPoolCreateInfo> for VideoEncodeUsageInfoKHR {}
 
-/// [`VkVideoEncodeRateControlLayerInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateControlLayerInfoKHR.html)
+/// Struct [`VkVideoEncodeRateControlLayerInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateControlLayerInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30134,7 +30134,7 @@ unsafe impl Extendable for VideoEncodeRateControlLayerInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_ENCODE_RATE_CONTROL_LAYER_INFO_KHR;
 }
 
-/// [`VkVideoEncodeRateControlInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateControlInfoKHR.html)
+/// Struct [`VkVideoEncodeRateControlInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateControlInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30205,7 +30205,7 @@ unsafe impl Extendable for VideoEncodeRateControlInfoKHR {
 unsafe impl Extends<VideoCodingControlInfoKHR> for VideoEncodeRateControlInfoKHR {}
 unsafe impl Extends<VideoBeginCodingInfoKHR> for VideoEncodeRateControlInfoKHR {}
 
-/// [`VkPhysicalDeviceVideoEncodeQualityLevelInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeQualityLevelInfoKHR.html)
+/// Struct [`VkPhysicalDeviceVideoEncodeQualityLevelInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeQualityLevelInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30255,7 +30255,7 @@ unsafe impl Extendable for PhysicalDeviceVideoEncodeQualityLevelInfoKHR {
         StructureType::PHYSICAL_DEVICE_VIDEO_ENCODE_QUALITY_LEVEL_INFO_KHR;
 }
 
-/// [`VkVideoEncodeQualityLevelPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQualityLevelPropertiesKHR.html)
+/// Struct [`VkVideoEncodeQualityLevelPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQualityLevelPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30311,7 +30311,7 @@ unsafe impl Extendable for VideoEncodeQualityLevelPropertiesKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::VIDEO_ENCODE_QUALITY_LEVEL_PROPERTIES_KHR;
 }
 
-/// [`VkVideoEncodeQualityLevelInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQualityLevelInfoKHR.html)
+/// Struct [`VkVideoEncodeQualityLevelInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQualityLevelInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30361,7 +30361,7 @@ unsafe impl Extendable for VideoEncodeQualityLevelInfoKHR {
 unsafe impl Extends<VideoCodingControlInfoKHR> for VideoEncodeQualityLevelInfoKHR {}
 unsafe impl Extends<VideoSessionParametersCreateInfoKHR> for VideoEncodeQualityLevelInfoKHR {}
 
-/// [`VkVideoEncodeSessionParametersGetInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeSessionParametersGetInfoKHR.html)
+/// Struct [`VkVideoEncodeSessionParametersGetInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeSessionParametersGetInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30410,7 +30410,7 @@ unsafe impl Extendable for VideoEncodeSessionParametersGetInfoKHR {
         StructureType::VIDEO_ENCODE_SESSION_PARAMETERS_GET_INFO_KHR;
 }
 
-/// [`VkVideoEncodeSessionParametersFeedbackInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeSessionParametersFeedbackInfoKHR.html)
+/// Struct [`VkVideoEncodeSessionParametersFeedbackInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeSessionParametersFeedbackInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30461,7 +30461,7 @@ unsafe impl Extendable for VideoEncodeSessionParametersFeedbackInfoKHR {
         StructureType::VIDEO_ENCODE_SESSION_PARAMETERS_FEEDBACK_INFO_KHR;
 }
 
-/// [`VkDeviceAddressRangeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceAddressRangeKHR.html)
+/// Struct [`VkDeviceAddressRangeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceAddressRangeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30498,12 +30498,12 @@ where
         self.address == other.address && self.size == other.size
     }
 }
-/// [`VkDeviceAddressRangeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceAddressRangeEXT.html)
+/// Struct [`VkDeviceAddressRangeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceAddressRangeEXT.html)
 ///
 #[doc(alias = "VkDeviceAddressRangeEXT")]
 pub type DeviceAddressRangeEXT = DeviceAddressRangeKHR;
 
-/// [`VkStridedDeviceAddressRangeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStridedDeviceAddressRangeKHR.html)
+/// Struct [`VkStridedDeviceAddressRangeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStridedDeviceAddressRangeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30543,7 +30543,7 @@ where
     }
 }
 
-/// [`VkDeviceMemoryCopyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryCopyKHR.html)
+/// Struct [`VkDeviceMemoryCopyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryCopyKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30600,7 +30600,7 @@ unsafe impl Extendable for DeviceMemoryCopyKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_MEMORY_COPY_KHR;
 }
 
-/// [`VkCopyDeviceMemoryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyDeviceMemoryInfoKHR.html)
+/// Struct [`VkCopyDeviceMemoryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyDeviceMemoryInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30649,7 +30649,7 @@ unsafe impl Extendable for CopyDeviceMemoryInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_DEVICE_MEMORY_INFO_KHR;
 }
 
-/// [`VkDeviceMemoryImageCopyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryImageCopyKHR.html)
+/// Struct [`VkDeviceMemoryImageCopyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryImageCopyKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30724,7 +30724,7 @@ unsafe impl Extendable for DeviceMemoryImageCopyKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_MEMORY_IMAGE_COPY_KHR;
 }
 
-/// [`VkCopyDeviceMemoryImageInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyDeviceMemoryImageInfoKHR.html)
+/// Struct [`VkCopyDeviceMemoryImageInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyDeviceMemoryImageInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30777,7 +30777,7 @@ unsafe impl Extendable for CopyDeviceMemoryImageInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_DEVICE_MEMORY_IMAGE_INFO_KHR;
 }
 
-/// [`VkMemoryRangeBarrierKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryRangeBarrierKHR.html)
+/// Struct [`VkMemoryRangeBarrierKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryRangeBarrierKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30854,7 +30854,7 @@ unsafe impl Extendable for MemoryRangeBarrierKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_RANGE_BARRIER_KHR;
 }
 
-/// [`VkMemoryRangeBarriersInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryRangeBarriersInfoKHR.html)
+/// Struct [`VkMemoryRangeBarriersInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryRangeBarriersInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30907,7 +30907,7 @@ unsafe impl Extendable for MemoryRangeBarriersInfoKHR {
 }
 unsafe impl Extends<DependencyInfo> for MemoryRangeBarriersInfoKHR {}
 
-/// [`VkPhysicalDeviceDeviceAddressCommandsFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceAddressCommandsFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceDeviceAddressCommandsFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceAddressCommandsFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -30958,7 +30958,7 @@ unsafe impl Extendable for PhysicalDeviceDeviceAddressCommandsFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDeviceAddressCommandsFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDeviceAddressCommandsFeaturesKHR {}
 
-/// [`VkBindIndexBuffer3InfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindIndexBuffer3InfoKHR.html)
+/// Struct [`VkBindIndexBuffer3InfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindIndexBuffer3InfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31012,7 +31012,7 @@ unsafe impl Extendable for BindIndexBuffer3InfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_INDEX_BUFFER_3_INFO_KHR;
 }
 
-/// [`VkBindVertexBuffer3InfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindVertexBuffer3InfoKHR.html)
+/// Struct [`VkBindVertexBuffer3InfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindVertexBuffer3InfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31066,7 +31066,7 @@ unsafe impl Extendable for BindVertexBuffer3InfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_VERTEX_BUFFER_3_INFO_KHR;
 }
 
-/// [`VkDrawIndirect2InfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawIndirect2InfoKHR.html)
+/// Struct [`VkDrawIndirect2InfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawIndirect2InfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31120,7 +31120,7 @@ unsafe impl Extendable for DrawIndirect2InfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DRAW_INDIRECT_2_INFO_KHR;
 }
 
-/// [`VkDrawIndirectCount2InfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawIndirectCount2InfoKHR.html)
+/// Struct [`VkDrawIndirectCount2InfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawIndirectCount2InfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31182,7 +31182,7 @@ unsafe impl Extendable for DrawIndirectCount2InfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DRAW_INDIRECT_COUNT_2_INFO_KHR;
 }
 
-/// [`VkDispatchIndirect2InfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchIndirect2InfoKHR.html)
+/// Struct [`VkDispatchIndirect2InfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchIndirect2InfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31232,7 +31232,7 @@ unsafe impl Extendable for DispatchIndirect2InfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DISPATCH_INDIRECT_2_INFO_KHR;
 }
 
-/// [`VkConditionalRenderingBeginInfo2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConditionalRenderingBeginInfo2EXT.html)
+/// Struct [`VkConditionalRenderingBeginInfo2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConditionalRenderingBeginInfo2EXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31287,7 +31287,7 @@ unsafe impl Extendable for ConditionalRenderingBeginInfo2EXT {
     const STRUCTURE_TYPE: StructureType = StructureType::CONDITIONAL_RENDERING_BEGIN_INFO_2_EXT;
 }
 
-/// [`VkBindTransformFeedbackBuffer2InfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindTransformFeedbackBuffer2InfoEXT.html)
+/// Struct [`VkBindTransformFeedbackBuffer2InfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindTransformFeedbackBuffer2InfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31337,7 +31337,7 @@ unsafe impl Extendable for BindTransformFeedbackBuffer2InfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_TRANSFORM_FEEDBACK_BUFFER_2_INFO_EXT;
 }
 
-/// [`VkMemoryMarkerInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryMarkerInfoAMD.html)
+/// Struct [`VkMemoryMarkerInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryMarkerInfoAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31395,7 +31395,7 @@ unsafe impl Extendable for MemoryMarkerInfoAMD {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_MARKER_INFO_AMD;
 }
 
-/// [`VkAccelerationStructureCreateInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCreateInfo2KHR.html)
+/// Struct [`VkAccelerationStructureCreateInfo2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCreateInfo2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31456,7 +31456,7 @@ unsafe impl Extendable for AccelerationStructureCreateInfo2KHR {
     const STRUCTURE_TYPE: StructureType = StructureType::ACCELERATION_STRUCTURE_CREATE_INFO_2_KHR;
 }
 
-/// [`VkPhysicalDeviceFragmentShaderBarycentricFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShaderBarycentricFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceFragmentShaderBarycentricFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShaderBarycentricFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31510,13 +31510,13 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 {
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentShaderBarycentricFeaturesKHR {}
-/// [`VkPhysicalDeviceFragmentShaderBarycentricFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShaderBarycentricFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceFragmentShaderBarycentricFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShaderBarycentricFeaturesNV.html)
 ///
 #[doc(alias = "VkPhysicalDeviceFragmentShaderBarycentricFeaturesNV")]
 pub type PhysicalDeviceFragmentShaderBarycentricFeaturesNV =
     PhysicalDeviceFragmentShaderBarycentricFeaturesKHR;
 
-/// [`VkPhysicalDeviceFragmentShaderBarycentricPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShaderBarycentricPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceFragmentShaderBarycentricPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShaderBarycentricPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31571,7 +31571,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPhysicalDeviceShaderSubgroupUniformControlFlowFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSubgroupUniformControlFlowFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderSubgroupUniformControlFlowFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSubgroupUniformControlFlowFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31630,7 +31630,7 @@ unsafe impl Extends<DeviceCreateInfo>
 {
 }
 
-/// [`VkPhysicalDeviceWorkgroupMemoryExplicitLayoutFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceWorkgroupMemoryExplicitLayoutFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceWorkgroupMemoryExplicitLayoutFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceWorkgroupMemoryExplicitLayoutFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31696,7 +31696,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceWorkgroupMemoryExplicitLayoutFeaturesKHR {}
 
-/// [`VkPhysicalDeviceRayTracingMaintenance1FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingMaintenance1FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceRayTracingMaintenance1FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingMaintenance1FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31751,7 +31751,7 @@ unsafe impl Extendable for PhysicalDeviceRayTracingMaintenance1FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceRayTracingMaintenance1FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayTracingMaintenance1FeaturesKHR {}
 
-/// [`VkTraceRaysIndirectCommand2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTraceRaysIndirectCommand2KHR.html)
+/// Struct [`VkTraceRaysIndirectCommand2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTraceRaysIndirectCommand2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31827,7 +31827,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceShaderUntypedPointersFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderUntypedPointersFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderUntypedPointersFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderUntypedPointersFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31878,7 +31878,7 @@ unsafe impl Extendable for PhysicalDeviceShaderUntypedPointersFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderUntypedPointersFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderUntypedPointersFeaturesKHR {}
 
-/// [`VkPhysicalDeviceShaderMaximalReconvergenceFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderMaximalReconvergenceFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderMaximalReconvergenceFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderMaximalReconvergenceFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31932,7 +31932,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderMaximalReconvergenceFeaturesKHR {}
 
-/// [`VkSurfaceCapabilitiesPresentId2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesPresentId2KHR.html)
+/// Struct [`VkSurfaceCapabilitiesPresentId2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesPresentId2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -31980,7 +31980,7 @@ unsafe impl Extendable for SurfaceCapabilitiesPresentId2KHR {
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for SurfaceCapabilitiesPresentId2KHR {}
 
-/// [`VkPresentId2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentId2KHR.html)
+/// Struct [`VkPresentId2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentId2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32033,7 +32033,7 @@ unsafe impl Extendable for PresentId2KHR {
 }
 unsafe impl Extends<PresentInfoKHR> for PresentId2KHR {}
 
-/// [`VkPhysicalDevicePresentId2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentId2FeaturesKHR.html)
+/// Struct [`VkPhysicalDevicePresentId2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentId2FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32083,7 +32083,7 @@ unsafe impl Extendable for PhysicalDevicePresentId2FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePresentId2FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePresentId2FeaturesKHR {}
 
-/// [`VkSurfaceCapabilitiesPresentWait2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesPresentWait2KHR.html)
+/// Struct [`VkSurfaceCapabilitiesPresentWait2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesPresentWait2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32131,7 +32131,7 @@ unsafe impl Extendable for SurfaceCapabilitiesPresentWait2KHR {
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for SurfaceCapabilitiesPresentWait2KHR {}
 
-/// [`VkPhysicalDevicePresentWait2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentWait2FeaturesKHR.html)
+/// Struct [`VkPhysicalDevicePresentWait2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentWait2FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32182,7 +32182,7 @@ unsafe impl Extendable for PhysicalDevicePresentWait2FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePresentWait2FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePresentWait2FeaturesKHR {}
 
-/// [`VkPresentWait2InfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentWait2InfoKHR.html)
+/// Struct [`VkPresentWait2InfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentWait2InfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32230,7 +32230,7 @@ unsafe impl Extendable for PresentWait2InfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PRESENT_WAIT_2_INFO_KHR;
 }
 
-/// [`VkPhysicalDeviceRayTracingPositionFetchFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingPositionFetchFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceRayTracingPositionFetchFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingPositionFetchFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32281,7 +32281,7 @@ unsafe impl Extendable for PhysicalDeviceRayTracingPositionFetchFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceRayTracingPositionFetchFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayTracingPositionFetchFeaturesKHR {}
 
-/// [`VkPhysicalDevicePipelineBinaryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineBinaryFeaturesKHR.html)
+/// Struct [`VkPhysicalDevicePipelineBinaryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineBinaryFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32332,7 +32332,7 @@ unsafe impl Extendable for PhysicalDevicePipelineBinaryFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePipelineBinaryFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePipelineBinaryFeaturesKHR {}
 
-/// [`VkPhysicalDevicePipelineBinaryPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineBinaryPropertiesKHR.html)
+/// Struct [`VkPhysicalDevicePipelineBinaryPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineBinaryPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32398,7 +32398,7 @@ unsafe impl Extendable for PhysicalDevicePipelineBinaryPropertiesKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDevicePipelineBinaryPropertiesKHR {}
 
-/// [`VkDevicePipelineBinaryInternalCacheControlKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDevicePipelineBinaryInternalCacheControlKHR.html)
+/// Struct [`VkDevicePipelineBinaryInternalCacheControlKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDevicePipelineBinaryInternalCacheControlKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32447,7 +32447,7 @@ unsafe impl Extendable for DevicePipelineBinaryInternalCacheControlKHR {
 }
 unsafe impl Extends<DeviceCreateInfo> for DevicePipelineBinaryInternalCacheControlKHR {}
 
-/// [`VkPipelineBinaryKeyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryKeyKHR.html)
+/// Struct [`VkPipelineBinaryKeyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryKeyKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32496,7 +32496,7 @@ unsafe impl Extendable for PipelineBinaryKeyKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_BINARY_KEY_KHR;
 }
 
-/// [`VkPipelineBinaryDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryDataKHR.html)
+/// Struct [`VkPipelineBinaryDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryDataKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32532,7 +32532,7 @@ where
     }
 }
 
-/// [`VkPipelineBinaryKeysAndDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryKeysAndDataKHR.html)
+/// Struct [`VkPipelineBinaryKeysAndDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryKeysAndDataKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32573,7 +32573,7 @@ where
     }
 }
 
-/// [`VkPipelineCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateInfoKHR.html)
+/// Struct [`VkPipelineCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32617,7 +32617,7 @@ unsafe impl Extendable for PipelineCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_CREATE_INFO_KHR;
 }
 
-/// [`VkPipelineBinaryCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryCreateInfoKHR.html)
+/// Struct [`VkPipelineBinaryCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32673,7 +32673,7 @@ unsafe impl Extendable for PipelineBinaryCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_BINARY_CREATE_INFO_KHR;
 }
 
-/// [`VkPipelineBinaryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryInfoKHR.html)
+/// Struct [`VkPipelineBinaryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32730,7 +32730,7 @@ unsafe impl Extends<GraphicsPipelineCreateInfo> for PipelineBinaryInfoKHR {}
 unsafe impl Extends<ComputePipelineCreateInfo> for PipelineBinaryInfoKHR {}
 unsafe impl Extends<RayTracingPipelineCreateInfoKHR> for PipelineBinaryInfoKHR {}
 
-/// [`VkReleaseCapturedPipelineDataInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkReleaseCapturedPipelineDataInfoKHR.html)
+/// Struct [`VkReleaseCapturedPipelineDataInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkReleaseCapturedPipelineDataInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32775,7 +32775,7 @@ unsafe impl Extendable for ReleaseCapturedPipelineDataInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::RELEASE_CAPTURED_PIPELINE_DATA_INFO_KHR;
 }
 
-/// [`VkPipelineBinaryDataInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryDataInfoKHR.html)
+/// Struct [`VkPipelineBinaryDataInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryDataInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32820,7 +32820,7 @@ unsafe impl Extendable for PipelineBinaryDataInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_BINARY_DATA_INFO_KHR;
 }
 
-/// [`VkPipelineBinaryHandlesInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryHandlesInfoKHR.html)
+/// Struct [`VkPipelineBinaryHandlesInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineBinaryHandlesInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32870,7 +32870,7 @@ unsafe impl Extendable for PipelineBinaryHandlesInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_BINARY_HANDLES_INFO_KHR;
 }
 
-/// [`VkSurfacePresentModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfacePresentModeKHR.html)
+/// Struct [`VkSurfacePresentModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfacePresentModeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32918,12 +32918,12 @@ unsafe impl Extendable for SurfacePresentModeKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SURFACE_PRESENT_MODE_KHR;
 }
 unsafe impl Extends<PhysicalDeviceSurfaceInfo2KHR> for SurfacePresentModeKHR {}
-/// [`VkSurfacePresentModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfacePresentModeEXT.html)
+/// Struct [`VkSurfacePresentModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfacePresentModeEXT.html)
 ///
 #[doc(alias = "VkSurfacePresentModeEXT")]
 pub type SurfacePresentModeEXT = SurfacePresentModeKHR;
 
-/// [`VkSurfacePresentScalingCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfacePresentScalingCapabilitiesKHR.html)
+/// Struct [`VkSurfacePresentScalingCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfacePresentScalingCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32990,12 +32990,12 @@ unsafe impl Extendable for SurfacePresentScalingCapabilitiesKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SURFACE_PRESENT_SCALING_CAPABILITIES_KHR;
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for SurfacePresentScalingCapabilitiesKHR {}
-/// [`VkSurfacePresentScalingCapabilitiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfacePresentScalingCapabilitiesEXT.html)
+/// Struct [`VkSurfacePresentScalingCapabilitiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfacePresentScalingCapabilitiesEXT.html)
 ///
 #[doc(alias = "VkSurfacePresentScalingCapabilitiesEXT")]
 pub type SurfacePresentScalingCapabilitiesEXT = SurfacePresentScalingCapabilitiesKHR;
 
-/// [`VkSurfacePresentModeCompatibilityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfacePresentModeCompatibilityKHR.html)
+/// Struct [`VkSurfacePresentModeCompatibilityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfacePresentModeCompatibilityKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33049,12 +33049,12 @@ unsafe impl Extendable for SurfacePresentModeCompatibilityKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SURFACE_PRESENT_MODE_COMPATIBILITY_KHR;
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for SurfacePresentModeCompatibilityKHR {}
-/// [`VkSurfacePresentModeCompatibilityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfacePresentModeCompatibilityEXT.html)
+/// Struct [`VkSurfacePresentModeCompatibilityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfacePresentModeCompatibilityEXT.html)
 ///
 #[doc(alias = "VkSurfacePresentModeCompatibilityEXT")]
 pub type SurfacePresentModeCompatibilityEXT = SurfacePresentModeCompatibilityKHR;
 
-/// [`VkPhysicalDeviceSwapchainMaintenance1FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSwapchainMaintenance1FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceSwapchainMaintenance1FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSwapchainMaintenance1FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33105,13 +33105,13 @@ unsafe impl Extendable for PhysicalDeviceSwapchainMaintenance1FeaturesKHR {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceSwapchainMaintenance1FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceSwapchainMaintenance1FeaturesKHR {}
-/// [`VkPhysicalDeviceSwapchainMaintenance1FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSwapchainMaintenance1FeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceSwapchainMaintenance1FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSwapchainMaintenance1FeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceSwapchainMaintenance1FeaturesEXT")]
 pub type PhysicalDeviceSwapchainMaintenance1FeaturesEXT =
     PhysicalDeviceSwapchainMaintenance1FeaturesKHR;
 
-/// [`VkSwapchainPresentFenceInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentFenceInfoKHR.html)
+/// Struct [`VkSwapchainPresentFenceInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentFenceInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33163,12 +33163,12 @@ unsafe impl Extendable for SwapchainPresentFenceInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SWAPCHAIN_PRESENT_FENCE_INFO_KHR;
 }
 unsafe impl Extends<PresentInfoKHR> for SwapchainPresentFenceInfoKHR {}
-/// [`VkSwapchainPresentFenceInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentFenceInfoEXT.html)
+/// Struct [`VkSwapchainPresentFenceInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentFenceInfoEXT.html)
 ///
 #[doc(alias = "VkSwapchainPresentFenceInfoEXT")]
 pub type SwapchainPresentFenceInfoEXT = SwapchainPresentFenceInfoKHR;
 
-/// [`VkSwapchainPresentModesCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentModesCreateInfoKHR.html)
+/// Struct [`VkSwapchainPresentModesCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentModesCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33220,12 +33220,12 @@ unsafe impl Extendable for SwapchainPresentModesCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SWAPCHAIN_PRESENT_MODES_CREATE_INFO_KHR;
 }
 unsafe impl Extends<SwapchainCreateInfoKHR> for SwapchainPresentModesCreateInfoKHR {}
-/// [`VkSwapchainPresentModesCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentModesCreateInfoEXT.html)
+/// Struct [`VkSwapchainPresentModesCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentModesCreateInfoEXT.html)
 ///
 #[doc(alias = "VkSwapchainPresentModesCreateInfoEXT")]
 pub type SwapchainPresentModesCreateInfoEXT = SwapchainPresentModesCreateInfoKHR;
 
-/// [`VkSwapchainPresentModeInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentModeInfoKHR.html)
+/// Struct [`VkSwapchainPresentModeInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentModeInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33277,12 +33277,12 @@ unsafe impl Extendable for SwapchainPresentModeInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SWAPCHAIN_PRESENT_MODE_INFO_KHR;
 }
 unsafe impl Extends<PresentInfoKHR> for SwapchainPresentModeInfoKHR {}
-/// [`VkSwapchainPresentModeInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentModeInfoEXT.html)
+/// Struct [`VkSwapchainPresentModeInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentModeInfoEXT.html)
 ///
 #[doc(alias = "VkSwapchainPresentModeInfoEXT")]
 pub type SwapchainPresentModeInfoEXT = SwapchainPresentModeInfoKHR;
 
-/// [`VkSwapchainPresentScalingCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentScalingCreateInfoKHR.html)
+/// Struct [`VkSwapchainPresentScalingCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentScalingCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33340,12 +33340,12 @@ unsafe impl Extendable for SwapchainPresentScalingCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::SWAPCHAIN_PRESENT_SCALING_CREATE_INFO_KHR;
 }
 unsafe impl Extends<SwapchainCreateInfoKHR> for SwapchainPresentScalingCreateInfoKHR {}
-/// [`VkSwapchainPresentScalingCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentScalingCreateInfoEXT.html)
+/// Struct [`VkSwapchainPresentScalingCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentScalingCreateInfoEXT.html)
 ///
 #[doc(alias = "VkSwapchainPresentScalingCreateInfoEXT")]
 pub type SwapchainPresentScalingCreateInfoEXT = SwapchainPresentScalingCreateInfoKHR;
 
-/// [`VkReleaseSwapchainImagesInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkReleaseSwapchainImagesInfoKHR.html)
+/// Struct [`VkReleaseSwapchainImagesInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkReleaseSwapchainImagesInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33398,12 +33398,12 @@ where
 unsafe impl Extendable for ReleaseSwapchainImagesInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::RELEASE_SWAPCHAIN_IMAGES_INFO_KHR;
 }
-/// [`VkReleaseSwapchainImagesInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkReleaseSwapchainImagesInfoEXT.html)
+/// Struct [`VkReleaseSwapchainImagesInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkReleaseSwapchainImagesInfoEXT.html)
 ///
 #[doc(alias = "VkReleaseSwapchainImagesInfoEXT")]
 pub type ReleaseSwapchainImagesInfoEXT = ReleaseSwapchainImagesInfoKHR;
 
-/// [`VkPhysicalDeviceInternallySynchronizedQueuesFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInternallySynchronizedQueuesFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceInternallySynchronizedQueuesFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInternallySynchronizedQueuesFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33457,7 +33457,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceInternallySynchronizedQueuesFeaturesKHR {}
 
-/// [`VkCooperativeMatrixPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeMatrixPropertiesKHR.html)
+/// Struct [`VkCooperativeMatrixPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeMatrixPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33531,7 +33531,7 @@ unsafe impl Extendable for CooperativeMatrixPropertiesKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::COOPERATIVE_MATRIX_PROPERTIES_KHR;
 }
 
-/// [`VkPhysicalDeviceCooperativeMatrixFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceCooperativeMatrixFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33586,7 +33586,7 @@ unsafe impl Extendable for PhysicalDeviceCooperativeMatrixFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCooperativeMatrixFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeMatrixFeaturesKHR {}
 
-/// [`VkPhysicalDeviceCooperativeMatrixPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceCooperativeMatrixPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33637,7 +33637,7 @@ unsafe impl Extendable for PhysicalDeviceCooperativeMatrixPropertiesKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceCooperativeMatrixPropertiesKHR {}
 
-/// [`VkPhysicalDeviceComputeShaderDerivativesFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceComputeShaderDerivativesFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceComputeShaderDerivativesFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceComputeShaderDerivativesFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33691,13 +33691,13 @@ unsafe impl Extendable for PhysicalDeviceComputeShaderDerivativesFeaturesKHR {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceComputeShaderDerivativesFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceComputeShaderDerivativesFeaturesKHR {}
-/// [`VkPhysicalDeviceComputeShaderDerivativesFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceComputeShaderDerivativesFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceComputeShaderDerivativesFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceComputeShaderDerivativesFeaturesNV.html)
 ///
 #[doc(alias = "VkPhysicalDeviceComputeShaderDerivativesFeaturesNV")]
 pub type PhysicalDeviceComputeShaderDerivativesFeaturesNV =
     PhysicalDeviceComputeShaderDerivativesFeaturesKHR;
 
-/// [`VkPhysicalDeviceComputeShaderDerivativesPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceComputeShaderDerivativesPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceComputeShaderDerivativesPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceComputeShaderDerivativesPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33751,7 +33751,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkVideoDecodeAV1ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeAV1ProfileInfoKHR.html)
+/// Struct [`VkVideoDecodeAV1ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeAV1ProfileInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33805,7 +33805,7 @@ unsafe impl Extendable for VideoDecodeAV1ProfileInfoKHR {
 unsafe impl Extends<VideoProfileInfoKHR> for VideoDecodeAV1ProfileInfoKHR {}
 unsafe impl Extends<QueryPoolCreateInfo> for VideoDecodeAV1ProfileInfoKHR {}
 
-/// [`VkVideoDecodeAV1CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeAV1CapabilitiesKHR.html)
+/// Struct [`VkVideoDecodeAV1CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeAV1CapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33855,7 +33855,7 @@ unsafe impl Extendable for VideoDecodeAV1CapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoDecodeAV1CapabilitiesKHR {}
 
-/// [`VkVideoDecodeAV1SessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeAV1SessionParametersCreateInfoKHR.html)
+/// Struct [`VkVideoDecodeAV1SessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeAV1SessionParametersCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33907,7 +33907,7 @@ unsafe impl Extends<VideoSessionParametersCreateInfoKHR>
 {
 }
 
-/// [`VkVideoDecodeAV1PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeAV1PictureInfoKHR.html)
+/// Struct [`VkVideoDecodeAV1PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeAV1PictureInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -33973,7 +33973,7 @@ unsafe impl Extendable for VideoDecodeAV1PictureInfoKHR {
 }
 unsafe impl Extends<VideoDecodeInfoKHR> for VideoDecodeAV1PictureInfoKHR {}
 
-/// [`VkVideoDecodeAV1DpbSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeAV1DpbSlotInfoKHR.html)
+/// Struct [`VkVideoDecodeAV1DpbSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeAV1DpbSlotInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34021,7 +34021,7 @@ unsafe impl Extendable for VideoDecodeAV1DpbSlotInfoKHR {
 }
 unsafe impl Extends<VideoReferenceSlotInfoKHR> for VideoDecodeAV1DpbSlotInfoKHR {}
 
-/// [`VkPhysicalDeviceVideoEncodeAV1FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeAV1FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceVideoEncodeAV1FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeAV1FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34072,7 +34072,7 @@ unsafe impl Extendable for PhysicalDeviceVideoEncodeAV1FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVideoEncodeAV1FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeAV1FeaturesKHR {}
 
-/// [`VkVideoEncodeAV1CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1CapabilitiesKHR.html)
+/// Struct [`VkVideoEncodeAV1CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1CapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34204,7 +34204,7 @@ unsafe impl Extendable for VideoEncodeAV1CapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeAV1CapabilitiesKHR {}
 
-/// [`VkVideoEncodeAV1QIndexKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1QIndexKHR.html)
+/// Struct [`VkVideoEncodeAV1QIndexKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1QIndexKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34243,7 +34243,7 @@ where
     }
 }
 
-/// [`VkVideoEncodeAV1QualityLevelPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1QualityLevelPropertiesKHR.html)
+/// Struct [`VkVideoEncodeAV1QualityLevelPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1QualityLevelPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34351,7 +34351,7 @@ unsafe impl Extends<VideoEncodeQualityLevelPropertiesKHR>
 {
 }
 
-/// [`VkVideoEncodeAV1SessionCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1SessionCreateInfoKHR.html)
+/// Struct [`VkVideoEncodeAV1SessionCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1SessionCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34403,7 +34403,7 @@ unsafe impl Extendable for VideoEncodeAV1SessionCreateInfoKHR {
 }
 unsafe impl Extends<VideoSessionCreateInfoKHR> for VideoEncodeAV1SessionCreateInfoKHR {}
 
-/// [`VkVideoEncodeAV1SessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1SessionParametersCreateInfoKHR.html)
+/// Struct [`VkVideoEncodeAV1SessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1SessionParametersCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34470,7 +34470,7 @@ unsafe impl Extends<VideoSessionParametersCreateInfoKHR>
 {
 }
 
-/// [`VkVideoEncodeAV1PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1PictureInfoKHR.html)
+/// Struct [`VkVideoEncodeAV1PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1PictureInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34541,7 +34541,7 @@ unsafe impl Extendable for VideoEncodeAV1PictureInfoKHR {
 }
 unsafe impl Extends<VideoEncodeInfoKHR> for VideoEncodeAV1PictureInfoKHR {}
 
-/// [`VkVideoEncodeAV1DpbSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1DpbSlotInfoKHR.html)
+/// Struct [`VkVideoEncodeAV1DpbSlotInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1DpbSlotInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34589,7 +34589,7 @@ unsafe impl Extendable for VideoEncodeAV1DpbSlotInfoKHR {
 }
 unsafe impl Extends<VideoReferenceSlotInfoKHR> for VideoEncodeAV1DpbSlotInfoKHR {}
 
-/// [`VkVideoEncodeAV1ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1ProfileInfoKHR.html)
+/// Struct [`VkVideoEncodeAV1ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1ProfileInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34639,7 +34639,7 @@ unsafe impl Extendable for VideoEncodeAV1ProfileInfoKHR {
 unsafe impl Extends<VideoProfileInfoKHR> for VideoEncodeAV1ProfileInfoKHR {}
 unsafe impl Extends<QueryPoolCreateInfo> for VideoEncodeAV1ProfileInfoKHR {}
 
-/// [`VkVideoEncodeAV1FrameSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1FrameSizeKHR.html)
+/// Struct [`VkVideoEncodeAV1FrameSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1FrameSizeKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34678,7 +34678,7 @@ where
     }
 }
 
-/// [`VkVideoEncodeAV1GopRemainingFrameInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1GopRemainingFrameInfoKHR.html)
+/// Struct [`VkVideoEncodeAV1GopRemainingFrameInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1GopRemainingFrameInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34737,7 +34737,7 @@ unsafe impl Extendable for VideoEncodeAV1GopRemainingFrameInfoKHR {
 }
 unsafe impl Extends<VideoBeginCodingInfoKHR> for VideoEncodeAV1GopRemainingFrameInfoKHR {}
 
-/// [`VkVideoEncodeAV1RateControlInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1RateControlInfoKHR.html)
+/// Struct [`VkVideoEncodeAV1RateControlInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1RateControlInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34802,7 +34802,7 @@ unsafe impl Extendable for VideoEncodeAV1RateControlInfoKHR {
 unsafe impl Extends<VideoCodingControlInfoKHR> for VideoEncodeAV1RateControlInfoKHR {}
 unsafe impl Extends<VideoBeginCodingInfoKHR> for VideoEncodeAV1RateControlInfoKHR {}
 
-/// [`VkVideoEncodeAV1RateControlLayerInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1RateControlLayerInfoKHR.html)
+/// Struct [`VkVideoEncodeAV1RateControlLayerInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1RateControlLayerInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34868,7 +34868,7 @@ unsafe impl Extendable for VideoEncodeAV1RateControlLayerInfoKHR {
 }
 unsafe impl Extends<VideoEncodeRateControlLayerInfoKHR> for VideoEncodeAV1RateControlLayerInfoKHR {}
 
-/// [`VkPhysicalDeviceVideoDecodeVP9FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoDecodeVP9FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceVideoDecodeVP9FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoDecodeVP9FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34919,7 +34919,7 @@ unsafe impl Extendable for PhysicalDeviceVideoDecodeVP9FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVideoDecodeVP9FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoDecodeVP9FeaturesKHR {}
 
-/// [`VkVideoDecodeVP9ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeVP9ProfileInfoKHR.html)
+/// Struct [`VkVideoDecodeVP9ProfileInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeVP9ProfileInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -34969,7 +34969,7 @@ unsafe impl Extendable for VideoDecodeVP9ProfileInfoKHR {
 unsafe impl Extends<VideoProfileInfoKHR> for VideoDecodeVP9ProfileInfoKHR {}
 unsafe impl Extends<QueryPoolCreateInfo> for VideoDecodeVP9ProfileInfoKHR {}
 
-/// [`VkVideoDecodeVP9CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeVP9CapabilitiesKHR.html)
+/// Struct [`VkVideoDecodeVP9CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeVP9CapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35019,7 +35019,7 @@ unsafe impl Extendable for VideoDecodeVP9CapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoDecodeVP9CapabilitiesKHR {}
 
-/// [`VkVideoDecodeVP9PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeVP9PictureInfoKHR.html)
+/// Struct [`VkVideoDecodeVP9PictureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeVP9PictureInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35081,7 +35081,7 @@ unsafe impl Extendable for VideoDecodeVP9PictureInfoKHR {
 }
 unsafe impl Extends<VideoDecodeInfoKHR> for VideoDecodeVP9PictureInfoKHR {}
 
-/// [`VkPhysicalDeviceVideoMaintenance1FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoMaintenance1FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceVideoMaintenance1FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoMaintenance1FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35132,7 +35132,7 @@ unsafe impl Extendable for PhysicalDeviceVideoMaintenance1FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVideoMaintenance1FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoMaintenance1FeaturesKHR {}
 
-/// [`VkVideoInlineQueryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoInlineQueryInfoKHR.html)
+/// Struct [`VkVideoInlineQueryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoInlineQueryInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35190,7 +35190,7 @@ unsafe impl Extendable for VideoInlineQueryInfoKHR {
 unsafe impl Extends<VideoDecodeInfoKHR> for VideoInlineQueryInfoKHR {}
 unsafe impl Extends<VideoEncodeInfoKHR> for VideoInlineQueryInfoKHR {}
 
-/// [`VkPhysicalDeviceUnifiedImageLayoutsFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceUnifiedImageLayoutsFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceUnifiedImageLayoutsFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceUnifiedImageLayoutsFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35244,7 +35244,7 @@ unsafe impl Extendable for PhysicalDeviceUnifiedImageLayoutsFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceUnifiedImageLayoutsFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceUnifiedImageLayoutsFeaturesKHR {}
 
-/// [`VkAttachmentFeedbackLoopInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentFeedbackLoopInfoEXT.html)
+/// Struct [`VkAttachmentFeedbackLoopInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentFeedbackLoopInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35292,7 +35292,7 @@ unsafe impl Extendable for AttachmentFeedbackLoopInfoEXT {
 }
 unsafe impl Extends<RenderingAttachmentInfo> for AttachmentFeedbackLoopInfoEXT {}
 
-/// [`VkCalibratedTimestampInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCalibratedTimestampInfoKHR.html)
+/// Struct [`VkCalibratedTimestampInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCalibratedTimestampInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35339,12 +35339,12 @@ where
 unsafe impl Extendable for CalibratedTimestampInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::CALIBRATED_TIMESTAMP_INFO_KHR;
 }
-/// [`VkCalibratedTimestampInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCalibratedTimestampInfoEXT.html)
+/// Struct [`VkCalibratedTimestampInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCalibratedTimestampInfoEXT.html)
 ///
 #[doc(alias = "VkCalibratedTimestampInfoEXT")]
 pub type CalibratedTimestampInfoEXT = CalibratedTimestampInfoKHR;
 
-/// [`VkSetDescriptorBufferOffsetsInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSetDescriptorBufferOffsetsInfoEXT.html)
+/// Struct [`VkSetDescriptorBufferOffsetsInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSetDescriptorBufferOffsetsInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35413,7 +35413,7 @@ unsafe impl Extendable for SetDescriptorBufferOffsetsInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::SET_DESCRIPTOR_BUFFER_OFFSETS_INFO_EXT;
 }
 
-/// [`VkBindDescriptorBufferEmbeddedSamplersInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindDescriptorBufferEmbeddedSamplersInfoEXT.html)
+/// Struct [`VkBindDescriptorBufferEmbeddedSamplersInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindDescriptorBufferEmbeddedSamplersInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35472,7 +35472,7 @@ unsafe impl Extendable for BindDescriptorBufferEmbeddedSamplersInfoEXT {
         StructureType::BIND_DESCRIPTOR_BUFFER_EMBEDDED_SAMPLERS_INFO_EXT;
 }
 
-/// [`VkCopyMemoryIndirectCommandKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryIndirectCommandKHR.html)
+/// Struct [`VkCopyMemoryIndirectCommandKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryIndirectCommandKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35512,12 +35512,12 @@ where
             && self.size == other.size
     }
 }
-/// [`VkCopyMemoryIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryIndirectCommandNV.html)
+/// Struct [`VkCopyMemoryIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryIndirectCommandNV.html)
 ///
 #[doc(alias = "VkCopyMemoryIndirectCommandNV")]
 pub type CopyMemoryIndirectCommandNV = CopyMemoryIndirectCommandKHR;
 
-/// [`VkCopyMemoryIndirectInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryIndirectInfoKHR.html)
+/// Struct [`VkCopyMemoryIndirectInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryIndirectInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35575,7 +35575,7 @@ unsafe impl Extendable for CopyMemoryIndirectInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_MEMORY_INDIRECT_INFO_KHR;
 }
 
-/// [`VkCopyMemoryToImageIndirectCommandKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToImageIndirectCommandKHR.html)
+/// Struct [`VkCopyMemoryToImageIndirectCommandKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToImageIndirectCommandKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35627,12 +35627,12 @@ where
             && self.image_extent == other.image_extent
     }
 }
-/// [`VkCopyMemoryToImageIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToImageIndirectCommandNV.html)
+/// Struct [`VkCopyMemoryToImageIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToImageIndirectCommandNV.html)
 ///
 #[doc(alias = "VkCopyMemoryToImageIndirectCommandNV")]
 pub type CopyMemoryToImageIndirectCommandNV = CopyMemoryToImageIndirectCommandKHR;
 
-/// [`VkCopyMemoryToImageIndirectInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToImageIndirectInfoKHR.html)
+/// Struct [`VkCopyMemoryToImageIndirectInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToImageIndirectInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35698,7 +35698,7 @@ unsafe impl Extendable for CopyMemoryToImageIndirectInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_MEMORY_TO_IMAGE_INDIRECT_INFO_KHR;
 }
 
-/// [`VkPhysicalDeviceCopyMemoryIndirectFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCopyMemoryIndirectFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceCopyMemoryIndirectFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCopyMemoryIndirectFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35752,7 +35752,7 @@ unsafe impl Extendable for PhysicalDeviceCopyMemoryIndirectFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCopyMemoryIndirectFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCopyMemoryIndirectFeaturesKHR {}
 
-/// [`VkPhysicalDeviceCopyMemoryIndirectPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCopyMemoryIndirectPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceCopyMemoryIndirectPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCopyMemoryIndirectPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35803,13 +35803,13 @@ unsafe impl Extendable for PhysicalDeviceCopyMemoryIndirectPropertiesKHR {
         StructureType::PHYSICAL_DEVICE_COPY_MEMORY_INDIRECT_PROPERTIES_KHR;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceCopyMemoryIndirectPropertiesKHR {}
-/// [`VkPhysicalDeviceCopyMemoryIndirectPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCopyMemoryIndirectPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceCopyMemoryIndirectPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCopyMemoryIndirectPropertiesNV.html)
 ///
 #[doc(alias = "VkPhysicalDeviceCopyMemoryIndirectPropertiesNV")]
 pub type PhysicalDeviceCopyMemoryIndirectPropertiesNV =
     PhysicalDeviceCopyMemoryIndirectPropertiesKHR;
 
-/// [`VkVideoEncodeIntraRefreshCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeIntraRefreshCapabilitiesKHR.html)
+/// Struct [`VkVideoEncodeIntraRefreshCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeIntraRefreshCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35878,7 +35878,7 @@ unsafe impl Extendable for VideoEncodeIntraRefreshCapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeIntraRefreshCapabilitiesKHR {}
 
-/// [`VkVideoEncodeSessionIntraRefreshCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeSessionIntraRefreshCreateInfoKHR.html)
+/// Struct [`VkVideoEncodeSessionIntraRefreshCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeSessionIntraRefreshCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35928,7 +35928,7 @@ unsafe impl Extendable for VideoEncodeSessionIntraRefreshCreateInfoKHR {
 }
 unsafe impl Extends<VideoSessionCreateInfoKHR> for VideoEncodeSessionIntraRefreshCreateInfoKHR {}
 
-/// [`VkVideoEncodeIntraRefreshInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeIntraRefreshInfoKHR.html)
+/// Struct [`VkVideoEncodeIntraRefreshInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeIntraRefreshInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -35979,7 +35979,7 @@ unsafe impl Extendable for VideoEncodeIntraRefreshInfoKHR {
 }
 unsafe impl Extends<VideoEncodeInfoKHR> for VideoEncodeIntraRefreshInfoKHR {}
 
-/// [`VkVideoReferenceIntraRefreshInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoReferenceIntraRefreshInfoKHR.html)
+/// Struct [`VkVideoReferenceIntraRefreshInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoReferenceIntraRefreshInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36027,7 +36027,7 @@ unsafe impl Extendable for VideoReferenceIntraRefreshInfoKHR {
 }
 unsafe impl Extends<VideoReferenceSlotInfoKHR> for VideoReferenceIntraRefreshInfoKHR {}
 
-/// [`VkPhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36078,7 +36078,7 @@ unsafe impl Extendable for PhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeIntraRefreshFeaturesKHR {}
 
-/// [`VkVideoEncodeQuantizationMapCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQuantizationMapCapabilitiesKHR.html)
+/// Struct [`VkVideoEncodeQuantizationMapCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQuantizationMapCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36129,7 +36129,7 @@ unsafe impl Extendable for VideoEncodeQuantizationMapCapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeQuantizationMapCapabilitiesKHR {}
 
-/// [`VkVideoFormatQuantizationMapPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoFormatQuantizationMapPropertiesKHR.html)
+/// Struct [`VkVideoFormatQuantizationMapPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoFormatQuantizationMapPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36180,7 +36180,7 @@ unsafe impl Extendable for VideoFormatQuantizationMapPropertiesKHR {
 }
 unsafe impl Extends<VideoFormatPropertiesKHR> for VideoFormatQuantizationMapPropertiesKHR {}
 
-/// [`VkVideoEncodeQuantizationMapInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQuantizationMapInfoKHR.html)
+/// Struct [`VkVideoEncodeQuantizationMapInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQuantizationMapInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36233,7 +36233,7 @@ unsafe impl Extendable for VideoEncodeQuantizationMapInfoKHR {
 }
 unsafe impl Extends<VideoEncodeInfoKHR> for VideoEncodeQuantizationMapInfoKHR {}
 
-/// [`VkVideoEncodeQuantizationMapSessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQuantizationMapSessionParametersCreateInfoKHR.html)
+/// Struct [`VkVideoEncodeQuantizationMapSessionParametersCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQuantizationMapSessionParametersCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36285,7 +36285,7 @@ unsafe impl Extends<VideoSessionParametersCreateInfoKHR>
 {
 }
 
-/// [`VkPhysicalDeviceVideoEncodeQuantizationMapFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeQuantizationMapFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceVideoEncodeQuantizationMapFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeQuantizationMapFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36339,7 +36339,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeQuantizationMapFeaturesKHR {}
 
-/// [`VkVideoEncodeH264QuantizationMapCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264QuantizationMapCapabilitiesKHR.html)
+/// Struct [`VkVideoEncodeH264QuantizationMapCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264QuantizationMapCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36393,7 +36393,7 @@ unsafe impl Extendable for VideoEncodeH264QuantizationMapCapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeH264QuantizationMapCapabilitiesKHR {}
 
-/// [`VkVideoEncodeH265QuantizationMapCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265QuantizationMapCapabilitiesKHR.html)
+/// Struct [`VkVideoEncodeH265QuantizationMapCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265QuantizationMapCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36447,7 +36447,7 @@ unsafe impl Extendable for VideoEncodeH265QuantizationMapCapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeH265QuantizationMapCapabilitiesKHR {}
 
-/// [`VkVideoFormatH265QuantizationMapPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoFormatH265QuantizationMapPropertiesKHR.html)
+/// Struct [`VkVideoFormatH265QuantizationMapPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoFormatH265QuantizationMapPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36498,7 +36498,7 @@ unsafe impl Extendable for VideoFormatH265QuantizationMapPropertiesKHR {
 }
 unsafe impl Extends<VideoFormatPropertiesKHR> for VideoFormatH265QuantizationMapPropertiesKHR {}
 
-/// [`VkVideoEncodeAV1QuantizationMapCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1QuantizationMapCapabilitiesKHR.html)
+/// Struct [`VkVideoEncodeAV1QuantizationMapCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1QuantizationMapCapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36552,7 +36552,7 @@ unsafe impl Extendable for VideoEncodeAV1QuantizationMapCapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeAV1QuantizationMapCapabilitiesKHR {}
 
-/// [`VkVideoFormatAV1QuantizationMapPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoFormatAV1QuantizationMapPropertiesKHR.html)
+/// Struct [`VkVideoFormatAV1QuantizationMapPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoFormatAV1QuantizationMapPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36603,7 +36603,7 @@ unsafe impl Extendable for VideoFormatAV1QuantizationMapPropertiesKHR {
 }
 unsafe impl Extends<VideoFormatPropertiesKHR> for VideoFormatAV1QuantizationMapPropertiesKHR {}
 
-/// [`VkPhysicalDeviceShaderRelaxedExtendedInstructionFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderRelaxedExtendedInstructionFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderRelaxedExtendedInstructionFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderRelaxedExtendedInstructionFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36660,7 +36660,7 @@ unsafe impl Extends<DeviceCreateInfo>
 {
 }
 
-/// [`VkPhysicalDeviceMaintenance7FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance7FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance7FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance7FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36710,7 +36710,7 @@ unsafe impl Extendable for PhysicalDeviceMaintenance7FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMaintenance7FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance7FeaturesKHR {}
 
-/// [`VkPhysicalDeviceMaintenance7PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance7PropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance7PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance7PropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36791,7 +36791,7 @@ unsafe impl Extendable for PhysicalDeviceMaintenance7PropertiesKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMaintenance7PropertiesKHR {}
 
-/// [`VkPhysicalDeviceLayeredApiPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLayeredApiPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceLayeredApiPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLayeredApiPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36852,7 +36852,7 @@ unsafe impl Extendable for PhysicalDeviceLayeredApiPropertiesKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_LAYERED_API_PROPERTIES_KHR;
 }
 
-/// [`VkPhysicalDeviceLayeredApiPropertiesListKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLayeredApiPropertiesListKHR.html)
+/// Struct [`VkPhysicalDeviceLayeredApiPropertiesListKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLayeredApiPropertiesListKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36907,7 +36907,7 @@ unsafe impl Extendable for PhysicalDeviceLayeredApiPropertiesListKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceLayeredApiPropertiesListKHR {}
 
-/// [`VkPhysicalDeviceLayeredApiVulkanPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLayeredApiVulkanPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceLayeredApiVulkanPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLayeredApiVulkanPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -36961,7 +36961,7 @@ unsafe impl Extends<PhysicalDeviceLayeredApiPropertiesKHR>
 {
 }
 
-/// [`VkPhysicalDeviceFaultFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFaultFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceFaultFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFaultFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37020,7 +37020,7 @@ unsafe impl Extendable for PhysicalDeviceFaultFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceFaultFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFaultFeaturesKHR {}
 
-/// [`VkPhysicalDeviceFaultPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFaultPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceFaultPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFaultPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37070,7 +37070,7 @@ unsafe impl Extendable for PhysicalDeviceFaultPropertiesKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceFaultPropertiesKHR {}
 
-/// [`VkDeviceFaultAddressInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultAddressInfoKHR.html)
+/// Struct [`VkDeviceFaultAddressInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultAddressInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37113,12 +37113,12 @@ where
             && self.address_precision == other.address_precision
     }
 }
-/// [`VkDeviceFaultAddressInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultAddressInfoEXT.html)
+/// Struct [`VkDeviceFaultAddressInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultAddressInfoEXT.html)
 ///
 #[doc(alias = "VkDeviceFaultAddressInfoEXT")]
 pub type DeviceFaultAddressInfoEXT = DeviceFaultAddressInfoKHR;
 
-/// [`VkDeviceFaultVendorInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorInfoKHR.html)
+/// Struct [`VkDeviceFaultVendorInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37161,12 +37161,12 @@ where
             && self.vendor_fault_data == other.vendor_fault_data
     }
 }
-/// [`VkDeviceFaultVendorInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorInfoEXT.html)
+/// Struct [`VkDeviceFaultVendorInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorInfoEXT.html)
 ///
 #[doc(alias = "VkDeviceFaultVendorInfoEXT")]
 pub type DeviceFaultVendorInfoEXT = DeviceFaultVendorInfoKHR;
 
-/// [`VkDeviceFaultInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultInfoKHR.html)
+/// Struct [`VkDeviceFaultInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37236,7 +37236,7 @@ unsafe impl Extendable for DeviceFaultInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_FAULT_INFO_KHR;
 }
 
-/// [`VkDeviceFaultDebugInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultDebugInfoKHR.html)
+/// Struct [`VkDeviceFaultDebugInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultDebugInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37289,7 +37289,7 @@ unsafe impl Extendable for DeviceFaultDebugInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_FAULT_DEBUG_INFO_KHR;
 }
 
-/// [`VkDeviceFaultVendorBinaryHeaderVersionOneKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorBinaryHeaderVersionOneKHR.html)
+/// Struct [`VkDeviceFaultVendorBinaryHeaderVersionOneKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorBinaryHeaderVersionOneKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37354,12 +37354,12 @@ where
             && self.api_version == other.api_version
     }
 }
-/// [`VkDeviceFaultVendorBinaryHeaderVersionOneEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorBinaryHeaderVersionOneEXT.html)
+/// Struct [`VkDeviceFaultVendorBinaryHeaderVersionOneEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultVendorBinaryHeaderVersionOneEXT.html)
 ///
 #[doc(alias = "VkDeviceFaultVendorBinaryHeaderVersionOneEXT")]
 pub type DeviceFaultVendorBinaryHeaderVersionOneEXT = DeviceFaultVendorBinaryHeaderVersionOneKHR;
 
-/// [`VkMemoryBarrierAccessFlags3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryBarrierAccessFlags3KHR.html)
+/// Struct [`VkMemoryBarrierAccessFlags3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryBarrierAccessFlags3KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37420,7 +37420,7 @@ unsafe impl Extends<ImageMemoryBarrier2> for MemoryBarrierAccessFlags3KHR {}
 unsafe impl Extends<MemoryBarrier2> for MemoryBarrierAccessFlags3KHR {}
 unsafe impl Extends<MemoryRangeBarrierKHR> for MemoryBarrierAccessFlags3KHR {}
 
-/// [`VkPhysicalDeviceMaintenance8FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance8FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance8FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance8FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37470,7 +37470,7 @@ unsafe impl Extendable for PhysicalDeviceMaintenance8FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMaintenance8FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance8FeaturesKHR {}
 
-/// [`VkPhysicalDeviceShaderFmaFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderFmaFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceShaderFmaFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderFmaFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37526,7 +37526,7 @@ unsafe impl Extendable for PhysicalDeviceShaderFmaFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderFmaFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderFmaFeaturesKHR {}
 
-/// [`VkPhysicalDeviceMaintenance9FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance9FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance9FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance9FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37576,7 +37576,7 @@ unsafe impl Extendable for PhysicalDeviceMaintenance9FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMaintenance9FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance9FeaturesKHR {}
 
-/// [`VkPhysicalDeviceMaintenance9PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance9PropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance9PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance9PropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37631,7 +37631,7 @@ unsafe impl Extendable for PhysicalDeviceMaintenance9PropertiesKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMaintenance9PropertiesKHR {}
 
-/// [`VkQueueFamilyOwnershipTransferPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyOwnershipTransferPropertiesKHR.html)
+/// Struct [`VkQueueFamilyOwnershipTransferPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyOwnershipTransferPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37683,7 +37683,7 @@ unsafe impl Extendable for QueueFamilyOwnershipTransferPropertiesKHR {
 }
 unsafe impl Extends<QueueFamilyProperties2> for QueueFamilyOwnershipTransferPropertiesKHR {}
 
-/// [`VkPhysicalDeviceVideoMaintenance2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoMaintenance2FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceVideoMaintenance2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoMaintenance2FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37734,7 +37734,7 @@ unsafe impl Extendable for PhysicalDeviceVideoMaintenance2FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVideoMaintenance2FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoMaintenance2FeaturesKHR {}
 
-/// [`VkVideoDecodeH264InlineSessionParametersInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264InlineSessionParametersInfoKHR.html)
+/// Struct [`VkVideoDecodeH264InlineSessionParametersInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264InlineSessionParametersInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37789,7 +37789,7 @@ unsafe impl Extendable for VideoDecodeH264InlineSessionParametersInfoKHR {
 }
 unsafe impl Extends<VideoDecodeInfoKHR> for VideoDecodeH264InlineSessionParametersInfoKHR {}
 
-/// [`VkVideoDecodeH265InlineSessionParametersInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265InlineSessionParametersInfoKHR.html)
+/// Struct [`VkVideoDecodeH265InlineSessionParametersInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH265InlineSessionParametersInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37849,7 +37849,7 @@ unsafe impl Extendable for VideoDecodeH265InlineSessionParametersInfoKHR {
 }
 unsafe impl Extends<VideoDecodeInfoKHR> for VideoDecodeH265InlineSessionParametersInfoKHR {}
 
-/// [`VkVideoDecodeAV1InlineSessionParametersInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeAV1InlineSessionParametersInfoKHR.html)
+/// Struct [`VkVideoDecodeAV1InlineSessionParametersInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeAV1InlineSessionParametersInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37899,7 +37899,7 @@ unsafe impl Extendable for VideoDecodeAV1InlineSessionParametersInfoKHR {
 }
 unsafe impl Extends<VideoDecodeInfoKHR> for VideoDecodeAV1InlineSessionParametersInfoKHR {}
 
-/// [`VkPhysicalDeviceVideoEncodeFeedback2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeFeedback2FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceVideoEncodeFeedback2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeFeedback2FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -37950,7 +37950,7 @@ unsafe impl Extendable for PhysicalDeviceVideoEncodeFeedback2FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVideoEncodeFeedback2FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeFeedback2FeaturesKHR {}
 
-/// [`VkVideoEncodeFeedback2CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeFeedback2CapabilitiesKHR.html)
+/// Struct [`VkVideoEncodeFeedback2CapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeFeedback2CapabilitiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38005,7 +38005,7 @@ unsafe impl Extendable for VideoEncodeFeedback2CapabilitiesKHR {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeFeedback2CapabilitiesKHR {}
 
-/// [`VkQueryPoolVideoEncodePerPartitionFeedbackCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolVideoEncodePerPartitionFeedbackCreateInfoKHR.html)
+/// Struct [`VkQueryPoolVideoEncodePerPartitionFeedbackCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolVideoEncodePerPartitionFeedbackCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38060,7 +38060,7 @@ unsafe impl Extendable for QueryPoolVideoEncodePerPartitionFeedbackCreateInfoKHR
 }
 unsafe impl Extends<QueryPoolCreateInfo> for QueryPoolVideoEncodePerPartitionFeedbackCreateInfoKHR {}
 
-/// [`VkPhysicalDeviceDepthClampZeroOneFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthClampZeroOneFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceDepthClampZeroOneFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthClampZeroOneFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38111,12 +38111,12 @@ unsafe impl Extendable for PhysicalDeviceDepthClampZeroOneFeaturesKHR {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDepthClampZeroOneFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDepthClampZeroOneFeaturesKHR {}
-/// [`VkPhysicalDeviceDepthClampZeroOneFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthClampZeroOneFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceDepthClampZeroOneFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthClampZeroOneFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceDepthClampZeroOneFeaturesEXT")]
 pub type PhysicalDeviceDepthClampZeroOneFeaturesEXT = PhysicalDeviceDepthClampZeroOneFeaturesKHR;
 
-/// [`VkPhysicalDeviceRobustness2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRobustness2FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceRobustness2FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRobustness2FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38172,12 +38172,12 @@ unsafe impl Extendable for PhysicalDeviceRobustness2FeaturesKHR {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceRobustness2FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRobustness2FeaturesKHR {}
-/// [`VkPhysicalDeviceRobustness2FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRobustness2FeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceRobustness2FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRobustness2FeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceRobustness2FeaturesEXT")]
 pub type PhysicalDeviceRobustness2FeaturesEXT = PhysicalDeviceRobustness2FeaturesKHR;
 
-/// [`VkPhysicalDeviceRobustness2PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRobustness2PropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceRobustness2PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRobustness2PropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38233,12 +38233,12 @@ unsafe impl Extendable for PhysicalDeviceRobustness2PropertiesKHR {
         StructureType::PHYSICAL_DEVICE_ROBUSTNESS_2_PROPERTIES_KHR;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceRobustness2PropertiesKHR {}
-/// [`VkPhysicalDeviceRobustness2PropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRobustness2PropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceRobustness2PropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRobustness2PropertiesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceRobustness2PropertiesEXT")]
 pub type PhysicalDeviceRobustness2PropertiesEXT = PhysicalDeviceRobustness2PropertiesKHR;
 
-/// [`VkPhysicalDevicePresentModeFifoLatestReadyFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentModeFifoLatestReadyFeaturesKHR.html)
+/// Struct [`VkPhysicalDevicePresentModeFifoLatestReadyFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentModeFifoLatestReadyFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38292,13 +38292,13 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 {
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePresentModeFifoLatestReadyFeaturesKHR {}
-/// [`VkPhysicalDevicePresentModeFifoLatestReadyFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentModeFifoLatestReadyFeaturesEXT.html)
+/// Struct [`VkPhysicalDevicePresentModeFifoLatestReadyFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentModeFifoLatestReadyFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDevicePresentModeFifoLatestReadyFeaturesEXT")]
 pub type PhysicalDevicePresentModeFifoLatestReadyFeaturesEXT =
     PhysicalDevicePresentModeFifoLatestReadyFeaturesKHR;
 
-/// [`VkMicromapUsageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapUsageKHR.html)
+/// Struct [`VkMicromapUsageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapUsageKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38338,7 +38338,7 @@ where
     }
 }
 
-/// [`VkAccelerationStructureGeometryMicromapDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryMicromapDataKHR.html)
+/// Struct [`VkAccelerationStructureGeometryMicromapDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryMicromapDataKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38412,7 +38412,7 @@ unsafe impl Extends<AccelerationStructureGeometryKHR>
 {
 }
 
-/// [`VkPhysicalDeviceOpacityMicromapFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceOpacityMicromapFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceOpacityMicromapFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceOpacityMicromapFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38463,7 +38463,7 @@ unsafe impl Extendable for PhysicalDeviceOpacityMicromapFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceOpacityMicromapFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceOpacityMicromapFeaturesKHR {}
 
-/// [`VkPhysicalDeviceOpacityMicromapPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceOpacityMicromapPropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceOpacityMicromapPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceOpacityMicromapPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38527,7 +38527,7 @@ unsafe impl Extendable for PhysicalDeviceOpacityMicromapPropertiesKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceOpacityMicromapPropertiesKHR {}
 
-/// [`VkMicromapTriangleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapTriangleKHR.html)
+/// Struct [`VkMicromapTriangleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapTriangleKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38567,12 +38567,12 @@ where
             && self.format == other.format
     }
 }
-/// [`VkMicromapTriangleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapTriangleEXT.html)
+/// Struct [`VkMicromapTriangleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapTriangleEXT.html)
 ///
 #[doc(alias = "VkMicromapTriangleEXT")]
 pub type MicromapTriangleEXT = MicromapTriangleKHR;
 
-/// [`VkAccelerationStructureTrianglesOpacityMicromapKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTrianglesOpacityMicromapKHR.html)
+/// Struct [`VkAccelerationStructureTrianglesOpacityMicromapKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTrianglesOpacityMicromapKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38646,7 +38646,7 @@ unsafe impl Extends<AccelerationStructureDenseGeometryFormatTrianglesDataAMDX>
 {
 }
 
-/// [`VkPhysicalDeviceMaintenance10FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance10FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance10FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance10FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38697,7 +38697,7 @@ unsafe impl Extendable for PhysicalDeviceMaintenance10FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMaintenance10FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance10FeaturesKHR {}
 
-/// [`VkPhysicalDeviceMaintenance10PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance10PropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance10PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance10PropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38756,7 +38756,7 @@ unsafe impl Extendable for PhysicalDeviceMaintenance10PropertiesKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMaintenance10PropertiesKHR {}
 
-/// [`VkRenderingEndInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingEndInfoKHR.html)
+/// Struct [`VkRenderingEndInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingEndInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38798,12 +38798,12 @@ where
 unsafe impl Extendable for RenderingEndInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::RENDERING_END_INFO_KHR;
 }
-/// [`VkRenderingEndInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingEndInfoEXT.html)
+/// Struct [`VkRenderingEndInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingEndInfoEXT.html)
 ///
 #[doc(alias = "VkRenderingEndInfoEXT")]
 pub type RenderingEndInfoEXT = RenderingEndInfoKHR;
 
-/// [`VkRenderingAttachmentFlagsInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAttachmentFlagsInfoKHR.html)
+/// Struct [`VkRenderingAttachmentFlagsInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAttachmentFlagsInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38850,7 +38850,7 @@ unsafe impl Extendable for RenderingAttachmentFlagsInfoKHR {
 }
 unsafe impl Extends<RenderingAttachmentInfo> for RenderingAttachmentFlagsInfoKHR {}
 
-/// [`VkResolveImageModeInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResolveImageModeInfoKHR.html)
+/// Struct [`VkResolveImageModeInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResolveImageModeInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38908,7 +38908,7 @@ unsafe impl Extendable for ResolveImageModeInfoKHR {
 }
 unsafe impl Extends<ResolveImageInfo2> for ResolveImageModeInfoKHR {}
 
-/// [`VkPhysicalDevicePipelineLibraryGroupHandlesFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineLibraryGroupHandlesFeaturesKHR.html)
+/// Struct [`VkPhysicalDevicePipelineLibraryGroupHandlesFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineLibraryGroupHandlesFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -38962,13 +38962,13 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 {
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePipelineLibraryGroupHandlesFeaturesKHR {}
-/// [`VkPhysicalDevicePipelineLibraryGroupHandlesFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineLibraryGroupHandlesFeaturesEXT.html)
+/// Struct [`VkPhysicalDevicePipelineLibraryGroupHandlesFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineLibraryGroupHandlesFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDevicePipelineLibraryGroupHandlesFeaturesEXT")]
 pub type PhysicalDevicePipelineLibraryGroupHandlesFeaturesEXT =
     PhysicalDevicePipelineLibraryGroupHandlesFeaturesKHR;
 
-/// [`VkPhysicalDeviceMaintenance11FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance11FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance11FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance11FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39019,7 +39019,7 @@ unsafe impl Extendable for PhysicalDeviceMaintenance11FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMaintenance11FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance11FeaturesKHR {}
 
-/// [`VkQueueFamilyOptimalImageTransferGranularityPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyOptimalImageTransferGranularityPropertiesKHR.html)
+/// Struct [`VkQueueFamilyOptimalImageTransferGranularityPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyOptimalImageTransferGranularityPropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39073,7 +39073,7 @@ unsafe impl Extends<QueueFamilyProperties2>
 {
 }
 
-/// [`VkFormatProperties4KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties4KHR.html)
+/// Struct [`VkFormatProperties4KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatProperties4KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39132,7 +39132,7 @@ unsafe impl Extendable for FormatProperties4KHR {
 }
 unsafe impl Extends<FormatProperties2> for FormatProperties4KHR {}
 
-/// [`VkImageUsageFlags2CreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageUsageFlags2CreateInfoKHR.html)
+/// Struct [`VkImageUsageFlags2CreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageUsageFlags2CreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39192,7 +39192,7 @@ unsafe impl Extends<SurfaceCapabilities2KHR> for ImageUsageFlags2CreateInfoKHR {
 unsafe impl Extends<SwapchainCreateInfoKHR> for ImageUsageFlags2CreateInfoKHR {}
 unsafe impl Extends<VideoFormatPropertiesKHR> for ImageUsageFlags2CreateInfoKHR {}
 
-/// [`VkImageCreateFlags2CreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCreateFlags2CreateInfoKHR.html)
+/// Struct [`VkImageCreateFlags2CreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCreateFlags2CreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39245,7 +39245,7 @@ unsafe impl Extends<PhysicalDeviceImageFormatInfo2> for ImageCreateFlags2CreateI
 unsafe impl Extends<FramebufferAttachmentImageInfo> for ImageCreateFlags2CreateInfoKHR {}
 unsafe impl Extends<VideoFormatPropertiesKHR> for ImageCreateFlags2CreateInfoKHR {}
 
-/// [`VkImageViewUsage2CreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewUsage2CreateInfoKHR.html)
+/// Struct [`VkImageViewUsage2CreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewUsage2CreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39291,7 +39291,7 @@ unsafe impl Extendable for ImageViewUsage2CreateInfoKHR {
 }
 unsafe impl Extends<ImageViewCreateInfo> for ImageViewUsage2CreateInfoKHR {}
 
-/// [`VkPhysicalDeviceExtendedFlagsFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedFlagsFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceExtendedFlagsFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedFlagsFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39342,7 +39342,7 @@ unsafe impl Extendable for PhysicalDeviceExtendedFlagsFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceExtendedFlagsFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExtendedFlagsFeaturesKHR {}
 
-/// [`VkImageStencilUsage2CreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageStencilUsage2CreateInfoKHR.html)
+/// Struct [`VkImageStencilUsage2CreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageStencilUsage2CreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39392,7 +39392,7 @@ unsafe impl Extendable for ImageStencilUsage2CreateInfoKHR {
 unsafe impl Extends<ImageCreateInfo> for ImageStencilUsage2CreateInfoKHR {}
 unsafe impl Extends<PhysicalDeviceImageFormatInfo2> for ImageStencilUsage2CreateInfoKHR {}
 
-/// [`VkSharedPresentSurfaceCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSharedPresentSurfaceCapabilities2KHR.html)
+/// Struct [`VkSharedPresentSurfaceCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSharedPresentSurfaceCapabilities2KHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39444,7 +39444,7 @@ unsafe impl Extendable for SharedPresentSurfaceCapabilities2KHR {
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for SharedPresentSurfaceCapabilities2KHR {}
 
-/// [`VkPhysicalDeviceMaintenance12FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance12FeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance12FeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance12FeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39495,7 +39495,7 @@ unsafe impl Extendable for PhysicalDeviceMaintenance12FeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMaintenance12FeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMaintenance12FeaturesKHR {}
 
-/// [`VkPhysicalDeviceMaintenance12PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance12PropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceMaintenance12PropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMaintenance12PropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39546,7 +39546,7 @@ unsafe impl Extendable for PhysicalDeviceMaintenance12PropertiesKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMaintenance12PropertiesKHR {}
 
-/// [`VkDebugReportCallbackCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugReportCallbackCreateInfoEXT.html)
+/// Struct [`VkDebugReportCallbackCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugReportCallbackCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39609,7 +39609,7 @@ unsafe impl Extendable for DebugReportCallbackCreateInfoEXT {
 }
 unsafe impl Extends<InstanceCreateInfo> for DebugReportCallbackCreateInfoEXT {}
 
-/// [`VkPipelineRasterizationStateRasterizationOrderAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationStateRasterizationOrderAMD.html)
+/// Struct [`VkPipelineRasterizationStateRasterizationOrderAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationStateRasterizationOrderAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39661,7 +39661,7 @@ unsafe impl Extends<PipelineRasterizationStateCreateInfo>
 {
 }
 
-/// [`VkDebugMarkerObjectNameInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugMarkerObjectNameInfoEXT.html)
+/// Struct [`VkDebugMarkerObjectNameInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugMarkerObjectNameInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39716,7 +39716,7 @@ unsafe impl Extendable for DebugMarkerObjectNameInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DEBUG_MARKER_OBJECT_NAME_INFO_EXT;
 }
 
-/// [`VkDebugMarkerObjectTagInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugMarkerObjectTagInfoEXT.html)
+/// Struct [`VkDebugMarkerObjectTagInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugMarkerObjectTagInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39776,7 +39776,7 @@ unsafe impl Extendable for DebugMarkerObjectTagInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DEBUG_MARKER_OBJECT_TAG_INFO_EXT;
 }
 
-/// [`VkDebugMarkerMarkerInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugMarkerMarkerInfoEXT.html)
+/// Struct [`VkDebugMarkerMarkerInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugMarkerMarkerInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39827,7 +39827,7 @@ unsafe impl Extendable for DebugMarkerMarkerInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DEBUG_MARKER_MARKER_INFO_EXT;
 }
 
-/// [`VkDedicatedAllocationImageCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDedicatedAllocationImageCreateInfoNV.html)
+/// Struct [`VkDedicatedAllocationImageCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDedicatedAllocationImageCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39876,7 +39876,7 @@ unsafe impl Extendable for DedicatedAllocationImageCreateInfoNV {
 }
 unsafe impl Extends<ImageCreateInfo> for DedicatedAllocationImageCreateInfoNV {}
 
-/// [`VkDedicatedAllocationBufferCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDedicatedAllocationBufferCreateInfoNV.html)
+/// Struct [`VkDedicatedAllocationBufferCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDedicatedAllocationBufferCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39925,7 +39925,7 @@ unsafe impl Extendable for DedicatedAllocationBufferCreateInfoNV {
 }
 unsafe impl Extends<BufferCreateInfo> for DedicatedAllocationBufferCreateInfoNV {}
 
-/// [`VkDedicatedAllocationMemoryAllocateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDedicatedAllocationMemoryAllocateInfoNV.html)
+/// Struct [`VkDedicatedAllocationMemoryAllocateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDedicatedAllocationMemoryAllocateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -39981,7 +39981,7 @@ unsafe impl Extendable for DedicatedAllocationMemoryAllocateInfoNV {
 }
 unsafe impl Extends<MemoryAllocateInfo> for DedicatedAllocationMemoryAllocateInfoNV {}
 
-/// [`VkPhysicalDeviceTransformFeedbackFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTransformFeedbackFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceTransformFeedbackFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTransformFeedbackFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40035,7 +40035,7 @@ unsafe impl Extendable for PhysicalDeviceTransformFeedbackFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceTransformFeedbackFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceTransformFeedbackFeaturesEXT {}
 
-/// [`VkPhysicalDeviceTransformFeedbackPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTransformFeedbackPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceTransformFeedbackPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTransformFeedbackPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40120,7 +40120,7 @@ unsafe impl Extendable for PhysicalDeviceTransformFeedbackPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceTransformFeedbackPropertiesEXT {}
 
-/// [`VkPipelineRasterizationStateStreamCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationStateStreamCreateInfoEXT.html)
+/// Struct [`VkPipelineRasterizationStateStreamCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationStateStreamCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40177,7 +40177,7 @@ unsafe impl Extends<PipelineRasterizationStateCreateInfo>
 {
 }
 
-/// [`VkCuModuleCreateInfoNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCuModuleCreateInfoNVX.html)
+/// Struct [`VkCuModuleCreateInfoNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCuModuleCreateInfoNVX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40228,7 +40228,7 @@ unsafe impl Extendable for CuModuleCreateInfoNVX {
     const STRUCTURE_TYPE: StructureType = StructureType::CU_MODULE_CREATE_INFO_NVX;
 }
 
-/// [`VkCuModuleTexturingModeCreateInfoNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCuModuleTexturingModeCreateInfoNVX.html)
+/// Struct [`VkCuModuleTexturingModeCreateInfoNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCuModuleTexturingModeCreateInfoNVX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40276,7 +40276,7 @@ unsafe impl Extendable for CuModuleTexturingModeCreateInfoNVX {
 }
 unsafe impl Extends<CuModuleCreateInfoNVX> for CuModuleTexturingModeCreateInfoNVX {}
 
-/// [`VkCuFunctionCreateInfoNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCuFunctionCreateInfoNVX.html)
+/// Struct [`VkCuFunctionCreateInfoNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCuFunctionCreateInfoNVX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40326,7 +40326,7 @@ unsafe impl Extendable for CuFunctionCreateInfoNVX {
     const STRUCTURE_TYPE: StructureType = StructureType::CU_FUNCTION_CREATE_INFO_NVX;
 }
 
-/// [`VkCuLaunchInfoNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCuLaunchInfoNVX.html)
+/// Struct [`VkCuLaunchInfoNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCuLaunchInfoNVX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40409,7 +40409,7 @@ unsafe impl Extendable for CuLaunchInfoNVX {
     const STRUCTURE_TYPE: StructureType = StructureType::CU_LAUNCH_INFO_NVX;
 }
 
-/// [`VkImageViewHandleInfoNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewHandleInfoNVX.html)
+/// Struct [`VkImageViewHandleInfoNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewHandleInfoNVX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40463,7 +40463,7 @@ unsafe impl Extendable for ImageViewHandleInfoNVX {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_VIEW_HANDLE_INFO_NVX;
 }
 
-/// [`VkImageViewAddressPropertiesNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewAddressPropertiesNVX.html)
+/// Struct [`VkImageViewAddressPropertiesNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewAddressPropertiesNVX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40514,7 +40514,7 @@ unsafe impl Extendable for ImageViewAddressPropertiesNVX {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_VIEW_ADDRESS_PROPERTIES_NVX;
 }
 
-/// [`VkTextureLODGatherFormatPropertiesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTextureLODGatherFormatPropertiesAMD.html)
+/// Struct [`VkTextureLODGatherFormatPropertiesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTextureLODGatherFormatPropertiesAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40565,7 +40565,7 @@ unsafe impl Extendable for TextureLODGatherFormatPropertiesAMD {
 }
 unsafe impl Extends<ImageFormatProperties2> for TextureLODGatherFormatPropertiesAMD {}
 
-/// [`VkShaderResourceUsageAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderResourceUsageAMD.html)
+/// Struct [`VkShaderResourceUsageAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderResourceUsageAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40613,7 +40613,7 @@ where
     }
 }
 
-/// [`VkShaderStatisticsInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderStatisticsInfoAMD.html)
+/// Struct [`VkShaderStatisticsInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderStatisticsInfoAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40668,7 +40668,7 @@ where
     }
 }
 
-/// [`VkStreamDescriptorSurfaceCreateInfoGGP`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStreamDescriptorSurfaceCreateInfoGGP.html)
+/// Struct [`VkStreamDescriptorSurfaceCreateInfoGGP`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStreamDescriptorSurfaceCreateInfoGGP.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40718,7 +40718,7 @@ unsafe impl Extendable for StreamDescriptorSurfaceCreateInfoGGP {
     const STRUCTURE_TYPE: StructureType = StructureType::STREAM_DESCRIPTOR_SURFACE_CREATE_INFO_GGP;
 }
 
-/// [`VkPhysicalDeviceCornerSampledImageFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCornerSampledImageFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceCornerSampledImageFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCornerSampledImageFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40769,7 +40769,7 @@ unsafe impl Extendable for PhysicalDeviceCornerSampledImageFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCornerSampledImageFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCornerSampledImageFeaturesNV {}
 
-/// [`VkExternalImageFormatPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalImageFormatPropertiesNV.html)
+/// Struct [`VkExternalImageFormatPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalImageFormatPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40819,7 +40819,7 @@ where
     }
 }
 
-/// [`VkExternalMemoryImageCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryImageCreateInfoNV.html)
+/// Struct [`VkExternalMemoryImageCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryImageCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40869,7 +40869,7 @@ unsafe impl Extendable for ExternalMemoryImageCreateInfoNV {
 }
 unsafe impl Extends<ImageCreateInfo> for ExternalMemoryImageCreateInfoNV {}
 
-/// [`VkExportMemoryAllocateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMemoryAllocateInfoNV.html)
+/// Struct [`VkExportMemoryAllocateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMemoryAllocateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40919,7 +40919,7 @@ unsafe impl Extendable for ExportMemoryAllocateInfoNV {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ExportMemoryAllocateInfoNV {}
 
-/// [`VkImportMemoryWin32HandleInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryWin32HandleInfoNV.html)
+/// Struct [`VkImportMemoryWin32HandleInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryWin32HandleInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -40974,7 +40974,7 @@ unsafe impl Extendable for ImportMemoryWin32HandleInfoNV {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ImportMemoryWin32HandleInfoNV {}
 
-/// [`VkExportMemoryWin32HandleInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMemoryWin32HandleInfoNV.html)
+/// Struct [`VkExportMemoryWin32HandleInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMemoryWin32HandleInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41029,7 +41029,7 @@ unsafe impl Extendable for ExportMemoryWin32HandleInfoNV {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ExportMemoryWin32HandleInfoNV {}
 
-/// [`VkWin32KeyedMutexAcquireReleaseInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWin32KeyedMutexAcquireReleaseInfoNV.html)
+/// Struct [`VkWin32KeyedMutexAcquireReleaseInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWin32KeyedMutexAcquireReleaseInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41103,7 +41103,7 @@ unsafe impl Extendable for Win32KeyedMutexAcquireReleaseInfoNV {
 unsafe impl Extends<SubmitInfo> for Win32KeyedMutexAcquireReleaseInfoNV {}
 unsafe impl Extends<SubmitInfo2> for Win32KeyedMutexAcquireReleaseInfoNV {}
 
-/// [`VkValidationFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationFlagsEXT.html)
+/// Struct [`VkValidationFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationFlagsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41156,7 +41156,7 @@ unsafe impl Extendable for ValidationFlagsEXT {
 }
 unsafe impl Extends<InstanceCreateInfo> for ValidationFlagsEXT {}
 
-/// [`VkViSurfaceCreateInfoNN`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViSurfaceCreateInfoNN.html)
+/// Struct [`VkViSurfaceCreateInfoNN`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViSurfaceCreateInfoNN.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41206,7 +41206,7 @@ unsafe impl Extendable for ViSurfaceCreateInfoNN {
     const STRUCTURE_TYPE: StructureType = StructureType::VI_SURFACE_CREATE_INFO_NN;
 }
 
-/// [`VkImageViewASTCDecodeModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewASTCDecodeModeEXT.html)
+/// Struct [`VkImageViewASTCDecodeModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewASTCDecodeModeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41254,7 +41254,7 @@ unsafe impl Extendable for ImageViewASTCDecodeModeEXT {
 }
 unsafe impl Extends<ImageViewCreateInfo> for ImageViewASTCDecodeModeEXT {}
 
-/// [`VkPhysicalDeviceASTCDecodeFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceASTCDecodeFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceASTCDecodeFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceASTCDecodeFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41304,7 +41304,7 @@ unsafe impl Extendable for PhysicalDeviceASTCDecodeFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceASTCDecodeFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceASTCDecodeFeaturesEXT {}
 
-/// [`VkConditionalRenderingBeginInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConditionalRenderingBeginInfoEXT.html)
+/// Struct [`VkConditionalRenderingBeginInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConditionalRenderingBeginInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41358,7 +41358,7 @@ unsafe impl Extendable for ConditionalRenderingBeginInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::CONDITIONAL_RENDERING_BEGIN_INFO_EXT;
 }
 
-/// [`VkPhysicalDeviceConditionalRenderingFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceConditionalRenderingFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceConditionalRenderingFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceConditionalRenderingFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41412,7 +41412,7 @@ unsafe impl Extendable for PhysicalDeviceConditionalRenderingFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceConditionalRenderingFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceConditionalRenderingFeaturesEXT {}
 
-/// [`VkCommandBufferInheritanceConditionalRenderingInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceConditionalRenderingInfoEXT.html)
+/// Struct [`VkCommandBufferInheritanceConditionalRenderingInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceConditionalRenderingInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41464,7 +41464,7 @@ unsafe impl Extends<CommandBufferInheritanceInfo>
 {
 }
 
-/// [`VkViewportWScalingNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViewportWScalingNV.html)
+/// Struct [`VkViewportWScalingNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViewportWScalingNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41499,7 +41499,7 @@ where
     }
 }
 
-/// [`VkPipelineViewportWScalingStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportWScalingStateCreateInfoNV.html)
+/// Struct [`VkPipelineViewportWScalingStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportWScalingStateCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41557,7 +41557,7 @@ unsafe impl Extendable for PipelineViewportWScalingStateCreateInfoNV {
 }
 unsafe impl Extends<PipelineViewportStateCreateInfo> for PipelineViewportWScalingStateCreateInfoNV {}
 
-/// [`VkSurfaceCapabilities2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilities2EXT.html)
+/// Struct [`VkSurfaceCapabilities2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilities2EXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41640,7 +41640,7 @@ unsafe impl Extendable for SurfaceCapabilities2EXT {
     const STRUCTURE_TYPE: StructureType = StructureType::SURFACE_CAPABILITIES_2_EXT;
 }
 
-/// [`VkDisplayPowerInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPowerInfoEXT.html)
+/// Struct [`VkDisplayPowerInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPowerInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41685,7 +41685,7 @@ unsafe impl Extendable for DisplayPowerInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DISPLAY_POWER_INFO_EXT;
 }
 
-/// [`VkDeviceEventInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceEventInfoEXT.html)
+/// Struct [`VkDeviceEventInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceEventInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41730,7 +41730,7 @@ unsafe impl Extendable for DeviceEventInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_EVENT_INFO_EXT;
 }
 
-/// [`VkDisplayEventInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayEventInfoEXT.html)
+/// Struct [`VkDisplayEventInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayEventInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41775,7 +41775,7 @@ unsafe impl Extendable for DisplayEventInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DISPLAY_EVENT_INFO_EXT;
 }
 
-/// [`VkSwapchainCounterCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainCounterCreateInfoEXT.html)
+/// Struct [`VkSwapchainCounterCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainCounterCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41824,7 +41824,7 @@ unsafe impl Extendable for SwapchainCounterCreateInfoEXT {
 }
 unsafe impl Extends<SwapchainCreateInfoKHR> for SwapchainCounterCreateInfoEXT {}
 
-/// [`VkRefreshCycleDurationGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRefreshCycleDurationGOOGLE.html)
+/// Struct [`VkRefreshCycleDurationGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRefreshCycleDurationGOOGLE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41859,7 +41859,7 @@ where
     }
 }
 
-/// [`VkPastPresentationTimingGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPastPresentationTimingGOOGLE.html)
+/// Struct [`VkPastPresentationTimingGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPastPresentationTimingGOOGLE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41907,7 +41907,7 @@ where
     }
 }
 
-/// [`VkPresentTimeGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentTimeGOOGLE.html)
+/// Struct [`VkPresentTimeGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentTimeGOOGLE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41944,7 +41944,7 @@ where
     }
 }
 
-/// [`VkPresentTimesInfoGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentTimesInfoGOOGLE.html)
+/// Struct [`VkPresentTimesInfoGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentTimesInfoGOOGLE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -41997,7 +41997,7 @@ unsafe impl Extendable for PresentTimesInfoGOOGLE {
 }
 unsafe impl Extends<PresentInfoKHR> for PresentTimesInfoGOOGLE {}
 
-/// [`VkPhysicalDeviceMultiviewPerViewAttributesPropertiesNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewPerViewAttributesPropertiesNVX.html)
+/// Struct [`VkPhysicalDeviceMultiviewPerViewAttributesPropertiesNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewPerViewAttributesPropertiesNVX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42051,7 +42051,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkMultiviewPerViewAttributesInfoNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMultiviewPerViewAttributesInfoNVX.html)
+/// Struct [`VkMultiviewPerViewAttributesInfoNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMultiviewPerViewAttributesInfoNVX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42106,7 +42106,7 @@ unsafe impl Extends<CommandBufferInheritanceInfo> for MultiviewPerViewAttributes
 unsafe impl Extends<GraphicsPipelineCreateInfo> for MultiviewPerViewAttributesInfoNVX {}
 unsafe impl Extends<RenderingInfo> for MultiviewPerViewAttributesInfoNVX {}
 
-/// [`VkViewportSwizzleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViewportSwizzleNV.html)
+/// Struct [`VkViewportSwizzleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViewportSwizzleNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42145,7 +42145,7 @@ where
     }
 }
 
-/// [`VkPipelineViewportSwizzleStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportSwizzleStateCreateInfoNV.html)
+/// Struct [`VkPipelineViewportSwizzleStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportSwizzleStateCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42203,7 +42203,7 @@ unsafe impl Extendable for PipelineViewportSwizzleStateCreateInfoNV {
 }
 unsafe impl Extends<PipelineViewportStateCreateInfo> for PipelineViewportSwizzleStateCreateInfoNV {}
 
-/// [`VkPhysicalDeviceDiscardRectanglePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDiscardRectanglePropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceDiscardRectanglePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDiscardRectanglePropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42254,7 +42254,7 @@ unsafe impl Extendable for PhysicalDeviceDiscardRectanglePropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceDiscardRectanglePropertiesEXT {}
 
-/// [`VkPipelineDiscardRectangleStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineDiscardRectangleStateCreateInfoEXT.html)
+/// Struct [`VkPipelineDiscardRectangleStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineDiscardRectangleStateCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42317,7 +42317,7 @@ unsafe impl Extendable for PipelineDiscardRectangleStateCreateInfoEXT {
 }
 unsafe impl Extends<GraphicsPipelineCreateInfo> for PipelineDiscardRectangleStateCreateInfoEXT {}
 
-/// [`VkPhysicalDeviceConservativeRasterizationPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceConservativeRasterizationPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceConservativeRasterizationPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceConservativeRasterizationPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42401,7 +42401,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPipelineRasterizationConservativeStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationConservativeStateCreateInfoEXT.html)
+/// Struct [`VkPipelineRasterizationConservativeStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationConservativeStateCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42462,7 +42462,7 @@ unsafe impl Extends<PipelineRasterizationStateCreateInfo>
 {
 }
 
-/// [`VkPhysicalDeviceDepthClipEnableFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthClipEnableFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceDepthClipEnableFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthClipEnableFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42513,7 +42513,7 @@ unsafe impl Extendable for PhysicalDeviceDepthClipEnableFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDepthClipEnableFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDepthClipEnableFeaturesEXT {}
 
-/// [`VkPipelineRasterizationDepthClipStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationDepthClipStateCreateInfoEXT.html)
+/// Struct [`VkPipelineRasterizationDepthClipStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationDepthClipStateCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42570,7 +42570,7 @@ unsafe impl Extends<PipelineRasterizationStateCreateInfo>
 {
 }
 
-/// [`VkXYColorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkXYColorEXT.html)
+/// Struct [`VkXYColorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkXYColorEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42605,7 +42605,7 @@ where
     }
 }
 
-/// [`VkHdrMetadataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHdrMetadataEXT.html)
+/// Struct [`VkHdrMetadataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHdrMetadataEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42675,7 +42675,7 @@ unsafe impl Extendable for HdrMetadataEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::HDR_METADATA_EXT;
 }
 
-/// [`VkPhysicalDeviceRelaxedLineRasterizationFeaturesIMG`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRelaxedLineRasterizationFeaturesIMG.html)
+/// Struct [`VkPhysicalDeviceRelaxedLineRasterizationFeaturesIMG`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRelaxedLineRasterizationFeaturesIMG.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42726,7 +42726,7 @@ unsafe impl Extendable for PhysicalDeviceRelaxedLineRasterizationFeaturesIMG {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceRelaxedLineRasterizationFeaturesIMG {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRelaxedLineRasterizationFeaturesIMG {}
 
-/// [`VkIOSSurfaceCreateInfoMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIOSSurfaceCreateInfoMVK.html)
+/// Struct [`VkIOSSurfaceCreateInfoMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIOSSurfaceCreateInfoMVK.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42776,7 +42776,7 @@ unsafe impl Extendable for IOSSurfaceCreateInfoMVK {
     const STRUCTURE_TYPE: StructureType = StructureType::IOS_SURFACE_CREATE_INFO_MVK;
 }
 
-/// [`VkMacOSSurfaceCreateInfoMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMacOSSurfaceCreateInfoMVK.html)
+/// Struct [`VkMacOSSurfaceCreateInfoMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMacOSSurfaceCreateInfoMVK.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42826,7 +42826,7 @@ unsafe impl Extendable for MacOSSurfaceCreateInfoMVK {
     const STRUCTURE_TYPE: StructureType = StructureType::MACOS_SURFACE_CREATE_INFO_MVK;
 }
 
-/// [`VkDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsLabelEXT.html)
+/// Struct [`VkDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsLabelEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42876,7 +42876,7 @@ unsafe impl Extendable for DebugUtilsLabelEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DEBUG_UTILS_LABEL_EXT;
 }
 
-/// [`VkDebugUtilsObjectNameInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsObjectNameInfoEXT.html)
+/// Struct [`VkDebugUtilsObjectNameInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsObjectNameInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -42938,7 +42938,7 @@ unsafe impl Extends<PipelineShaderStageCreateInfo> for DebugUtilsObjectNameInfoE
 unsafe impl Extends<ResourceDescriptorInfoEXT> for DebugUtilsObjectNameInfoEXT {}
 unsafe impl Extends<SamplerCreateInfo> for DebugUtilsObjectNameInfoEXT {}
 
-/// [`VkDebugUtilsMessengerCallbackDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessengerCallbackDataEXT.html)
+/// Struct [`VkDebugUtilsMessengerCallbackDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessengerCallbackDataEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43025,7 +43025,7 @@ unsafe impl Extendable for DebugUtilsMessengerCallbackDataEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DEBUG_UTILS_MESSENGER_CALLBACK_DATA_EXT;
 }
 
-/// [`VkDebugUtilsMessengerCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessengerCreateInfoEXT.html)
+/// Struct [`VkDebugUtilsMessengerCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessengerCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43096,7 +43096,7 @@ unsafe impl Extendable for DebugUtilsMessengerCreateInfoEXT {
 unsafe impl Extends<InstanceCreateInfo> for DebugUtilsMessengerCreateInfoEXT {}
 unsafe impl Extends<DebugUtilsMessengerCreateInfoEXT> for DebugUtilsMessengerCreateInfoEXT {}
 
-/// [`VkDebugUtilsObjectTagInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsObjectTagInfoEXT.html)
+/// Struct [`VkDebugUtilsObjectTagInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsObjectTagInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43155,7 +43155,7 @@ unsafe impl Extendable for DebugUtilsObjectTagInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DEBUG_UTILS_OBJECT_TAG_INFO_EXT;
 }
 
-/// [`VkAndroidHardwareBufferUsageANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidHardwareBufferUsageANDROID.html)
+/// Struct [`VkAndroidHardwareBufferUsageANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidHardwareBufferUsageANDROID.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43205,7 +43205,7 @@ unsafe impl Extendable for AndroidHardwareBufferUsageANDROID {
 }
 unsafe impl Extends<ImageFormatProperties2> for AndroidHardwareBufferUsageANDROID {}
 
-/// [`VkAndroidHardwareBufferPropertiesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidHardwareBufferPropertiesANDROID.html)
+/// Struct [`VkAndroidHardwareBufferPropertiesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidHardwareBufferPropertiesANDROID.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43260,7 +43260,7 @@ unsafe impl Extendable for AndroidHardwareBufferPropertiesANDROID {
     const STRUCTURE_TYPE: StructureType = StructureType::ANDROID_HARDWARE_BUFFER_PROPERTIES_ANDROID;
 }
 
-/// [`VkAndroidHardwareBufferFormatPropertiesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidHardwareBufferFormatPropertiesANDROID.html)
+/// Struct [`VkAndroidHardwareBufferFormatPropertiesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidHardwareBufferFormatPropertiesANDROID.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43341,7 +43341,7 @@ unsafe impl Extends<AndroidHardwareBufferPropertiesANDROID>
 {
 }
 
-/// [`VkImportAndroidHardwareBufferInfoANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportAndroidHardwareBufferInfoANDROID.html)
+/// Struct [`VkImportAndroidHardwareBufferInfoANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportAndroidHardwareBufferInfoANDROID.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43388,7 +43388,7 @@ unsafe impl Extendable for ImportAndroidHardwareBufferInfoANDROID {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ImportAndroidHardwareBufferInfoANDROID {}
 
-/// [`VkMemoryGetAndroidHardwareBufferInfoANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetAndroidHardwareBufferInfoANDROID.html)
+/// Struct [`VkMemoryGetAndroidHardwareBufferInfoANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetAndroidHardwareBufferInfoANDROID.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43432,7 +43432,7 @@ unsafe impl Extendable for MemoryGetAndroidHardwareBufferInfoANDROID {
         StructureType::MEMORY_GET_ANDROID_HARDWARE_BUFFER_INFO_ANDROID;
 }
 
-/// [`VkExternalFormatANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFormatANDROID.html)
+/// Struct [`VkExternalFormatANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFormatANDROID.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43488,7 +43488,7 @@ unsafe impl Extends<AttachmentDescription2> for ExternalFormatANDROID {}
 unsafe impl Extends<GraphicsPipelineCreateInfo> for ExternalFormatANDROID {}
 unsafe impl Extends<CommandBufferInheritanceInfo> for ExternalFormatANDROID {}
 
-/// [`VkAndroidHardwareBufferFormatProperties2ANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidHardwareBufferFormatProperties2ANDROID.html)
+/// Struct [`VkAndroidHardwareBufferFormatProperties2ANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidHardwareBufferFormatProperties2ANDROID.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43569,7 +43569,7 @@ unsafe impl Extends<AndroidHardwareBufferPropertiesANDROID>
 {
 }
 
-/// [`VkGpaPerfBlockPropertiesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaPerfBlockPropertiesAMD.html)
+/// Struct [`VkGpaPerfBlockPropertiesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaPerfBlockPropertiesAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43622,7 +43622,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceGpaFeaturesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGpaFeaturesAMD.html)
+/// Struct [`VkPhysicalDeviceGpaFeaturesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGpaFeaturesAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43681,7 +43681,7 @@ unsafe impl Extendable for PhysicalDeviceGpaFeaturesAMD {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceGpaFeaturesAMD {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceGpaFeaturesAMD {}
 
-/// [`VkPhysicalDeviceGpaPropertiesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGpaPropertiesAMD.html)
+/// Struct [`VkPhysicalDeviceGpaPropertiesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGpaPropertiesAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43746,7 +43746,7 @@ unsafe impl Extendable for PhysicalDeviceGpaPropertiesAMD {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceGpaPropertiesAMD {}
 
-/// [`VkPhysicalDeviceGpaProperties2AMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGpaProperties2AMD.html)
+/// Struct [`VkPhysicalDeviceGpaProperties2AMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGpaProperties2AMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43796,7 +43796,7 @@ unsafe impl Extendable for PhysicalDeviceGpaProperties2AMD {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceGpaProperties2AMD {}
 
-/// [`VkGpaPerfCounterAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaPerfCounterAMD.html)
+/// Struct [`VkGpaPerfCounterAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaPerfCounterAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43836,7 +43836,7 @@ where
     }
 }
 
-/// [`VkGpaSampleBeginInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaSampleBeginInfoAMD.html)
+/// Struct [`VkGpaSampleBeginInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaSampleBeginInfoAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43931,7 +43931,7 @@ unsafe impl Extendable for GpaSampleBeginInfoAMD {
     const STRUCTURE_TYPE: StructureType = StructureType::GPA_SAMPLE_BEGIN_INFO_AMD;
 }
 
-/// [`VkGpaDeviceClockModeInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaDeviceClockModeInfoAMD.html)
+/// Struct [`VkGpaDeviceClockModeInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaDeviceClockModeInfoAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -43983,7 +43983,7 @@ unsafe impl Extendable for GpaDeviceClockModeInfoAMD {
     const STRUCTURE_TYPE: StructureType = StructureType::GPA_DEVICE_CLOCK_MODE_INFO_AMD;
 }
 
-/// [`VkGpaDeviceGetClockInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaDeviceGetClockInfoAMD.html)
+/// Struct [`VkGpaDeviceGetClockInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaDeviceGetClockInfoAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -44040,7 +44040,7 @@ unsafe impl Extendable for GpaDeviceGetClockInfoAMD {
     const STRUCTURE_TYPE: StructureType = StructureType::GPA_DEVICE_GET_CLOCK_INFO_AMD;
 }
 
-/// [`VkGpaSessionCreateInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaSessionCreateInfoAMD.html)
+/// Struct [`VkGpaSessionCreateInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaSessionCreateInfoAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -44086,7 +44086,7 @@ unsafe impl Extendable for GpaSessionCreateInfoAMD {
     const STRUCTURE_TYPE: StructureType = StructureType::GPA_SESSION_CREATE_INFO_AMD;
 }
 
-/// [`VkPhysicalDeviceShaderEnqueueFeaturesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderEnqueueFeaturesAMDX.html)
+/// Struct [`VkPhysicalDeviceShaderEnqueueFeaturesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderEnqueueFeaturesAMDX.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -44142,7 +44142,7 @@ unsafe impl Extendable for PhysicalDeviceShaderEnqueueFeaturesAMDX {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderEnqueueFeaturesAMDX {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderEnqueueFeaturesAMDX {}
 
-/// [`VkPhysicalDeviceShaderEnqueuePropertiesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderEnqueuePropertiesAMDX.html)
+/// Struct [`VkPhysicalDeviceShaderEnqueuePropertiesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderEnqueuePropertiesAMDX.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -44217,7 +44217,7 @@ unsafe impl Extendable for PhysicalDeviceShaderEnqueuePropertiesAMDX {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderEnqueuePropertiesAMDX {}
 
-/// [`VkExecutionGraphPipelineScratchSizeAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExecutionGraphPipelineScratchSizeAMDX.html)
+/// Struct [`VkExecutionGraphPipelineScratchSizeAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExecutionGraphPipelineScratchSizeAMDX.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -44270,7 +44270,7 @@ unsafe impl Extendable for ExecutionGraphPipelineScratchSizeAMDX {
     const STRUCTURE_TYPE: StructureType = StructureType::EXECUTION_GRAPH_PIPELINE_SCRATCH_SIZE_AMDX;
 }
 
-/// [`VkExecutionGraphPipelineCreateInfoAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExecutionGraphPipelineCreateInfoAMDX.html)
+/// Struct [`VkExecutionGraphPipelineCreateInfoAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExecutionGraphPipelineCreateInfoAMDX.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -44353,7 +44353,7 @@ unsafe impl Extendable for ExecutionGraphPipelineCreateInfoAMDX {
 }
 unsafe impl Extends<PipelineCreateInfoKHR> for ExecutionGraphPipelineCreateInfoAMDX {}
 
-/// [`VkDeviceOrHostAddressConstAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceOrHostAddressConstAMDX.html)
+/// Struct [`VkDeviceOrHostAddressConstAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceOrHostAddressConstAMDX.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -44385,7 +44385,7 @@ impl Default for DeviceOrHostAddressConstAMDX {
     }
 }
 
-/// [`VkDispatchGraphInfoAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchGraphInfoAMDX.html)
+/// Struct [`VkDispatchGraphInfoAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchGraphInfoAMDX.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -44432,7 +44432,7 @@ where
     }
 }
 
-/// [`VkDispatchGraphCountInfoAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchGraphCountInfoAMDX.html)
+/// Struct [`VkDispatchGraphCountInfoAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchGraphCountInfoAMDX.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -44474,7 +44474,7 @@ where
     }
 }
 
-/// [`VkPipelineShaderStageNodeCreateInfoAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageNodeCreateInfoAMDX.html)
+/// Struct [`VkPipelineShaderStageNodeCreateInfoAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageNodeCreateInfoAMDX.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -44531,7 +44531,7 @@ unsafe impl Extendable for PipelineShaderStageNodeCreateInfoAMDX {
 }
 unsafe impl Extends<PipelineShaderStageCreateInfo> for PipelineShaderStageNodeCreateInfoAMDX {}
 
-/// [`VkHostAddressRangeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostAddressRangeEXT.html)
+/// Struct [`VkHostAddressRangeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostAddressRangeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -44567,7 +44567,7 @@ where
     }
 }
 
-/// [`VkHostAddressRangeConstEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostAddressRangeConstEXT.html)
+/// Struct [`VkHostAddressRangeConstEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostAddressRangeConstEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -44603,7 +44603,7 @@ where
     }
 }
 
-/// [`VkTexelBufferDescriptorInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTexelBufferDescriptorInfoEXT.html)
+/// Struct [`VkTexelBufferDescriptorInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTexelBufferDescriptorInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -44652,7 +44652,7 @@ unsafe impl Extendable for TexelBufferDescriptorInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::TEXEL_BUFFER_DESCRIPTOR_INFO_EXT;
 }
 
-/// [`VkImageDescriptorInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageDescriptorInfoEXT.html)
+/// Struct [`VkImageDescriptorInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageDescriptorInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -44701,7 +44701,7 @@ unsafe impl Extendable for ImageDescriptorInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_DESCRIPTOR_INFO_EXT;
 }
 
-/// [`VkTensorViewCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorViewCreateInfoARM.html)
+/// Struct [`VkTensorViewCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorViewCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -44758,7 +44758,7 @@ unsafe impl Extendable for TensorViewCreateInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::TENSOR_VIEW_CREATE_INFO_ARM;
 }
 
-/// [`VkResourceDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResourceDescriptorDataEXT.html)
+/// Struct [`VkResourceDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResourceDescriptorDataEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -44794,7 +44794,7 @@ impl Default for ResourceDescriptorDataEXT {
     }
 }
 
-/// [`VkResourceDescriptorInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResourceDescriptorInfoEXT.html)
+/// Struct [`VkResourceDescriptorInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResourceDescriptorInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -44845,7 +44845,7 @@ unsafe impl Extendable for ResourceDescriptorInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::RESOURCE_DESCRIPTOR_INFO_EXT;
 }
 
-/// [`VkBindHeapInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindHeapInfoEXT.html)
+/// Struct [`VkBindHeapInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindHeapInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -44897,7 +44897,7 @@ unsafe impl Extendable for BindHeapInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_HEAP_INFO_EXT;
 }
 
-/// [`VkPushDataInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushDataInfoEXT.html)
+/// Struct [`VkPushDataInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushDataInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -44948,7 +44948,7 @@ unsafe impl Extendable for PushDataInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::PUSH_DATA_INFO_EXT;
 }
 
-/// [`VkDescriptorMappingSourceConstantOffsetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceConstantOffsetEXT.html)
+/// Struct [`VkDescriptorMappingSourceConstantOffsetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceConstantOffsetEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -44995,7 +44995,7 @@ where
     }
 }
 
-/// [`VkDescriptorMappingSourcePushIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourcePushIndexEXT.html)
+/// Struct [`VkDescriptorMappingSourcePushIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourcePushIndexEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45058,7 +45058,7 @@ where
     }
 }
 
-/// [`VkDescriptorMappingSourceIndirectIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceIndirectIndexEXT.html)
+/// Struct [`VkDescriptorMappingSourceIndirectIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceIndirectIndexEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45127,7 +45127,7 @@ where
     }
 }
 
-/// [`VkDescriptorMappingSourceHeapDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceHeapDataEXT.html)
+/// Struct [`VkDescriptorMappingSourceHeapDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceHeapDataEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45162,7 +45162,7 @@ where
     }
 }
 
-/// [`VkDescriptorMappingSourceIndirectAddressEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceIndirectAddressEXT.html)
+/// Struct [`VkDescriptorMappingSourceIndirectAddressEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceIndirectAddressEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45197,7 +45197,7 @@ where
     }
 }
 
-/// [`VkDescriptorMappingSourceShaderRecordIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceShaderRecordIndexEXT.html)
+/// Struct [`VkDescriptorMappingSourceShaderRecordIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceShaderRecordIndexEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45260,7 +45260,7 @@ where
     }
 }
 
-/// [`VkDescriptorMappingSourceIndirectIndexArrayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceIndirectIndexArrayEXT.html)
+/// Struct [`VkDescriptorMappingSourceIndirectIndexArrayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceIndirectIndexArrayEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45323,7 +45323,7 @@ where
     }
 }
 
-/// [`VkDescriptorMappingSourceDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceDataEXT.html)
+/// Struct [`VkDescriptorMappingSourceDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorMappingSourceDataEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45362,7 +45362,7 @@ impl Default for DescriptorMappingSourceDataEXT {
     }
 }
 
-/// [`VkDescriptorSetAndBindingMappingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetAndBindingMappingEXT.html)
+/// Struct [`VkDescriptorSetAndBindingMappingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetAndBindingMappingEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45427,7 +45427,7 @@ unsafe impl Extendable for DescriptorSetAndBindingMappingEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DESCRIPTOR_SET_AND_BINDING_MAPPING_EXT;
 }
 
-/// [`VkShaderDescriptorSetAndBindingMappingInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderDescriptorSetAndBindingMappingInfoEXT.html)
+/// Struct [`VkShaderDescriptorSetAndBindingMappingInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderDescriptorSetAndBindingMappingInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45483,7 +45483,7 @@ unsafe impl Extendable for ShaderDescriptorSetAndBindingMappingInfoEXT {
 unsafe impl Extends<PipelineShaderStageCreateInfo> for ShaderDescriptorSetAndBindingMappingInfoEXT {}
 unsafe impl Extends<ShaderCreateInfoEXT> for ShaderDescriptorSetAndBindingMappingInfoEXT {}
 
-/// [`VkOpaqueCaptureDataCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpaqueCaptureDataCreateInfoEXT.html)
+/// Struct [`VkOpaqueCaptureDataCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpaqueCaptureDataCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45532,7 +45532,7 @@ unsafe impl Extendable for OpaqueCaptureDataCreateInfoEXT {
 unsafe impl Extends<ImageCreateInfo> for OpaqueCaptureDataCreateInfoEXT {}
 unsafe impl Extends<TensorCreateInfoARM> for OpaqueCaptureDataCreateInfoEXT {}
 
-/// [`VkPhysicalDeviceDescriptorHeapFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorHeapFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceDescriptorHeapFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorHeapFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45586,7 +45586,7 @@ unsafe impl Extendable for PhysicalDeviceDescriptorHeapFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDescriptorHeapFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDescriptorHeapFeaturesEXT {}
 
-/// [`VkPhysicalDeviceDescriptorHeapPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorHeapPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceDescriptorHeapPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorHeapPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45697,7 +45697,7 @@ unsafe impl Extendable for PhysicalDeviceDescriptorHeapPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceDescriptorHeapPropertiesEXT {}
 
-/// [`VkCommandBufferInheritanceDescriptorHeapInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceDescriptorHeapInfoEXT.html)
+/// Struct [`VkCommandBufferInheritanceDescriptorHeapInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceDescriptorHeapInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45754,7 +45754,7 @@ unsafe impl Extends<CommandBufferInheritanceInfo>
 {
 }
 
-/// [`VkSamplerCustomBorderColorIndexCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerCustomBorderColorIndexCreateInfoEXT.html)
+/// Struct [`VkSamplerCustomBorderColorIndexCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerCustomBorderColorIndexCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45801,7 +45801,7 @@ unsafe impl Extendable for SamplerCustomBorderColorIndexCreateInfoEXT {
 }
 unsafe impl Extends<SamplerCreateInfo> for SamplerCustomBorderColorIndexCreateInfoEXT {}
 
-/// [`VkSamplerCustomBorderColorCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerCustomBorderColorCreateInfoEXT.html)
+/// Struct [`VkSamplerCustomBorderColorCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerCustomBorderColorCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45855,7 +45855,7 @@ unsafe impl Extendable for SamplerCustomBorderColorCreateInfoEXT {
 }
 unsafe impl Extends<SamplerCreateInfo> for SamplerCustomBorderColorCreateInfoEXT {}
 
-/// [`VkIndirectCommandsLayoutPushDataTokenNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutPushDataTokenNV.html)
+/// Struct [`VkIndirectCommandsLayoutPushDataTokenNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutPushDataTokenNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45907,7 +45907,7 @@ unsafe impl Extendable for IndirectCommandsLayoutPushDataTokenNV {
 }
 unsafe impl Extends<IndirectCommandsLayoutTokenNV> for IndirectCommandsLayoutPushDataTokenNV {}
 
-/// [`VkSubsampledImageFormatPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubsampledImageFormatPropertiesEXT.html)
+/// Struct [`VkSubsampledImageFormatPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubsampledImageFormatPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -45955,7 +45955,7 @@ unsafe impl Extendable for SubsampledImageFormatPropertiesEXT {
 }
 unsafe impl Extends<ImageFormatProperties2> for SubsampledImageFormatPropertiesEXT {}
 
-/// [`VkPhysicalDeviceDescriptorHeapTensorPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorHeapTensorPropertiesARM.html)
+/// Struct [`VkPhysicalDeviceDescriptorHeapTensorPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorHeapTensorPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46014,7 +46014,7 @@ unsafe impl Extendable for PhysicalDeviceDescriptorHeapTensorPropertiesARM {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceDescriptorHeapTensorPropertiesARM {}
 
-/// [`VkAttachmentSampleCountInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentSampleCountInfoAMD.html)
+/// Struct [`VkAttachmentSampleCountInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentSampleCountInfoAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46074,12 +46074,12 @@ unsafe impl Extendable for AttachmentSampleCountInfoAMD {
 }
 unsafe impl Extends<CommandBufferInheritanceInfo> for AttachmentSampleCountInfoAMD {}
 unsafe impl Extends<GraphicsPipelineCreateInfo> for AttachmentSampleCountInfoAMD {}
-/// [`VkAttachmentSampleCountInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentSampleCountInfoNV.html)
+/// Struct [`VkAttachmentSampleCountInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentSampleCountInfoNV.html)
 ///
 #[doc(alias = "VkAttachmentSampleCountInfoNV")]
 pub type AttachmentSampleCountInfoNV = AttachmentSampleCountInfoAMD;
 
-/// [`VkSampleLocationEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSampleLocationEXT.html)
+/// Struct [`VkSampleLocationEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSampleLocationEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46114,7 +46114,7 @@ where
     }
 }
 
-/// [`VkSampleLocationsInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSampleLocationsInfoEXT.html)
+/// Struct [`VkSampleLocationsInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSampleLocationsInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46177,7 +46177,7 @@ unsafe impl Extendable for SampleLocationsInfoEXT {
 unsafe impl Extends<ImageMemoryBarrier> for SampleLocationsInfoEXT {}
 unsafe impl Extends<ImageMemoryBarrier2> for SampleLocationsInfoEXT {}
 
-/// [`VkAttachmentSampleLocationsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentSampleLocationsEXT.html)
+/// Struct [`VkAttachmentSampleLocationsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentSampleLocationsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46214,7 +46214,7 @@ where
     }
 }
 
-/// [`VkSubpassSampleLocationsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassSampleLocationsEXT.html)
+/// Struct [`VkSubpassSampleLocationsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassSampleLocationsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46251,7 +46251,7 @@ where
     }
 }
 
-/// [`VkRenderPassSampleLocationsBeginInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassSampleLocationsBeginInfoEXT.html)
+/// Struct [`VkRenderPassSampleLocationsBeginInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassSampleLocationsBeginInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46317,7 +46317,7 @@ unsafe impl Extendable for RenderPassSampleLocationsBeginInfoEXT {
 }
 unsafe impl Extends<RenderPassBeginInfo> for RenderPassSampleLocationsBeginInfoEXT {}
 
-/// [`VkPipelineSampleLocationsStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineSampleLocationsStateCreateInfoEXT.html)
+/// Struct [`VkPipelineSampleLocationsStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineSampleLocationsStateCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46373,7 +46373,7 @@ unsafe impl Extends<PipelineMultisampleStateCreateInfo>
 {
 }
 
-/// [`VkPhysicalDeviceSampleLocationsPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSampleLocationsPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceSampleLocationsPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSampleLocationsPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46440,7 +46440,7 @@ unsafe impl Extendable for PhysicalDeviceSampleLocationsPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceSampleLocationsPropertiesEXT {}
 
-/// [`VkMultisamplePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMultisamplePropertiesEXT.html)
+/// Struct [`VkMultisamplePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMultisamplePropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46487,7 +46487,7 @@ unsafe impl Extendable for MultisamplePropertiesEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::MULTISAMPLE_PROPERTIES_EXT;
 }
 
-/// [`VkPhysicalDeviceBlendOperationAdvancedFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBlendOperationAdvancedFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceBlendOperationAdvancedFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBlendOperationAdvancedFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46538,7 +46538,7 @@ unsafe impl Extendable for PhysicalDeviceBlendOperationAdvancedFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceBlendOperationAdvancedFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceBlendOperationAdvancedFeaturesEXT {}
 
-/// [`VkPhysicalDeviceBlendOperationAdvancedPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBlendOperationAdvancedPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceBlendOperationAdvancedPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBlendOperationAdvancedPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46611,7 +46611,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPipelineColorBlendAdvancedStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineColorBlendAdvancedStateCreateInfoEXT.html)
+/// Struct [`VkPipelineColorBlendAdvancedStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineColorBlendAdvancedStateCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46670,7 +46670,7 @@ unsafe impl Extends<PipelineColorBlendStateCreateInfo>
 {
 }
 
-/// [`VkPipelineCoverageToColorStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCoverageToColorStateCreateInfoNV.html)
+/// Struct [`VkPipelineCoverageToColorStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCoverageToColorStateCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46732,7 +46732,7 @@ unsafe impl Extends<PipelineMultisampleStateCreateInfo>
 {
 }
 
-/// [`VkPipelineCoverageModulationStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCoverageModulationStateCreateInfoNV.html)
+/// Struct [`VkPipelineCoverageModulationStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCoverageModulationStateCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46803,7 +46803,7 @@ unsafe impl Extends<PipelineMultisampleStateCreateInfo>
 {
 }
 
-/// [`VkPhysicalDeviceShaderSMBuiltinsPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSMBuiltinsPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceShaderSMBuiltinsPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSMBuiltinsPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46857,7 +46857,7 @@ unsafe impl Extendable for PhysicalDeviceShaderSMBuiltinsPropertiesNV {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderSMBuiltinsPropertiesNV {}
 
-/// [`VkPhysicalDeviceShaderSMBuiltinsFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSMBuiltinsFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceShaderSMBuiltinsFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSMBuiltinsFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46908,7 +46908,7 @@ unsafe impl Extendable for PhysicalDeviceShaderSMBuiltinsFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderSMBuiltinsFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderSMBuiltinsFeaturesNV {}
 
-/// [`VkDrmFormatModifierPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrmFormatModifierPropertiesEXT.html)
+/// Struct [`VkDrmFormatModifierPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrmFormatModifierPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -46951,7 +46951,7 @@ where
     }
 }
 
-/// [`VkDrmFormatModifierPropertiesListEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrmFormatModifierPropertiesListEXT.html)
+/// Struct [`VkDrmFormatModifierPropertiesListEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrmFormatModifierPropertiesListEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47009,7 +47009,7 @@ unsafe impl Extendable for DrmFormatModifierPropertiesListEXT {
 }
 unsafe impl Extends<FormatProperties2> for DrmFormatModifierPropertiesListEXT {}
 
-/// [`VkPhysicalDeviceImageDrmFormatModifierInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageDrmFormatModifierInfoEXT.html)
+/// Struct [`VkPhysicalDeviceImageDrmFormatModifierInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageDrmFormatModifierInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47074,7 +47074,7 @@ unsafe impl Extends<PhysicalDeviceImageFormatInfo2>
 {
 }
 
-/// [`VkImageDrmFormatModifierListCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageDrmFormatModifierListCreateInfoEXT.html)
+/// Struct [`VkImageDrmFormatModifierListCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageDrmFormatModifierListCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47127,7 +47127,7 @@ unsafe impl Extendable for ImageDrmFormatModifierListCreateInfoEXT {
 }
 unsafe impl Extends<ImageCreateInfo> for ImageDrmFormatModifierListCreateInfoEXT {}
 
-/// [`VkImageDrmFormatModifierExplicitCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageDrmFormatModifierExplicitCreateInfoEXT.html)
+/// Struct [`VkImageDrmFormatModifierExplicitCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageDrmFormatModifierExplicitCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47184,7 +47184,7 @@ unsafe impl Extendable for ImageDrmFormatModifierExplicitCreateInfoEXT {
 }
 unsafe impl Extends<ImageCreateInfo> for ImageDrmFormatModifierExplicitCreateInfoEXT {}
 
-/// [`VkImageDrmFormatModifierPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageDrmFormatModifierPropertiesEXT.html)
+/// Struct [`VkImageDrmFormatModifierPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageDrmFormatModifierPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47231,7 +47231,7 @@ unsafe impl Extendable for ImageDrmFormatModifierPropertiesEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_DRM_FORMAT_MODIFIER_PROPERTIES_EXT;
 }
 
-/// [`VkDrmFormatModifierProperties2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrmFormatModifierProperties2EXT.html)
+/// Struct [`VkDrmFormatModifierProperties2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrmFormatModifierProperties2EXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47274,7 +47274,7 @@ where
     }
 }
 
-/// [`VkDrmFormatModifierPropertiesList2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrmFormatModifierPropertiesList2EXT.html)
+/// Struct [`VkDrmFormatModifierPropertiesList2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrmFormatModifierPropertiesList2EXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47332,7 +47332,7 @@ unsafe impl Extendable for DrmFormatModifierPropertiesList2EXT {
 }
 unsafe impl Extends<FormatProperties2> for DrmFormatModifierPropertiesList2EXT {}
 
-/// [`VkValidationCacheCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationCacheCreateInfoEXT.html)
+/// Struct [`VkValidationCacheCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationCacheCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47386,7 +47386,7 @@ unsafe impl Extendable for ValidationCacheCreateInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::VALIDATION_CACHE_CREATE_INFO_EXT;
 }
 
-/// [`VkShaderModuleValidationCacheCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderModuleValidationCacheCreateInfoEXT.html)
+/// Struct [`VkShaderModuleValidationCacheCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderModuleValidationCacheCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47437,7 +47437,7 @@ unsafe impl Extendable for ShaderModuleValidationCacheCreateInfoEXT {
 unsafe impl Extends<ShaderModuleCreateInfo> for ShaderModuleValidationCacheCreateInfoEXT {}
 unsafe impl Extends<PipelineShaderStageCreateInfo> for ShaderModuleValidationCacheCreateInfoEXT {}
 
-/// [`VkShadingRatePaletteNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShadingRatePaletteNV.html)
+/// Struct [`VkShadingRatePaletteNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShadingRatePaletteNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47474,7 +47474,7 @@ where
     }
 }
 
-/// [`VkPipelineViewportShadingRateImageStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportShadingRateImageStateCreateInfoNV.html)
+/// Struct [`VkPipelineViewportShadingRateImageStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportShadingRateImageStateCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47535,7 +47535,7 @@ unsafe impl Extends<PipelineViewportStateCreateInfo>
 {
 }
 
-/// [`VkPhysicalDeviceShadingRateImageFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShadingRateImageFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceShadingRateImageFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShadingRateImageFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47589,7 +47589,7 @@ unsafe impl Extendable for PhysicalDeviceShadingRateImageFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShadingRateImageFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShadingRateImageFeaturesNV {}
 
-/// [`VkPhysicalDeviceShadingRateImagePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShadingRateImagePropertiesNV.html)
+/// Struct [`VkPhysicalDeviceShadingRateImagePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShadingRateImagePropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47647,7 +47647,7 @@ unsafe impl Extendable for PhysicalDeviceShadingRateImagePropertiesNV {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShadingRateImagePropertiesNV {}
 
-/// [`VkCoarseSampleLocationNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoarseSampleLocationNV.html)
+/// Struct [`VkCoarseSampleLocationNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoarseSampleLocationNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47686,7 +47686,7 @@ where
     }
 }
 
-/// [`VkCoarseSampleOrderCustomNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoarseSampleOrderCustomNV.html)
+/// Struct [`VkCoarseSampleOrderCustomNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCoarseSampleOrderCustomNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47730,7 +47730,7 @@ where
     }
 }
 
-/// [`VkPipelineViewportCoarseSampleOrderStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportCoarseSampleOrderStateCreateInfoNV.html)
+/// Struct [`VkPipelineViewportCoarseSampleOrderStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportCoarseSampleOrderStateCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47791,7 +47791,7 @@ unsafe impl Extends<PipelineViewportStateCreateInfo>
 {
 }
 
-/// [`VkRayTracingShaderGroupCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingShaderGroupCreateInfoNV.html)
+/// Struct [`VkRayTracingShaderGroupCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingShaderGroupCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47850,7 +47850,7 @@ unsafe impl Extendable for RayTracingShaderGroupCreateInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::RAY_TRACING_SHADER_GROUP_CREATE_INFO_NV;
 }
 
-/// [`VkRayTracingPipelineCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingPipelineCreateInfoNV.html)
+/// Struct [`VkRayTracingPipelineCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingPipelineCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -47932,7 +47932,7 @@ unsafe impl Extendable for RayTracingPipelineCreateInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::RAY_TRACING_PIPELINE_CREATE_INFO_NV;
 }
 
-/// [`VkGeometryTrianglesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryTrianglesNV.html)
+/// Struct [`VkGeometryTrianglesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryTrianglesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48015,7 +48015,7 @@ unsafe impl Extendable for GeometryTrianglesNV {
     const STRUCTURE_TYPE: StructureType = StructureType::GEOMETRY_TRIANGLES_NV;
 }
 
-/// [`VkGeometryAABBNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryAABBNV.html)
+/// Struct [`VkGeometryAABBNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryAABBNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48073,7 +48073,7 @@ unsafe impl Extendable for GeometryAABBNV {
     const STRUCTURE_TYPE: StructureType = StructureType::GEOMETRY_AABB_NV;
 }
 
-/// [`VkGeometryDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryDataNV.html)
+/// Struct [`VkGeometryDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryDataNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48110,7 +48110,7 @@ where
     }
 }
 
-/// [`VkGeometryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryNV.html)
+/// Struct [`VkGeometryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48165,7 +48165,7 @@ unsafe impl Extendable for GeometryNV {
     const STRUCTURE_TYPE: StructureType = StructureType::GEOMETRY_NV;
 }
 
-/// [`VkAccelerationStructureInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureInfoNV.html)
+/// Struct [`VkAccelerationStructureInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48229,7 +48229,7 @@ unsafe impl Extendable for AccelerationStructureInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::ACCELERATION_STRUCTURE_INFO_NV;
 }
 
-/// [`VkAccelerationStructureCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCreateInfoNV.html)
+/// Struct [`VkAccelerationStructureCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48281,7 +48281,7 @@ unsafe impl Extendable for AccelerationStructureCreateInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::ACCELERATION_STRUCTURE_CREATE_INFO_NV;
 }
 
-/// [`VkBindAccelerationStructureMemoryInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindAccelerationStructureMemoryInfoNV.html)
+/// Struct [`VkBindAccelerationStructureMemoryInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindAccelerationStructureMemoryInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48344,7 +48344,7 @@ unsafe impl Extendable for BindAccelerationStructureMemoryInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_ACCELERATION_STRUCTURE_MEMORY_INFO_NV;
 }
 
-/// [`VkWriteDescriptorSetAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSetAccelerationStructureNV.html)
+/// Struct [`VkWriteDescriptorSetAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSetAccelerationStructureNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48398,7 +48398,7 @@ unsafe impl Extendable for WriteDescriptorSetAccelerationStructureNV {
 }
 unsafe impl Extends<WriteDescriptorSet> for WriteDescriptorSetAccelerationStructureNV {}
 
-/// [`VkAccelerationStructureMemoryRequirementsInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMemoryRequirementsInfoNV.html)
+/// Struct [`VkAccelerationStructureMemoryRequirementsInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMemoryRequirementsInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48449,7 +48449,7 @@ unsafe impl Extendable for AccelerationStructureMemoryRequirementsInfoNV {
         StructureType::ACCELERATION_STRUCTURE_MEMORY_REQUIREMENTS_INFO_NV;
 }
 
-/// [`VkPhysicalDeviceRayTracingPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceRayTracingPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48523,7 +48523,7 @@ unsafe impl Extendable for PhysicalDeviceRayTracingPropertiesNV {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceRayTracingPropertiesNV {}
 
-/// [`VkTransformMatrixKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTransformMatrixKHR.html)
+/// Struct [`VkTransformMatrixKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTransformMatrixKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48557,12 +48557,12 @@ where
         self.matrix == other.matrix
     }
 }
-/// [`VkTransformMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTransformMatrixNV.html)
+/// Struct [`VkTransformMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTransformMatrixNV.html)
 ///
 #[doc(alias = "VkTransformMatrixNV")]
 pub type TransformMatrixNV = TransformMatrixKHR;
 
-/// [`VkAabbPositionsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAabbPositionsKHR.html)
+/// Struct [`VkAabbPositionsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAabbPositionsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48611,12 +48611,12 @@ where
             && self.max_z == other.max_z
     }
 }
-/// [`VkAabbPositionsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAabbPositionsNV.html)
+/// Struct [`VkAabbPositionsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAabbPositionsNV.html)
 ///
 #[doc(alias = "VkAabbPositionsNV")]
 pub type AabbPositionsNV = AabbPositionsKHR;
 
-/// [`VkAccelerationStructureInstanceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureInstanceKHR.html)
+/// Struct [`VkAccelerationStructureInstanceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureInstanceKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48670,12 +48670,12 @@ where
             && self.acceleration_structure_reference == other.acceleration_structure_reference
     }
 }
-/// [`VkAccelerationStructureInstanceNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureInstanceNV.html)
+/// Struct [`VkAccelerationStructureInstanceNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureInstanceNV.html)
 ///
 #[doc(alias = "VkAccelerationStructureInstanceNV")]
 pub type AccelerationStructureInstanceNV = AccelerationStructureInstanceKHR;
 
-/// [`VkPhysicalDeviceRepresentativeFragmentTestFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRepresentativeFragmentTestFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceRepresentativeFragmentTestFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRepresentativeFragmentTestFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48729,7 +48729,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRepresentativeFragmentTestFeaturesNV {}
 
-/// [`VkPipelineRepresentativeFragmentTestStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRepresentativeFragmentTestStateCreateInfoNV.html)
+/// Struct [`VkPipelineRepresentativeFragmentTestStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRepresentativeFragmentTestStateCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48781,7 +48781,7 @@ unsafe impl Extends<GraphicsPipelineCreateInfo>
 {
 }
 
-/// [`VkPhysicalDeviceImageViewImageFormatInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageViewImageFormatInfoEXT.html)
+/// Struct [`VkPhysicalDeviceImageViewImageFormatInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageViewImageFormatInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48830,7 +48830,7 @@ unsafe impl Extendable for PhysicalDeviceImageViewImageFormatInfoEXT {
 }
 unsafe impl Extends<PhysicalDeviceImageFormatInfo2> for PhysicalDeviceImageViewImageFormatInfoEXT {}
 
-/// [`VkFilterCubicImageViewImageFormatPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFilterCubicImageViewImageFormatPropertiesEXT.html)
+/// Struct [`VkFilterCubicImageViewImageFormatPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFilterCubicImageViewImageFormatPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48884,7 +48884,7 @@ unsafe impl Extendable for FilterCubicImageViewImageFormatPropertiesEXT {
 }
 unsafe impl Extends<ImageFormatProperties2> for FilterCubicImageViewImageFormatPropertiesEXT {}
 
-/// [`VkPhysicalDeviceCooperativeMatrixConversionFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixConversionFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceCooperativeMatrixConversionFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixConversionFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48938,7 +48938,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeMatrixConversionFeaturesQCOM {}
 
-/// [`VkPhysicalDeviceElapsedTimerQueryFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceElapsedTimerQueryFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceElapsedTimerQueryFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceElapsedTimerQueryFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -48989,7 +48989,7 @@ unsafe impl Extendable for PhysicalDeviceElapsedTimerQueryFeaturesQCOM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceElapsedTimerQueryFeaturesQCOM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceElapsedTimerQueryFeaturesQCOM {}
 
-/// [`VkImportMemoryHostPointerInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryHostPointerInfoEXT.html)
+/// Struct [`VkImportMemoryHostPointerInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryHostPointerInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49041,7 +49041,7 @@ unsafe impl Extendable for ImportMemoryHostPointerInfoEXT {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ImportMemoryHostPointerInfoEXT {}
 
-/// [`VkMemoryHostPointerPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryHostPointerPropertiesEXT.html)
+/// Struct [`VkMemoryHostPointerPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryHostPointerPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49088,7 +49088,7 @@ unsafe impl Extendable for MemoryHostPointerPropertiesEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_HOST_POINTER_PROPERTIES_EXT;
 }
 
-/// [`VkPhysicalDeviceExternalMemoryHostPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalMemoryHostPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceExternalMemoryHostPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalMemoryHostPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49139,7 +49139,7 @@ unsafe impl Extendable for PhysicalDeviceExternalMemoryHostPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceExternalMemoryHostPropertiesEXT {}
 
-/// [`VkPipelineCompilerControlCreateInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCompilerControlCreateInfoAMD.html)
+/// Struct [`VkPipelineCompilerControlCreateInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCompilerControlCreateInfoAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49192,7 +49192,7 @@ unsafe impl Extends<GraphicsPipelineCreateInfo> for PipelineCompilerControlCreat
 unsafe impl Extends<ComputePipelineCreateInfo> for PipelineCompilerControlCreateInfoAMD {}
 unsafe impl Extends<ExecutionGraphPipelineCreateInfoAMDX> for PipelineCompilerControlCreateInfoAMD {}
 
-/// [`VkPhysicalDeviceShaderCorePropertiesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderCorePropertiesAMD.html)
+/// Struct [`VkPhysicalDeviceShaderCorePropertiesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderCorePropertiesAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49281,7 +49281,7 @@ unsafe impl Extendable for PhysicalDeviceShaderCorePropertiesAMD {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderCorePropertiesAMD {}
 
-/// [`VkDeviceMemoryOverallocationCreateInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryOverallocationCreateInfoAMD.html)
+/// Struct [`VkDeviceMemoryOverallocationCreateInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryOverallocationCreateInfoAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49330,7 +49330,7 @@ unsafe impl Extendable for DeviceMemoryOverallocationCreateInfoAMD {
 }
 unsafe impl Extends<DeviceCreateInfo> for DeviceMemoryOverallocationCreateInfoAMD {}
 
-/// [`VkPhysicalDeviceVertexAttributeDivisorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeDivisorPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceVertexAttributeDivisorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeDivisorPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49385,7 +49385,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPresentFrameTokenGGP`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentFrameTokenGGP.html)
+/// Struct [`VkPresentFrameTokenGGP`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentFrameTokenGGP.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49433,7 +49433,7 @@ unsafe impl Extendable for PresentFrameTokenGGP {
 }
 unsafe impl Extends<PresentInfoKHR> for PresentFrameTokenGGP {}
 
-/// [`VkPhysicalDeviceMeshShaderFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMeshShaderFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceMeshShaderFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMeshShaderFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49486,7 +49486,7 @@ unsafe impl Extendable for PhysicalDeviceMeshShaderFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMeshShaderFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMeshShaderFeaturesNV {}
 
-/// [`VkPhysicalDeviceMeshShaderPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMeshShaderPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceMeshShaderPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMeshShaderPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49573,7 +49573,7 @@ unsafe impl Extendable for PhysicalDeviceMeshShaderPropertiesNV {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMeshShaderPropertiesNV {}
 
-/// [`VkDrawMeshTasksIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawMeshTasksIndirectCommandNV.html)
+/// Struct [`VkDrawMeshTasksIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawMeshTasksIndirectCommandNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49608,7 +49608,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceShaderImageFootprintFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderImageFootprintFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceShaderImageFootprintFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderImageFootprintFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49659,7 +49659,7 @@ unsafe impl Extendable for PhysicalDeviceShaderImageFootprintFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderImageFootprintFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderImageFootprintFeaturesNV {}
 
-/// [`VkPipelineViewportExclusiveScissorStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportExclusiveScissorStateCreateInfoNV.html)
+/// Struct [`VkPipelineViewportExclusiveScissorStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportExclusiveScissorStateCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49716,7 +49716,7 @@ unsafe impl Extends<PipelineViewportStateCreateInfo>
 {
 }
 
-/// [`VkPhysicalDeviceExclusiveScissorFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExclusiveScissorFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceExclusiveScissorFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExclusiveScissorFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49767,7 +49767,7 @@ unsafe impl Extendable for PhysicalDeviceExclusiveScissorFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceExclusiveScissorFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExclusiveScissorFeaturesNV {}
 
-/// [`VkQueueFamilyCheckpointPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyCheckpointPropertiesNV.html)
+/// Struct [`VkQueueFamilyCheckpointPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyCheckpointPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49817,7 +49817,7 @@ unsafe impl Extendable for QueueFamilyCheckpointPropertiesNV {
 }
 unsafe impl Extends<QueueFamilyProperties2> for QueueFamilyCheckpointPropertiesNV {}
 
-/// [`VkCheckpointDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCheckpointDataNV.html)
+/// Struct [`VkCheckpointDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCheckpointDataNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49867,7 +49867,7 @@ unsafe impl Extendable for CheckpointDataNV {
     const STRUCTURE_TYPE: StructureType = StructureType::CHECKPOINT_DATA_NV;
 }
 
-/// [`VkQueueFamilyCheckpointProperties2NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyCheckpointProperties2NV.html)
+/// Struct [`VkQueueFamilyCheckpointProperties2NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyCheckpointProperties2NV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49917,7 +49917,7 @@ unsafe impl Extendable for QueueFamilyCheckpointProperties2NV {
 }
 unsafe impl Extends<QueueFamilyProperties2> for QueueFamilyCheckpointProperties2NV {}
 
-/// [`VkCheckpointData2NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCheckpointData2NV.html)
+/// Struct [`VkCheckpointData2NV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCheckpointData2NV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -49967,7 +49967,7 @@ unsafe impl Extendable for CheckpointData2NV {
     const STRUCTURE_TYPE: StructureType = StructureType::CHECKPOINT_DATA_2_NV;
 }
 
-/// [`VkPhysicalDevicePresentTimingFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentTimingFeaturesEXT.html)
+/// Struct [`VkPhysicalDevicePresentTimingFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentTimingFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50024,7 +50024,7 @@ unsafe impl Extendable for PhysicalDevicePresentTimingFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePresentTimingFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePresentTimingFeaturesEXT {}
 
-/// [`VkPresentTimingSurfaceCapabilitiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentTimingSurfaceCapabilitiesEXT.html)
+/// Struct [`VkPresentTimingSurfaceCapabilitiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentTimingSurfaceCapabilitiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50084,7 +50084,7 @@ unsafe impl Extendable for PresentTimingSurfaceCapabilitiesEXT {
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for PresentTimingSurfaceCapabilitiesEXT {}
 
-/// [`VkSwapchainCalibratedTimestampInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainCalibratedTimestampInfoEXT.html)
+/// Struct [`VkSwapchainCalibratedTimestampInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainCalibratedTimestampInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50141,7 +50141,7 @@ unsafe impl Extendable for SwapchainCalibratedTimestampInfoEXT {
 }
 unsafe impl Extends<CalibratedTimestampInfoKHR> for SwapchainCalibratedTimestampInfoEXT {}
 
-/// [`VkSwapchainTimingPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainTimingPropertiesEXT.html)
+/// Struct [`VkSwapchainTimingPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainTimingPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50191,7 +50191,7 @@ unsafe impl Extendable for SwapchainTimingPropertiesEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::SWAPCHAIN_TIMING_PROPERTIES_EXT;
 }
 
-/// [`VkSwapchainTimeDomainPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainTimeDomainPropertiesEXT.html)
+/// Struct [`VkSwapchainTimeDomainPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainTimeDomainPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50248,7 +50248,7 @@ unsafe impl Extendable for SwapchainTimeDomainPropertiesEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::SWAPCHAIN_TIME_DOMAIN_PROPERTIES_EXT;
 }
 
-/// [`VkPastPresentationTimingInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPastPresentationTimingInfoEXT.html)
+/// Struct [`VkPastPresentationTimingInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPastPresentationTimingInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50298,7 +50298,7 @@ unsafe impl Extendable for PastPresentationTimingInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::PAST_PRESENTATION_TIMING_INFO_EXT;
 }
 
-/// [`VkPresentStageTimeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentStageTimeEXT.html)
+/// Struct [`VkPresentStageTimeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentStageTimeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50336,7 +50336,7 @@ where
     }
 }
 
-/// [`VkPastPresentationTimingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPastPresentationTimingEXT.html)
+/// Struct [`VkPastPresentationTimingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPastPresentationTimingEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50405,7 +50405,7 @@ unsafe impl Extendable for PastPresentationTimingEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::PAST_PRESENTATION_TIMING_EXT;
 }
 
-/// [`VkPastPresentationTimingPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPastPresentationTimingPropertiesEXT.html)
+/// Struct [`VkPastPresentationTimingPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPastPresentationTimingPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50463,7 +50463,7 @@ unsafe impl Extendable for PastPresentationTimingPropertiesEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::PAST_PRESENTATION_TIMING_PROPERTIES_EXT;
 }
 
-/// [`VkPresentTimingInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentTimingInfoEXT.html)
+/// Struct [`VkPresentTimingInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentTimingInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50525,7 +50525,7 @@ unsafe impl Extendable for PresentTimingInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::PRESENT_TIMING_INFO_EXT;
 }
 
-/// [`VkPresentTimingsInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentTimingsInfoEXT.html)
+/// Struct [`VkPresentTimingsInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentTimingsInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50578,7 +50578,7 @@ unsafe impl Extendable for PresentTimingsInfoEXT {
 }
 unsafe impl Extends<PresentInfoKHR> for PresentTimingsInfoEXT {}
 
-/// [`VkPhysicalDeviceShaderIntegerFunctions2FeaturesINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderIntegerFunctions2FeaturesINTEL.html)
+/// Struct [`VkPhysicalDeviceShaderIntegerFunctions2FeaturesINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderIntegerFunctions2FeaturesINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50632,7 +50632,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderIntegerFunctions2FeaturesINTEL {}
 
-/// [`VkPerformanceValueDataINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceValueDataINTEL.html)
+/// Struct [`VkPerformanceValueDataINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceValueDataINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50666,7 +50666,7 @@ impl Default for PerformanceValueDataINTEL {
     }
 }
 
-/// [`VkPerformanceValueINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceValueINTEL.html)
+/// Struct [`VkPerformanceValueINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceValueINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50704,7 +50704,7 @@ where
     }
 }
 
-/// [`VkInitializePerformanceApiInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInitializePerformanceApiInfoINTEL.html)
+/// Struct [`VkInitializePerformanceApiInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInitializePerformanceApiInfoINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50750,7 +50750,7 @@ unsafe impl Extendable for InitializePerformanceApiInfoINTEL {
     const STRUCTURE_TYPE: StructureType = StructureType::INITIALIZE_PERFORMANCE_API_INFO_INTEL;
 }
 
-/// [`VkQueryPoolPerformanceQueryCreateInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolPerformanceQueryCreateInfoINTEL.html)
+/// Struct [`VkQueryPoolPerformanceQueryCreateInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolPerformanceQueryCreateInfoINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50798,12 +50798,12 @@ unsafe impl Extendable for QueryPoolPerformanceQueryCreateInfoINTEL {
         StructureType::QUERY_POOL_PERFORMANCE_QUERY_CREATE_INFO_INTEL;
 }
 unsafe impl Extends<QueryPoolCreateInfo> for QueryPoolPerformanceQueryCreateInfoINTEL {}
-/// [`VkQueryPoolCreateInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolCreateInfoINTEL.html)
+/// Struct [`VkQueryPoolCreateInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolCreateInfoINTEL.html)
 ///
 #[doc(alias = "VkQueryPoolCreateInfoINTEL")]
 pub type QueryPoolCreateInfoINTEL = QueryPoolPerformanceQueryCreateInfoINTEL;
 
-/// [`VkPerformanceMarkerInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceMarkerInfoINTEL.html)
+/// Struct [`VkPerformanceMarkerInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceMarkerInfoINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50846,7 +50846,7 @@ unsafe impl Extendable for PerformanceMarkerInfoINTEL {
     const STRUCTURE_TYPE: StructureType = StructureType::PERFORMANCE_MARKER_INFO_INTEL;
 }
 
-/// [`VkPerformanceStreamMarkerInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceStreamMarkerInfoINTEL.html)
+/// Struct [`VkPerformanceStreamMarkerInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceStreamMarkerInfoINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50889,7 +50889,7 @@ unsafe impl Extendable for PerformanceStreamMarkerInfoINTEL {
     const STRUCTURE_TYPE: StructureType = StructureType::PERFORMANCE_STREAM_MARKER_INFO_INTEL;
 }
 
-/// [`VkPerformanceOverrideInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceOverrideInfoINTEL.html)
+/// Struct [`VkPerformanceOverrideInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceOverrideInfoINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50942,7 +50942,7 @@ unsafe impl Extendable for PerformanceOverrideInfoINTEL {
     const STRUCTURE_TYPE: StructureType = StructureType::PERFORMANCE_OVERRIDE_INFO_INTEL;
 }
 
-/// [`VkPerformanceConfigurationAcquireInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceConfigurationAcquireInfoINTEL.html)
+/// Struct [`VkPerformanceConfigurationAcquireInfoINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceConfigurationAcquireInfoINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -50986,7 +50986,7 @@ unsafe impl Extendable for PerformanceConfigurationAcquireInfoINTEL {
         StructureType::PERFORMANCE_CONFIGURATION_ACQUIRE_INFO_INTEL;
 }
 
-/// [`VkPhysicalDevicePCIBusInfoPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePCIBusInfoPropertiesEXT.html)
+/// Struct [`VkPhysicalDevicePCIBusInfoPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePCIBusInfoPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51046,7 +51046,7 @@ unsafe impl Extendable for PhysicalDevicePCIBusInfoPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDevicePCIBusInfoPropertiesEXT {}
 
-/// [`VkDisplayNativeHdrSurfaceCapabilitiesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayNativeHdrSurfaceCapabilitiesAMD.html)
+/// Struct [`VkDisplayNativeHdrSurfaceCapabilitiesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayNativeHdrSurfaceCapabilitiesAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51097,7 +51097,7 @@ unsafe impl Extendable for DisplayNativeHdrSurfaceCapabilitiesAMD {
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for DisplayNativeHdrSurfaceCapabilitiesAMD {}
 
-/// [`VkSwapchainDisplayNativeHdrCreateInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainDisplayNativeHdrCreateInfoAMD.html)
+/// Struct [`VkSwapchainDisplayNativeHdrCreateInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainDisplayNativeHdrCreateInfoAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51146,7 +51146,7 @@ unsafe impl Extendable for SwapchainDisplayNativeHdrCreateInfoAMD {
 }
 unsafe impl Extends<SwapchainCreateInfoKHR> for SwapchainDisplayNativeHdrCreateInfoAMD {}
 
-/// [`VkImagePipeSurfaceCreateInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImagePipeSurfaceCreateInfoFUCHSIA.html)
+/// Struct [`VkImagePipeSurfaceCreateInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImagePipeSurfaceCreateInfoFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51196,7 +51196,7 @@ unsafe impl Extendable for ImagePipeSurfaceCreateInfoFUCHSIA {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGEPIPE_SURFACE_CREATE_INFO_FUCHSIA;
 }
 
-/// [`VkMetalSurfaceCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMetalSurfaceCreateInfoEXT.html)
+/// Struct [`VkMetalSurfaceCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMetalSurfaceCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51246,7 +51246,7 @@ unsafe impl Extendable for MetalSurfaceCreateInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::METAL_SURFACE_CREATE_INFO_EXT;
 }
 
-/// [`VkPhysicalDeviceFragmentDensityMapFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceFragmentDensityMapFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51304,7 +51304,7 @@ unsafe impl Extendable for PhysicalDeviceFragmentDensityMapFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceFragmentDensityMapFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentDensityMapFeaturesEXT {}
 
-/// [`VkPhysicalDeviceFragmentDensityMapPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceFragmentDensityMapPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51362,7 +51362,7 @@ unsafe impl Extendable for PhysicalDeviceFragmentDensityMapPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceFragmentDensityMapPropertiesEXT {}
 
-/// [`VkRenderPassFragmentDensityMapCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassFragmentDensityMapCreateInfoEXT.html)
+/// Struct [`VkRenderPassFragmentDensityMapCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassFragmentDensityMapCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51413,7 +51413,7 @@ unsafe impl Extendable for RenderPassFragmentDensityMapCreateInfoEXT {
 unsafe impl Extends<RenderPassCreateInfo> for RenderPassFragmentDensityMapCreateInfoEXT {}
 unsafe impl Extends<RenderPassCreateInfo2> for RenderPassFragmentDensityMapCreateInfoEXT {}
 
-/// [`VkRenderingFragmentDensityMapAttachmentInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingFragmentDensityMapAttachmentInfoEXT.html)
+/// Struct [`VkRenderingFragmentDensityMapAttachmentInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingFragmentDensityMapAttachmentInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51466,7 +51466,7 @@ unsafe impl Extendable for RenderingFragmentDensityMapAttachmentInfoEXT {
 }
 unsafe impl Extends<RenderingInfo> for RenderingFragmentDensityMapAttachmentInfoEXT {}
 
-/// [`VkPhysicalDeviceShaderCoreProperties2AMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderCoreProperties2AMD.html)
+/// Struct [`VkPhysicalDeviceShaderCoreProperties2AMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderCoreProperties2AMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51521,7 +51521,7 @@ unsafe impl Extendable for PhysicalDeviceShaderCoreProperties2AMD {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderCoreProperties2AMD {}
 
-/// [`VkPhysicalDeviceCoherentMemoryFeaturesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCoherentMemoryFeaturesAMD.html)
+/// Struct [`VkPhysicalDeviceCoherentMemoryFeaturesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCoherentMemoryFeaturesAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51572,7 +51572,7 @@ unsafe impl Extendable for PhysicalDeviceCoherentMemoryFeaturesAMD {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCoherentMemoryFeaturesAMD {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCoherentMemoryFeaturesAMD {}
 
-/// [`VkPhysicalDeviceShaderImageAtomicInt64FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderImageAtomicInt64FeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderImageAtomicInt64FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderImageAtomicInt64FeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51626,7 +51626,7 @@ unsafe impl Extendable for PhysicalDeviceShaderImageAtomicInt64FeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderImageAtomicInt64FeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderImageAtomicInt64FeaturesEXT {}
 
-/// [`VkPhysicalDeviceMemoryBudgetPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryBudgetPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceMemoryBudgetPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryBudgetPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51680,7 +51680,7 @@ unsafe impl Extendable for PhysicalDeviceMemoryBudgetPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceMemoryProperties2> for PhysicalDeviceMemoryBudgetPropertiesEXT {}
 
-/// [`VkPhysicalDeviceMemoryPriorityFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryPriorityFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceMemoryPriorityFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryPriorityFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51731,7 +51731,7 @@ unsafe impl Extendable for PhysicalDeviceMemoryPriorityFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMemoryPriorityFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMemoryPriorityFeaturesEXT {}
 
-/// [`VkMemoryPriorityAllocateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryPriorityAllocateInfoEXT.html)
+/// Struct [`VkMemoryPriorityAllocateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryPriorityAllocateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51779,7 +51779,7 @@ unsafe impl Extendable for MemoryPriorityAllocateInfoEXT {
 }
 unsafe impl Extends<MemoryAllocateInfo> for MemoryPriorityAllocateInfoEXT {}
 
-/// [`VkPhysicalDeviceDedicatedAllocationImageAliasingFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDedicatedAllocationImageAliasingFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceDedicatedAllocationImageAliasingFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDedicatedAllocationImageAliasingFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51833,7 +51833,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDedicatedAllocationImageAliasingFeaturesNV {}
 
-/// [`VkPhysicalDeviceBufferDeviceAddressFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferDeviceAddressFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceBufferDeviceAddressFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferDeviceAddressFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51891,12 +51891,12 @@ unsafe impl Extendable for PhysicalDeviceBufferDeviceAddressFeaturesEXT {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceBufferDeviceAddressFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceBufferDeviceAddressFeaturesEXT {}
-/// [`VkPhysicalDeviceBufferAddressFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferAddressFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceBufferAddressFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferAddressFeaturesEXT.html)
 ///
 #[doc(alias = "VkPhysicalDeviceBufferAddressFeaturesEXT")]
 pub type PhysicalDeviceBufferAddressFeaturesEXT = PhysicalDeviceBufferDeviceAddressFeaturesEXT;
 
-/// [`VkBufferDeviceAddressCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferDeviceAddressCreateInfoEXT.html)
+/// Struct [`VkBufferDeviceAddressCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferDeviceAddressCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -51946,7 +51946,7 @@ unsafe impl Extendable for BufferDeviceAddressCreateInfoEXT {
 }
 unsafe impl Extends<BufferCreateInfo> for BufferDeviceAddressCreateInfoEXT {}
 
-/// [`VkValidationFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationFeaturesEXT.html)
+/// Struct [`VkValidationFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52020,7 +52020,7 @@ unsafe impl Extends<GraphicsPipelineCreateInfo> for ValidationFeaturesEXT {}
 unsafe impl Extends<ComputePipelineCreateInfo> for ValidationFeaturesEXT {}
 unsafe impl Extends<RayTracingPipelineCreateInfoKHR> for ValidationFeaturesEXT {}
 
-/// [`VkCooperativeMatrixPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeMatrixPropertiesNV.html)
+/// Struct [`VkCooperativeMatrixPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeMatrixPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52090,7 +52090,7 @@ unsafe impl Extendable for CooperativeMatrixPropertiesNV {
     const STRUCTURE_TYPE: StructureType = StructureType::COOPERATIVE_MATRIX_PROPERTIES_NV;
 }
 
-/// [`VkPhysicalDeviceCooperativeMatrixFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceCooperativeMatrixFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52145,7 +52145,7 @@ unsafe impl Extendable for PhysicalDeviceCooperativeMatrixFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCooperativeMatrixFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeMatrixFeaturesNV {}
 
-/// [`VkPhysicalDeviceCooperativeMatrixPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceCooperativeMatrixPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52196,7 +52196,7 @@ unsafe impl Extendable for PhysicalDeviceCooperativeMatrixPropertiesNV {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceCooperativeMatrixPropertiesNV {}
 
-/// [`VkPhysicalDeviceCoverageReductionModeFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCoverageReductionModeFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceCoverageReductionModeFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCoverageReductionModeFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52247,7 +52247,7 @@ unsafe impl Extendable for PhysicalDeviceCoverageReductionModeFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCoverageReductionModeFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCoverageReductionModeFeaturesNV {}
 
-/// [`VkPipelineCoverageReductionStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCoverageReductionStateCreateInfoNV.html)
+/// Struct [`VkPipelineCoverageReductionStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCoverageReductionStateCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52304,7 +52304,7 @@ unsafe impl Extends<PipelineMultisampleStateCreateInfo>
 {
 }
 
-/// [`VkFramebufferMixedSamplesCombinationNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferMixedSamplesCombinationNV.html)
+/// Struct [`VkFramebufferMixedSamplesCombinationNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferMixedSamplesCombinationNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52361,7 +52361,7 @@ unsafe impl Extendable for FramebufferMixedSamplesCombinationNV {
     const STRUCTURE_TYPE: StructureType = StructureType::FRAMEBUFFER_MIXED_SAMPLES_COMBINATION_NV;
 }
 
-/// [`VkPhysicalDeviceFragmentShaderInterlockFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShaderInterlockFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceFragmentShaderInterlockFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShaderInterlockFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52419,7 +52419,7 @@ unsafe impl Extendable for PhysicalDeviceFragmentShaderInterlockFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceFragmentShaderInterlockFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentShaderInterlockFeaturesEXT {}
 
-/// [`VkPhysicalDeviceYcbcrImageArraysFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceYcbcrImageArraysFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceYcbcrImageArraysFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceYcbcrImageArraysFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52470,7 +52470,7 @@ unsafe impl Extendable for PhysicalDeviceYcbcrImageArraysFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceYcbcrImageArraysFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceYcbcrImageArraysFeaturesEXT {}
 
-/// [`VkPhysicalDeviceProvokingVertexFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProvokingVertexFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceProvokingVertexFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProvokingVertexFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52525,7 +52525,7 @@ unsafe impl Extendable for PhysicalDeviceProvokingVertexFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceProvokingVertexFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceProvokingVertexFeaturesEXT {}
 
-/// [`VkPhysicalDeviceProvokingVertexPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProvokingVertexPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceProvokingVertexPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceProvokingVertexPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52580,7 +52580,7 @@ unsafe impl Extendable for PhysicalDeviceProvokingVertexPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceProvokingVertexPropertiesEXT {}
 
-/// [`VkPipelineRasterizationProvokingVertexStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationProvokingVertexStateCreateInfoEXT.html)
+/// Struct [`VkPipelineRasterizationProvokingVertexStateCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationProvokingVertexStateCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52632,7 +52632,7 @@ unsafe impl Extends<PipelineRasterizationStateCreateInfo>
 {
 }
 
-/// [`VkSurfaceFullScreenExclusiveInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceFullScreenExclusiveInfoEXT.html)
+/// Struct [`VkSurfaceFullScreenExclusiveInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceFullScreenExclusiveInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52682,7 +52682,7 @@ unsafe impl Extendable for SurfaceFullScreenExclusiveInfoEXT {
 unsafe impl Extends<PhysicalDeviceSurfaceInfo2KHR> for SurfaceFullScreenExclusiveInfoEXT {}
 unsafe impl Extends<SwapchainCreateInfoKHR> for SurfaceFullScreenExclusiveInfoEXT {}
 
-/// [`VkSurfaceCapabilitiesFullScreenExclusiveEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesFullScreenExclusiveEXT.html)
+/// Struct [`VkSurfaceCapabilitiesFullScreenExclusiveEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesFullScreenExclusiveEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52733,7 +52733,7 @@ unsafe impl Extendable for SurfaceCapabilitiesFullScreenExclusiveEXT {
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for SurfaceCapabilitiesFullScreenExclusiveEXT {}
 
-/// [`VkSurfaceFullScreenExclusiveWin32InfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceFullScreenExclusiveWin32InfoEXT.html)
+/// Struct [`VkSurfaceFullScreenExclusiveWin32InfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceFullScreenExclusiveWin32InfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52784,7 +52784,7 @@ unsafe impl Extendable for SurfaceFullScreenExclusiveWin32InfoEXT {
 unsafe impl Extends<PhysicalDeviceSurfaceInfo2KHR> for SurfaceFullScreenExclusiveWin32InfoEXT {}
 unsafe impl Extends<SwapchainCreateInfoKHR> for SurfaceFullScreenExclusiveWin32InfoEXT {}
 
-/// [`VkHeadlessSurfaceCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHeadlessSurfaceCreateInfoEXT.html)
+/// Struct [`VkHeadlessSurfaceCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHeadlessSurfaceCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52828,7 +52828,7 @@ unsafe impl Extendable for HeadlessSurfaceCreateInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::HEADLESS_SURFACE_CREATE_INFO_EXT;
 }
 
-/// [`VkPhysicalDeviceShaderAtomicFloatFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAtomicFloatFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderAtomicFloatFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAtomicFloatFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52912,7 +52912,7 @@ unsafe impl Extendable for PhysicalDeviceShaderAtomicFloatFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderAtomicFloatFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderAtomicFloatFeaturesEXT {}
 
-/// [`VkPhysicalDeviceExtendedDynamicStateFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedDynamicStateFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceExtendedDynamicStateFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedDynamicStateFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -52964,7 +52964,7 @@ unsafe impl Extendable for PhysicalDeviceExtendedDynamicStateFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceExtendedDynamicStateFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExtendedDynamicStateFeaturesEXT {}
 
-/// [`VkPhysicalDeviceMapMemoryPlacedFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMapMemoryPlacedFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceMapMemoryPlacedFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMapMemoryPlacedFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53021,7 +53021,7 @@ unsafe impl Extendable for PhysicalDeviceMapMemoryPlacedFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMapMemoryPlacedFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMapMemoryPlacedFeaturesEXT {}
 
-/// [`VkPhysicalDeviceMapMemoryPlacedPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMapMemoryPlacedPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceMapMemoryPlacedPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMapMemoryPlacedPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53072,7 +53072,7 @@ unsafe impl Extendable for PhysicalDeviceMapMemoryPlacedPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMapMemoryPlacedPropertiesEXT {}
 
-/// [`VkMemoryMapPlacedInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryMapPlacedInfoEXT.html)
+/// Struct [`VkMemoryMapPlacedInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryMapPlacedInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53120,7 +53120,7 @@ unsafe impl Extendable for MemoryMapPlacedInfoEXT {
 }
 unsafe impl Extends<MemoryMapInfo> for MemoryMapPlacedInfoEXT {}
 
-/// [`VkPhysicalDeviceShaderAtomicFloat2FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAtomicFloat2FeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderAtomicFloat2FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAtomicFloat2FeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53212,7 +53212,7 @@ unsafe impl Extendable for PhysicalDeviceShaderAtomicFloat2FeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderAtomicFloat2FeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderAtomicFloat2FeaturesEXT {}
 
-/// [`VkPhysicalDeviceDeviceGeneratedCommandsPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceGeneratedCommandsPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceDeviceGeneratedCommandsPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceGeneratedCommandsPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53293,7 +53293,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPhysicalDeviceDeviceGeneratedCommandsFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceGeneratedCommandsFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceDeviceGeneratedCommandsFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceGeneratedCommandsFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53344,7 +53344,7 @@ unsafe impl Extendable for PhysicalDeviceDeviceGeneratedCommandsFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDeviceGeneratedCommandsFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDeviceGeneratedCommandsFeaturesNV {}
 
-/// [`VkGraphicsShaderGroupCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGraphicsShaderGroupCreateInfoNV.html)
+/// Struct [`VkGraphicsShaderGroupCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGraphicsShaderGroupCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53403,7 +53403,7 @@ unsafe impl Extendable for GraphicsShaderGroupCreateInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::GRAPHICS_SHADER_GROUP_CREATE_INFO_NV;
 }
 
-/// [`VkGraphicsPipelineShaderGroupsCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGraphicsPipelineShaderGroupsCreateInfoNV.html)
+/// Struct [`VkGraphicsPipelineShaderGroupsCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGraphicsPipelineShaderGroupsCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53465,7 +53465,7 @@ unsafe impl Extendable for GraphicsPipelineShaderGroupsCreateInfoNV {
 }
 unsafe impl Extends<GraphicsPipelineCreateInfo> for GraphicsPipelineShaderGroupsCreateInfoNV {}
 
-/// [`VkBindShaderGroupIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindShaderGroupIndirectCommandNV.html)
+/// Struct [`VkBindShaderGroupIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindShaderGroupIndirectCommandNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53498,7 +53498,7 @@ where
     }
 }
 
-/// [`VkBindIndexBufferIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindIndexBufferIndirectCommandNV.html)
+/// Struct [`VkBindIndexBufferIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindIndexBufferIndirectCommandNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53539,7 +53539,7 @@ where
     }
 }
 
-/// [`VkBindVertexBufferIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindVertexBufferIndirectCommandNV.html)
+/// Struct [`VkBindVertexBufferIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindVertexBufferIndirectCommandNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53579,7 +53579,7 @@ where
     }
 }
 
-/// [`VkSetStateFlagsIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSetStateFlagsIndirectCommandNV.html)
+/// Struct [`VkSetStateFlagsIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSetStateFlagsIndirectCommandNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53612,7 +53612,7 @@ where
     }
 }
 
-/// [`VkIndirectCommandsStreamNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsStreamNV.html)
+/// Struct [`VkIndirectCommandsStreamNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsStreamNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53648,7 +53648,7 @@ where
     }
 }
 
-/// [`VkIndirectCommandsLayoutTokenNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutTokenNV.html)
+/// Struct [`VkIndirectCommandsLayoutTokenNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutTokenNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53742,7 +53742,7 @@ unsafe impl Extendable for IndirectCommandsLayoutTokenNV {
     const STRUCTURE_TYPE: StructureType = StructureType::INDIRECT_COMMANDS_LAYOUT_TOKEN_NV;
 }
 
-/// [`VkIndirectCommandsLayoutCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutCreateInfoNV.html)
+/// Struct [`VkIndirectCommandsLayoutCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53807,7 +53807,7 @@ unsafe impl Extendable for IndirectCommandsLayoutCreateInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::INDIRECT_COMMANDS_LAYOUT_CREATE_INFO_NV;
 }
 
-/// [`VkGeneratedCommandsInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeneratedCommandsInfoNV.html)
+/// Struct [`VkGeneratedCommandsInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeneratedCommandsInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53897,7 +53897,7 @@ unsafe impl Extendable for GeneratedCommandsInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::GENERATED_COMMANDS_INFO_NV;
 }
 
-/// [`VkGeneratedCommandsMemoryRequirementsInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeneratedCommandsMemoryRequirementsInfoNV.html)
+/// Struct [`VkGeneratedCommandsMemoryRequirementsInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeneratedCommandsMemoryRequirementsInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -53956,7 +53956,7 @@ unsafe impl Extendable for GeneratedCommandsMemoryRequirementsInfoNV {
         StructureType::GENERATED_COMMANDS_MEMORY_REQUIREMENTS_INFO_NV;
 }
 
-/// [`VkPhysicalDeviceInheritedViewportScissorFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInheritedViewportScissorFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceInheritedViewportScissorFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInheritedViewportScissorFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54007,7 +54007,7 @@ unsafe impl Extendable for PhysicalDeviceInheritedViewportScissorFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceInheritedViewportScissorFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceInheritedViewportScissorFeaturesNV {}
 
-/// [`VkCommandBufferInheritanceViewportScissorInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceViewportScissorInfoNV.html)
+/// Struct [`VkCommandBufferInheritanceViewportScissorInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceViewportScissorInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54067,7 +54067,7 @@ unsafe impl Extends<CommandBufferInheritanceInfo>
 {
 }
 
-/// [`VkPhysicalDeviceTexelBufferAlignmentFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTexelBufferAlignmentFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceTexelBufferAlignmentFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTexelBufferAlignmentFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54119,7 +54119,7 @@ unsafe impl Extendable for PhysicalDeviceTexelBufferAlignmentFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceTexelBufferAlignmentFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceTexelBufferAlignmentFeaturesEXT {}
 
-/// [`VkRenderPassTransformBeginInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassTransformBeginInfoQCOM.html)
+/// Struct [`VkRenderPassTransformBeginInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassTransformBeginInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54167,7 +54167,7 @@ unsafe impl Extendable for RenderPassTransformBeginInfoQCOM {
 }
 unsafe impl Extends<RenderPassBeginInfo> for RenderPassTransformBeginInfoQCOM {}
 
-/// [`VkCommandBufferInheritanceRenderPassTransformInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceRenderPassTransformInfoQCOM.html)
+/// Struct [`VkCommandBufferInheritanceRenderPassTransformInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferInheritanceRenderPassTransformInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54223,7 +54223,7 @@ unsafe impl Extends<CommandBufferInheritanceInfo>
 {
 }
 
-/// [`VkPhysicalDeviceDepthBiasControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthBiasControlFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceDepthBiasControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthBiasControlFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54284,7 +54284,7 @@ unsafe impl Extendable for PhysicalDeviceDepthBiasControlFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDepthBiasControlFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDepthBiasControlFeaturesEXT {}
 
-/// [`VkDepthBiasInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDepthBiasInfoEXT.html)
+/// Struct [`VkDepthBiasInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDepthBiasInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54337,7 +54337,7 @@ unsafe impl Extendable for DepthBiasInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DEPTH_BIAS_INFO_EXT;
 }
 
-/// [`VkDepthBiasRepresentationInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDepthBiasRepresentationInfoEXT.html)
+/// Struct [`VkDepthBiasRepresentationInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDepthBiasRepresentationInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54391,7 +54391,7 @@ unsafe impl Extendable for DepthBiasRepresentationInfoEXT {
 unsafe impl Extends<DepthBiasInfoEXT> for DepthBiasRepresentationInfoEXT {}
 unsafe impl Extends<PipelineRasterizationStateCreateInfo> for DepthBiasRepresentationInfoEXT {}
 
-/// [`VkPhysicalDeviceDeviceMemoryReportFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceMemoryReportFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceDeviceMemoryReportFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceMemoryReportFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54442,7 +54442,7 @@ unsafe impl Extendable for PhysicalDeviceDeviceMemoryReportFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDeviceMemoryReportFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDeviceMemoryReportFeaturesEXT {}
 
-/// [`VkDeviceMemoryReportCallbackDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryReportCallbackDataEXT.html)
+/// Struct [`VkDeviceMemoryReportCallbackDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryReportCallbackDataEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54512,7 +54512,7 @@ unsafe impl Extendable for DeviceMemoryReportCallbackDataEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_MEMORY_REPORT_CALLBACK_DATA_EXT;
 }
 
-/// [`VkDeviceDeviceMemoryReportCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceDeviceMemoryReportCreateInfoEXT.html)
+/// Struct [`VkDeviceDeviceMemoryReportCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceDeviceMemoryReportCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54578,7 +54578,7 @@ unsafe impl Extends<DeviceDeviceMemoryReportCreateInfoEXT>
 {
 }
 
-/// [`VkPhysicalDeviceCustomBorderColorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCustomBorderColorPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceCustomBorderColorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCustomBorderColorPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54629,7 +54629,7 @@ unsafe impl Extendable for PhysicalDeviceCustomBorderColorPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceCustomBorderColorPropertiesEXT {}
 
-/// [`VkPhysicalDeviceCustomBorderColorFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCustomBorderColorFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceCustomBorderColorFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCustomBorderColorFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54683,7 +54683,7 @@ unsafe impl Extendable for PhysicalDeviceCustomBorderColorFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCustomBorderColorFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCustomBorderColorFeaturesEXT {}
 
-/// [`VkPhysicalDeviceTextureCompressionASTC3DFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTextureCompressionASTC3DFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceTextureCompressionASTC3DFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTextureCompressionASTC3DFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54734,7 +54734,7 @@ unsafe impl Extendable for PhysicalDeviceTextureCompressionASTC3DFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceTextureCompressionASTC3DFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceTextureCompressionASTC3DFeaturesEXT {}
 
-/// [`VkPhysicalDevicePresentBarrierFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentBarrierFeaturesNV.html)
+/// Struct [`VkPhysicalDevicePresentBarrierFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentBarrierFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54785,7 +54785,7 @@ unsafe impl Extendable for PhysicalDevicePresentBarrierFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePresentBarrierFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePresentBarrierFeaturesNV {}
 
-/// [`VkSurfaceCapabilitiesPresentBarrierNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesPresentBarrierNV.html)
+/// Struct [`VkSurfaceCapabilitiesPresentBarrierNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesPresentBarrierNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54835,7 +54835,7 @@ unsafe impl Extendable for SurfaceCapabilitiesPresentBarrierNV {
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for SurfaceCapabilitiesPresentBarrierNV {}
 
-/// [`VkSwapchainPresentBarrierCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentBarrierCreateInfoNV.html)
+/// Struct [`VkSwapchainPresentBarrierCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainPresentBarrierCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54883,7 +54883,7 @@ unsafe impl Extendable for SwapchainPresentBarrierCreateInfoNV {
 }
 unsafe impl Extends<SwapchainCreateInfoKHR> for SwapchainPresentBarrierCreateInfoNV {}
 
-/// [`VkPhysicalDeviceDiagnosticsConfigFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDiagnosticsConfigFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceDiagnosticsConfigFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDiagnosticsConfigFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54934,7 +54934,7 @@ unsafe impl Extendable for PhysicalDeviceDiagnosticsConfigFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDiagnosticsConfigFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDiagnosticsConfigFeaturesNV {}
 
-/// [`VkDeviceDiagnosticsConfigCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceDiagnosticsConfigCreateInfoNV.html)
+/// Struct [`VkDeviceDiagnosticsConfigCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceDiagnosticsConfigCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -54981,7 +54981,7 @@ unsafe impl Extendable for DeviceDiagnosticsConfigCreateInfoNV {
 }
 unsafe impl Extends<DeviceCreateInfo> for DeviceDiagnosticsConfigCreateInfoNV {}
 
-/// [`VkPerfHintInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerfHintInfoQCOM.html)
+/// Struct [`VkPerfHintInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerfHintInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55030,7 +55030,7 @@ unsafe impl Extendable for PerfHintInfoQCOM {
     const STRUCTURE_TYPE: StructureType = StructureType::PERF_HINT_INFO_QCOM;
 }
 
-/// [`VkPhysicalDeviceQueuePerfHintFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceQueuePerfHintFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceQueuePerfHintFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceQueuePerfHintFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55081,7 +55081,7 @@ unsafe impl Extendable for PhysicalDeviceQueuePerfHintFeaturesQCOM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceQueuePerfHintFeaturesQCOM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceQueuePerfHintFeaturesQCOM {}
 
-/// [`VkPhysicalDeviceQueuePerfHintPropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceQueuePerfHintPropertiesQCOM.html)
+/// Struct [`VkPhysicalDeviceQueuePerfHintPropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceQueuePerfHintPropertiesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55132,7 +55132,7 @@ unsafe impl Extendable for PhysicalDeviceQueuePerfHintPropertiesQCOM {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceQueuePerfHintPropertiesQCOM {}
 
-/// [`VkPhysicalDeviceImageProcessing3FeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageProcessing3FeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceImageProcessing3FeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageProcessing3FeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55189,7 +55189,7 @@ unsafe impl Extendable for PhysicalDeviceImageProcessing3FeaturesQCOM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceImageProcessing3FeaturesQCOM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImageProcessing3FeaturesQCOM {}
 
-/// [`VkPhysicalDeviceShaderMultipleWaitQueuesFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderMultipleWaitQueuesFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceShaderMultipleWaitQueuesFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderMultipleWaitQueuesFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55243,7 +55243,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderMultipleWaitQueuesFeaturesQCOM {}
 
-/// [`VkPhysicalDeviceShaderMultipleWaitQueuesPropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderMultipleWaitQueuesPropertiesQCOM.html)
+/// Struct [`VkPhysicalDeviceShaderMultipleWaitQueuesPropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderMultipleWaitQueuesPropertiesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55298,7 +55298,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPhysicalDeviceShaderSplitBarrierFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSplitBarrierFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderSplitBarrierFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSplitBarrierFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55349,7 +55349,7 @@ unsafe impl Extendable for PhysicalDeviceShaderSplitBarrierFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderSplitBarrierFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderSplitBarrierFeaturesEXT {}
 
-/// [`VkPhysicalDeviceShaderSplitBarrierPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSplitBarrierPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderSplitBarrierPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSplitBarrierPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55401,7 +55401,7 @@ unsafe impl Extendable for PhysicalDeviceShaderSplitBarrierPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderSplitBarrierPropertiesEXT {}
 
-/// [`VkCudaModuleCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaModuleCreateInfoNV.html)
+/// Struct [`VkCudaModuleCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaModuleCreateInfoNV.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -55451,7 +55451,7 @@ unsafe impl Extendable for CudaModuleCreateInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::CUDA_MODULE_CREATE_INFO_NV;
 }
 
-/// [`VkCudaFunctionCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaFunctionCreateInfoNV.html)
+/// Struct [`VkCudaFunctionCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaFunctionCreateInfoNV.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -55503,7 +55503,7 @@ unsafe impl Extendable for CudaFunctionCreateInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::CUDA_FUNCTION_CREATE_INFO_NV;
 }
 
-/// [`VkCudaLaunchInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaLaunchInfoNV.html)
+/// Struct [`VkCudaLaunchInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCudaLaunchInfoNV.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -55588,7 +55588,7 @@ unsafe impl Extendable for CudaLaunchInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::CUDA_LAUNCH_INFO_NV;
 }
 
-/// [`VkPhysicalDeviceCudaKernelLaunchFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCudaKernelLaunchFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceCudaKernelLaunchFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCudaKernelLaunchFeaturesNV.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -55641,7 +55641,7 @@ unsafe impl Extendable for PhysicalDeviceCudaKernelLaunchFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCudaKernelLaunchFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCudaKernelLaunchFeaturesNV {}
 
-/// [`VkPhysicalDeviceCudaKernelLaunchPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCudaKernelLaunchPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceCudaKernelLaunchPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCudaKernelLaunchPropertiesNV.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -55697,7 +55697,7 @@ unsafe impl Extendable for PhysicalDeviceCudaKernelLaunchPropertiesNV {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceCudaKernelLaunchPropertiesNV {}
 
-/// [`VkPhysicalDeviceTileShadingFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTileShadingFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceTileShadingFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTileShadingFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55786,7 +55786,7 @@ unsafe impl Extendable for PhysicalDeviceTileShadingFeaturesQCOM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceTileShadingFeaturesQCOM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceTileShadingFeaturesQCOM {}
 
-/// [`VkPhysicalDeviceTileShadingPropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTileShadingPropertiesQCOM.html)
+/// Struct [`VkPhysicalDeviceTileShadingPropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTileShadingPropertiesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55848,7 +55848,7 @@ unsafe impl Extendable for PhysicalDeviceTileShadingPropertiesQCOM {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceTileShadingPropertiesQCOM {}
 
-/// [`VkRenderPassTileShadingCreateInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassTileShadingCreateInfoQCOM.html)
+/// Struct [`VkRenderPassTileShadingCreateInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassTileShadingCreateInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55908,7 +55908,7 @@ unsafe impl Extends<RenderPassCreateInfo2> for RenderPassTileShadingCreateInfoQC
 unsafe impl Extends<RenderingInfo> for RenderPassTileShadingCreateInfoQCOM {}
 unsafe impl Extends<CommandBufferInheritanceInfo> for RenderPassTileShadingCreateInfoQCOM {}
 
-/// [`VkPerTileBeginInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerTileBeginInfoQCOM.html)
+/// Struct [`VkPerTileBeginInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerTileBeginInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55948,7 +55948,7 @@ unsafe impl Extendable for PerTileBeginInfoQCOM {
     const STRUCTURE_TYPE: StructureType = StructureType::PER_TILE_BEGIN_INFO_QCOM;
 }
 
-/// [`VkPerTileEndInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerTileEndInfoQCOM.html)
+/// Struct [`VkPerTileEndInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerTileEndInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -55988,7 +55988,7 @@ unsafe impl Extendable for PerTileEndInfoQCOM {
     const STRUCTURE_TYPE: StructureType = StructureType::PER_TILE_END_INFO_QCOM;
 }
 
-/// [`VkDispatchTileInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchTileInfoQCOM.html)
+/// Struct [`VkDispatchTileInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchTileInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56028,7 +56028,7 @@ unsafe impl Extendable for DispatchTileInfoQCOM {
     const STRUCTURE_TYPE: StructureType = StructureType::DISPATCH_TILE_INFO_QCOM;
 }
 
-/// [`VkQueryLowLatencySupportNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryLowLatencySupportNV.html)
+/// Struct [`VkQueryLowLatencySupportNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryLowLatencySupportNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56077,7 +56077,7 @@ unsafe impl Extendable for QueryLowLatencySupportNV {
 }
 unsafe impl Extends<SemaphoreCreateInfo> for QueryLowLatencySupportNV {}
 
-/// [`VkExportMetalObjectCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalObjectCreateInfoEXT.html)
+/// Struct [`VkExportMetalObjectCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalObjectCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56139,7 +56139,7 @@ unsafe impl Extends<SemaphoreCreateInfo> for ExportMetalObjectCreateInfoEXT {}
 unsafe impl Extends<EventCreateInfo> for ExportMetalObjectCreateInfoEXT {}
 unsafe impl Extends<ExportMetalObjectCreateInfoEXT> for ExportMetalObjectCreateInfoEXT {}
 
-/// [`VkExportMetalObjectsInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalObjectsInfoEXT.html)
+/// Struct [`VkExportMetalObjectsInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalObjectsInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56186,7 +56186,7 @@ unsafe impl Extendable for ExportMetalObjectsInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::EXPORT_METAL_OBJECTS_INFO_EXT;
 }
 
-/// [`VkExportMetalDeviceInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalDeviceInfoEXT.html)
+/// Struct [`VkExportMetalDeviceInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalDeviceInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56234,7 +56234,7 @@ unsafe impl Extendable for ExportMetalDeviceInfoEXT {
 }
 unsafe impl Extends<ExportMetalObjectsInfoEXT> for ExportMetalDeviceInfoEXT {}
 
-/// [`VkExportMetalCommandQueueInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalCommandQueueInfoEXT.html)
+/// Struct [`VkExportMetalCommandQueueInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalCommandQueueInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56287,7 +56287,7 @@ unsafe impl Extendable for ExportMetalCommandQueueInfoEXT {
 unsafe impl Extends<ExportMetalObjectsInfoEXT> for ExportMetalCommandQueueInfoEXT {}
 unsafe impl Extends<ExportMetalCommandQueueInfoEXT> for ExportMetalCommandQueueInfoEXT {}
 
-/// [`VkExportMetalBufferInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalBufferInfoEXT.html)
+/// Struct [`VkExportMetalBufferInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalBufferInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56340,7 +56340,7 @@ unsafe impl Extendable for ExportMetalBufferInfoEXT {
 unsafe impl Extends<ExportMetalObjectsInfoEXT> for ExportMetalBufferInfoEXT {}
 unsafe impl Extends<ExportMetalBufferInfoEXT> for ExportMetalBufferInfoEXT {}
 
-/// [`VkImportMetalBufferInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMetalBufferInfoEXT.html)
+/// Struct [`VkImportMetalBufferInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMetalBufferInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56388,7 +56388,7 @@ unsafe impl Extendable for ImportMetalBufferInfoEXT {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ImportMetalBufferInfoEXT {}
 
-/// [`VkExportMetalTextureInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalTextureInfoEXT.html)
+/// Struct [`VkExportMetalTextureInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalTextureInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56456,7 +56456,7 @@ unsafe impl Extendable for ExportMetalTextureInfoEXT {
 unsafe impl Extends<ExportMetalObjectsInfoEXT> for ExportMetalTextureInfoEXT {}
 unsafe impl Extends<ExportMetalTextureInfoEXT> for ExportMetalTextureInfoEXT {}
 
-/// [`VkImportMetalTextureInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMetalTextureInfoEXT.html)
+/// Struct [`VkImportMetalTextureInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMetalTextureInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56509,7 +56509,7 @@ unsafe impl Extendable for ImportMetalTextureInfoEXT {
 unsafe impl Extends<ImageCreateInfo> for ImportMetalTextureInfoEXT {}
 unsafe impl Extends<ImportMetalTextureInfoEXT> for ImportMetalTextureInfoEXT {}
 
-/// [`VkExportMetalIOSurfaceInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalIOSurfaceInfoEXT.html)
+/// Struct [`VkExportMetalIOSurfaceInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalIOSurfaceInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56562,7 +56562,7 @@ unsafe impl Extendable for ExportMetalIOSurfaceInfoEXT {
 unsafe impl Extends<ExportMetalObjectsInfoEXT> for ExportMetalIOSurfaceInfoEXT {}
 unsafe impl Extends<ExportMetalIOSurfaceInfoEXT> for ExportMetalIOSurfaceInfoEXT {}
 
-/// [`VkImportMetalIOSurfaceInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMetalIOSurfaceInfoEXT.html)
+/// Struct [`VkImportMetalIOSurfaceInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMetalIOSurfaceInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56611,7 +56611,7 @@ unsafe impl Extendable for ImportMetalIOSurfaceInfoEXT {
 }
 unsafe impl Extends<ImageCreateInfo> for ImportMetalIOSurfaceInfoEXT {}
 
-/// [`VkExportMetalSharedEventInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalSharedEventInfoEXT.html)
+/// Struct [`VkExportMetalSharedEventInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalSharedEventInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56670,7 +56670,7 @@ unsafe impl Extendable for ExportMetalSharedEventInfoEXT {
 unsafe impl Extends<ExportMetalObjectsInfoEXT> for ExportMetalSharedEventInfoEXT {}
 unsafe impl Extends<ExportMetalSharedEventInfoEXT> for ExportMetalSharedEventInfoEXT {}
 
-/// [`VkImportMetalSharedEventInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMetalSharedEventInfoEXT.html)
+/// Struct [`VkImportMetalSharedEventInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMetalSharedEventInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56720,7 +56720,7 @@ unsafe impl Extendable for ImportMetalSharedEventInfoEXT {
 unsafe impl Extends<SemaphoreCreateInfo> for ImportMetalSharedEventInfoEXT {}
 unsafe impl Extends<EventCreateInfo> for ImportMetalSharedEventInfoEXT {}
 
-/// [`VkPhysicalDeviceDescriptorBufferPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorBufferPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceDescriptorBufferPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorBufferPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56893,7 +56893,7 @@ unsafe impl Extendable for PhysicalDeviceDescriptorBufferPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceDescriptorBufferPropertiesEXT {}
 
-/// [`VkPhysicalDeviceDescriptorBufferFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorBufferFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceDescriptorBufferFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorBufferFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -56955,7 +56955,7 @@ unsafe impl Extendable for PhysicalDeviceDescriptorBufferFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDescriptorBufferFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDescriptorBufferFeaturesEXT {}
 
-/// [`VkDescriptorAddressInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorAddressInfoEXT.html)
+/// Struct [`VkDescriptorAddressInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorAddressInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57010,7 +57010,7 @@ unsafe impl Extendable for DescriptorAddressInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DESCRIPTOR_ADDRESS_INFO_EXT;
 }
 
-/// [`VkDescriptorBufferBindingInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorBufferBindingInfoEXT.html)
+/// Struct [`VkDescriptorBufferBindingInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorBufferBindingInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57064,7 +57064,7 @@ unsafe impl Extendable for DescriptorBufferBindingInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DESCRIPTOR_BUFFER_BINDING_INFO_EXT;
 }
 
-/// [`VkDescriptorBufferBindingPushDescriptorBufferHandleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorBufferBindingPushDescriptorBufferHandleEXT.html)
+/// Struct [`VkDescriptorBufferBindingPushDescriptorBufferHandleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorBufferBindingPushDescriptorBufferHandleEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57115,7 +57115,7 @@ unsafe impl Extends<DescriptorBufferBindingInfoEXT>
 {
 }
 
-/// [`VkDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorDataEXT.html)
+/// Struct [`VkDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorDataEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57160,7 +57160,7 @@ impl Default for DescriptorDataEXT {
     }
 }
 
-/// [`VkDescriptorGetInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorGetInfoEXT.html)
+/// Struct [`VkDescriptorGetInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorGetInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57212,7 +57212,7 @@ unsafe impl Extendable for DescriptorGetInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DESCRIPTOR_GET_INFO_EXT;
 }
 
-/// [`VkBufferCaptureDescriptorDataInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCaptureDescriptorDataInfoEXT.html)
+/// Struct [`VkBufferCaptureDescriptorDataInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCaptureDescriptorDataInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57256,7 +57256,7 @@ unsafe impl Extendable for BufferCaptureDescriptorDataInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_CAPTURE_DESCRIPTOR_DATA_INFO_EXT;
 }
 
-/// [`VkImageCaptureDescriptorDataInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCaptureDescriptorDataInfoEXT.html)
+/// Struct [`VkImageCaptureDescriptorDataInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCaptureDescriptorDataInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57300,7 +57300,7 @@ unsafe impl Extendable for ImageCaptureDescriptorDataInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_CAPTURE_DESCRIPTOR_DATA_INFO_EXT;
 }
 
-/// [`VkImageViewCaptureDescriptorDataInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewCaptureDescriptorDataInfoEXT.html)
+/// Struct [`VkImageViewCaptureDescriptorDataInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewCaptureDescriptorDataInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57347,7 +57347,7 @@ unsafe impl Extendable for ImageViewCaptureDescriptorDataInfoEXT {
         StructureType::IMAGE_VIEW_CAPTURE_DESCRIPTOR_DATA_INFO_EXT;
 }
 
-/// [`VkSamplerCaptureDescriptorDataInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerCaptureDescriptorDataInfoEXT.html)
+/// Struct [`VkSamplerCaptureDescriptorDataInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerCaptureDescriptorDataInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57391,7 +57391,7 @@ unsafe impl Extendable for SamplerCaptureDescriptorDataInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::SAMPLER_CAPTURE_DESCRIPTOR_DATA_INFO_EXT;
 }
 
-/// [`VkOpaqueCaptureDescriptorDataCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpaqueCaptureDescriptorDataCreateInfoEXT.html)
+/// Struct [`VkOpaqueCaptureDescriptorDataCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpaqueCaptureDescriptorDataCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57465,7 +57465,7 @@ unsafe impl Extends<AccelerationStructureCreateInfo2KHR>
 {
 }
 
-/// [`VkAccelerationStructureCaptureDescriptorDataInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCaptureDescriptorDataInfoEXT.html)
+/// Struct [`VkAccelerationStructureCaptureDescriptorDataInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCaptureDescriptorDataInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57518,7 +57518,7 @@ unsafe impl Extendable for AccelerationStructureCaptureDescriptorDataInfoEXT {
         StructureType::ACCELERATION_STRUCTURE_CAPTURE_DESCRIPTOR_DATA_INFO_EXT;
 }
 
-/// [`VkPhysicalDeviceDescriptorBufferDensityMapPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorBufferDensityMapPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceDescriptorBufferDensityMapPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorBufferDensityMapPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57574,7 +57574,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPhysicalDeviceGraphicsPipelineLibraryFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGraphicsPipelineLibraryFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceGraphicsPipelineLibraryFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGraphicsPipelineLibraryFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57625,7 +57625,7 @@ unsafe impl Extendable for PhysicalDeviceGraphicsPipelineLibraryFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceGraphicsPipelineLibraryFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceGraphicsPipelineLibraryFeaturesEXT {}
 
-/// [`VkPhysicalDeviceGraphicsPipelineLibraryPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGraphicsPipelineLibraryPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceGraphicsPipelineLibraryPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGraphicsPipelineLibraryPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57684,7 +57684,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkGraphicsPipelineLibraryCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGraphicsPipelineLibraryCreateInfoEXT.html)
+/// Struct [`VkGraphicsPipelineLibraryCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGraphicsPipelineLibraryCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57730,7 +57730,7 @@ unsafe impl Extendable for GraphicsPipelineLibraryCreateInfoEXT {
 }
 unsafe impl Extends<GraphicsPipelineCreateInfo> for GraphicsPipelineLibraryCreateInfoEXT {}
 
-/// [`VkPhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesAMD.html)
+/// Struct [`VkPhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57786,7 +57786,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesAMD {}
 
-/// [`VkPhysicalDeviceFragmentShadingRateEnumsFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShadingRateEnumsFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceFragmentShadingRateEnumsFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShadingRateEnumsFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57844,7 +57844,7 @@ unsafe impl Extendable for PhysicalDeviceFragmentShadingRateEnumsFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceFragmentShadingRateEnumsFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentShadingRateEnumsFeaturesNV {}
 
-/// [`VkPhysicalDeviceFragmentShadingRateEnumsPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShadingRateEnumsPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceFragmentShadingRateEnumsPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentShadingRateEnumsPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57899,7 +57899,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPipelineFragmentShadingRateEnumStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineFragmentShadingRateEnumStateCreateInfoNV.html)
+/// Struct [`VkPipelineFragmentShadingRateEnumStateCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineFragmentShadingRateEnumStateCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57959,7 +57959,7 @@ unsafe impl Extends<GraphicsPipelineCreateInfo>
 {
 }
 
-/// [`VkDeviceOrHostAddressConstKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceOrHostAddressConstKHR.html)
+/// Struct [`VkDeviceOrHostAddressConstKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceOrHostAddressConstKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -57989,7 +57989,7 @@ impl Default for DeviceOrHostAddressConstKHR {
     }
 }
 
-/// [`VkAccelerationStructureGeometryMotionTrianglesDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryMotionTrianglesDataNV.html)
+/// Struct [`VkAccelerationStructureGeometryMotionTrianglesDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryMotionTrianglesDataNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58041,7 +58041,7 @@ unsafe impl Extends<AccelerationStructureGeometryTrianglesDataKHR>
 {
 }
 
-/// [`VkAccelerationStructureMotionInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInfoNV.html)
+/// Struct [`VkAccelerationStructureMotionInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58094,7 +58094,7 @@ unsafe impl Extendable for AccelerationStructureMotionInfoNV {
 }
 unsafe impl Extends<AccelerationStructureCreateInfoKHR> for AccelerationStructureMotionInfoNV {}
 
-/// [`VkAccelerationStructureMatrixMotionInstanceNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMatrixMotionInstanceNV.html)
+/// Struct [`VkAccelerationStructureMatrixMotionInstanceNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMatrixMotionInstanceNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58150,7 +58150,7 @@ where
     }
 }
 
-/// [`VkSRTDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSRTDataNV.html)
+/// Struct [`VkSRTDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSRTDataNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58228,7 +58228,7 @@ where
     }
 }
 
-/// [`VkAccelerationStructureSRTMotionInstanceNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureSRTMotionInstanceNV.html)
+/// Struct [`VkAccelerationStructureSRTMotionInstanceNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureSRTMotionInstanceNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58284,7 +58284,7 @@ where
     }
 }
 
-/// [`VkAccelerationStructureMotionInstanceDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInstanceDataNV.html)
+/// Struct [`VkAccelerationStructureMotionInstanceDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInstanceDataNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58315,7 +58315,7 @@ impl Default for AccelerationStructureMotionInstanceDataNV {
     }
 }
 
-/// [`VkAccelerationStructureMotionInstanceNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInstanceNV.html)
+/// Struct [`VkAccelerationStructureMotionInstanceNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInstanceNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58355,7 +58355,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceRayTracingMotionBlurFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingMotionBlurFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceRayTracingMotionBlurFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingMotionBlurFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58410,7 +58410,7 @@ unsafe impl Extendable for PhysicalDeviceRayTracingMotionBlurFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceRayTracingMotionBlurFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayTracingMotionBlurFeaturesNV {}
 
-/// [`VkPhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58462,7 +58462,7 @@ unsafe impl Extendable for PhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceYcbcr2Plane444FormatsFeaturesEXT {}
 
-/// [`VkPhysicalDeviceFragmentDensityMap2FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMap2FeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceFragmentDensityMap2FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMap2FeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58513,7 +58513,7 @@ unsafe impl Extendable for PhysicalDeviceFragmentDensityMap2FeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceFragmentDensityMap2FeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentDensityMap2FeaturesEXT {}
 
-/// [`VkPhysicalDeviceFragmentDensityMap2PropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMap2PropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceFragmentDensityMap2PropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMap2PropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58576,7 +58576,7 @@ unsafe impl Extendable for PhysicalDeviceFragmentDensityMap2PropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceFragmentDensityMap2PropertiesEXT {}
 
-/// [`VkCopyCommandTransformInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyCommandTransformInfoQCOM.html)
+/// Struct [`VkCopyCommandTransformInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyCommandTransformInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58628,7 +58628,7 @@ unsafe impl Extends<BufferImageCopy2> for CopyCommandTransformInfoQCOM {}
 unsafe impl Extends<ImageBlit2> for CopyCommandTransformInfoQCOM {}
 unsafe impl Extends<DeviceMemoryImageCopyKHR> for CopyCommandTransformInfoQCOM {}
 
-/// [`VkPhysicalDeviceImageCompressionControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageCompressionControlFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceImageCompressionControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageCompressionControlFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58679,7 +58679,7 @@ unsafe impl Extendable for PhysicalDeviceImageCompressionControlFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceImageCompressionControlFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImageCompressionControlFeaturesEXT {}
 
-/// [`VkImageCompressionControlEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCompressionControlEXT.html)
+/// Struct [`VkImageCompressionControlEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCompressionControlEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58740,7 +58740,7 @@ unsafe impl Extends<ImageCreateInfo> for ImageCompressionControlEXT {}
 unsafe impl Extends<SwapchainCreateInfoKHR> for ImageCompressionControlEXT {}
 unsafe impl Extends<PhysicalDeviceImageFormatInfo2> for ImageCompressionControlEXT {}
 
-/// [`VkImageCompressionPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCompressionPropertiesEXT.html)
+/// Struct [`VkImageCompressionPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCompressionPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58798,7 +58798,7 @@ unsafe impl Extends<ImageFormatProperties2> for ImageCompressionPropertiesEXT {}
 unsafe impl Extends<SurfaceFormat2KHR> for ImageCompressionPropertiesEXT {}
 unsafe impl Extends<SubresourceLayout2> for ImageCompressionPropertiesEXT {}
 
-/// [`VkPhysicalDeviceAttachmentFeedbackLoopLayoutFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAttachmentFeedbackLoopLayoutFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceAttachmentFeedbackLoopLayoutFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAttachmentFeedbackLoopLayoutFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58852,7 +58852,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceAttachmentFeedbackLoopLayoutFeaturesEXT {}
 
-/// [`VkPhysicalDevice4444FormatsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevice4444FormatsFeaturesEXT.html)
+/// Struct [`VkPhysicalDevice4444FormatsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevice4444FormatsFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58906,7 +58906,7 @@ unsafe impl Extendable for PhysicalDevice4444FormatsFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevice4444FormatsFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevice4444FormatsFeaturesEXT {}
 
-/// [`VkPhysicalDeviceFaultFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFaultFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceFaultFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFaultFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -58960,7 +58960,7 @@ unsafe impl Extendable for PhysicalDeviceFaultFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceFaultFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFaultFeaturesEXT {}
 
-/// [`VkDeviceFaultCountsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultCountsEXT.html)
+/// Struct [`VkDeviceFaultCountsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultCountsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59016,7 +59016,7 @@ unsafe impl Extendable for DeviceFaultCountsEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_FAULT_COUNTS_EXT;
 }
 
-/// [`VkDeviceFaultInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultInfoEXT.html)
+/// Struct [`VkDeviceFaultInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59079,7 +59079,7 @@ unsafe impl Extendable for DeviceFaultInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_FAULT_INFO_EXT;
 }
 
-/// [`VkPhysicalDeviceRasterizationOrderAttachmentAccessFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRasterizationOrderAttachmentAccessFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceRasterizationOrderAttachmentAccessFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRasterizationOrderAttachmentAccessFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59146,13 +59146,13 @@ unsafe impl Extends<DeviceCreateInfo>
     for PhysicalDeviceRasterizationOrderAttachmentAccessFeaturesEXT
 {
 }
-/// [`VkPhysicalDeviceRasterizationOrderAttachmentAccessFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRasterizationOrderAttachmentAccessFeaturesARM.html)
+/// Struct [`VkPhysicalDeviceRasterizationOrderAttachmentAccessFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRasterizationOrderAttachmentAccessFeaturesARM.html)
 ///
 #[doc(alias = "VkPhysicalDeviceRasterizationOrderAttachmentAccessFeaturesARM")]
 pub type PhysicalDeviceRasterizationOrderAttachmentAccessFeaturesARM =
     PhysicalDeviceRasterizationOrderAttachmentAccessFeaturesEXT;
 
-/// [`VkPhysicalDeviceRGBA10X6FormatsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRGBA10X6FormatsFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceRGBA10X6FormatsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRGBA10X6FormatsFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59204,7 +59204,7 @@ unsafe impl Extendable for PhysicalDeviceRGBA10X6FormatsFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceRGBA10X6FormatsFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRGBA10X6FormatsFeaturesEXT {}
 
-/// [`VkDirectFBSurfaceCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectFBSurfaceCreateInfoEXT.html)
+/// Struct [`VkDirectFBSurfaceCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectFBSurfaceCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59258,7 +59258,7 @@ unsafe impl Extendable for DirectFBSurfaceCreateInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DIRECTFB_SURFACE_CREATE_INFO_EXT;
 }
 
-/// [`VkPhysicalDeviceMutableDescriptorTypeFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMutableDescriptorTypeFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceMutableDescriptorTypeFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMutableDescriptorTypeFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59309,13 +59309,13 @@ unsafe impl Extendable for PhysicalDeviceMutableDescriptorTypeFeaturesEXT {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMutableDescriptorTypeFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMutableDescriptorTypeFeaturesEXT {}
-/// [`VkPhysicalDeviceMutableDescriptorTypeFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMutableDescriptorTypeFeaturesVALVE.html)
+/// Struct [`VkPhysicalDeviceMutableDescriptorTypeFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMutableDescriptorTypeFeaturesVALVE.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMutableDescriptorTypeFeaturesVALVE")]
 pub type PhysicalDeviceMutableDescriptorTypeFeaturesVALVE =
     PhysicalDeviceMutableDescriptorTypeFeaturesEXT;
 
-/// [`VkMutableDescriptorTypeListEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMutableDescriptorTypeListEXT.html)
+/// Struct [`VkMutableDescriptorTypeListEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMutableDescriptorTypeListEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59353,12 +59353,12 @@ where
             && self.p_descriptor_types == other.p_descriptor_types
     }
 }
-/// [`VkMutableDescriptorTypeListVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMutableDescriptorTypeListVALVE.html)
+/// Struct [`VkMutableDescriptorTypeListVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMutableDescriptorTypeListVALVE.html)
 ///
 #[doc(alias = "VkMutableDescriptorTypeListVALVE")]
 pub type MutableDescriptorTypeListVALVE = MutableDescriptorTypeListEXT;
 
-/// [`VkMutableDescriptorTypeCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMutableDescriptorTypeCreateInfoEXT.html)
+/// Struct [`VkMutableDescriptorTypeCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMutableDescriptorTypeCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59413,12 +59413,12 @@ unsafe impl Extendable for MutableDescriptorTypeCreateInfoEXT {
 }
 unsafe impl Extends<DescriptorSetLayoutCreateInfo> for MutableDescriptorTypeCreateInfoEXT {}
 unsafe impl Extends<DescriptorPoolCreateInfo> for MutableDescriptorTypeCreateInfoEXT {}
-/// [`VkMutableDescriptorTypeCreateInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMutableDescriptorTypeCreateInfoVALVE.html)
+/// Struct [`VkMutableDescriptorTypeCreateInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMutableDescriptorTypeCreateInfoVALVE.html)
 ///
 #[doc(alias = "VkMutableDescriptorTypeCreateInfoVALVE")]
 pub type MutableDescriptorTypeCreateInfoVALVE = MutableDescriptorTypeCreateInfoEXT;
 
-/// [`VkPhysicalDeviceVertexInputDynamicStateFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexInputDynamicStateFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceVertexInputDynamicStateFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexInputDynamicStateFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59469,7 +59469,7 @@ unsafe impl Extendable for PhysicalDeviceVertexInputDynamicStateFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceVertexInputDynamicStateFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVertexInputDynamicStateFeaturesEXT {}
 
-/// [`VkVertexInputBindingDescription2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputBindingDescription2EXT.html)
+/// Struct [`VkVertexInputBindingDescription2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputBindingDescription2EXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59525,7 +59525,7 @@ unsafe impl Extendable for VertexInputBindingDescription2EXT {
     const STRUCTURE_TYPE: StructureType = StructureType::VERTEX_INPUT_BINDING_DESCRIPTION_2_EXT;
 }
 
-/// [`VkVertexInputAttributeDescription2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputAttributeDescription2EXT.html)
+/// Struct [`VkVertexInputAttributeDescription2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVertexInputAttributeDescription2EXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59581,7 +59581,7 @@ unsafe impl Extendable for VertexInputAttributeDescription2EXT {
     const STRUCTURE_TYPE: StructureType = StructureType::VERTEX_INPUT_ATTRIBUTE_DESCRIPTION_2_EXT;
 }
 
-/// [`VkPhysicalDeviceDrmPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDrmPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceDrmPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDrmPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59647,7 +59647,7 @@ unsafe impl Extendable for PhysicalDeviceDrmPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceDrmPropertiesEXT {}
 
-/// [`VkPhysicalDeviceAddressBindingReportFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAddressBindingReportFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceAddressBindingReportFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAddressBindingReportFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59698,7 +59698,7 @@ unsafe impl Extendable for PhysicalDeviceAddressBindingReportFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceAddressBindingReportFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceAddressBindingReportFeaturesEXT {}
 
-/// [`VkDeviceAddressBindingCallbackDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceAddressBindingCallbackDataEXT.html)
+/// Struct [`VkDeviceAddressBindingCallbackDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceAddressBindingCallbackDataEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59759,7 +59759,7 @@ unsafe impl Extendable for DeviceAddressBindingCallbackDataEXT {
 }
 unsafe impl Extends<DebugUtilsMessengerCallbackDataEXT> for DeviceAddressBindingCallbackDataEXT {}
 
-/// [`VkPhysicalDeviceDepthClipControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthClipControlFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceDepthClipControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthClipControlFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59810,7 +59810,7 @@ unsafe impl Extendable for PhysicalDeviceDepthClipControlFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDepthClipControlFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDepthClipControlFeaturesEXT {}
 
-/// [`VkPipelineViewportDepthClipControlCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportDepthClipControlCreateInfoEXT.html)
+/// Struct [`VkPipelineViewportDepthClipControlCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportDepthClipControlCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59862,7 +59862,7 @@ unsafe impl Extends<PipelineViewportStateCreateInfo>
 {
 }
 
-/// [`VkPhysicalDevicePrimitiveTopologyListRestartFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrimitiveTopologyListRestartFeaturesEXT.html)
+/// Struct [`VkPhysicalDevicePrimitiveTopologyListRestartFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrimitiveTopologyListRestartFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59920,7 +59920,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePrimitiveTopologyListRestartFeaturesEXT {}
 
-/// [`VkImportMemoryZirconHandleInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryZirconHandleInfoFUCHSIA.html)
+/// Struct [`VkImportMemoryZirconHandleInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryZirconHandleInfoFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -59974,7 +59974,7 @@ unsafe impl Extendable for ImportMemoryZirconHandleInfoFUCHSIA {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ImportMemoryZirconHandleInfoFUCHSIA {}
 
-/// [`VkMemoryZirconHandlePropertiesFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryZirconHandlePropertiesFUCHSIA.html)
+/// Struct [`VkMemoryZirconHandlePropertiesFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryZirconHandlePropertiesFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60021,7 +60021,7 @@ unsafe impl Extendable for MemoryZirconHandlePropertiesFUCHSIA {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_ZIRCON_HANDLE_PROPERTIES_FUCHSIA;
 }
 
-/// [`VkMemoryGetZirconHandleInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetZirconHandleInfoFUCHSIA.html)
+/// Struct [`VkMemoryGetZirconHandleInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetZirconHandleInfoFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60070,7 +60070,7 @@ unsafe impl Extendable for MemoryGetZirconHandleInfoFUCHSIA {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_GET_ZIRCON_HANDLE_INFO_FUCHSIA;
 }
 
-/// [`VkImportSemaphoreZirconHandleInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportSemaphoreZirconHandleInfoFUCHSIA.html)
+/// Struct [`VkImportSemaphoreZirconHandleInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportSemaphoreZirconHandleInfoFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60129,7 +60129,7 @@ unsafe impl Extendable for ImportSemaphoreZirconHandleInfoFUCHSIA {
         StructureType::IMPORT_SEMAPHORE_ZIRCON_HANDLE_INFO_FUCHSIA;
 }
 
-/// [`VkSemaphoreGetZirconHandleInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreGetZirconHandleInfoFUCHSIA.html)
+/// Struct [`VkSemaphoreGetZirconHandleInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreGetZirconHandleInfoFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60178,7 +60178,7 @@ unsafe impl Extendable for SemaphoreGetZirconHandleInfoFUCHSIA {
     const STRUCTURE_TYPE: StructureType = StructureType::SEMAPHORE_GET_ZIRCON_HANDLE_INFO_FUCHSIA;
 }
 
-/// [`VkBufferCollectionCreateInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCollectionCreateInfoFUCHSIA.html)
+/// Struct [`VkBufferCollectionCreateInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCollectionCreateInfoFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60223,7 +60223,7 @@ unsafe impl Extendable for BufferCollectionCreateInfoFUCHSIA {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_COLLECTION_CREATE_INFO_FUCHSIA;
 }
 
-/// [`VkImportMemoryBufferCollectionFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryBufferCollectionFUCHSIA.html)
+/// Struct [`VkImportMemoryBufferCollectionFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryBufferCollectionFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60275,7 +60275,7 @@ unsafe impl Extendable for ImportMemoryBufferCollectionFUCHSIA {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ImportMemoryBufferCollectionFUCHSIA {}
 
-/// [`VkBufferCollectionImageCreateInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCollectionImageCreateInfoFUCHSIA.html)
+/// Struct [`VkBufferCollectionImageCreateInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCollectionImageCreateInfoFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60328,7 +60328,7 @@ unsafe impl Extendable for BufferCollectionImageCreateInfoFUCHSIA {
 }
 unsafe impl Extends<ImageCreateInfo> for BufferCollectionImageCreateInfoFUCHSIA {}
 
-/// [`VkBufferCollectionConstraintsInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCollectionConstraintsInfoFUCHSIA.html)
+/// Struct [`VkBufferCollectionConstraintsInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCollectionConstraintsInfoFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60386,7 +60386,7 @@ unsafe impl Extendable for BufferCollectionConstraintsInfoFUCHSIA {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_COLLECTION_CONSTRAINTS_INFO_FUCHSIA;
 }
 
-/// [`VkBufferConstraintsInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferConstraintsInfoFUCHSIA.html)
+/// Struct [`VkBufferConstraintsInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferConstraintsInfoFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60440,7 +60440,7 @@ unsafe impl Extendable for BufferConstraintsInfoFUCHSIA {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_CONSTRAINTS_INFO_FUCHSIA;
 }
 
-/// [`VkBufferCollectionBufferCreateInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCollectionBufferCreateInfoFUCHSIA.html)
+/// Struct [`VkBufferCollectionBufferCreateInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCollectionBufferCreateInfoFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60493,7 +60493,7 @@ unsafe impl Extendable for BufferCollectionBufferCreateInfoFUCHSIA {
 }
 unsafe impl Extends<BufferCreateInfo> for BufferCollectionBufferCreateInfoFUCHSIA {}
 
-/// [`VkSysmemColorSpaceFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSysmemColorSpaceFUCHSIA.html)
+/// Struct [`VkSysmemColorSpaceFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSysmemColorSpaceFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60538,7 +60538,7 @@ unsafe impl Extendable for SysmemColorSpaceFUCHSIA {
     const STRUCTURE_TYPE: StructureType = StructureType::SYSMEM_COLOR_SPACE_FUCHSIA;
 }
 
-/// [`VkBufferCollectionPropertiesFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCollectionPropertiesFUCHSIA.html)
+/// Struct [`VkBufferCollectionPropertiesFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCollectionPropertiesFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60622,7 +60622,7 @@ unsafe impl Extendable for BufferCollectionPropertiesFUCHSIA {
     const STRUCTURE_TYPE: StructureType = StructureType::BUFFER_COLLECTION_PROPERTIES_FUCHSIA;
 }
 
-/// [`VkImageFormatConstraintsInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatConstraintsInfoFUCHSIA.html)
+/// Struct [`VkImageFormatConstraintsInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatConstraintsInfoFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60689,7 +60689,7 @@ unsafe impl Extendable for ImageFormatConstraintsInfoFUCHSIA {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_FORMAT_CONSTRAINTS_INFO_FUCHSIA;
 }
 
-/// [`VkImageConstraintsInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageConstraintsInfoFUCHSIA.html)
+/// Struct [`VkImageConstraintsInfoFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageConstraintsInfoFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60747,7 +60747,7 @@ unsafe impl Extendable for ImageConstraintsInfoFUCHSIA {
     const STRUCTURE_TYPE: StructureType = StructureType::IMAGE_CONSTRAINTS_INFO_FUCHSIA;
 }
 
-/// [`VkSubpassShadingPipelineCreateInfoHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassShadingPipelineCreateInfoHUAWEI.html)
+/// Struct [`VkSubpassShadingPipelineCreateInfoHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassShadingPipelineCreateInfoHUAWEI.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60800,7 +60800,7 @@ unsafe impl Extendable for SubpassShadingPipelineCreateInfoHUAWEI {
 }
 unsafe impl Extends<ComputePipelineCreateInfo> for SubpassShadingPipelineCreateInfoHUAWEI {}
 
-/// [`VkPhysicalDeviceSubpassShadingFeaturesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubpassShadingFeaturesHUAWEI.html)
+/// Struct [`VkPhysicalDeviceSubpassShadingFeaturesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubpassShadingFeaturesHUAWEI.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60851,7 +60851,7 @@ unsafe impl Extendable for PhysicalDeviceSubpassShadingFeaturesHUAWEI {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceSubpassShadingFeaturesHUAWEI {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceSubpassShadingFeaturesHUAWEI {}
 
-/// [`VkPhysicalDeviceSubpassShadingPropertiesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubpassShadingPropertiesHUAWEI.html)
+/// Struct [`VkPhysicalDeviceSubpassShadingPropertiesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubpassShadingPropertiesHUAWEI.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60903,7 +60903,7 @@ unsafe impl Extendable for PhysicalDeviceSubpassShadingPropertiesHUAWEI {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceSubpassShadingPropertiesHUAWEI {}
 
-/// [`VkPhysicalDeviceInvocationMaskFeaturesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInvocationMaskFeaturesHUAWEI.html)
+/// Struct [`VkPhysicalDeviceInvocationMaskFeaturesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInvocationMaskFeaturesHUAWEI.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -60954,7 +60954,7 @@ unsafe impl Extendable for PhysicalDeviceInvocationMaskFeaturesHUAWEI {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceInvocationMaskFeaturesHUAWEI {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceInvocationMaskFeaturesHUAWEI {}
 
-/// [`VkMemoryGetRemoteAddressInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetRemoteAddressInfoNV.html)
+/// Struct [`VkMemoryGetRemoteAddressInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetRemoteAddressInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61003,7 +61003,7 @@ unsafe impl Extendable for MemoryGetRemoteAddressInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_GET_REMOTE_ADDRESS_INFO_NV;
 }
 
-/// [`VkPhysicalDeviceExternalMemoryRDMAFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalMemoryRDMAFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceExternalMemoryRDMAFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalMemoryRDMAFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61054,7 +61054,7 @@ unsafe impl Extendable for PhysicalDeviceExternalMemoryRDMAFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceExternalMemoryRDMAFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExternalMemoryRDMAFeaturesNV {}
 
-/// [`VkPipelinePropertiesIdentifierEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelinePropertiesIdentifierEXT.html)
+/// Struct [`VkPipelinePropertiesIdentifierEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelinePropertiesIdentifierEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61101,7 +61101,7 @@ unsafe impl Extendable for PipelinePropertiesIdentifierEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_PROPERTIES_IDENTIFIER_EXT;
 }
 
-/// [`VkPhysicalDevicePipelinePropertiesFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelinePropertiesFeaturesEXT.html)
+/// Struct [`VkPhysicalDevicePipelinePropertiesFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelinePropertiesFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61152,7 +61152,7 @@ unsafe impl Extendable for PhysicalDevicePipelinePropertiesFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePipelinePropertiesFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePipelinePropertiesFeaturesEXT {}
 
-/// [`VkPhysicalDeviceFrameBoundaryFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFrameBoundaryFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceFrameBoundaryFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFrameBoundaryFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61203,7 +61203,7 @@ unsafe impl Extendable for PhysicalDeviceFrameBoundaryFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceFrameBoundaryFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFrameBoundaryFeaturesEXT {}
 
-/// [`VkFrameBoundaryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFrameBoundaryEXT.html)
+/// Struct [`VkFrameBoundaryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFrameBoundaryEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61294,7 +61294,7 @@ unsafe impl Extends<SubmitInfo2> for FrameBoundaryEXT {}
 unsafe impl Extends<PresentInfoKHR> for FrameBoundaryEXT {}
 unsafe impl Extends<BindSparseInfo> for FrameBoundaryEXT {}
 
-/// [`VkPhysicalDeviceMultisampledRenderToSingleSampledFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultisampledRenderToSingleSampledFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceMultisampledRenderToSingleSampledFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultisampledRenderToSingleSampledFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61353,7 +61353,7 @@ unsafe impl Extends<DeviceCreateInfo>
 {
 }
 
-/// [`VkSubpassResolvePerformanceQueryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassResolvePerformanceQueryEXT.html)
+/// Struct [`VkSubpassResolvePerformanceQueryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassResolvePerformanceQueryEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61401,7 +61401,7 @@ unsafe impl Extendable for SubpassResolvePerformanceQueryEXT {
 }
 unsafe impl Extends<FormatProperties2> for SubpassResolvePerformanceQueryEXT {}
 
-/// [`VkMultisampledRenderToSingleSampledInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMultisampledRenderToSingleSampledInfoEXT.html)
+/// Struct [`VkMultisampledRenderToSingleSampledInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMultisampledRenderToSingleSampledInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61457,7 +61457,7 @@ unsafe impl Extendable for MultisampledRenderToSingleSampledInfoEXT {
 unsafe impl Extends<SubpassDescription2> for MultisampledRenderToSingleSampledInfoEXT {}
 unsafe impl Extends<RenderingInfo> for MultisampledRenderToSingleSampledInfoEXT {}
 
-/// [`VkPhysicalDeviceExtendedDynamicState2FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedDynamicState2FeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceExtendedDynamicState2FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedDynamicState2FeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61516,7 +61516,7 @@ unsafe impl Extendable for PhysicalDeviceExtendedDynamicState2FeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceExtendedDynamicState2FeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExtendedDynamicState2FeaturesEXT {}
 
-/// [`VkScreenSurfaceCreateInfoQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScreenSurfaceCreateInfoQNX.html)
+/// Struct [`VkScreenSurfaceCreateInfoQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScreenSurfaceCreateInfoQNX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61570,7 +61570,7 @@ unsafe impl Extendable for ScreenSurfaceCreateInfoQNX {
     const STRUCTURE_TYPE: StructureType = StructureType::SCREEN_SURFACE_CREATE_INFO_QNX;
 }
 
-/// [`VkPhysicalDeviceColorWriteEnableFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceColorWriteEnableFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceColorWriteEnableFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceColorWriteEnableFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61621,7 +61621,7 @@ unsafe impl Extendable for PhysicalDeviceColorWriteEnableFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceColorWriteEnableFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceColorWriteEnableFeaturesEXT {}
 
-/// [`VkPipelineColorWriteCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineColorWriteCreateInfoEXT.html)
+/// Struct [`VkPipelineColorWriteCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineColorWriteCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61674,7 +61674,7 @@ unsafe impl Extendable for PipelineColorWriteCreateInfoEXT {
 }
 unsafe impl Extends<PipelineColorBlendStateCreateInfo> for PipelineColorWriteCreateInfoEXT {}
 
-/// [`VkPhysicalDevicePrimitivesGeneratedQueryFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrimitivesGeneratedQueryFeaturesEXT.html)
+/// Struct [`VkPhysicalDevicePrimitivesGeneratedQueryFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrimitivesGeneratedQueryFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61733,7 +61733,7 @@ unsafe impl Extendable for PhysicalDevicePrimitivesGeneratedQueryFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePrimitivesGeneratedQueryFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePrimitivesGeneratedQueryFeaturesEXT {}
 
-/// [`VkPhysicalDeviceVideoEncodeRgbConversionFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeRgbConversionFeaturesVALVE.html)
+/// Struct [`VkPhysicalDeviceVideoEncodeRgbConversionFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeRgbConversionFeaturesVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61787,7 +61787,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeRgbConversionFeaturesVALVE {}
 
-/// [`VkVideoEncodeRgbConversionCapabilitiesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRgbConversionCapabilitiesVALVE.html)
+/// Struct [`VkVideoEncodeRgbConversionCapabilitiesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRgbConversionCapabilitiesVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61849,7 +61849,7 @@ unsafe impl Extendable for VideoEncodeRgbConversionCapabilitiesVALVE {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeRgbConversionCapabilitiesVALVE {}
 
-/// [`VkVideoEncodeProfileRgbConversionInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeProfileRgbConversionInfoVALVE.html)
+/// Struct [`VkVideoEncodeProfileRgbConversionInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeProfileRgbConversionInfoVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61898,7 +61898,7 @@ unsafe impl Extendable for VideoEncodeProfileRgbConversionInfoVALVE {
 }
 unsafe impl Extends<VideoProfileInfoKHR> for VideoEncodeProfileRgbConversionInfoVALVE {}
 
-/// [`VkVideoEncodeSessionRgbConversionCreateInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeSessionRgbConversionCreateInfoVALVE.html)
+/// Struct [`VkVideoEncodeSessionRgbConversionCreateInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeSessionRgbConversionCreateInfoVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -61958,7 +61958,7 @@ unsafe impl Extendable for VideoEncodeSessionRgbConversionCreateInfoVALVE {
 }
 unsafe impl Extends<VideoSessionCreateInfoKHR> for VideoEncodeSessionRgbConversionCreateInfoVALVE {}
 
-/// [`VkPhysicalDeviceImageViewMinLodFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageViewMinLodFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceImageViewMinLodFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageViewMinLodFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62007,7 +62007,7 @@ unsafe impl Extendable for PhysicalDeviceImageViewMinLodFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceImageViewMinLodFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImageViewMinLodFeaturesEXT {}
 
-/// [`VkImageViewMinLodCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewMinLodCreateInfoEXT.html)
+/// Struct [`VkImageViewMinLodCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewMinLodCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62053,7 +62053,7 @@ unsafe impl Extendable for ImageViewMinLodCreateInfoEXT {
 }
 unsafe impl Extends<ImageViewCreateInfo> for ImageViewMinLodCreateInfoEXT {}
 
-/// [`VkPhysicalDeviceMultiDrawFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiDrawFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceMultiDrawFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiDrawFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62103,7 +62103,7 @@ unsafe impl Extendable for PhysicalDeviceMultiDrawFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMultiDrawFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMultiDrawFeaturesEXT {}
 
-/// [`VkPhysicalDeviceMultiDrawPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiDrawPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceMultiDrawPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiDrawPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62153,7 +62153,7 @@ unsafe impl Extendable for PhysicalDeviceMultiDrawPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMultiDrawPropertiesEXT {}
 
-/// [`VkMultiDrawInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMultiDrawInfoEXT.html)
+/// Struct [`VkMultiDrawInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMultiDrawInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62188,7 +62188,7 @@ where
     }
 }
 
-/// [`VkMultiDrawIndexedInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMultiDrawIndexedInfoEXT.html)
+/// Struct [`VkMultiDrawIndexedInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMultiDrawIndexedInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62228,7 +62228,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceImage2DViewOf3DFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImage2DViewOf3DFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceImage2DViewOf3DFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImage2DViewOf3DFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62282,7 +62282,7 @@ unsafe impl Extendable for PhysicalDeviceImage2DViewOf3DFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceImage2DViewOf3DFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImage2DViewOf3DFeaturesEXT {}
 
-/// [`VkPhysicalDeviceShaderTileImageFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderTileImageFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderTileImageFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderTileImageFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62340,7 +62340,7 @@ unsafe impl Extendable for PhysicalDeviceShaderTileImageFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderTileImageFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderTileImageFeaturesEXT {}
 
-/// [`VkPhysicalDeviceShaderTileImagePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderTileImagePropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderTileImagePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderTileImagePropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62400,7 +62400,7 @@ unsafe impl Extendable for PhysicalDeviceShaderTileImagePropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderTileImagePropertiesEXT {}
 
-/// [`VkMicromapUsageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapUsageEXT.html)
+/// Struct [`VkMicromapUsageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapUsageEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62440,7 +62440,7 @@ where
     }
 }
 
-/// [`VkDeviceOrHostAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceOrHostAddressKHR.html)
+/// Struct [`VkDeviceOrHostAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceOrHostAddressKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62471,7 +62471,7 @@ impl Default for DeviceOrHostAddressKHR {
     }
 }
 
-/// [`VkMicromapBuildInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapBuildInfoEXT.html)
+/// Struct [`VkMicromapBuildInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapBuildInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62561,7 +62561,7 @@ unsafe impl Extendable for MicromapBuildInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::MICROMAP_BUILD_INFO_EXT;
 }
 
-/// [`VkMicromapCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapCreateInfoEXT.html)
+/// Struct [`VkMicromapCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62628,7 +62628,7 @@ unsafe impl Extendable for MicromapCreateInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::MICROMAP_CREATE_INFO_EXT;
 }
 
-/// [`VkPhysicalDeviceOpacityMicromapFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceOpacityMicromapFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceOpacityMicromapFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceOpacityMicromapFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62686,7 +62686,7 @@ unsafe impl Extendable for PhysicalDeviceOpacityMicromapFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceOpacityMicromapFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceOpacityMicromapFeaturesEXT {}
 
-/// [`VkPhysicalDeviceOpacityMicromapPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceOpacityMicromapPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceOpacityMicromapPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceOpacityMicromapPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62743,7 +62743,7 @@ unsafe impl Extendable for PhysicalDeviceOpacityMicromapPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceOpacityMicromapPropertiesEXT {}
 
-/// [`VkMicromapVersionInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapVersionInfoEXT.html)
+/// Struct [`VkMicromapVersionInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapVersionInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62789,7 +62789,7 @@ unsafe impl Extendable for MicromapVersionInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::MICROMAP_VERSION_INFO_EXT;
 }
 
-/// [`VkCopyMicromapToMemoryInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMicromapToMemoryInfoEXT.html)
+/// Struct [`VkCopyMicromapToMemoryInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMicromapToMemoryInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62843,7 +62843,7 @@ unsafe impl Extendable for CopyMicromapToMemoryInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_MICROMAP_TO_MEMORY_INFO_EXT;
 }
 
-/// [`VkCopyMemoryToMicromapInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToMicromapInfoEXT.html)
+/// Struct [`VkCopyMemoryToMicromapInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToMicromapInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62897,7 +62897,7 @@ unsafe impl Extendable for CopyMemoryToMicromapInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_MEMORY_TO_MICROMAP_INFO_EXT;
 }
 
-/// [`VkCopyMicromapInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMicromapInfoEXT.html)
+/// Struct [`VkCopyMicromapInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMicromapInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -62950,7 +62950,7 @@ unsafe impl Extendable for CopyMicromapInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_MICROMAP_INFO_EXT;
 }
 
-/// [`VkMicromapBuildSizesInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapBuildSizesInfoEXT.html)
+/// Struct [`VkMicromapBuildSizesInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapBuildSizesInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63003,7 +63003,7 @@ unsafe impl Extendable for MicromapBuildSizesInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::MICROMAP_BUILD_SIZES_INFO_EXT;
 }
 
-/// [`VkAccelerationStructureTrianglesOpacityMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTrianglesOpacityMicromapEXT.html)
+/// Struct [`VkAccelerationStructureTrianglesOpacityMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTrianglesOpacityMicromapEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63092,7 +63092,7 @@ unsafe impl Extends<AccelerationStructureDenseGeometryFormatTrianglesDataAMDX>
 {
 }
 
-/// [`VkPhysicalDeviceDisplacementMicromapFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDisplacementMicromapFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceDisplacementMicromapFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDisplacementMicromapFeaturesNV.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -63146,7 +63146,7 @@ unsafe impl Extendable for PhysicalDeviceDisplacementMicromapFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDisplacementMicromapFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDisplacementMicromapFeaturesNV {}
 
-/// [`VkPhysicalDeviceDisplacementMicromapPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDisplacementMicromapPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceDisplacementMicromapPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDisplacementMicromapPropertiesNV.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -63201,7 +63201,7 @@ unsafe impl Extendable for PhysicalDeviceDisplacementMicromapPropertiesNV {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceDisplacementMicromapPropertiesNV {}
 
-/// [`VkAccelerationStructureTrianglesDisplacementMicromapNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTrianglesDisplacementMicromapNV.html)
+/// Struct [`VkAccelerationStructureTrianglesDisplacementMicromapNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureTrianglesDisplacementMicromapNV.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -63313,7 +63313,7 @@ unsafe impl Extends<AccelerationStructureGeometryTrianglesDataKHR>
 {
 }
 
-/// [`VkPhysicalDeviceClusterCullingShaderFeaturesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceClusterCullingShaderFeaturesHUAWEI.html)
+/// Struct [`VkPhysicalDeviceClusterCullingShaderFeaturesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceClusterCullingShaderFeaturesHUAWEI.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63369,7 +63369,7 @@ unsafe impl Extendable for PhysicalDeviceClusterCullingShaderFeaturesHUAWEI {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceClusterCullingShaderFeaturesHUAWEI {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceClusterCullingShaderFeaturesHUAWEI {}
 
-/// [`VkPhysicalDeviceClusterCullingShaderPropertiesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceClusterCullingShaderPropertiesHUAWEI.html)
+/// Struct [`VkPhysicalDeviceClusterCullingShaderPropertiesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceClusterCullingShaderPropertiesHUAWEI.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63433,7 +63433,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPhysicalDeviceClusterCullingShaderVrsFeaturesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceClusterCullingShaderVrsFeaturesHUAWEI.html)
+/// Struct [`VkPhysicalDeviceClusterCullingShaderVrsFeaturesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceClusterCullingShaderVrsFeaturesHUAWEI.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63485,7 +63485,7 @@ unsafe impl Extends<PhysicalDeviceClusterCullingShaderFeaturesHUAWEI>
 {
 }
 
-/// [`VkPhysicalDeviceBorderColorSwizzleFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBorderColorSwizzleFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceBorderColorSwizzleFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBorderColorSwizzleFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63539,7 +63539,7 @@ unsafe impl Extendable for PhysicalDeviceBorderColorSwizzleFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceBorderColorSwizzleFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceBorderColorSwizzleFeaturesEXT {}
 
-/// [`VkSamplerBorderColorComponentMappingCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerBorderColorComponentMappingCreateInfoEXT.html)
+/// Struct [`VkSamplerBorderColorComponentMappingCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerBorderColorComponentMappingCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63592,7 +63592,7 @@ unsafe impl Extendable for SamplerBorderColorComponentMappingCreateInfoEXT {
 }
 unsafe impl Extends<SamplerCreateInfo> for SamplerBorderColorComponentMappingCreateInfoEXT {}
 
-/// [`VkPhysicalDevicePageableDeviceLocalMemoryFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePageableDeviceLocalMemoryFeaturesEXT.html)
+/// Struct [`VkPhysicalDevicePageableDeviceLocalMemoryFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePageableDeviceLocalMemoryFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63646,7 +63646,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePageableDeviceLocalMemoryFeaturesEXT {}
 
-/// [`VkPhysicalDeviceShaderCorePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderCorePropertiesARM.html)
+/// Struct [`VkPhysicalDeviceShaderCorePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderCorePropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63702,7 +63702,7 @@ unsafe impl Extendable for PhysicalDeviceShaderCorePropertiesARM {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderCorePropertiesARM {}
 
-/// [`VkDeviceQueueShaderCoreControlCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueShaderCoreControlCreateInfoARM.html)
+/// Struct [`VkDeviceQueueShaderCoreControlCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueShaderCoreControlCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63753,7 +63753,7 @@ unsafe impl Extendable for DeviceQueueShaderCoreControlCreateInfoARM {
 unsafe impl Extends<DeviceQueueCreateInfo> for DeviceQueueShaderCoreControlCreateInfoARM {}
 unsafe impl Extends<DeviceCreateInfo> for DeviceQueueShaderCoreControlCreateInfoARM {}
 
-/// [`VkPhysicalDeviceSchedulingControlsFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSchedulingControlsFeaturesARM.html)
+/// Struct [`VkPhysicalDeviceSchedulingControlsFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSchedulingControlsFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63804,7 +63804,7 @@ unsafe impl Extendable for PhysicalDeviceSchedulingControlsFeaturesARM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceSchedulingControlsFeaturesARM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceSchedulingControlsFeaturesARM {}
 
-/// [`VkPhysicalDeviceSchedulingControlsPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSchedulingControlsPropertiesARM.html)
+/// Struct [`VkPhysicalDeviceSchedulingControlsPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSchedulingControlsPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63855,7 +63855,7 @@ unsafe impl Extendable for PhysicalDeviceSchedulingControlsPropertiesARM {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceSchedulingControlsPropertiesARM {}
 
-/// [`VkDispatchParametersARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchParametersARM.html)
+/// Struct [`VkDispatchParametersARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDispatchParametersARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63909,7 +63909,7 @@ unsafe impl Extendable for DispatchParametersARM {
     const STRUCTURE_TYPE: StructureType = StructureType::DISPATCH_PARAMETERS_ARM;
 }
 
-/// [`VkPhysicalDeviceSchedulingControlsDispatchParametersPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSchedulingControlsDispatchParametersPropertiesARM.html)
+/// Struct [`VkPhysicalDeviceSchedulingControlsDispatchParametersPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSchedulingControlsDispatchParametersPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -63971,7 +63971,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPhysicalDeviceImageSlicedViewOf3DFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageSlicedViewOf3DFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceImageSlicedViewOf3DFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageSlicedViewOf3DFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64022,7 +64022,7 @@ unsafe impl Extendable for PhysicalDeviceImageSlicedViewOf3DFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceImageSlicedViewOf3DFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImageSlicedViewOf3DFeaturesEXT {}
 
-/// [`VkImageViewSlicedCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewSlicedCreateInfoEXT.html)
+/// Struct [`VkImageViewSlicedCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewSlicedCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64073,7 +64073,7 @@ unsafe impl Extendable for ImageViewSlicedCreateInfoEXT {
 }
 unsafe impl Extends<ImageViewCreateInfo> for ImageViewSlicedCreateInfoEXT {}
 
-/// [`VkPhysicalDeviceDescriptorSetHostMappingFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorSetHostMappingFeaturesVALVE.html)
+/// Struct [`VkPhysicalDeviceDescriptorSetHostMappingFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorSetHostMappingFeaturesVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64127,7 +64127,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDescriptorSetHostMappingFeaturesVALVE {}
 
-/// [`VkDescriptorSetBindingReferenceVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetBindingReferenceVALVE.html)
+/// Struct [`VkDescriptorSetBindingReferenceVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetBindingReferenceVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64176,7 +64176,7 @@ unsafe impl Extendable for DescriptorSetBindingReferenceVALVE {
     const STRUCTURE_TYPE: StructureType = StructureType::DESCRIPTOR_SET_BINDING_REFERENCE_VALVE;
 }
 
-/// [`VkDescriptorSetLayoutHostMappingInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutHostMappingInfoVALVE.html)
+/// Struct [`VkDescriptorSetLayoutHostMappingInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutHostMappingInfoVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64226,7 +64226,7 @@ unsafe impl Extendable for DescriptorSetLayoutHostMappingInfoVALVE {
         StructureType::DESCRIPTOR_SET_LAYOUT_HOST_MAPPING_INFO_VALVE;
 }
 
-/// [`VkPhysicalDeviceNonSeamlessCubeMapFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceNonSeamlessCubeMapFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceNonSeamlessCubeMapFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceNonSeamlessCubeMapFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64277,7 +64277,7 @@ unsafe impl Extendable for PhysicalDeviceNonSeamlessCubeMapFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceNonSeamlessCubeMapFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceNonSeamlessCubeMapFeaturesEXT {}
 
-/// [`VkPhysicalDeviceRenderPassStripedFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRenderPassStripedFeaturesARM.html)
+/// Struct [`VkPhysicalDeviceRenderPassStripedFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRenderPassStripedFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64328,7 +64328,7 @@ unsafe impl Extendable for PhysicalDeviceRenderPassStripedFeaturesARM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceRenderPassStripedFeaturesARM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRenderPassStripedFeaturesARM {}
 
-/// [`VkPhysicalDeviceRenderPassStripedPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRenderPassStripedPropertiesARM.html)
+/// Struct [`VkPhysicalDeviceRenderPassStripedPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRenderPassStripedPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64383,7 +64383,7 @@ unsafe impl Extendable for PhysicalDeviceRenderPassStripedPropertiesARM {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceRenderPassStripedPropertiesARM {}
 
-/// [`VkRenderPassStripeInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassStripeInfoARM.html)
+/// Struct [`VkRenderPassStripeInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassStripeInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64428,7 +64428,7 @@ unsafe impl Extendable for RenderPassStripeInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::RENDER_PASS_STRIPE_INFO_ARM;
 }
 
-/// [`VkRenderPassStripeBeginInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassStripeBeginInfoARM.html)
+/// Struct [`VkRenderPassStripeBeginInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassStripeBeginInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64482,7 +64482,7 @@ unsafe impl Extendable for RenderPassStripeBeginInfoARM {
 unsafe impl Extends<RenderingInfo> for RenderPassStripeBeginInfoARM {}
 unsafe impl Extends<RenderPassBeginInfo> for RenderPassStripeBeginInfoARM {}
 
-/// [`VkRenderPassStripeSubmitInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassStripeSubmitInfoARM.html)
+/// Struct [`VkRenderPassStripeSubmitInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassStripeSubmitInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64534,7 +64534,7 @@ unsafe impl Extendable for RenderPassStripeSubmitInfoARM {
 }
 unsafe impl Extends<CommandBufferSubmitInfo> for RenderPassStripeSubmitInfoARM {}
 
-/// [`VkPhysicalDeviceFragmentDensityMapOffsetFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapOffsetFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceFragmentDensityMapOffsetFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapOffsetFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64585,13 +64585,13 @@ unsafe impl Extendable for PhysicalDeviceFragmentDensityMapOffsetFeaturesEXT {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceFragmentDensityMapOffsetFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentDensityMapOffsetFeaturesEXT {}
-/// [`VkPhysicalDeviceFragmentDensityMapOffsetFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapOffsetFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceFragmentDensityMapOffsetFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapOffsetFeaturesQCOM.html)
 ///
 #[doc(alias = "VkPhysicalDeviceFragmentDensityMapOffsetFeaturesQCOM")]
 pub type PhysicalDeviceFragmentDensityMapOffsetFeaturesQCOM =
     PhysicalDeviceFragmentDensityMapOffsetFeaturesEXT;
 
-/// [`VkPhysicalDeviceFragmentDensityMapOffsetPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapOffsetPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceFragmentDensityMapOffsetPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapOffsetPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64645,13 +64645,13 @@ unsafe impl Extends<PhysicalDeviceProperties2>
     for PhysicalDeviceFragmentDensityMapOffsetPropertiesEXT
 {
 }
-/// [`VkPhysicalDeviceFragmentDensityMapOffsetPropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapOffsetPropertiesQCOM.html)
+/// Struct [`VkPhysicalDeviceFragmentDensityMapOffsetPropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapOffsetPropertiesQCOM.html)
 ///
 #[doc(alias = "VkPhysicalDeviceFragmentDensityMapOffsetPropertiesQCOM")]
 pub type PhysicalDeviceFragmentDensityMapOffsetPropertiesQCOM =
     PhysicalDeviceFragmentDensityMapOffsetPropertiesEXT;
 
-/// [`VkRenderPassFragmentDensityMapOffsetEndInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassFragmentDensityMapOffsetEndInfoEXT.html)
+/// Struct [`VkRenderPassFragmentDensityMapOffsetEndInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassFragmentDensityMapOffsetEndInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64707,12 +64707,12 @@ unsafe impl Extendable for RenderPassFragmentDensityMapOffsetEndInfoEXT {
 }
 unsafe impl Extends<SubpassEndInfo> for RenderPassFragmentDensityMapOffsetEndInfoEXT {}
 unsafe impl Extends<RenderingEndInfoKHR> for RenderPassFragmentDensityMapOffsetEndInfoEXT {}
-/// [`VkSubpassFragmentDensityMapOffsetEndInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassFragmentDensityMapOffsetEndInfoQCOM.html)
+/// Struct [`VkSubpassFragmentDensityMapOffsetEndInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassFragmentDensityMapOffsetEndInfoQCOM.html)
 ///
 #[doc(alias = "VkSubpassFragmentDensityMapOffsetEndInfoQCOM")]
 pub type SubpassFragmentDensityMapOffsetEndInfoQCOM = RenderPassFragmentDensityMapOffsetEndInfoEXT;
 
-/// [`VkPhysicalDeviceCopyMemoryIndirectFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCopyMemoryIndirectFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceCopyMemoryIndirectFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCopyMemoryIndirectFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64764,7 +64764,7 @@ unsafe impl Extendable for PhysicalDeviceCopyMemoryIndirectFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCopyMemoryIndirectFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCopyMemoryIndirectFeaturesNV {}
 
-/// [`VkDecompressMemoryRegionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDecompressMemoryRegionNV.html)
+/// Struct [`VkDecompressMemoryRegionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDecompressMemoryRegionNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64812,7 +64812,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceMemoryDecompressionFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryDecompressionFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceMemoryDecompressionFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryDecompressionFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64863,12 +64863,12 @@ unsafe impl Extendable for PhysicalDeviceMemoryDecompressionFeaturesEXT {
 }
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMemoryDecompressionFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMemoryDecompressionFeaturesEXT {}
-/// [`VkPhysicalDeviceMemoryDecompressionFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryDecompressionFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceMemoryDecompressionFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryDecompressionFeaturesNV.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMemoryDecompressionFeaturesNV")]
 pub type PhysicalDeviceMemoryDecompressionFeaturesNV = PhysicalDeviceMemoryDecompressionFeaturesEXT;
 
-/// [`VkPhysicalDeviceMemoryDecompressionPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryDecompressionPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceMemoryDecompressionPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryDecompressionPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64923,13 +64923,13 @@ unsafe impl Extendable for PhysicalDeviceMemoryDecompressionPropertiesEXT {
         StructureType::PHYSICAL_DEVICE_MEMORY_DECOMPRESSION_PROPERTIES_EXT;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMemoryDecompressionPropertiesEXT {}
-/// [`VkPhysicalDeviceMemoryDecompressionPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryDecompressionPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceMemoryDecompressionPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMemoryDecompressionPropertiesNV.html)
 ///
 #[doc(alias = "VkPhysicalDeviceMemoryDecompressionPropertiesNV")]
 pub type PhysicalDeviceMemoryDecompressionPropertiesNV =
     PhysicalDeviceMemoryDecompressionPropertiesEXT;
 
-/// [`VkPhysicalDeviceDeviceGeneratedCommandsComputeFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceGeneratedCommandsComputeFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceDeviceGeneratedCommandsComputeFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceGeneratedCommandsComputeFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -64990,7 +64990,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDeviceGeneratedCommandsComputeFeaturesNV {}
 
-/// [`VkComputePipelineIndirectBufferInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComputePipelineIndirectBufferInfoNV.html)
+/// Struct [`VkComputePipelineIndirectBufferInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComputePipelineIndirectBufferInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65047,7 +65047,7 @@ unsafe impl Extendable for ComputePipelineIndirectBufferInfoNV {
 }
 unsafe impl Extends<ComputePipelineCreateInfo> for ComputePipelineIndirectBufferInfoNV {}
 
-/// [`VkPipelineIndirectDeviceAddressInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineIndirectDeviceAddressInfoNV.html)
+/// Struct [`VkPipelineIndirectDeviceAddressInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineIndirectDeviceAddressInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65096,7 +65096,7 @@ unsafe impl Extendable for PipelineIndirectDeviceAddressInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::PIPELINE_INDIRECT_DEVICE_ADDRESS_INFO_NV;
 }
 
-/// [`VkBindPipelineIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindPipelineIndirectCommandNV.html)
+/// Struct [`VkBindPipelineIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindPipelineIndirectCommandNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65129,7 +65129,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceRayTracingLinearSweptSpheresFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingLinearSweptSpheresFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceRayTracingLinearSweptSpheresFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingLinearSweptSpheresFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65186,7 +65186,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayTracingLinearSweptSpheresFeaturesNV {}
 
-/// [`VkAccelerationStructureGeometryLinearSweptSpheresDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryLinearSweptSpheresDataNV.html)
+/// Struct [`VkAccelerationStructureGeometryLinearSweptSpheresDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryLinearSweptSpheresDataNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65273,7 +65273,7 @@ unsafe impl Extends<AccelerationStructureGeometryKHR>
 {
 }
 
-/// [`VkAccelerationStructureGeometrySpheresDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometrySpheresDataNV.html)
+/// Struct [`VkAccelerationStructureGeometrySpheresDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometrySpheresDataNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65352,7 +65352,7 @@ unsafe impl Extends<AccelerationStructureGeometryKHR>
 {
 }
 
-/// [`VkPhysicalDeviceLinearColorAttachmentFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLinearColorAttachmentFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceLinearColorAttachmentFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLinearColorAttachmentFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65403,7 +65403,7 @@ unsafe impl Extendable for PhysicalDeviceLinearColorAttachmentFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceLinearColorAttachmentFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceLinearColorAttachmentFeaturesNV {}
 
-/// [`VkPhysicalDeviceApplicationDriverStateFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceApplicationDriverStateFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceApplicationDriverStateFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceApplicationDriverStateFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65454,7 +65454,7 @@ unsafe impl Extendable for PhysicalDeviceApplicationDriverStateFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceApplicationDriverStateFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceApplicationDriverStateFeaturesNV {}
 
-/// [`VkPhysicalDeviceApplicationDriverStatePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceApplicationDriverStatePropertiesNV.html)
+/// Struct [`VkPhysicalDeviceApplicationDriverStatePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceApplicationDriverStatePropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65508,7 +65508,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkApplicationDriverStateRestoreInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkApplicationDriverStateRestoreInfoNV.html)
+/// Struct [`VkApplicationDriverStateRestoreInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkApplicationDriverStateRestoreInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65557,7 +65557,7 @@ unsafe impl Extendable for ApplicationDriverStateRestoreInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::APPLICATION_DRIVER_STATE_RESTORE_INFO_NV;
 }
 
-/// [`VkPhysicalDeviceImageCompressionControlSwapchainFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageCompressionControlSwapchainFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceImageCompressionControlSwapchainFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageCompressionControlSwapchainFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65614,7 +65614,7 @@ unsafe impl Extends<DeviceCreateInfo>
 {
 }
 
-/// [`VkImageViewSampleWeightCreateInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewSampleWeightCreateInfoQCOM.html)
+/// Struct [`VkImageViewSampleWeightCreateInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewSampleWeightCreateInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65670,7 +65670,7 @@ unsafe impl Extendable for ImageViewSampleWeightCreateInfoQCOM {
 }
 unsafe impl Extends<ImageViewCreateInfo> for ImageViewSampleWeightCreateInfoQCOM {}
 
-/// [`VkPhysicalDeviceImageProcessingFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageProcessingFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceImageProcessingFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageProcessingFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65727,7 +65727,7 @@ unsafe impl Extendable for PhysicalDeviceImageProcessingFeaturesQCOM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceImageProcessingFeaturesQCOM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImageProcessingFeaturesQCOM {}
 
-/// [`VkPhysicalDeviceImageProcessingPropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageProcessingPropertiesQCOM.html)
+/// Struct [`VkPhysicalDeviceImageProcessingPropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageProcessingPropertiesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65792,7 +65792,7 @@ unsafe impl Extendable for PhysicalDeviceImageProcessingPropertiesQCOM {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceImageProcessingPropertiesQCOM {}
 
-/// [`VkPhysicalDeviceNestedCommandBufferFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceNestedCommandBufferFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceNestedCommandBufferFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceNestedCommandBufferFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65850,7 +65850,7 @@ unsafe impl Extendable for PhysicalDeviceNestedCommandBufferFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceNestedCommandBufferFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceNestedCommandBufferFeaturesEXT {}
 
-/// [`VkPhysicalDeviceNestedCommandBufferPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceNestedCommandBufferPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceNestedCommandBufferPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceNestedCommandBufferPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65901,7 +65901,7 @@ unsafe impl Extendable for PhysicalDeviceNestedCommandBufferPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceNestedCommandBufferPropertiesEXT {}
 
-/// [`VkNativeBufferUsageOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkNativeBufferUsageOHOS.html)
+/// Struct [`VkNativeBufferUsageOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkNativeBufferUsageOHOS.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -65951,7 +65951,7 @@ unsafe impl Extendable for NativeBufferUsageOHOS {
 }
 unsafe impl Extends<ImageFormatProperties2> for NativeBufferUsageOHOS {}
 
-/// [`VkNativeBufferPropertiesOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkNativeBufferPropertiesOHOS.html)
+/// Struct [`VkNativeBufferPropertiesOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkNativeBufferPropertiesOHOS.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66004,7 +66004,7 @@ unsafe impl Extendable for NativeBufferPropertiesOHOS {
     const STRUCTURE_TYPE: StructureType = StructureType::NATIVE_BUFFER_PROPERTIES_OHOS;
 }
 
-/// [`VkNativeBufferFormatPropertiesOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkNativeBufferFormatPropertiesOHOS.html)
+/// Struct [`VkNativeBufferFormatPropertiesOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkNativeBufferFormatPropertiesOHOS.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66081,7 +66081,7 @@ unsafe impl Extendable for NativeBufferFormatPropertiesOHOS {
 }
 unsafe impl Extends<NativeBufferPropertiesOHOS> for NativeBufferFormatPropertiesOHOS {}
 
-/// [`VkImportNativeBufferInfoOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportNativeBufferInfoOHOS.html)
+/// Struct [`VkImportNativeBufferInfoOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportNativeBufferInfoOHOS.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66127,7 +66127,7 @@ unsafe impl Extendable for ImportNativeBufferInfoOHOS {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ImportNativeBufferInfoOHOS {}
 
-/// [`VkMemoryGetNativeBufferInfoOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetNativeBufferInfoOHOS.html)
+/// Struct [`VkMemoryGetNativeBufferInfoOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetNativeBufferInfoOHOS.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66170,7 +66170,7 @@ unsafe impl Extendable for MemoryGetNativeBufferInfoOHOS {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_GET_NATIVE_BUFFER_INFO_OHOS;
 }
 
-/// [`VkExternalFormatOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFormatOHOS.html)
+/// Struct [`VkExternalFormatOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFormatOHOS.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66226,7 +66226,7 @@ unsafe impl Extends<AttachmentDescription2> for ExternalFormatOHOS {}
 unsafe impl Extends<GraphicsPipelineCreateInfo> for ExternalFormatOHOS {}
 unsafe impl Extends<CommandBufferInheritanceInfo> for ExternalFormatOHOS {}
 
-/// [`VkExternalMemoryAcquireUnmodifiedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryAcquireUnmodifiedEXT.html)
+/// Struct [`VkExternalMemoryAcquireUnmodifiedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryAcquireUnmodifiedEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66280,7 +66280,7 @@ unsafe impl Extends<BufferMemoryBarrier2> for ExternalMemoryAcquireUnmodifiedEXT
 unsafe impl Extends<ImageMemoryBarrier> for ExternalMemoryAcquireUnmodifiedEXT {}
 unsafe impl Extends<ImageMemoryBarrier2> for ExternalMemoryAcquireUnmodifiedEXT {}
 
-/// [`VkPhysicalDeviceExtendedDynamicState3FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedDynamicState3FeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceExtendedDynamicState3FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedDynamicState3FeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66452,7 +66452,7 @@ unsafe impl Extendable for PhysicalDeviceExtendedDynamicState3FeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceExtendedDynamicState3FeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExtendedDynamicState3FeaturesEXT {}
 
-/// [`VkPhysicalDeviceExtendedDynamicState3PropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedDynamicState3PropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceExtendedDynamicState3PropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedDynamicState3PropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66507,7 +66507,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkColorBlendEquationEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkColorBlendEquationEXT.html)
+/// Struct [`VkColorBlendEquationEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkColorBlendEquationEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66557,7 +66557,7 @@ where
     }
 }
 
-/// [`VkColorBlendAdvancedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkColorBlendAdvancedEXT.html)
+/// Struct [`VkColorBlendAdvancedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkColorBlendAdvancedEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66605,7 +66605,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceSubpassMergeFeedbackFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubpassMergeFeedbackFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceSubpassMergeFeedbackFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSubpassMergeFeedbackFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66656,7 +66656,7 @@ unsafe impl Extendable for PhysicalDeviceSubpassMergeFeedbackFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceSubpassMergeFeedbackFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceSubpassMergeFeedbackFeaturesEXT {}
 
-/// [`VkRenderPassCreationControlEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreationControlEXT.html)
+/// Struct [`VkRenderPassCreationControlEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreationControlEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66706,7 +66706,7 @@ unsafe impl Extendable for RenderPassCreationControlEXT {
 unsafe impl Extends<RenderPassCreateInfo2> for RenderPassCreationControlEXT {}
 unsafe impl Extends<SubpassDescription2> for RenderPassCreationControlEXT {}
 
-/// [`VkRenderPassCreationFeedbackInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreationFeedbackInfoEXT.html)
+/// Struct [`VkRenderPassCreationFeedbackInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreationFeedbackInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66741,7 +66741,7 @@ where
     }
 }
 
-/// [`VkRenderPassCreationFeedbackCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreationFeedbackCreateInfoEXT.html)
+/// Struct [`VkRenderPassCreationFeedbackCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreationFeedbackCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66790,7 +66790,7 @@ unsafe impl Extendable for RenderPassCreationFeedbackCreateInfoEXT {
 }
 unsafe impl Extends<RenderPassCreateInfo2> for RenderPassCreationFeedbackCreateInfoEXT {}
 
-/// [`VkRenderPassSubpassFeedbackInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassSubpassFeedbackInfoEXT.html)
+/// Struct [`VkRenderPassSubpassFeedbackInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassSubpassFeedbackInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66834,7 +66834,7 @@ where
     }
 }
 
-/// [`VkRenderPassSubpassFeedbackCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassSubpassFeedbackCreateInfoEXT.html)
+/// Struct [`VkRenderPassSubpassFeedbackCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassSubpassFeedbackCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66883,7 +66883,7 @@ unsafe impl Extendable for RenderPassSubpassFeedbackCreateInfoEXT {
 }
 unsafe impl Extends<SubpassDescription2> for RenderPassSubpassFeedbackCreateInfoEXT {}
 
-/// [`VkDirectDriverLoadingInfoLUNARG`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectDriverLoadingInfoLUNARG.html)
+/// Struct [`VkDirectDriverLoadingInfoLUNARG`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectDriverLoadingInfoLUNARG.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66936,7 +66936,7 @@ unsafe impl Extendable for DirectDriverLoadingInfoLUNARG {
     const STRUCTURE_TYPE: StructureType = StructureType::DIRECT_DRIVER_LOADING_INFO_LUNARG;
 }
 
-/// [`VkDirectDriverLoadingListLUNARG`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectDriverLoadingListLUNARG.html)
+/// Struct [`VkDirectDriverLoadingListLUNARG`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectDriverLoadingListLUNARG.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -66992,7 +66992,7 @@ unsafe impl Extendable for DirectDriverLoadingListLUNARG {
 }
 unsafe impl Extends<InstanceCreateInfo> for DirectDriverLoadingListLUNARG {}
 
-/// [`VkTensorDescriptionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorDescriptionARM.html)
+/// Struct [`VkTensorDescriptionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorDescriptionARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67062,7 +67062,7 @@ unsafe impl Extendable for TensorDescriptionARM {
 unsafe impl Extends<DataGraphPipelineResourceInfoARM> for TensorDescriptionARM {}
 unsafe impl Extends<DataGraphPipelineConstantARM> for TensorDescriptionARM {}
 
-/// [`VkTensorCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorCreateInfoARM.html)
+/// Struct [`VkTensorCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67130,7 +67130,7 @@ unsafe impl Extendable for TensorCreateInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::TENSOR_CREATE_INFO_ARM;
 }
 
-/// [`VkTensorMemoryRequirementsInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorMemoryRequirementsInfoARM.html)
+/// Struct [`VkTensorMemoryRequirementsInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorMemoryRequirementsInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67173,7 +67173,7 @@ unsafe impl Extendable for TensorMemoryRequirementsInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::TENSOR_MEMORY_REQUIREMENTS_INFO_ARM;
 }
 
-/// [`VkBindTensorMemoryInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindTensorMemoryInfoARM.html)
+/// Struct [`VkBindTensorMemoryInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindTensorMemoryInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67226,7 +67226,7 @@ unsafe impl Extendable for BindTensorMemoryInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::BIND_TENSOR_MEMORY_INFO_ARM;
 }
 
-/// [`VkWriteDescriptorSetTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSetTensorARM.html)
+/// Struct [`VkWriteDescriptorSetTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSetTensorARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67278,7 +67278,7 @@ unsafe impl Extendable for WriteDescriptorSetTensorARM {
 }
 unsafe impl Extends<WriteDescriptorSet> for WriteDescriptorSetTensorARM {}
 
-/// [`VkTensorFormatPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorFormatPropertiesARM.html)
+/// Struct [`VkTensorFormatPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorFormatPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67331,7 +67331,7 @@ unsafe impl Extendable for TensorFormatPropertiesARM {
 }
 unsafe impl Extends<FormatProperties2> for TensorFormatPropertiesARM {}
 
-/// [`VkPhysicalDeviceTensorPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTensorPropertiesARM.html)
+/// Struct [`VkPhysicalDeviceTensorPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTensorPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67426,7 +67426,7 @@ unsafe impl Extendable for PhysicalDeviceTensorPropertiesARM {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceTensorPropertiesARM {}
 
-/// [`VkTensorMemoryBarrierARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorMemoryBarrierARM.html)
+/// Struct [`VkTensorMemoryBarrierARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorMemoryBarrierARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67499,7 +67499,7 @@ unsafe impl Extendable for TensorMemoryBarrierARM {
 }
 unsafe impl Extends<DependencyInfo> for TensorMemoryBarrierARM {}
 
-/// [`VkTensorDependencyInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorDependencyInfoARM.html)
+/// Struct [`VkTensorDependencyInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorDependencyInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67551,7 +67551,7 @@ unsafe impl Extendable for TensorDependencyInfoARM {
 }
 unsafe impl Extends<DependencyInfo> for TensorDependencyInfoARM {}
 
-/// [`VkPhysicalDeviceTensorFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTensorFeaturesARM.html)
+/// Struct [`VkPhysicalDeviceTensorFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTensorFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67619,7 +67619,7 @@ unsafe impl Extendable for PhysicalDeviceTensorFeaturesARM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceTensorFeaturesARM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceTensorFeaturesARM {}
 
-/// [`VkDeviceTensorMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceTensorMemoryRequirementsARM.html)
+/// Struct [`VkDeviceTensorMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceTensorMemoryRequirementsARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67664,7 +67664,7 @@ unsafe impl Extendable for DeviceTensorMemoryRequirementsARM {
     const STRUCTURE_TYPE: StructureType = StructureType::DEVICE_TENSOR_MEMORY_REQUIREMENTS_ARM;
 }
 
-/// [`VkTensorCopyARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorCopyARM.html)
+/// Struct [`VkTensorCopyARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorCopyARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67723,7 +67723,7 @@ unsafe impl Extendable for TensorCopyARM {
     const STRUCTURE_TYPE: StructureType = StructureType::TENSOR_COPY_ARM;
 }
 
-/// [`VkCopyTensorInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyTensorInfoARM.html)
+/// Struct [`VkCopyTensorInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyTensorInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67779,7 +67779,7 @@ unsafe impl Extendable for CopyTensorInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_TENSOR_INFO_ARM;
 }
 
-/// [`VkMemoryDedicatedAllocateInfoTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDedicatedAllocateInfoTensorARM.html)
+/// Struct [`VkMemoryDedicatedAllocateInfoTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDedicatedAllocateInfoTensorARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67825,7 +67825,7 @@ unsafe impl Extendable for MemoryDedicatedAllocateInfoTensorARM {
 }
 unsafe impl Extends<MemoryAllocateInfo> for MemoryDedicatedAllocateInfoTensorARM {}
 
-/// [`VkPhysicalDeviceExternalTensorInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalTensorInfoARM.html)
+/// Struct [`VkPhysicalDeviceExternalTensorInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalTensorInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67879,7 +67879,7 @@ unsafe impl Extendable for PhysicalDeviceExternalTensorInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::PHYSICAL_DEVICE_EXTERNAL_TENSOR_INFO_ARM;
 }
 
-/// [`VkExternalTensorPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalTensorPropertiesARM.html)
+/// Struct [`VkExternalTensorPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalTensorPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67924,7 +67924,7 @@ unsafe impl Extendable for ExternalTensorPropertiesARM {
     const STRUCTURE_TYPE: StructureType = StructureType::EXTERNAL_TENSOR_PROPERTIES_ARM;
 }
 
-/// [`VkExternalMemoryTensorCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryTensorCreateInfoARM.html)
+/// Struct [`VkExternalMemoryTensorCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryTensorCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -67973,7 +67973,7 @@ unsafe impl Extendable for ExternalMemoryTensorCreateInfoARM {
 }
 unsafe impl Extends<TensorCreateInfoARM> for ExternalMemoryTensorCreateInfoARM {}
 
-/// [`VkPhysicalDeviceDescriptorBufferTensorFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorBufferTensorFeaturesARM.html)
+/// Struct [`VkPhysicalDeviceDescriptorBufferTensorFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorBufferTensorFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68025,7 +68025,7 @@ unsafe impl Extendable for PhysicalDeviceDescriptorBufferTensorFeaturesARM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDescriptorBufferTensorFeaturesARM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDescriptorBufferTensorFeaturesARM {}
 
-/// [`VkPhysicalDeviceDescriptorBufferTensorPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorBufferTensorPropertiesARM.html)
+/// Struct [`VkPhysicalDeviceDescriptorBufferTensorPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorBufferTensorPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68085,7 +68085,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkDescriptorGetTensorInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorGetTensorInfoARM.html)
+/// Struct [`VkDescriptorGetTensorInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorGetTensorInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68134,7 +68134,7 @@ unsafe impl Extendable for DescriptorGetTensorInfoARM {
 }
 unsafe impl Extends<DescriptorGetInfoEXT> for DescriptorGetTensorInfoARM {}
 
-/// [`VkTensorCaptureDescriptorDataInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorCaptureDescriptorDataInfoARM.html)
+/// Struct [`VkTensorCaptureDescriptorDataInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorCaptureDescriptorDataInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68177,7 +68177,7 @@ unsafe impl Extendable for TensorCaptureDescriptorDataInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::TENSOR_CAPTURE_DESCRIPTOR_DATA_INFO_ARM;
 }
 
-/// [`VkTensorViewCaptureDescriptorDataInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorViewCaptureDescriptorDataInfoARM.html)
+/// Struct [`VkTensorViewCaptureDescriptorDataInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorViewCaptureDescriptorDataInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68223,7 +68223,7 @@ unsafe impl Extendable for TensorViewCaptureDescriptorDataInfoARM {
         StructureType::TENSOR_VIEW_CAPTURE_DESCRIPTOR_DATA_INFO_ARM;
 }
 
-/// [`VkFrameBoundaryTensorsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFrameBoundaryTensorsARM.html)
+/// Struct [`VkFrameBoundaryTensorsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFrameBoundaryTensorsARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68281,7 +68281,7 @@ unsafe impl Extends<SubmitInfo2> for FrameBoundaryTensorsARM {}
 unsafe impl Extends<PresentInfoKHR> for FrameBoundaryTensorsARM {}
 unsafe impl Extends<BindSparseInfo> for FrameBoundaryTensorsARM {}
 
-/// [`VkPhysicalDeviceShaderModuleIdentifierFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderModuleIdentifierFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderModuleIdentifierFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderModuleIdentifierFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68332,7 +68332,7 @@ unsafe impl Extendable for PhysicalDeviceShaderModuleIdentifierFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderModuleIdentifierFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderModuleIdentifierFeaturesEXT {}
 
-/// [`VkPhysicalDeviceShaderModuleIdentifierPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderModuleIdentifierPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderModuleIdentifierPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderModuleIdentifierPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68387,7 +68387,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPipelineShaderStageModuleIdentifierCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageModuleIdentifierCreateInfoEXT.html)
+/// Struct [`VkPipelineShaderStageModuleIdentifierCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageModuleIdentifierCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68444,7 +68444,7 @@ unsafe impl Extends<PipelineShaderStageCreateInfo>
 {
 }
 
-/// [`VkShaderModuleIdentifierEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderModuleIdentifierEXT.html)
+/// Struct [`VkShaderModuleIdentifierEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderModuleIdentifierEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68495,7 +68495,7 @@ unsafe impl Extendable for ShaderModuleIdentifierEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::SHADER_MODULE_IDENTIFIER_EXT;
 }
 
-/// [`VkPhysicalDeviceOpticalFlowFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceOpticalFlowFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceOpticalFlowFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceOpticalFlowFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68545,7 +68545,7 @@ unsafe impl Extendable for PhysicalDeviceOpticalFlowFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceOpticalFlowFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceOpticalFlowFeaturesNV {}
 
-/// [`VkPhysicalDeviceOpticalFlowPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceOpticalFlowPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceOpticalFlowPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceOpticalFlowPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68627,7 +68627,7 @@ unsafe impl Extendable for PhysicalDeviceOpticalFlowPropertiesNV {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceOpticalFlowPropertiesNV {}
 
-/// [`VkOpticalFlowImageFormatInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowImageFormatInfoNV.html)
+/// Struct [`VkOpticalFlowImageFormatInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowImageFormatInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68675,7 +68675,7 @@ unsafe impl Extendable for OpticalFlowImageFormatInfoNV {
 unsafe impl Extends<PhysicalDeviceImageFormatInfo2> for OpticalFlowImageFormatInfoNV {}
 unsafe impl Extends<ImageCreateInfo> for OpticalFlowImageFormatInfoNV {}
 
-/// [`VkOpticalFlowImageFormatPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowImageFormatPropertiesNV.html)
+/// Struct [`VkOpticalFlowImageFormatPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowImageFormatPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68720,7 +68720,7 @@ unsafe impl Extendable for OpticalFlowImageFormatPropertiesNV {
     const STRUCTURE_TYPE: StructureType = StructureType::OPTICAL_FLOW_IMAGE_FORMAT_PROPERTIES_NV;
 }
 
-/// [`VkOpticalFlowSessionCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowSessionCreateInfoNV.html)
+/// Struct [`VkOpticalFlowSessionCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowSessionCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68799,7 +68799,7 @@ unsafe impl Extendable for OpticalFlowSessionCreateInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::OPTICAL_FLOW_SESSION_CREATE_INFO_NV;
 }
 
-/// [`VkOpticalFlowSessionCreatePrivateDataInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowSessionCreatePrivateDataInfoNV.html)
+/// Struct [`VkOpticalFlowSessionCreatePrivateDataInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowSessionCreatePrivateDataInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68855,7 +68855,7 @@ unsafe impl Extendable for OpticalFlowSessionCreatePrivateDataInfoNV {
 }
 unsafe impl Extends<OpticalFlowSessionCreateInfoNV> for OpticalFlowSessionCreatePrivateDataInfoNV {}
 
-/// [`VkOpticalFlowExecuteInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowExecuteInfoNV.html)
+/// Struct [`VkOpticalFlowExecuteInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowExecuteInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68910,7 +68910,7 @@ unsafe impl Extendable for OpticalFlowExecuteInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::OPTICAL_FLOW_EXECUTE_INFO_NV;
 }
 
-/// [`VkPhysicalDeviceLegacyDitheringFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLegacyDitheringFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceLegacyDitheringFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLegacyDitheringFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -68961,7 +68961,7 @@ unsafe impl Extendable for PhysicalDeviceLegacyDitheringFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceLegacyDitheringFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceLegacyDitheringFeaturesEXT {}
 
-/// [`VkPhysicalDeviceExternalFormatResolveFeaturesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalFormatResolveFeaturesANDROID.html)
+/// Struct [`VkPhysicalDeviceExternalFormatResolveFeaturesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalFormatResolveFeaturesANDROID.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69015,7 +69015,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExternalFormatResolveFeaturesANDROID {}
 
-/// [`VkPhysicalDeviceExternalFormatResolvePropertiesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalFormatResolvePropertiesANDROID.html)
+/// Struct [`VkPhysicalDeviceExternalFormatResolvePropertiesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalFormatResolvePropertiesANDROID.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69079,7 +69079,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkAndroidHardwareBufferFormatResolvePropertiesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidHardwareBufferFormatResolvePropertiesANDROID.html)
+/// Struct [`VkAndroidHardwareBufferFormatResolvePropertiesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidHardwareBufferFormatResolvePropertiesANDROID.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69133,7 +69133,7 @@ unsafe impl Extends<AndroidHardwareBufferPropertiesANDROID>
 {
 }
 
-/// [`VkPhysicalDeviceAntiLagFeaturesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAntiLagFeaturesAMD.html)
+/// Struct [`VkPhysicalDeviceAntiLagFeaturesAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAntiLagFeaturesAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69183,7 +69183,7 @@ unsafe impl Extendable for PhysicalDeviceAntiLagFeaturesAMD {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceAntiLagFeaturesAMD {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceAntiLagFeaturesAMD {}
 
-/// [`VkAntiLagPresentationInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAntiLagPresentationInfoAMD.html)
+/// Struct [`VkAntiLagPresentationInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAntiLagPresentationInfoAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69232,7 +69232,7 @@ unsafe impl Extendable for AntiLagPresentationInfoAMD {
     const STRUCTURE_TYPE: StructureType = StructureType::ANTI_LAG_PRESENTATION_INFO_AMD;
 }
 
-/// [`VkAntiLagDataAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAntiLagDataAMD.html)
+/// Struct [`VkAntiLagDataAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAntiLagDataAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69286,7 +69286,7 @@ unsafe impl Extendable for AntiLagDataAMD {
     const STRUCTURE_TYPE: StructureType = StructureType::ANTI_LAG_DATA_AMD;
 }
 
-/// [`VkPhysicalDeviceDenseGeometryFormatFeaturesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDenseGeometryFormatFeaturesAMDX.html)
+/// Struct [`VkPhysicalDeviceDenseGeometryFormatFeaturesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDenseGeometryFormatFeaturesAMDX.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -69339,7 +69339,7 @@ unsafe impl Extendable for PhysicalDeviceDenseGeometryFormatFeaturesAMDX {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDenseGeometryFormatFeaturesAMDX {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDenseGeometryFormatFeaturesAMDX {}
 
-/// [`VkAccelerationStructureDenseGeometryFormatTrianglesDataAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureDenseGeometryFormatTrianglesDataAMDX.html)
+/// Struct [`VkAccelerationStructureDenseGeometryFormatTrianglesDataAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureDenseGeometryFormatTrianglesDataAMDX.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -69417,7 +69417,7 @@ unsafe impl Extends<AccelerationStructureGeometryKHR>
 {
 }
 
-/// [`VkPhysicalDeviceShaderObjectFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderObjectFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderObjectFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderObjectFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69467,7 +69467,7 @@ unsafe impl Extendable for PhysicalDeviceShaderObjectFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderObjectFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderObjectFeaturesEXT {}
 
-/// [`VkPhysicalDeviceShaderObjectPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderObjectPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderObjectPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderObjectPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69522,7 +69522,7 @@ unsafe impl Extendable for PhysicalDeviceShaderObjectPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderObjectPropertiesEXT {}
 
-/// [`VkShaderCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderCreateInfoEXT.html)
+/// Struct [`VkShaderCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69620,7 +69620,7 @@ unsafe impl Extendable for ShaderCreateInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::SHADER_CREATE_INFO_EXT;
 }
 
-/// [`VkDepthClampRangeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDepthClampRangeEXT.html)
+/// Struct [`VkDepthClampRangeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDepthClampRangeEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69657,7 +69657,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceTilePropertiesFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTilePropertiesFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceTilePropertiesFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTilePropertiesFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69708,7 +69708,7 @@ unsafe impl Extendable for PhysicalDeviceTilePropertiesFeaturesQCOM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceTilePropertiesFeaturesQCOM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceTilePropertiesFeaturesQCOM {}
 
-/// [`VkTilePropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTilePropertiesQCOM.html)
+/// Struct [`VkTilePropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTilePropertiesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69761,7 +69761,7 @@ unsafe impl Extendable for TilePropertiesQCOM {
     const STRUCTURE_TYPE: StructureType = StructureType::TILE_PROPERTIES_QCOM;
 }
 
-/// [`VkPhysicalDeviceAmigoProfilingFeaturesSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAmigoProfilingFeaturesSEC.html)
+/// Struct [`VkPhysicalDeviceAmigoProfilingFeaturesSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAmigoProfilingFeaturesSEC.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69812,7 +69812,7 @@ unsafe impl Extendable for PhysicalDeviceAmigoProfilingFeaturesSEC {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceAmigoProfilingFeaturesSEC {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceAmigoProfilingFeaturesSEC {}
 
-/// [`VkAmigoProfilingSubmitInfoSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAmigoProfilingSubmitInfoSEC.html)
+/// Struct [`VkAmigoProfilingSubmitInfoSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAmigoProfilingSubmitInfoSEC.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69863,7 +69863,7 @@ unsafe impl Extendable for AmigoProfilingSubmitInfoSEC {
 }
 unsafe impl Extends<SubmitInfo> for AmigoProfilingSubmitInfoSEC {}
 
-/// [`VkPhysicalDeviceMultiviewPerViewViewportsFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewPerViewViewportsFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceMultiviewPerViewViewportsFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewPerViewViewportsFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69917,7 +69917,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMultiviewPerViewViewportsFeaturesQCOM {}
 
-/// [`VkPhysicalDeviceRayTracingInvocationReorderPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingInvocationReorderPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceRayTracingInvocationReorderPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingInvocationReorderPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -69973,7 +69973,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPhysicalDeviceRayTracingInvocationReorderFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingInvocationReorderFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceRayTracingInvocationReorderFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingInvocationReorderFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70028,7 +70028,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayTracingInvocationReorderFeaturesNV {}
 
-/// [`VkPhysicalDeviceCooperativeVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceCooperativeVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70092,12 +70092,12 @@ unsafe impl Extendable for PhysicalDeviceCooperativeVectorPropertiesEXT {
         StructureType::PHYSICAL_DEVICE_COOPERATIVE_VECTOR_PROPERTIES_EXT;
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceCooperativeVectorPropertiesEXT {}
-/// [`VkPhysicalDeviceCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorPropertiesNV.html)
+/// Struct [`VkPhysicalDeviceCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorPropertiesNV.html)
 ///
 #[doc(alias = "VkPhysicalDeviceCooperativeVectorPropertiesNV")]
 pub type PhysicalDeviceCooperativeVectorPropertiesNV = PhysicalDeviceCooperativeVectorPropertiesEXT;
 
-/// [`VkPhysicalDeviceCooperativeVectorFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceCooperativeVectorFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70152,7 +70152,7 @@ unsafe impl Extendable for PhysicalDeviceCooperativeVectorFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCooperativeVectorFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeVectorFeaturesNV {}
 
-/// [`VkCooperativeVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorPropertiesEXT.html)
+/// Struct [`VkCooperativeVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70213,12 +70213,12 @@ where
 unsafe impl Extendable for CooperativeVectorPropertiesEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::COOPERATIVE_VECTOR_PROPERTIES_EXT;
 }
-/// [`VkCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorPropertiesNV.html)
+/// Struct [`VkCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeVectorPropertiesNV.html)
 ///
 #[doc(alias = "VkCooperativeVectorPropertiesNV")]
 pub type CooperativeVectorPropertiesNV = CooperativeVectorPropertiesEXT;
 
-/// [`VkConvertCooperativeVectorMatrixInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConvertCooperativeVectorMatrixInfoEXT.html)
+/// Struct [`VkConvertCooperativeVectorMatrixInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConvertCooperativeVectorMatrixInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70302,12 +70302,12 @@ where
 unsafe impl Extendable for ConvertCooperativeVectorMatrixInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::CONVERT_COOPERATIVE_VECTOR_MATRIX_INFO_EXT;
 }
-/// [`VkConvertCooperativeVectorMatrixInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConvertCooperativeVectorMatrixInfoNV.html)
+/// Struct [`VkConvertCooperativeVectorMatrixInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConvertCooperativeVectorMatrixInfoNV.html)
 ///
 #[doc(alias = "VkConvertCooperativeVectorMatrixInfoNV")]
 pub type ConvertCooperativeVectorMatrixInfoNV = ConvertCooperativeVectorMatrixInfoEXT;
 
-/// [`VkPhysicalDeviceExtendedSparseAddressSpaceFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedSparseAddressSpaceFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceExtendedSparseAddressSpaceFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedSparseAddressSpaceFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70361,7 +70361,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExtendedSparseAddressSpaceFeaturesNV {}
 
-/// [`VkPhysicalDeviceExtendedSparseAddressSpacePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedSparseAddressSpacePropertiesNV.html)
+/// Struct [`VkPhysicalDeviceExtendedSparseAddressSpacePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExtendedSparseAddressSpacePropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70423,7 +70423,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPhysicalDeviceLegacyVertexAttributesFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLegacyVertexAttributesFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceLegacyVertexAttributesFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLegacyVertexAttributesFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70474,7 +70474,7 @@ unsafe impl Extendable for PhysicalDeviceLegacyVertexAttributesFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceLegacyVertexAttributesFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceLegacyVertexAttributesFeaturesEXT {}
 
-/// [`VkPhysicalDeviceLegacyVertexAttributesPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLegacyVertexAttributesPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceLegacyVertexAttributesPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLegacyVertexAttributesPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70528,7 +70528,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkLayerSettingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayerSettingEXT.html)
+/// Struct [`VkLayerSettingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayerSettingEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70579,7 +70579,7 @@ where
     }
 }
 
-/// [`VkLayerSettingsCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayerSettingsCreateInfoEXT.html)
+/// Struct [`VkLayerSettingsCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLayerSettingsCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70633,7 +70633,7 @@ unsafe impl Extendable for LayerSettingsCreateInfoEXT {
 unsafe impl Extends<InstanceCreateInfo> for LayerSettingsCreateInfoEXT {}
 unsafe impl Extends<LayerSettingsCreateInfoEXT> for LayerSettingsCreateInfoEXT {}
 
-/// [`VkPhysicalDeviceShaderCoreBuiltinsFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderCoreBuiltinsFeaturesARM.html)
+/// Struct [`VkPhysicalDeviceShaderCoreBuiltinsFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderCoreBuiltinsFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70684,7 +70684,7 @@ unsafe impl Extendable for PhysicalDeviceShaderCoreBuiltinsFeaturesARM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderCoreBuiltinsFeaturesARM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderCoreBuiltinsFeaturesARM {}
 
-/// [`VkPhysicalDeviceShaderCoreBuiltinsPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderCoreBuiltinsPropertiesARM.html)
+/// Struct [`VkPhysicalDeviceShaderCoreBuiltinsPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderCoreBuiltinsPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70742,7 +70742,7 @@ unsafe impl Extendable for PhysicalDeviceShaderCoreBuiltinsPropertiesARM {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderCoreBuiltinsPropertiesARM {}
 
-/// [`VkPhysicalDeviceDynamicRenderingUnusedAttachmentsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDynamicRenderingUnusedAttachmentsFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceDynamicRenderingUnusedAttachmentsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDynamicRenderingUnusedAttachmentsFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70801,7 +70801,7 @@ unsafe impl Extends<DeviceCreateInfo>
 {
 }
 
-/// [`VkLatencySleepModeInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencySleepModeInfoNV.html)
+/// Struct [`VkLatencySleepModeInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencySleepModeInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70853,7 +70853,7 @@ unsafe impl Extendable for LatencySleepModeInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::LATENCY_SLEEP_MODE_INFO_NV;
 }
 
-/// [`VkLatencySleepInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencySleepInfoNV.html)
+/// Struct [`VkLatencySleepInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencySleepInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70902,7 +70902,7 @@ unsafe impl Extendable for LatencySleepInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::LATENCY_SLEEP_INFO_NV;
 }
 
-/// [`VkSetLatencyMarkerInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSetLatencyMarkerInfoNV.html)
+/// Struct [`VkSetLatencyMarkerInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSetLatencyMarkerInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -70951,7 +70951,7 @@ unsafe impl Extendable for SetLatencyMarkerInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::SET_LATENCY_MARKER_INFO_NV;
 }
 
-/// [`VkLatencyTimingsFrameReportNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencyTimingsFrameReportNV.html)
+/// Struct [`VkLatencyTimingsFrameReportNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencyTimingsFrameReportNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71037,7 +71037,7 @@ unsafe impl Extendable for LatencyTimingsFrameReportNV {
     const STRUCTURE_TYPE: StructureType = StructureType::LATENCY_TIMINGS_FRAME_REPORT_NV;
 }
 
-/// [`VkGetLatencyMarkerInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGetLatencyMarkerInfoNV.html)
+/// Struct [`VkGetLatencyMarkerInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGetLatencyMarkerInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71088,7 +71088,7 @@ unsafe impl Extendable for GetLatencyMarkerInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::GET_LATENCY_MARKER_INFO_NV;
 }
 
-/// [`VkLatencySubmissionPresentIdNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencySubmissionPresentIdNV.html)
+/// Struct [`VkLatencySubmissionPresentIdNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencySubmissionPresentIdNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71138,7 +71138,7 @@ unsafe impl Extendable for LatencySubmissionPresentIdNV {
 unsafe impl Extends<SubmitInfo> for LatencySubmissionPresentIdNV {}
 unsafe impl Extends<SubmitInfo2> for LatencySubmissionPresentIdNV {}
 
-/// [`VkSwapchainLatencyCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainLatencyCreateInfoNV.html)
+/// Struct [`VkSwapchainLatencyCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainLatencyCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71187,7 +71187,7 @@ unsafe impl Extendable for SwapchainLatencyCreateInfoNV {
 }
 unsafe impl Extends<SwapchainCreateInfoKHR> for SwapchainLatencyCreateInfoNV {}
 
-/// [`VkOutOfBandQueueTypeInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOutOfBandQueueTypeInfoNV.html)
+/// Struct [`VkOutOfBandQueueTypeInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOutOfBandQueueTypeInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71232,7 +71232,7 @@ unsafe impl Extendable for OutOfBandQueueTypeInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::OUT_OF_BAND_QUEUE_TYPE_INFO_NV;
 }
 
-/// [`VkLatencySurfaceCapabilitiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencySurfaceCapabilitiesNV.html)
+/// Struct [`VkLatencySurfaceCapabilitiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkLatencySurfaceCapabilitiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71286,7 +71286,7 @@ unsafe impl Extendable for LatencySurfaceCapabilitiesNV {
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for LatencySurfaceCapabilitiesNV {}
 
-/// [`VkPhysicalDeviceDataGraphFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphFeaturesARM.html)
+/// Struct [`VkPhysicalDeviceDataGraphFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71348,7 +71348,7 @@ unsafe impl Extendable for PhysicalDeviceDataGraphFeaturesARM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDataGraphFeaturesARM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDataGraphFeaturesARM {}
 
-/// [`VkDataGraphPipelineConstantARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineConstantARM.html)
+/// Struct [`VkDataGraphPipelineConstantARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineConstantARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71399,7 +71399,7 @@ unsafe impl Extendable for DataGraphPipelineConstantARM {
     const STRUCTURE_TYPE: StructureType = StructureType::DATA_GRAPH_PIPELINE_CONSTANT_ARM;
 }
 
-/// [`VkDataGraphPipelineResourceInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineResourceInfoARM.html)
+/// Struct [`VkDataGraphPipelineResourceInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineResourceInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71454,7 +71454,7 @@ unsafe impl Extendable for DataGraphPipelineResourceInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::DATA_GRAPH_PIPELINE_RESOURCE_INFO_ARM;
 }
 
-/// [`VkDataGraphPipelineCompilerControlCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineCompilerControlCreateInfoARM.html)
+/// Struct [`VkDataGraphPipelineCompilerControlCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineCompilerControlCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71507,7 +71507,7 @@ unsafe impl Extends<DataGraphPipelineCreateInfoARM>
 {
 }
 
-/// [`VkDataGraphPipelineCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineCreateInfoARM.html)
+/// Struct [`VkDataGraphPipelineCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71577,7 +71577,7 @@ unsafe impl Extendable for DataGraphPipelineCreateInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::DATA_GRAPH_PIPELINE_CREATE_INFO_ARM;
 }
 
-/// [`VkDataGraphPipelineShaderModuleCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineShaderModuleCreateInfoARM.html)
+/// Struct [`VkDataGraphPipelineShaderModuleCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineShaderModuleCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71647,7 +71647,7 @@ unsafe impl Extendable for DataGraphPipelineShaderModuleCreateInfoARM {
 }
 unsafe impl Extends<DataGraphPipelineCreateInfoARM> for DataGraphPipelineShaderModuleCreateInfoARM {}
 
-/// [`VkDataGraphPipelineSessionCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionCreateInfoARM.html)
+/// Struct [`VkDataGraphPipelineSessionCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71700,7 +71700,7 @@ unsafe impl Extendable for DataGraphPipelineSessionCreateInfoARM {
         StructureType::DATA_GRAPH_PIPELINE_SESSION_CREATE_INFO_ARM;
 }
 
-/// [`VkDataGraphPipelineSessionBindPointRequirementsInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionBindPointRequirementsInfoARM.html)
+/// Struct [`VkDataGraphPipelineSessionBindPointRequirementsInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionBindPointRequirementsInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71744,7 +71744,7 @@ unsafe impl Extendable for DataGraphPipelineSessionBindPointRequirementsInfoARM 
         StructureType::DATA_GRAPH_PIPELINE_SESSION_BIND_POINT_REQUIREMENTS_INFO_ARM;
 }
 
-/// [`VkDataGraphPipelineSessionBindPointRequirementARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionBindPointRequirementARM.html)
+/// Struct [`VkDataGraphPipelineSessionBindPointRequirementARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionBindPointRequirementARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71800,7 +71800,7 @@ unsafe impl Extendable for DataGraphPipelineSessionBindPointRequirementARM {
         StructureType::DATA_GRAPH_PIPELINE_SESSION_BIND_POINT_REQUIREMENT_ARM;
 }
 
-/// [`VkDataGraphPipelineSessionMemoryRequirementsInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionMemoryRequirementsInfoARM.html)
+/// Struct [`VkDataGraphPipelineSessionMemoryRequirementsInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionMemoryRequirementsInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71854,7 +71854,7 @@ unsafe impl Extendable for DataGraphPipelineSessionMemoryRequirementsInfoARM {
         StructureType::DATA_GRAPH_PIPELINE_SESSION_MEMORY_REQUIREMENTS_INFO_ARM;
 }
 
-/// [`VkBindDataGraphPipelineSessionMemoryInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindDataGraphPipelineSessionMemoryInfoARM.html)
+/// Struct [`VkBindDataGraphPipelineSessionMemoryInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindDataGraphPipelineSessionMemoryInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71916,7 +71916,7 @@ unsafe impl Extendable for BindDataGraphPipelineSessionMemoryInfoARM {
         StructureType::BIND_DATA_GRAPH_PIPELINE_SESSION_MEMORY_INFO_ARM;
 }
 
-/// [`VkDataGraphPipelineInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineInfoARM.html)
+/// Struct [`VkDataGraphPipelineInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -71961,7 +71961,7 @@ unsafe impl Extendable for DataGraphPipelineInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::DATA_GRAPH_PIPELINE_INFO_ARM;
 }
 
-/// [`VkDataGraphPipelinePropertyQueryResultARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelinePropertyQueryResultARM.html)
+/// Struct [`VkDataGraphPipelinePropertyQueryResultARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelinePropertyQueryResultARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72020,7 +72020,7 @@ unsafe impl Extendable for DataGraphPipelinePropertyQueryResultARM {
         StructureType::DATA_GRAPH_PIPELINE_PROPERTY_QUERY_RESULT_ARM;
 }
 
-/// [`VkDataGraphPipelineIdentifierCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineIdentifierCreateInfoARM.html)
+/// Struct [`VkDataGraphPipelineIdentifierCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineIdentifierCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72073,7 +72073,7 @@ unsafe impl Extendable for DataGraphPipelineIdentifierCreateInfoARM {
 }
 unsafe impl Extends<DataGraphPipelineCreateInfoARM> for DataGraphPipelineIdentifierCreateInfoARM {}
 
-/// [`VkDataGraphPipelineDispatchInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineDispatchInfoARM.html)
+/// Struct [`VkDataGraphPipelineDispatchInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineDispatchInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72119,7 +72119,7 @@ unsafe impl Extendable for DataGraphPipelineDispatchInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::DATA_GRAPH_PIPELINE_DISPATCH_INFO_ARM;
 }
 
-/// [`VkPhysicalDeviceDataGraphProcessingEngineARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphProcessingEngineARM.html)
+/// Struct [`VkPhysicalDeviceDataGraphProcessingEngineARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphProcessingEngineARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72155,7 +72155,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceDataGraphOperationSupportARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphOperationSupportARM.html)
+/// Struct [`VkPhysicalDeviceDataGraphOperationSupportARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphOperationSupportARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72197,7 +72197,7 @@ where
     }
 }
 
-/// [`VkQueueFamilyDataGraphPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyDataGraphPropertiesARM.html)
+/// Struct [`VkQueueFamilyDataGraphPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyDataGraphPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72246,7 +72246,7 @@ unsafe impl Extendable for QueueFamilyDataGraphPropertiesARM {
     const STRUCTURE_TYPE: StructureType = StructureType::QUEUE_FAMILY_DATA_GRAPH_PROPERTIES_ARM;
 }
 
-/// [`VkDataGraphProcessingEngineCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphProcessingEngineCreateInfoARM.html)
+/// Struct [`VkDataGraphProcessingEngineCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphProcessingEngineCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72303,7 +72303,7 @@ unsafe impl Extends<DataGraphPipelineCreateInfoARM> for DataGraphProcessingEngin
 unsafe impl Extends<DescriptorPoolCreateInfo> for DataGraphProcessingEngineCreateInfoARM {}
 unsafe impl Extends<CommandPoolCreateInfo> for DataGraphProcessingEngineCreateInfoARM {}
 
-/// [`VkPhysicalDeviceQueueFamilyDataGraphProcessingEngineInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceQueueFamilyDataGraphProcessingEngineInfoARM.html)
+/// Struct [`VkPhysicalDeviceQueueFamilyDataGraphProcessingEngineInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceQueueFamilyDataGraphProcessingEngineInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72354,7 +72354,7 @@ unsafe impl Extendable for PhysicalDeviceQueueFamilyDataGraphProcessingEngineInf
         StructureType::PHYSICAL_DEVICE_QUEUE_FAMILY_DATA_GRAPH_PROCESSING_ENGINE_INFO_ARM;
 }
 
-/// [`VkQueueFamilyDataGraphProcessingEnginePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyDataGraphProcessingEnginePropertiesARM.html)
+/// Struct [`VkQueueFamilyDataGraphProcessingEnginePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyDataGraphProcessingEnginePropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72406,7 +72406,7 @@ unsafe impl Extendable for QueueFamilyDataGraphProcessingEnginePropertiesARM {
         StructureType::QUEUE_FAMILY_DATA_GRAPH_PROCESSING_ENGINE_PROPERTIES_ARM;
 }
 
-/// [`VkDataGraphPipelineConstantTensorSemiStructuredSparsityInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineConstantTensorSemiStructuredSparsityInfoARM.html)
+/// Struct [`VkDataGraphPipelineConstantTensorSemiStructuredSparsityInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineConstantTensorSemiStructuredSparsityInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72469,7 +72469,7 @@ unsafe impl Extends<DataGraphPipelineConstantTensorSemiStructuredSparsityInfoARM
 {
 }
 
-/// [`VkDataGraphTOSANameQualityARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphTOSANameQualityARM.html)
+/// Struct [`VkDataGraphTOSANameQualityARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphTOSANameQualityARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72508,7 +72508,7 @@ where
     }
 }
 
-/// [`VkQueueFamilyDataGraphTOSAPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyDataGraphTOSAPropertiesARM.html)
+/// Struct [`VkQueueFamilyDataGraphTOSAPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyDataGraphTOSAPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72570,7 +72570,7 @@ unsafe impl Extendable for QueueFamilyDataGraphTOSAPropertiesARM {
         StructureType::QUEUE_FAMILY_DATA_GRAPH_TOSA_PROPERTIES_ARM;
 }
 
-/// [`VkPhysicalDeviceMultiviewPerViewRenderAreasFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewPerViewRenderAreasFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceMultiviewPerViewRenderAreasFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiviewPerViewRenderAreasFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72624,7 +72624,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMultiviewPerViewRenderAreasFeaturesQCOM {}
 
-/// [`VkMultiviewPerViewRenderAreasRenderPassBeginInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMultiviewPerViewRenderAreasRenderPassBeginInfoQCOM.html)
+/// Struct [`VkMultiviewPerViewRenderAreasRenderPassBeginInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMultiviewPerViewRenderAreasRenderPassBeginInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72680,7 +72680,7 @@ unsafe impl Extendable for MultiviewPerViewRenderAreasRenderPassBeginInfoQCOM {
 unsafe impl Extends<RenderPassBeginInfo> for MultiviewPerViewRenderAreasRenderPassBeginInfoQCOM {}
 unsafe impl Extends<RenderingInfo> for MultiviewPerViewRenderAreasRenderPassBeginInfoQCOM {}
 
-/// [`VkPhysicalDevicePerStageDescriptorSetFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePerStageDescriptorSetFeaturesNV.html)
+/// Struct [`VkPhysicalDevicePerStageDescriptorSetFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePerStageDescriptorSetFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72735,7 +72735,7 @@ unsafe impl Extendable for PhysicalDevicePerStageDescriptorSetFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePerStageDescriptorSetFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePerStageDescriptorSetFeaturesNV {}
 
-/// [`VkPhysicalDeviceImageProcessing2FeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageProcessing2FeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceImageProcessing2FeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageProcessing2FeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72786,7 +72786,7 @@ unsafe impl Extendable for PhysicalDeviceImageProcessing2FeaturesQCOM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceImageProcessing2FeaturesQCOM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImageProcessing2FeaturesQCOM {}
 
-/// [`VkPhysicalDeviceImageProcessing2PropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageProcessing2PropertiesQCOM.html)
+/// Struct [`VkPhysicalDeviceImageProcessing2PropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageProcessing2PropertiesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72838,7 +72838,7 @@ unsafe impl Extendable for PhysicalDeviceImageProcessing2PropertiesQCOM {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceImageProcessing2PropertiesQCOM {}
 
-/// [`VkSamplerBlockMatchWindowCreateInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerBlockMatchWindowCreateInfoQCOM.html)
+/// Struct [`VkSamplerBlockMatchWindowCreateInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerBlockMatchWindowCreateInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72891,7 +72891,7 @@ unsafe impl Extendable for SamplerBlockMatchWindowCreateInfoQCOM {
 }
 unsafe impl Extends<SamplerCreateInfo> for SamplerBlockMatchWindowCreateInfoQCOM {}
 
-/// [`VkPhysicalDeviceCubicWeightsFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCubicWeightsFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceCubicWeightsFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCubicWeightsFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72942,7 +72942,7 @@ unsafe impl Extendable for PhysicalDeviceCubicWeightsFeaturesQCOM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCubicWeightsFeaturesQCOM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCubicWeightsFeaturesQCOM {}
 
-/// [`VkSamplerCubicWeightsCreateInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerCubicWeightsCreateInfoQCOM.html)
+/// Struct [`VkSamplerCubicWeightsCreateInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerCubicWeightsCreateInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -72990,7 +72990,7 @@ unsafe impl Extendable for SamplerCubicWeightsCreateInfoQCOM {
 }
 unsafe impl Extends<SamplerCreateInfo> for SamplerCubicWeightsCreateInfoQCOM {}
 
-/// [`VkBlitImageCubicWeightsInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlitImageCubicWeightsInfoQCOM.html)
+/// Struct [`VkBlitImageCubicWeightsInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBlitImageCubicWeightsInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73038,7 +73038,7 @@ unsafe impl Extendable for BlitImageCubicWeightsInfoQCOM {
 }
 unsafe impl Extends<BlitImageInfo2> for BlitImageCubicWeightsInfoQCOM {}
 
-/// [`VkPhysicalDeviceYcbcrDegammaFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceYcbcrDegammaFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceYcbcrDegammaFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceYcbcrDegammaFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73089,7 +73089,7 @@ unsafe impl Extendable for PhysicalDeviceYcbcrDegammaFeaturesQCOM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceYcbcrDegammaFeaturesQCOM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceYcbcrDegammaFeaturesQCOM {}
 
-/// [`VkSamplerYcbcrConversionYcbcrDegammaCreateInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionYcbcrDegammaCreateInfoQCOM.html)
+/// Struct [`VkSamplerYcbcrConversionYcbcrDegammaCreateInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerYcbcrConversionYcbcrDegammaCreateInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73144,7 +73144,7 @@ unsafe impl Extends<SamplerYcbcrConversionCreateInfo>
 {
 }
 
-/// [`VkPhysicalDeviceCubicClampFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCubicClampFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceCubicClampFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCubicClampFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73194,7 +73194,7 @@ unsafe impl Extendable for PhysicalDeviceCubicClampFeaturesQCOM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCubicClampFeaturesQCOM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCubicClampFeaturesQCOM {}
 
-/// [`VkPhysicalDeviceAttachmentFeedbackLoopDynamicStateFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAttachmentFeedbackLoopDynamicStateFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceAttachmentFeedbackLoopDynamicStateFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAttachmentFeedbackLoopDynamicStateFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73253,7 +73253,7 @@ unsafe impl Extends<DeviceCreateInfo>
 {
 }
 
-/// [`VkScreenBufferPropertiesQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScreenBufferPropertiesQNX.html)
+/// Struct [`VkScreenBufferPropertiesQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScreenBufferPropertiesQNX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73306,7 +73306,7 @@ unsafe impl Extendable for ScreenBufferPropertiesQNX {
     const STRUCTURE_TYPE: StructureType = StructureType::SCREEN_BUFFER_PROPERTIES_QNX;
 }
 
-/// [`VkScreenBufferFormatPropertiesQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScreenBufferFormatPropertiesQNX.html)
+/// Struct [`VkScreenBufferFormatPropertiesQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScreenBufferFormatPropertiesQNX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73386,7 +73386,7 @@ unsafe impl Extendable for ScreenBufferFormatPropertiesQNX {
 }
 unsafe impl Extends<ScreenBufferPropertiesQNX> for ScreenBufferFormatPropertiesQNX {}
 
-/// [`VkImportScreenBufferInfoQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportScreenBufferInfoQNX.html)
+/// Struct [`VkImportScreenBufferInfoQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportScreenBufferInfoQNX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73432,7 +73432,7 @@ unsafe impl Extendable for ImportScreenBufferInfoQNX {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ImportScreenBufferInfoQNX {}
 
-/// [`VkExternalFormatQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFormatQNX.html)
+/// Struct [`VkExternalFormatQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFormatQNX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73482,7 +73482,7 @@ unsafe impl Extendable for ExternalFormatQNX {
 unsafe impl Extends<ImageCreateInfo> for ExternalFormatQNX {}
 unsafe impl Extends<SamplerYcbcrConversionCreateInfo> for ExternalFormatQNX {}
 
-/// [`VkPhysicalDeviceExternalMemoryScreenBufferFeaturesQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalMemoryScreenBufferFeaturesQNX.html)
+/// Struct [`VkPhysicalDeviceExternalMemoryScreenBufferFeaturesQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalMemoryScreenBufferFeaturesQNX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73536,7 +73536,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExternalMemoryScreenBufferFeaturesQNX {}
 
-/// [`VkPhysicalDeviceLayeredDriverPropertiesMSFT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLayeredDriverPropertiesMSFT.html)
+/// Struct [`VkPhysicalDeviceLayeredDriverPropertiesMSFT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceLayeredDriverPropertiesMSFT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73587,7 +73587,7 @@ unsafe impl Extendable for PhysicalDeviceLayeredDriverPropertiesMSFT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceLayeredDriverPropertiesMSFT {}
 
-/// [`VkPhysicalDeviceDescriptorPoolOverallocationFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorPoolOverallocationFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceDescriptorPoolOverallocationFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDescriptorPoolOverallocationFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73641,7 +73641,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDescriptorPoolOverallocationFeaturesNV {}
 
-/// [`VkPhysicalDeviceTileMemoryHeapFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTileMemoryHeapFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceTileMemoryHeapFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTileMemoryHeapFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73692,7 +73692,7 @@ unsafe impl Extendable for PhysicalDeviceTileMemoryHeapFeaturesQCOM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceTileMemoryHeapFeaturesQCOM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceTileMemoryHeapFeaturesQCOM {}
 
-/// [`VkPhysicalDeviceTileMemoryHeapPropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTileMemoryHeapPropertiesQCOM.html)
+/// Struct [`VkPhysicalDeviceTileMemoryHeapPropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTileMemoryHeapPropertiesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73744,7 +73744,7 @@ unsafe impl Extendable for PhysicalDeviceTileMemoryHeapPropertiesQCOM {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceTileMemoryHeapPropertiesQCOM {}
 
-/// [`VkTileMemoryRequirementsQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTileMemoryRequirementsQCOM.html)
+/// Struct [`VkTileMemoryRequirementsQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTileMemoryRequirementsQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73795,7 +73795,7 @@ unsafe impl Extendable for TileMemoryRequirementsQCOM {
 }
 unsafe impl Extends<MemoryRequirements2> for TileMemoryRequirementsQCOM {}
 
-/// [`VkTileMemoryBindInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTileMemoryBindInfoQCOM.html)
+/// Struct [`VkTileMemoryBindInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTileMemoryBindInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73841,7 +73841,7 @@ unsafe impl Extendable for TileMemoryBindInfoQCOM {
 }
 unsafe impl Extends<CommandBufferInheritanceInfo> for TileMemoryBindInfoQCOM {}
 
-/// [`VkTileMemorySizeInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTileMemorySizeInfoQCOM.html)
+/// Struct [`VkTileMemorySizeInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTileMemorySizeInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73891,7 +73891,7 @@ unsafe impl Extends<RenderPassCreateInfo> for TileMemorySizeInfoQCOM {}
 unsafe impl Extends<RenderPassCreateInfo2> for TileMemorySizeInfoQCOM {}
 unsafe impl Extends<RenderingInfo> for TileMemorySizeInfoQCOM {}
 
-/// [`VkDecompressMemoryRegionEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDecompressMemoryRegionEXT.html)
+/// Struct [`VkDecompressMemoryRegionEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDecompressMemoryRegionEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73934,7 +73934,7 @@ where
     }
 }
 
-/// [`VkDecompressMemoryInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDecompressMemoryInfoEXT.html)
+/// Struct [`VkDecompressMemoryInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDecompressMemoryInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -73987,7 +73987,7 @@ unsafe impl Extendable for DecompressMemoryInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::DECOMPRESS_MEMORY_INFO_EXT;
 }
 
-/// [`VkDisplaySurfaceStereoCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplaySurfaceStereoCreateInfoNV.html)
+/// Struct [`VkDisplaySurfaceStereoCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplaySurfaceStereoCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74035,7 +74035,7 @@ unsafe impl Extendable for DisplaySurfaceStereoCreateInfoNV {
 }
 unsafe impl Extends<DisplaySurfaceCreateInfoKHR> for DisplaySurfaceStereoCreateInfoNV {}
 
-/// [`VkDisplayModeStereoPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModeStereoPropertiesNV.html)
+/// Struct [`VkDisplayModeStereoPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModeStereoPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74085,7 +74085,7 @@ unsafe impl Extendable for DisplayModeStereoPropertiesNV {
 }
 unsafe impl Extends<DisplayModeProperties2KHR> for DisplayModeStereoPropertiesNV {}
 
-/// [`VkPhysicalDeviceRawAccessChainsFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRawAccessChainsFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceRawAccessChainsFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRawAccessChainsFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74136,7 +74136,7 @@ unsafe impl Extendable for PhysicalDeviceRawAccessChainsFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceRawAccessChainsFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRawAccessChainsFeaturesNV {}
 
-/// [`VkExternalComputeQueueDeviceCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalComputeQueueDeviceCreateInfoNV.html)
+/// Struct [`VkExternalComputeQueueDeviceCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalComputeQueueDeviceCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74185,7 +74185,7 @@ unsafe impl Extendable for ExternalComputeQueueDeviceCreateInfoNV {
 }
 unsafe impl Extends<DeviceCreateInfo> for ExternalComputeQueueDeviceCreateInfoNV {}
 
-/// [`VkExternalComputeQueueCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalComputeQueueCreateInfoNV.html)
+/// Struct [`VkExternalComputeQueueCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalComputeQueueCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74230,7 +74230,7 @@ unsafe impl Extendable for ExternalComputeQueueCreateInfoNV {
     const STRUCTURE_TYPE: StructureType = StructureType::EXTERNAL_COMPUTE_QUEUE_CREATE_INFO_NV;
 }
 
-/// [`VkExternalComputeQueueDataParamsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalComputeQueueDataParamsNV.html)
+/// Struct [`VkExternalComputeQueueDataParamsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalComputeQueueDataParamsNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74275,7 +74275,7 @@ unsafe impl Extendable for ExternalComputeQueueDataParamsNV {
     const STRUCTURE_TYPE: StructureType = StructureType::EXTERNAL_COMPUTE_QUEUE_DATA_PARAMS_NV;
 }
 
-/// [`VkPhysicalDeviceExternalComputeQueuePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalComputeQueuePropertiesNV.html)
+/// Struct [`VkPhysicalDeviceExternalComputeQueuePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalComputeQueuePropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74329,7 +74329,7 @@ unsafe impl Extendable for PhysicalDeviceExternalComputeQueuePropertiesNV {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceExternalComputeQueuePropertiesNV {}
 
-/// [`VkPhysicalDeviceCommandBufferInheritanceFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCommandBufferInheritanceFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceCommandBufferInheritanceFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCommandBufferInheritanceFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74380,7 +74380,7 @@ unsafe impl Extendable for PhysicalDeviceCommandBufferInheritanceFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCommandBufferInheritanceFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCommandBufferInheritanceFeaturesNV {}
 
-/// [`VkPhysicalDeviceShaderAtomicFloat16VectorFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAtomicFloat16VectorFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceShaderAtomicFloat16VectorFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderAtomicFloat16VectorFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74431,7 +74431,7 @@ unsafe impl Extendable for PhysicalDeviceShaderAtomicFloat16VectorFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderAtomicFloat16VectorFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderAtomicFloat16VectorFeaturesNV {}
 
-/// [`VkPhysicalDeviceShaderReplicatedCompositesFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderReplicatedCompositesFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderReplicatedCompositesFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderReplicatedCompositesFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74485,7 +74485,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderReplicatedCompositesFeaturesEXT {}
 
-/// [`VkTensorRollingBackingCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorRollingBackingCreateInfoARM.html)
+/// Struct [`VkTensorRollingBackingCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorRollingBackingCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74531,7 +74531,7 @@ unsafe impl Extendable for TensorRollingBackingCreateInfoARM {
 }
 unsafe impl Extends<TensorCreateInfoARM> for TensorRollingBackingCreateInfoARM {}
 
-/// [`VkTensorExplicitTilingFormatPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorExplicitTilingFormatPropertiesARM.html)
+/// Struct [`VkTensorExplicitTilingFormatPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorExplicitTilingFormatPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74594,7 +74594,7 @@ unsafe impl Extendable for TensorExplicitTilingFormatPropertiesARM {
 }
 unsafe impl Extends<FormatProperties2> for TensorExplicitTilingFormatPropertiesARM {}
 
-/// [`VkPhysicalDeviceShaderFloat8FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderFloat8FeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderFloat8FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderFloat8FeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74647,7 +74647,7 @@ unsafe impl Extendable for PhysicalDeviceShaderFloat8FeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderFloat8FeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderFloat8FeaturesEXT {}
 
-/// [`VkPhysicalDeviceRayTracingValidationFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingValidationFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceRayTracingValidationFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingValidationFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74698,7 +74698,7 @@ unsafe impl Extendable for PhysicalDeviceRayTracingValidationFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceRayTracingValidationFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayTracingValidationFeaturesNV {}
 
-/// [`VkPhysicalDeviceClusterAccelerationStructureFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceClusterAccelerationStructureFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceClusterAccelerationStructureFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceClusterAccelerationStructureFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74752,7 +74752,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceClusterAccelerationStructureFeaturesNV {}
 
-/// [`VkPhysicalDeviceClusterAccelerationStructurePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceClusterAccelerationStructurePropertiesNV.html)
+/// Struct [`VkPhysicalDeviceClusterAccelerationStructurePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceClusterAccelerationStructurePropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74828,7 +74828,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkClusterAccelerationStructureClustersBottomLevelInputNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureClustersBottomLevelInputNV.html)
+/// Struct [`VkClusterAccelerationStructureClustersBottomLevelInputNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureClustersBottomLevelInputNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74878,7 +74878,7 @@ unsafe impl Extendable for ClusterAccelerationStructureClustersBottomLevelInputN
         StructureType::CLUSTER_ACCELERATION_STRUCTURE_CLUSTERS_BOTTOM_LEVEL_INPUT_NV;
 }
 
-/// [`VkClusterAccelerationStructureTriangleClusterInputNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureTriangleClusterInputNV.html)
+/// Struct [`VkClusterAccelerationStructureTriangleClusterInputNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureTriangleClusterInputNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -74946,7 +74946,7 @@ unsafe impl Extendable for ClusterAccelerationStructureTriangleClusterInputNV {
         StructureType::CLUSTER_ACCELERATION_STRUCTURE_TRIANGLE_CLUSTER_INPUT_NV;
 }
 
-/// [`VkClusterAccelerationStructureMoveObjectsInputNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureMoveObjectsInputNV.html)
+/// Struct [`VkClusterAccelerationStructureMoveObjectsInputNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureMoveObjectsInputNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75000,7 +75000,7 @@ unsafe impl Extendable for ClusterAccelerationStructureMoveObjectsInputNV {
         StructureType::CLUSTER_ACCELERATION_STRUCTURE_MOVE_OBJECTS_INPUT_NV;
 }
 
-/// [`VkClusterAccelerationStructureOpInputNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureOpInputNV.html)
+/// Struct [`VkClusterAccelerationStructureOpInputNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureOpInputNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75031,7 +75031,7 @@ impl Default for ClusterAccelerationStructureOpInputNV {
     }
 }
 
-/// [`VkClusterAccelerationStructureInputInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureInputInfoNV.html)
+/// Struct [`VkClusterAccelerationStructureInputInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureInputInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75094,7 +75094,7 @@ unsafe impl Extendable for ClusterAccelerationStructureInputInfoNV {
         StructureType::CLUSTER_ACCELERATION_STRUCTURE_INPUT_INFO_NV;
 }
 
-/// [`VkStridedDeviceAddressRegionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStridedDeviceAddressRegionKHR.html)
+/// Struct [`VkStridedDeviceAddressRegionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStridedDeviceAddressRegionKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75136,7 +75136,7 @@ where
     }
 }
 
-/// [`VkClusterAccelerationStructureCommandsInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureCommandsInfoNV.html)
+/// Struct [`VkClusterAccelerationStructureCommandsInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureCommandsInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75209,7 +75209,7 @@ unsafe impl Extendable for ClusterAccelerationStructureCommandsInfoNV {
         StructureType::CLUSTER_ACCELERATION_STRUCTURE_COMMANDS_INFO_NV;
 }
 
-/// [`VkStridedDeviceAddressNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStridedDeviceAddressNV.html)
+/// Struct [`VkStridedDeviceAddressNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStridedDeviceAddressNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75245,7 +75245,7 @@ where
     }
 }
 
-/// [`VkClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV.html)
+/// Struct [`VkClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75284,7 +75284,7 @@ where
     }
 }
 
-/// [`VkClusterAccelerationStructureMoveObjectsInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureMoveObjectsInfoNV.html)
+/// Struct [`VkClusterAccelerationStructureMoveObjectsInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureMoveObjectsInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75317,7 +75317,7 @@ where
     }
 }
 
-/// [`VkClusterAccelerationStructureBuildClustersBottomLevelInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureBuildClustersBottomLevelInfoNV.html)
+/// Struct [`VkClusterAccelerationStructureBuildClustersBottomLevelInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureBuildClustersBottomLevelInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75357,7 +75357,7 @@ where
     }
 }
 
-/// [`VkClusterAccelerationStructureBuildTriangleClusterInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureBuildTriangleClusterInfoNV.html)
+/// Struct [`VkClusterAccelerationStructureBuildTriangleClusterInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureBuildTriangleClusterInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75450,7 +75450,7 @@ where
     }
 }
 
-/// [`VkClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV.html)
+/// Struct [`VkClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75548,7 +75548,7 @@ where
     }
 }
 
-/// [`VkClusterAccelerationStructureInstantiateClusterInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureInstantiateClusterInfoNV.html)
+/// Struct [`VkClusterAccelerationStructureInstantiateClusterInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureInstantiateClusterInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75595,7 +75595,7 @@ where
     }
 }
 
-/// [`VkClusterAccelerationStructureGetTemplateIndicesInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureGetTemplateIndicesInfoNV.html)
+/// Struct [`VkClusterAccelerationStructureGetTemplateIndicesInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureGetTemplateIndicesInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75628,7 +75628,7 @@ where
     }
 }
 
-/// [`VkAccelerationStructureBuildSizesInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureBuildSizesInfoKHR.html)
+/// Struct [`VkAccelerationStructureBuildSizesInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureBuildSizesInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75683,7 +75683,7 @@ unsafe impl Extendable for AccelerationStructureBuildSizesInfoKHR {
         StructureType::ACCELERATION_STRUCTURE_BUILD_SIZES_INFO_KHR;
 }
 
-/// [`VkRayTracingPipelineClusterAccelerationStructureCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingPipelineClusterAccelerationStructureCreateInfoNV.html)
+/// Struct [`VkRayTracingPipelineClusterAccelerationStructureCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingPipelineClusterAccelerationStructureCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75737,7 +75737,7 @@ unsafe impl Extends<RayTracingPipelineCreateInfoKHR>
 {
 }
 
-/// [`VkPhysicalDevicePartitionedAccelerationStructureFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePartitionedAccelerationStructureFeaturesNV.html)
+/// Struct [`VkPhysicalDevicePartitionedAccelerationStructureFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePartitionedAccelerationStructureFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75791,7 +75791,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePartitionedAccelerationStructureFeaturesNV {}
 
-/// [`VkPhysicalDevicePartitionedAccelerationStructurePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePartitionedAccelerationStructurePropertiesNV.html)
+/// Struct [`VkPhysicalDevicePartitionedAccelerationStructurePropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePartitionedAccelerationStructurePropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75845,7 +75845,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPartitionedAccelerationStructureFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureFlagsNV.html)
+/// Struct [`VkPartitionedAccelerationStructureFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureFlagsNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75897,7 +75897,7 @@ unsafe impl Extends<PartitionedAccelerationStructureInstancesInputNV>
 {
 }
 
-/// [`VkBuildPartitionedAccelerationStructureIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildPartitionedAccelerationStructureIndirectCommandNV.html)
+/// Struct [`VkBuildPartitionedAccelerationStructureIndirectCommandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildPartitionedAccelerationStructureIndirectCommandNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -75938,7 +75938,7 @@ where
     }
 }
 
-/// [`VkPartitionedAccelerationStructureWriteInstanceDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureWriteInstanceDataNV.html)
+/// Struct [`VkPartitionedAccelerationStructureWriteInstanceDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureWriteInstanceDataNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76001,7 +76001,7 @@ where
     }
 }
 
-/// [`VkPartitionedAccelerationStructureUpdateInstanceDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureUpdateInstanceDataNV.html)
+/// Struct [`VkPartitionedAccelerationStructureUpdateInstanceDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureUpdateInstanceDataNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76042,7 +76042,7 @@ where
     }
 }
 
-/// [`VkPartitionedAccelerationStructureWritePartitionTranslationDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureWritePartitionTranslationDataNV.html)
+/// Struct [`VkPartitionedAccelerationStructureWritePartitionTranslationDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureWritePartitionTranslationDataNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76079,7 +76079,7 @@ where
     }
 }
 
-/// [`VkWriteDescriptorSetPartitionedAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSetPartitionedAccelerationStructureNV.html)
+/// Struct [`VkWriteDescriptorSetPartitionedAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSetPartitionedAccelerationStructureNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76132,7 +76132,7 @@ unsafe impl Extendable for WriteDescriptorSetPartitionedAccelerationStructureNV 
 }
 unsafe impl Extends<WriteDescriptorSet> for WriteDescriptorSetPartitionedAccelerationStructureNV {}
 
-/// [`VkPartitionedAccelerationStructureInstancesInputNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureInstancesInputNV.html)
+/// Struct [`VkPartitionedAccelerationStructureInstancesInputNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureInstancesInputNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76195,7 +76195,7 @@ unsafe impl Extendable for PartitionedAccelerationStructureInstancesInputNV {
         StructureType::PARTITIONED_ACCELERATION_STRUCTURE_INSTANCES_INPUT_NV;
 }
 
-/// [`VkBuildPartitionedAccelerationStructureInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildPartitionedAccelerationStructureInfoNV.html)
+/// Struct [`VkBuildPartitionedAccelerationStructureInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildPartitionedAccelerationStructureInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76258,7 +76258,7 @@ unsafe impl Extendable for BuildPartitionedAccelerationStructureInfoNV {
         StructureType::BUILD_PARTITIONED_ACCELERATION_STRUCTURE_INFO_NV;
 }
 
-/// [`VkPhysicalDeviceDeviceGeneratedCommandsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceGeneratedCommandsFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceDeviceGeneratedCommandsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceGeneratedCommandsFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76312,7 +76312,7 @@ unsafe impl Extendable for PhysicalDeviceDeviceGeneratedCommandsFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDeviceGeneratedCommandsFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDeviceGeneratedCommandsFeaturesEXT {}
 
-/// [`VkPhysicalDeviceDeviceGeneratedCommandsPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceGeneratedCommandsPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceDeviceGeneratedCommandsPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDeviceGeneratedCommandsPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76409,7 +76409,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkGeneratedCommandsMemoryRequirementsInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeneratedCommandsMemoryRequirementsInfoEXT.html)
+/// Struct [`VkGeneratedCommandsMemoryRequirementsInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeneratedCommandsMemoryRequirementsInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76470,7 +76470,7 @@ unsafe impl Extendable for GeneratedCommandsMemoryRequirementsInfoEXT {
         StructureType::GENERATED_COMMANDS_MEMORY_REQUIREMENTS_INFO_EXT;
 }
 
-/// [`VkIndirectExecutionSetPipelineInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetPipelineInfoEXT.html)
+/// Struct [`VkIndirectExecutionSetPipelineInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetPipelineInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76519,7 +76519,7 @@ unsafe impl Extendable for IndirectExecutionSetPipelineInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::INDIRECT_EXECUTION_SET_PIPELINE_INFO_EXT;
 }
 
-/// [`VkIndirectExecutionSetShaderLayoutInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetShaderLayoutInfoEXT.html)
+/// Struct [`VkIndirectExecutionSetShaderLayoutInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetShaderLayoutInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76570,7 +76570,7 @@ unsafe impl Extendable for IndirectExecutionSetShaderLayoutInfoEXT {
         StructureType::INDIRECT_EXECUTION_SET_SHADER_LAYOUT_INFO_EXT;
 }
 
-/// [`VkIndirectExecutionSetShaderInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetShaderInfoEXT.html)
+/// Struct [`VkIndirectExecutionSetShaderInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetShaderInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76635,7 +76635,7 @@ unsafe impl Extendable for IndirectExecutionSetShaderInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::INDIRECT_EXECUTION_SET_SHADER_INFO_EXT;
 }
 
-/// [`VkIndirectExecutionSetInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetInfoEXT.html)
+/// Struct [`VkIndirectExecutionSetInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76665,7 +76665,7 @@ impl Default for IndirectExecutionSetInfoEXT {
     }
 }
 
-/// [`VkIndirectExecutionSetCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetCreateInfoEXT.html)
+/// Struct [`VkIndirectExecutionSetCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectExecutionSetCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76714,7 +76714,7 @@ unsafe impl Extendable for IndirectExecutionSetCreateInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::INDIRECT_EXECUTION_SET_CREATE_INFO_EXT;
 }
 
-/// [`VkGeneratedCommandsInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeneratedCommandsInfoEXT.html)
+/// Struct [`VkGeneratedCommandsInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeneratedCommandsInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76797,7 +76797,7 @@ unsafe impl Extendable for GeneratedCommandsInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::GENERATED_COMMANDS_INFO_EXT;
 }
 
-/// [`VkWriteIndirectExecutionSetPipelineEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteIndirectExecutionSetPipelineEXT.html)
+/// Struct [`VkWriteIndirectExecutionSetPipelineEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteIndirectExecutionSetPipelineEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76846,7 +76846,7 @@ unsafe impl Extendable for WriteIndirectExecutionSetPipelineEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::WRITE_INDIRECT_EXECUTION_SET_PIPELINE_EXT;
 }
 
-/// [`VkIndirectCommandsPushConstantTokenEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsPushConstantTokenEXT.html)
+/// Struct [`VkIndirectCommandsPushConstantTokenEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsPushConstantTokenEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76879,7 +76879,7 @@ where
     }
 }
 
-/// [`VkIndirectCommandsVertexBufferTokenEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsVertexBufferTokenEXT.html)
+/// Struct [`VkIndirectCommandsVertexBufferTokenEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsVertexBufferTokenEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76912,7 +76912,7 @@ where
     }
 }
 
-/// [`VkIndirectCommandsIndexBufferTokenEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsIndexBufferTokenEXT.html)
+/// Struct [`VkIndirectCommandsIndexBufferTokenEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsIndexBufferTokenEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76945,7 +76945,7 @@ where
     }
 }
 
-/// [`VkIndirectCommandsExecutionSetTokenEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsExecutionSetTokenEXT.html)
+/// Struct [`VkIndirectCommandsExecutionSetTokenEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsExecutionSetTokenEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -76981,7 +76981,7 @@ where
     }
 }
 
-/// [`VkIndirectCommandsTokenDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsTokenDataEXT.html)
+/// Struct [`VkIndirectCommandsTokenDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsTokenDataEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77013,7 +77013,7 @@ impl Default for IndirectCommandsTokenDataEXT {
     }
 }
 
-/// [`VkIndirectCommandsLayoutTokenEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutTokenEXT.html)
+/// Struct [`VkIndirectCommandsLayoutTokenEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutTokenEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77068,7 +77068,7 @@ unsafe impl Extendable for IndirectCommandsLayoutTokenEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::INDIRECT_COMMANDS_LAYOUT_TOKEN_EXT;
 }
 
-/// [`VkIndirectCommandsLayoutCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutCreateInfoEXT.html)
+/// Struct [`VkIndirectCommandsLayoutCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77136,7 +77136,7 @@ unsafe impl Extendable for IndirectCommandsLayoutCreateInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::INDIRECT_COMMANDS_LAYOUT_CREATE_INFO_EXT;
 }
 
-/// [`VkDrawIndirectCountIndirectCommandEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawIndirectCountIndirectCommandEXT.html)
+/// Struct [`VkDrawIndirectCountIndirectCommandEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawIndirectCountIndirectCommandEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77176,7 +77176,7 @@ where
     }
 }
 
-/// [`VkBindVertexBufferIndirectCommandEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindVertexBufferIndirectCommandEXT.html)
+/// Struct [`VkBindVertexBufferIndirectCommandEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindVertexBufferIndirectCommandEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77216,7 +77216,7 @@ where
     }
 }
 
-/// [`VkBindIndexBufferIndirectCommandEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindIndexBufferIndirectCommandEXT.html)
+/// Struct [`VkBindIndexBufferIndirectCommandEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBindIndexBufferIndirectCommandEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77257,7 +77257,7 @@ where
     }
 }
 
-/// [`VkGeneratedCommandsPipelineInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeneratedCommandsPipelineInfoEXT.html)
+/// Struct [`VkGeneratedCommandsPipelineInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeneratedCommandsPipelineInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77310,7 +77310,7 @@ unsafe impl Extends<GeneratedCommandsMemoryRequirementsInfoEXT>
 {
 }
 
-/// [`VkGeneratedCommandsShaderInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeneratedCommandsShaderInfoEXT.html)
+/// Struct [`VkGeneratedCommandsShaderInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeneratedCommandsShaderInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77364,7 +77364,7 @@ unsafe impl Extendable for GeneratedCommandsShaderInfoEXT {
 unsafe impl Extends<GeneratedCommandsInfoEXT> for GeneratedCommandsShaderInfoEXT {}
 unsafe impl Extends<GeneratedCommandsMemoryRequirementsInfoEXT> for GeneratedCommandsShaderInfoEXT {}
 
-/// [`VkWriteIndirectExecutionSetShaderEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteIndirectExecutionSetShaderEXT.html)
+/// Struct [`VkWriteIndirectExecutionSetShaderEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteIndirectExecutionSetShaderEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77413,7 +77413,7 @@ unsafe impl Extendable for WriteIndirectExecutionSetShaderEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::WRITE_INDIRECT_EXECUTION_SET_SHADER_EXT;
 }
 
-/// [`VkPhysicalDeviceImageAlignmentControlFeaturesMESA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageAlignmentControlFeaturesMESA.html)
+/// Struct [`VkPhysicalDeviceImageAlignmentControlFeaturesMESA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageAlignmentControlFeaturesMESA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77464,7 +77464,7 @@ unsafe impl Extendable for PhysicalDeviceImageAlignmentControlFeaturesMESA {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceImageAlignmentControlFeaturesMESA {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImageAlignmentControlFeaturesMESA {}
 
-/// [`VkPhysicalDeviceImageAlignmentControlPropertiesMESA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageAlignmentControlPropertiesMESA.html)
+/// Struct [`VkPhysicalDeviceImageAlignmentControlPropertiesMESA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageAlignmentControlPropertiesMESA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77518,7 +77518,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkImageAlignmentControlCreateInfoMESA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageAlignmentControlCreateInfoMESA.html)
+/// Struct [`VkImageAlignmentControlCreateInfoMESA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageAlignmentControlCreateInfoMESA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77566,7 +77566,7 @@ unsafe impl Extendable for ImageAlignmentControlCreateInfoMESA {
 }
 unsafe impl Extends<ImageCreateInfo> for ImageAlignmentControlCreateInfoMESA {}
 
-/// [`VkPushConstantBankInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushConstantBankInfoNV.html)
+/// Struct [`VkPushConstantBankInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPushConstantBankInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77618,7 +77618,7 @@ unsafe impl Extends<PushDataInfoEXT> for PushConstantBankInfoNV {}
 unsafe impl Extends<PushConstantsInfo> for PushConstantBankInfoNV {}
 unsafe impl Extends<IndirectCommandsLayoutTokenEXT> for PushConstantBankInfoNV {}
 
-/// [`VkPhysicalDevicePushConstantBankFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePushConstantBankFeaturesNV.html)
+/// Struct [`VkPhysicalDevicePushConstantBankFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePushConstantBankFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77669,7 +77669,7 @@ unsafe impl Extendable for PhysicalDevicePushConstantBankFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePushConstantBankFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePushConstantBankFeaturesNV {}
 
-/// [`VkPhysicalDevicePushConstantBankPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePushConstantBankPropertiesNV.html)
+/// Struct [`VkPhysicalDevicePushConstantBankPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePushConstantBankPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77729,7 +77729,7 @@ unsafe impl Extendable for PhysicalDevicePushConstantBankPropertiesNV {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDevicePushConstantBankPropertiesNV {}
 
-/// [`VkPhysicalDeviceRayTracingInvocationReorderPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingInvocationReorderPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceRayTracingInvocationReorderPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingInvocationReorderPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77789,7 +77789,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPhysicalDeviceRayTracingInvocationReorderFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingInvocationReorderFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceRayTracingInvocationReorderFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingInvocationReorderFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77843,7 +77843,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayTracingInvocationReorderFeaturesEXT {}
 
-/// [`VkPhysicalDeviceDepthClampControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthClampControlFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceDepthClampControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDepthClampControlFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77894,7 +77894,7 @@ unsafe impl Extendable for PhysicalDeviceDepthClampControlFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDepthClampControlFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDepthClampControlFeaturesEXT {}
 
-/// [`VkPipelineViewportDepthClampControlCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportDepthClampControlCreateInfoEXT.html)
+/// Struct [`VkPipelineViewportDepthClampControlCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportDepthClampControlCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -77951,7 +77951,7 @@ unsafe impl Extends<PipelineViewportStateCreateInfo>
 {
 }
 
-/// [`VkSurfaceCreateInfoOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCreateInfoOHOS.html)
+/// Struct [`VkSurfaceCreateInfoOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCreateInfoOHOS.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78001,7 +78001,7 @@ unsafe impl Extendable for SurfaceCreateInfoOHOS {
     const STRUCTURE_TYPE: StructureType = StructureType::SURFACE_CREATE_INFO_OHOS;
 }
 
-/// [`VkPhysicalDeviceHdrVividFeaturesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHdrVividFeaturesHUAWEI.html)
+/// Struct [`VkPhysicalDeviceHdrVividFeaturesHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHdrVividFeaturesHUAWEI.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78051,7 +78051,7 @@ unsafe impl Extendable for PhysicalDeviceHdrVividFeaturesHUAWEI {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceHdrVividFeaturesHUAWEI {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceHdrVividFeaturesHUAWEI {}
 
-/// [`VkHdrVividDynamicMetadataHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHdrVividDynamicMetadataHUAWEI.html)
+/// Struct [`VkHdrVividDynamicMetadataHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHdrVividDynamicMetadataHUAWEI.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78102,7 +78102,7 @@ unsafe impl Extendable for HdrVividDynamicMetadataHUAWEI {
 }
 unsafe impl Extends<HdrMetadataEXT> for HdrVividDynamicMetadataHUAWEI {}
 
-/// [`VkCooperativeMatrixFlexibleDimensionsPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeMatrixFlexibleDimensionsPropertiesNV.html)
+/// Struct [`VkCooperativeMatrixFlexibleDimensionsPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeMatrixFlexibleDimensionsPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78180,7 +78180,7 @@ unsafe impl Extendable for CooperativeMatrixFlexibleDimensionsPropertiesNV {
         StructureType::COOPERATIVE_MATRIX_FLEXIBLE_DIMENSIONS_PROPERTIES_NV;
 }
 
-/// [`VkPhysicalDeviceCooperativeMatrix2FeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrix2FeaturesNV.html)
+/// Struct [`VkPhysicalDeviceCooperativeMatrix2FeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrix2FeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78252,7 +78252,7 @@ unsafe impl Extendable for PhysicalDeviceCooperativeMatrix2FeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCooperativeMatrix2FeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeMatrix2FeaturesNV {}
 
-/// [`VkPhysicalDeviceCooperativeMatrix2PropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrix2PropertiesNV.html)
+/// Struct [`VkPhysicalDeviceCooperativeMatrix2PropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrix2PropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78312,7 +78312,7 @@ unsafe impl Extendable for PhysicalDeviceCooperativeMatrix2PropertiesNV {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceCooperativeMatrix2PropertiesNV {}
 
-/// [`VkPhysicalDevicePipelineOpacityMicromapFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineOpacityMicromapFeaturesARM.html)
+/// Struct [`VkPhysicalDevicePipelineOpacityMicromapFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineOpacityMicromapFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78363,7 +78363,7 @@ unsafe impl Extendable for PhysicalDevicePipelineOpacityMicromapFeaturesARM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePipelineOpacityMicromapFeaturesARM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePipelineOpacityMicromapFeaturesARM {}
 
-/// [`VkImportMemoryMetalHandleInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryMetalHandleInfoEXT.html)
+/// Struct [`VkImportMemoryMetalHandleInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImportMemoryMetalHandleInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78417,7 +78417,7 @@ unsafe impl Extendable for ImportMemoryMetalHandleInfoEXT {
 }
 unsafe impl Extends<MemoryAllocateInfo> for ImportMemoryMetalHandleInfoEXT {}
 
-/// [`VkMemoryMetalHandlePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryMetalHandlePropertiesEXT.html)
+/// Struct [`VkMemoryMetalHandlePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryMetalHandlePropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78464,7 +78464,7 @@ unsafe impl Extendable for MemoryMetalHandlePropertiesEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_METAL_HANDLE_PROPERTIES_EXT;
 }
 
-/// [`VkMemoryGetMetalHandleInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetMetalHandleInfoEXT.html)
+/// Struct [`VkMemoryGetMetalHandleInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryGetMetalHandleInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78513,7 +78513,7 @@ unsafe impl Extendable for MemoryGetMetalHandleInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::MEMORY_GET_METAL_HANDLE_INFO_EXT;
 }
 
-/// [`VkPhysicalDevicePerformanceCountersByRegionFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePerformanceCountersByRegionFeaturesARM.html)
+/// Struct [`VkPhysicalDevicePerformanceCountersByRegionFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePerformanceCountersByRegionFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78567,7 +78567,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePerformanceCountersByRegionFeaturesARM {}
 
-/// [`VkPhysicalDevicePerformanceCountersByRegionPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePerformanceCountersByRegionPropertiesARM.html)
+/// Struct [`VkPhysicalDevicePerformanceCountersByRegionPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePerformanceCountersByRegionPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78635,7 +78635,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPerformanceCounterARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterARM.html)
+/// Struct [`VkPerformanceCounterARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78682,7 +78682,7 @@ unsafe impl Extendable for PerformanceCounterARM {
     const STRUCTURE_TYPE: StructureType = StructureType::PERFORMANCE_COUNTER_ARM;
 }
 
-/// [`VkPerformanceCounterDescriptionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterDescriptionARM.html)
+/// Struct [`VkPerformanceCounterDescriptionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterDescriptionARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78735,7 +78735,7 @@ unsafe impl Extendable for PerformanceCounterDescriptionARM {
     const STRUCTURE_TYPE: StructureType = StructureType::PERFORMANCE_COUNTER_DESCRIPTION_ARM;
 }
 
-/// [`VkRenderPassPerformanceCountersByRegionBeginInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassPerformanceCountersByRegionBeginInfoARM.html)
+/// Struct [`VkRenderPassPerformanceCountersByRegionBeginInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassPerformanceCountersByRegionBeginInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78801,7 +78801,7 @@ unsafe impl Extendable for RenderPassPerformanceCountersByRegionBeginInfoARM {
 unsafe impl Extends<RenderPassBeginInfo> for RenderPassPerformanceCountersByRegionBeginInfoARM {}
 unsafe impl Extends<RenderingInfo> for RenderPassPerformanceCountersByRegionBeginInfoARM {}
 
-/// [`VkPhysicalDeviceShaderInstrumentationFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderInstrumentationFeaturesARM.html)
+/// Struct [`VkPhysicalDeviceShaderInstrumentationFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderInstrumentationFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78852,7 +78852,7 @@ unsafe impl Extendable for PhysicalDeviceShaderInstrumentationFeaturesARM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderInstrumentationFeaturesARM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderInstrumentationFeaturesARM {}
 
-/// [`VkPhysicalDeviceShaderInstrumentationPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderInstrumentationPropertiesARM.html)
+/// Struct [`VkPhysicalDeviceShaderInstrumentationPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderInstrumentationPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78910,7 +78910,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkShaderInstrumentationCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInstrumentationCreateInfoARM.html)
+/// Struct [`VkShaderInstrumentationCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInstrumentationCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -78950,7 +78950,7 @@ unsafe impl Extendable for ShaderInstrumentationCreateInfoARM {
     const STRUCTURE_TYPE: StructureType = StructureType::SHADER_INSTRUMENTATION_CREATE_INFO_ARM;
 }
 
-/// [`VkShaderInstrumentationMetricDescriptionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInstrumentationMetricDescriptionARM.html)
+/// Struct [`VkShaderInstrumentationMetricDescriptionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInstrumentationMetricDescriptionARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79001,7 +79001,7 @@ unsafe impl Extendable for ShaderInstrumentationMetricDescriptionARM {
         StructureType::SHADER_INSTRUMENTATION_METRIC_DESCRIPTION_ARM;
 }
 
-/// [`VkShaderInstrumentationMetricDataHeaderARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInstrumentationMetricDataHeaderARM.html)
+/// Struct [`VkShaderInstrumentationMetricDataHeaderARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInstrumentationMetricDataHeaderARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79044,7 +79044,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceVertexAttributeRobustnessFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeRobustnessFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceVertexAttributeRobustnessFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAttributeRobustnessFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79099,7 +79099,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVertexAttributeRobustnessFeaturesEXT {}
 
-/// [`VkPhysicalDeviceFormatPackFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFormatPackFeaturesARM.html)
+/// Struct [`VkPhysicalDeviceFormatPackFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFormatPackFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79149,7 +79149,7 @@ unsafe impl Extendable for PhysicalDeviceFormatPackFeaturesARM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceFormatPackFeaturesARM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFormatPackFeaturesARM {}
 
-/// [`VkPhysicalDeviceFragmentDensityMapLayeredFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapLayeredFeaturesVALVE.html)
+/// Struct [`VkPhysicalDeviceFragmentDensityMapLayeredFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapLayeredFeaturesVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79203,7 +79203,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceFragmentDensityMapLayeredFeaturesVALVE {}
 
-/// [`VkPhysicalDeviceFragmentDensityMapLayeredPropertiesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapLayeredPropertiesVALVE.html)
+/// Struct [`VkPhysicalDeviceFragmentDensityMapLayeredPropertiesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceFragmentDensityMapLayeredPropertiesVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79257,7 +79257,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkPipelineFragmentDensityMapLayeredCreateInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineFragmentDensityMapLayeredCreateInfoVALVE.html)
+/// Struct [`VkPipelineFragmentDensityMapLayeredCreateInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineFragmentDensityMapLayeredCreateInfoVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79309,7 +79309,7 @@ unsafe impl Extends<GraphicsPipelineCreateInfo>
 {
 }
 
-/// [`VkSetPresentConfigNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSetPresentConfigNV.html)
+/// Struct [`VkSetPresentConfigNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSetPresentConfigNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79360,7 +79360,7 @@ unsafe impl Extendable for SetPresentConfigNV {
 }
 unsafe impl Extends<PresentInfoKHR> for SetPresentConfigNV {}
 
-/// [`VkPhysicalDevicePresentMeteringFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentMeteringFeaturesNV.html)
+/// Struct [`VkPhysicalDevicePresentMeteringFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePresentMeteringFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79411,7 +79411,7 @@ unsafe impl Extendable for PhysicalDevicePresentMeteringFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePresentMeteringFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePresentMeteringFeaturesNV {}
 
-/// [`VkPhysicalDeviceMultisampledRenderToSwapchainFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultisampledRenderToSwapchainFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceMultisampledRenderToSwapchainFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultisampledRenderToSwapchainFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79465,7 +79465,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMultisampledRenderToSwapchainFeaturesEXT {}
 
-/// [`VkSwapchainFlagsSurfaceCapabilitiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainFlagsSurfaceCapabilitiesEXT.html)
+/// Struct [`VkSwapchainFlagsSurfaceCapabilitiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainFlagsSurfaceCapabilitiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79516,7 +79516,7 @@ unsafe impl Extendable for SwapchainFlagsSurfaceCapabilitiesEXT {
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for SwapchainFlagsSurfaceCapabilitiesEXT {}
 
-/// [`VkPhysicalDeviceZeroInitializeDeviceMemoryFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceZeroInitializeDeviceMemoryFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceZeroInitializeDeviceMemoryFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceZeroInitializeDeviceMemoryFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79570,7 +79570,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceZeroInitializeDeviceMemoryFeaturesEXT {}
 
-/// [`VkPhysicalDeviceShader64BitIndexingFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShader64BitIndexingFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShader64BitIndexingFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShader64BitIndexingFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79621,7 +79621,7 @@ unsafe impl Extendable for PhysicalDeviceShader64BitIndexingFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShader64BitIndexingFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShader64BitIndexingFeaturesEXT {}
 
-/// [`VkPhysicalDeviceCustomResolveFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCustomResolveFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceCustomResolveFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCustomResolveFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79672,7 +79672,7 @@ unsafe impl Extendable for PhysicalDeviceCustomResolveFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCustomResolveFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCustomResolveFeaturesEXT {}
 
-/// [`VkBeginCustomResolveInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBeginCustomResolveInfoEXT.html)
+/// Struct [`VkBeginCustomResolveInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBeginCustomResolveInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79712,7 +79712,7 @@ unsafe impl Extendable for BeginCustomResolveInfoEXT {
     const STRUCTURE_TYPE: StructureType = StructureType::BEGIN_CUSTOM_RESOLVE_INFO_EXT;
 }
 
-/// [`VkCustomResolveCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCustomResolveCreateInfoEXT.html)
+/// Struct [`VkCustomResolveCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCustomResolveCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79780,7 +79780,7 @@ unsafe impl Extends<GraphicsPipelineCreateInfo> for CustomResolveCreateInfoEXT {
 unsafe impl Extends<CommandBufferInheritanceInfo> for CustomResolveCreateInfoEXT {}
 unsafe impl Extends<ShaderCreateInfoEXT> for CustomResolveCreateInfoEXT {}
 
-/// [`VkPipelineCacheHeaderVersionDataGraphQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCacheHeaderVersionDataGraphQCOM.html)
+/// Struct [`VkPipelineCacheHeaderVersionDataGraphQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCacheHeaderVersionDataGraphQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79827,7 +79827,7 @@ where
     }
 }
 
-/// [`VkDataGraphPipelineBuiltinModelCreateInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineBuiltinModelCreateInfoQCOM.html)
+/// Struct [`VkDataGraphPipelineBuiltinModelCreateInfoQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineBuiltinModelCreateInfoQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79879,7 +79879,7 @@ unsafe impl Extends<DataGraphPipelineCreateInfoARM>
 {
 }
 
-/// [`VkPhysicalDeviceDataGraphModelFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphModelFeaturesQCOM.html)
+/// Struct [`VkPhysicalDeviceDataGraphModelFeaturesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphModelFeaturesQCOM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79930,7 +79930,7 @@ unsafe impl Extendable for PhysicalDeviceDataGraphModelFeaturesQCOM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDataGraphModelFeaturesQCOM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDataGraphModelFeaturesQCOM {}
 
-/// [`VkPhysicalDeviceDataGraphOpticalFlowFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphOpticalFlowFeaturesARM.html)
+/// Struct [`VkPhysicalDeviceDataGraphOpticalFlowFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphOpticalFlowFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -79981,7 +79981,7 @@ unsafe impl Extendable for PhysicalDeviceDataGraphOpticalFlowFeaturesARM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceDataGraphOpticalFlowFeaturesARM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceDataGraphOpticalFlowFeaturesARM {}
 
-/// [`VkQueueFamilyDataGraphOpticalFlowPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyDataGraphOpticalFlowPropertiesARM.html)
+/// Struct [`VkQueueFamilyDataGraphOpticalFlowPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFamilyDataGraphOpticalFlowPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80052,7 +80052,7 @@ unsafe impl Extendable for QueueFamilyDataGraphOpticalFlowPropertiesARM {
         StructureType::QUEUE_FAMILY_DATA_GRAPH_OPTICAL_FLOW_PROPERTIES_ARM;
 }
 
-/// [`VkDataGraphPipelineOpticalFlowCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineOpticalFlowCreateInfoARM.html)
+/// Struct [`VkDataGraphPipelineOpticalFlowCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineOpticalFlowCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80132,7 +80132,7 @@ unsafe impl Extendable for DataGraphPipelineOpticalFlowCreateInfoARM {
 }
 unsafe impl Extends<DataGraphPipelineCreateInfoARM> for DataGraphPipelineOpticalFlowCreateInfoARM {}
 
-/// [`VkDataGraphOpticalFlowImageFormatPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowImageFormatPropertiesARM.html)
+/// Struct [`VkDataGraphOpticalFlowImageFormatPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowImageFormatPropertiesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80178,7 +80178,7 @@ unsafe impl Extendable for DataGraphOpticalFlowImageFormatPropertiesARM {
         StructureType::DATA_GRAPH_OPTICAL_FLOW_IMAGE_FORMAT_PROPERTIES_ARM;
 }
 
-/// [`VkDataGraphOpticalFlowImageFormatInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowImageFormatInfoARM.html)
+/// Struct [`VkDataGraphOpticalFlowImageFormatInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowImageFormatInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80227,7 +80227,7 @@ unsafe impl Extendable for DataGraphOpticalFlowImageFormatInfoARM {
 unsafe impl Extends<PhysicalDeviceImageFormatInfo2> for DataGraphOpticalFlowImageFormatInfoARM {}
 unsafe impl Extends<ImageCreateInfo> for DataGraphOpticalFlowImageFormatInfoARM {}
 
-/// [`VkDataGraphPipelineOpticalFlowDispatchInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineOpticalFlowDispatchInfoARM.html)
+/// Struct [`VkDataGraphPipelineOpticalFlowDispatchInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineOpticalFlowDispatchInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80285,7 +80285,7 @@ unsafe impl Extends<DataGraphPipelineDispatchInfoARM>
 {
 }
 
-/// [`VkDataGraphPipelineResourceInfoImageLayoutARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineResourceInfoImageLayoutARM.html)
+/// Struct [`VkDataGraphPipelineResourceInfoImageLayoutARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineResourceInfoImageLayoutARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80335,7 +80335,7 @@ unsafe impl Extends<DataGraphPipelineResourceInfoARM>
 {
 }
 
-/// [`VkDataGraphPipelineSingleNodeConnectionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSingleNodeConnectionARM.html)
+/// Struct [`VkDataGraphPipelineSingleNodeConnectionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSingleNodeConnectionARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80388,7 +80388,7 @@ unsafe impl Extendable for DataGraphPipelineSingleNodeConnectionARM {
         StructureType::DATA_GRAPH_PIPELINE_SINGLE_NODE_CONNECTION_ARM;
 }
 
-/// [`VkDataGraphPipelineSingleNodeCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSingleNodeCreateInfoARM.html)
+/// Struct [`VkDataGraphPipelineSingleNodeCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSingleNodeCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80445,7 +80445,7 @@ unsafe impl Extendable for DataGraphPipelineSingleNodeCreateInfoARM {
 }
 unsafe impl Extends<DataGraphPipelineCreateInfoARM> for DataGraphPipelineSingleNodeCreateInfoARM {}
 
-/// [`VkPhysicalDeviceShaderLongVectorFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderLongVectorFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderLongVectorFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderLongVectorFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80496,7 +80496,7 @@ unsafe impl Extendable for PhysicalDeviceShaderLongVectorFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceShaderLongVectorFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderLongVectorFeaturesEXT {}
 
-/// [`VkPhysicalDeviceShaderLongVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderLongVectorPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderLongVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderLongVectorPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80547,7 +80547,7 @@ unsafe impl Extendable for PhysicalDeviceShaderLongVectorPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceShaderLongVectorPropertiesEXT {}
 
-/// [`VkPhysicalDevicePipelineCacheIncrementalModeFeaturesSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineCacheIncrementalModeFeaturesSEC.html)
+/// Struct [`VkPhysicalDevicePipelineCacheIncrementalModeFeaturesSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePipelineCacheIncrementalModeFeaturesSEC.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80601,7 +80601,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePipelineCacheIncrementalModeFeaturesSEC {}
 
-/// [`VkPhysicalDeviceShaderUniformBufferUnsizedArrayFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderUniformBufferUnsizedArrayFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderUniformBufferUnsizedArrayFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderUniformBufferUnsizedArrayFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80655,7 +80655,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderUniformBufferUnsizedArrayFeaturesEXT {}
 
-/// [`VkComputeOccupancyPriorityParametersNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComputeOccupancyPriorityParametersNV.html)
+/// Struct [`VkComputeOccupancyPriorityParametersNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkComputeOccupancyPriorityParametersNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80703,7 +80703,7 @@ unsafe impl Extendable for ComputeOccupancyPriorityParametersNV {
     const STRUCTURE_TYPE: StructureType = StructureType::COMPUTE_OCCUPANCY_PRIORITY_PARAMETERS_NV;
 }
 
-/// [`VkPhysicalDeviceComputeOccupancyPriorityFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceComputeOccupancyPriorityFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceComputeOccupancyPriorityFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceComputeOccupancyPriorityFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80754,7 +80754,7 @@ unsafe impl Extendable for PhysicalDeviceComputeOccupancyPriorityFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceComputeOccupancyPriorityFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceComputeOccupancyPriorityFeaturesNV {}
 
-/// [`VkPhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX.html)
+/// Struct [`VkPhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMultiLevelAccelerationStructureFeaturesAMDX.html)
 ///
 /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
 ///
@@ -80813,7 +80813,7 @@ unsafe impl Extends<DeviceCreateInfo>
 {
 }
 
-/// [`VkCooperativeMatrixProperties2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeMatrixProperties2EXT.html)
+/// Struct [`VkCooperativeMatrixProperties2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeMatrixProperties2EXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80879,7 +80879,7 @@ unsafe impl Extendable for CooperativeMatrixProperties2EXT {
     const STRUCTURE_TYPE: StructureType = StructureType::COOPERATIVE_MATRIX_PROPERTIES_2_EXT;
 }
 
-/// [`VkPhysicalDeviceCooperativeMatrixInfo2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixInfo2EXT.html)
+/// Struct [`VkPhysicalDeviceCooperativeMatrixInfo2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixInfo2EXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -80939,7 +80939,7 @@ unsafe impl Extendable for PhysicalDeviceCooperativeMatrixInfo2EXT {
         StructureType::PHYSICAL_DEVICE_COOPERATIVE_MATRIX_INFO_2_EXT;
 }
 
-/// [`VkPhysicalDeviceCooperativeMatrixMaintenance1FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixMaintenance1FeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceCooperativeMatrixMaintenance1FeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixMaintenance1FeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81006,7 +81006,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeMatrixMaintenance1FeaturesEXT {}
 
-/// [`VkPhysicalDeviceShaderSubgroupPartitionedFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSubgroupPartitionedFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderSubgroupPartitionedFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderSubgroupPartitionedFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81060,7 +81060,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderSubgroupPartitionedFeaturesEXT {}
 
-/// [`VkUbmSurfaceCreateInfoSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkUbmSurfaceCreateInfoSEC.html)
+/// Struct [`VkUbmSurfaceCreateInfoSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkUbmSurfaceCreateInfoSEC.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81114,7 +81114,7 @@ unsafe impl Extendable for UbmSurfaceCreateInfoSEC {
     const STRUCTURE_TYPE: StructureType = StructureType::UBM_SURFACE_CREATE_INFO_SEC;
 }
 
-/// [`VkPhysicalDeviceCooperativeMatrixLayoutsFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixLayoutsFeaturesARM.html)
+/// Struct [`VkPhysicalDeviceCooperativeMatrixLayoutsFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixLayoutsFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81165,7 +81165,7 @@ unsafe impl Extendable for PhysicalDeviceCooperativeMatrixLayoutsFeaturesARM {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCooperativeMatrixLayoutsFeaturesARM {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeMatrixLayoutsFeaturesARM {}
 
-/// [`VkPhysicalDeviceShaderOCPMicroscalingTypesFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderOCPMicroscalingTypesFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderOCPMicroscalingTypesFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderOCPMicroscalingTypesFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81228,7 +81228,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderOCPMicroscalingTypesFeaturesEXT {}
 
-/// [`VkPhysicalDeviceShaderMixedFloatDotProductFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderMixedFloatDotProductFeaturesVALVE.html)
+/// Struct [`VkPhysicalDeviceShaderMixedFloatDotProductFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderMixedFloatDotProductFeaturesVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81295,7 +81295,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderMixedFloatDotProductFeaturesVALVE {}
 
-/// [`VkThrottleHintSubmitInfoSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkThrottleHintSubmitInfoSEC.html)
+/// Struct [`VkThrottleHintSubmitInfoSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkThrottleHintSubmitInfoSEC.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81343,7 +81343,7 @@ unsafe impl Extendable for ThrottleHintSubmitInfoSEC {
 }
 unsafe impl Extends<SubmitInfo> for ThrottleHintSubmitInfoSEC {}
 
-/// [`VkPhysicalDeviceThrottleHintFeaturesSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceThrottleHintFeaturesSEC.html)
+/// Struct [`VkPhysicalDeviceThrottleHintFeaturesSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceThrottleHintFeaturesSEC.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81393,7 +81393,7 @@ unsafe impl Extendable for PhysicalDeviceThrottleHintFeaturesSEC {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceThrottleHintFeaturesSEC {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceThrottleHintFeaturesSEC {}
 
-/// [`VkPhysicalDeviceDataGraphNeuralAcceleratorStatisticsFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphNeuralAcceleratorStatisticsFeaturesARM.html)
+/// Struct [`VkPhysicalDeviceDataGraphNeuralAcceleratorStatisticsFeaturesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceDataGraphNeuralAcceleratorStatisticsFeaturesARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81452,7 +81452,7 @@ unsafe impl Extends<DeviceCreateInfo>
 {
 }
 
-/// [`VkDataGraphPipelineNeuralStatisticsCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineNeuralStatisticsCreateInfoARM.html)
+/// Struct [`VkDataGraphPipelineNeuralStatisticsCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineNeuralStatisticsCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81504,7 +81504,7 @@ unsafe impl Extends<DataGraphPipelineCreateInfoARM>
 {
 }
 
-/// [`VkDataGraphPipelineSessionNeuralStatisticsCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionNeuralStatisticsCreateInfoARM.html)
+/// Struct [`VkDataGraphPipelineSessionNeuralStatisticsCreateInfoARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionNeuralStatisticsCreateInfoARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81554,7 +81554,7 @@ unsafe impl Extends<DataGraphPipelineSessionCreateInfoARM>
 {
 }
 
-/// [`VkPhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81608,7 +81608,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceExternalSemaphoreDrmSyncobjFeaturesEXT {}
 
-/// [`VkPhysicalDevicePrimitiveRestartIndexFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrimitiveRestartIndexFeaturesEXT.html)
+/// Struct [`VkPhysicalDevicePrimitiveRestartIndexFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrimitiveRestartIndexFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81659,7 +81659,7 @@ unsafe impl Extendable for PhysicalDevicePrimitiveRestartIndexFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePrimitiveRestartIndexFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePrimitiveRestartIndexFeaturesEXT {}
 
-/// [`VkPhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVertexAddressBindingUnrestrictedFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81716,7 +81716,7 @@ unsafe impl Extends<DeviceCreateInfo>
 {
 }
 
-/// [`VkPhysicalDeviceImageTilingControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageTilingControlFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceImageTilingControlFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceImageTilingControlFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81767,7 +81767,7 @@ unsafe impl Extendable for PhysicalDeviceImageTilingControlFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceImageTilingControlFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceImageTilingControlFeaturesEXT {}
 
-/// [`VkImageTilingControlCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageTilingControlCreateInfoEXT.html)
+/// Struct [`VkImageTilingControlCreateInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageTilingControlCreateInfoEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81815,7 +81815,7 @@ unsafe impl Extendable for ImageTilingControlCreateInfoEXT {
 }
 unsafe impl Extends<ImageCreateInfo> for ImageTilingControlCreateInfoEXT {}
 
-/// [`VkPhysicalDeviceCooperativeMatrixDecodeVectorFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixDecodeVectorFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceCooperativeMatrixDecodeVectorFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeMatrixDecodeVectorFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81869,7 +81869,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeMatrixDecodeVectorFeaturesNV {}
 
-/// [`VkPhysicalDeviceCooperativeVectorFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceCooperativeVectorFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceCooperativeVectorFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81927,7 +81927,7 @@ unsafe impl Extendable for PhysicalDeviceCooperativeVectorFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceCooperativeVectorFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceCooperativeVectorFeaturesEXT {}
 
-/// [`VkPhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -81983,7 +81983,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceShaderEarlyAndLateFragmentTestsFeaturesEXT {}
 
-/// [`VkPhysicalDevicePrivateDataBaseHandleFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrivateDataBaseHandleFeaturesNV.html)
+/// Struct [`VkPhysicalDevicePrivateDataBaseHandleFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDevicePrivateDataBaseHandleFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82034,7 +82034,7 @@ unsafe impl Extendable for PhysicalDevicePrivateDataBaseHandleFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDevicePrivateDataBaseHandleFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDevicePrivateDataBaseHandleFeaturesNV {}
 
-/// [`VkPhysicalDeviceInfoPropertiesINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInfoPropertiesINTEL.html)
+/// Struct [`VkPhysicalDeviceInfoPropertiesINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceInfoPropertiesINTEL.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82090,7 +82090,7 @@ unsafe impl Extendable for PhysicalDeviceInfoPropertiesINTEL {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceInfoPropertiesINTEL {}
 
-/// [`VkPhysicalDeviceBufferDeviceAddressAllocationAlignmentFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferDeviceAddressAllocationAlignmentFeaturesVALVE.html)
+/// Struct [`VkPhysicalDeviceBufferDeviceAddressAllocationAlignmentFeaturesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferDeviceAddressAllocationAlignmentFeaturesVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82148,7 +82148,7 @@ unsafe impl Extends<DeviceCreateInfo>
 {
 }
 
-/// [`VkPhysicalDeviceBufferDeviceAddressAllocationAlignmentPropertiesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferDeviceAddressAllocationAlignmentPropertiesVALVE.html)
+/// Struct [`VkPhysicalDeviceBufferDeviceAddressAllocationAlignmentPropertiesVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceBufferDeviceAddressAllocationAlignmentPropertiesVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82201,7 +82201,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkBufferDeviceAddressAlignmentAllocateInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferDeviceAddressAlignmentAllocateInfoVALVE.html)
+/// Struct [`VkBufferDeviceAddressAlignmentAllocateInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferDeviceAddressAlignmentAllocateInfoVALVE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82252,7 +82252,7 @@ unsafe impl Extendable for BufferDeviceAddressAlignmentAllocateInfoVALVE {
 unsafe impl Extends<BufferCreateInfo> for BufferDeviceAddressAlignmentAllocateInfoVALVE {}
 unsafe impl Extends<MemoryAllocateInfo> for BufferDeviceAddressAlignmentAllocateInfoVALVE {}
 
-/// [`VkPhysicalDeviceYcbcrImageMipmapsFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceYcbcrImageMipmapsFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceYcbcrImageMipmapsFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceYcbcrImageMipmapsFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82303,7 +82303,7 @@ unsafe impl Extendable for PhysicalDeviceYcbcrImageMipmapsFeaturesNV {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceYcbcrImageMipmapsFeaturesNV {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceYcbcrImageMipmapsFeaturesNV {}
 
-/// [`VkYcbcrImageMipmapsImageFormatPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkYcbcrImageMipmapsImageFormatPropertiesNV.html)
+/// Struct [`VkYcbcrImageMipmapsImageFormatPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkYcbcrImageMipmapsImageFormatPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82360,7 +82360,7 @@ unsafe impl Extendable for YcbcrImageMipmapsImageFormatPropertiesNV {
 }
 unsafe impl Extends<ImageFormatProperties2> for YcbcrImageMipmapsImageFormatPropertiesNV {}
 
-/// [`VkPhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82414,7 +82414,7 @@ unsafe impl Extends<PhysicalDeviceFeatures2>
 }
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV {}
 
-/// [`VkVideoEncodeDownsampledPicturesCapabilitiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesCapabilitiesNV.html)
+/// Struct [`VkVideoEncodeDownsampledPicturesCapabilitiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesCapabilitiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82488,7 +82488,7 @@ unsafe impl Extendable for VideoEncodeDownsampledPicturesCapabilitiesNV {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeDownsampledPicturesCapabilitiesNV {}
 
-/// [`VkVideoEncodeQualityLevelDownsampledPicturesPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQualityLevelDownsampledPicturesPropertiesNV.html)
+/// Struct [`VkVideoEncodeQualityLevelDownsampledPicturesPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeQualityLevelDownsampledPicturesPropertiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82552,7 +82552,7 @@ unsafe impl Extends<VideoEncodeQualityLevelPropertiesKHR>
 {
 }
 
-/// [`VkVideoEncodeDownsampledPicturesInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesInfoNV.html)
+/// Struct [`VkVideoEncodeDownsampledPicturesInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82621,7 +82621,7 @@ unsafe impl Extendable for VideoEncodeDownsampledPicturesInfoNV {
 }
 unsafe impl Extends<VideoEncodeInfoKHR> for VideoEncodeDownsampledPicturesInfoNV {}
 
-/// [`VkVideoEncodeDownsampledPicturesSessionCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesSessionCreateInfoNV.html)
+/// Struct [`VkVideoEncodeDownsampledPicturesSessionCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesSessionCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82673,7 +82673,7 @@ unsafe impl Extends<VideoSessionCreateInfoKHR>
 {
 }
 
-/// [`VkVideoEncodeDownsampledPictureImageCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPictureImageCreateInfoNV.html)
+/// Struct [`VkVideoEncodeDownsampledPictureImageCreateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPictureImageCreateInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82727,7 +82727,7 @@ unsafe impl Extends<PhysicalDeviceImageFormatInfo2>
 {
 }
 
-/// [`VkPhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV.html)
+/// Struct [`VkPhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82785,7 +82785,7 @@ unsafe impl Extends<DeviceCreateInfo>
 {
 }
 
-/// [`VkVideoEncodeRateLimitedQuantizationMapCapabilitiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateLimitedQuantizationMapCapabilitiesNV.html)
+/// Struct [`VkVideoEncodeRateLimitedQuantizationMapCapabilitiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateLimitedQuantizationMapCapabilitiesNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82837,7 +82837,7 @@ unsafe impl Extendable for VideoEncodeRateLimitedQuantizationMapCapabilitiesNV {
 }
 unsafe impl Extends<VideoCapabilitiesKHR> for VideoEncodeRateLimitedQuantizationMapCapabilitiesNV {}
 
-/// [`VkVideoEncodeRateLimitedQuantizationMapInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateLimitedQuantizationMapInfoNV.html)
+/// Struct [`VkVideoEncodeRateLimitedQuantizationMapInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateLimitedQuantizationMapInfoNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82886,7 +82886,7 @@ unsafe impl Extendable for VideoEncodeRateLimitedQuantizationMapInfoNV {
 }
 unsafe impl Extends<VideoEncodeInfoKHR> for VideoEncodeRateLimitedQuantizationMapInfoNV {}
 
-/// [`VkPhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE.html)
+/// Struct [`VkPhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82937,7 +82937,7 @@ unsafe impl Extendable for PhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE {}
 
-/// [`VkHdrSmpteSt209450GOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHdrSmpteSt209450GOOGLE.html)
+/// Struct [`VkHdrSmpteSt209450GOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHdrSmpteSt209450GOOGLE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -82992,7 +82992,7 @@ unsafe impl Extendable for HdrSmpteSt209450GOOGLE {
 }
 unsafe impl Extends<HdrMetadataEXT> for HdrSmpteSt209450GOOGLE {}
 
-/// [`VkSurfaceCapabilitiesHdrSmpteSt209450GOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesHdrSmpteSt209450GOOGLE.html)
+/// Struct [`VkSurfaceCapabilitiesHdrSmpteSt209450GOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCapabilitiesHdrSmpteSt209450GOOGLE.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83043,7 +83043,7 @@ unsafe impl Extendable for SurfaceCapabilitiesHdrSmpteSt209450GOOGLE {
 }
 unsafe impl Extends<SurfaceCapabilities2KHR> for SurfaceCapabilitiesHdrSmpteSt209450GOOGLE {}
 
-/// [`VkAccelerationStructureBuildRangeInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureBuildRangeInfoKHR.html)
+/// Struct [`VkAccelerationStructureBuildRangeInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureBuildRangeInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83085,7 +83085,7 @@ where
     }
 }
 
-/// [`VkAccelerationStructureGeometryTrianglesDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryTrianglesDataKHR.html)
+/// Struct [`VkAccelerationStructureGeometryTrianglesDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryTrianglesDataKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83158,7 +83158,7 @@ unsafe impl Extendable for AccelerationStructureGeometryTrianglesDataKHR {
         StructureType::ACCELERATION_STRUCTURE_GEOMETRY_TRIANGLES_DATA_KHR;
 }
 
-/// [`VkAccelerationStructureGeometryAabbsDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryAabbsDataKHR.html)
+/// Struct [`VkAccelerationStructureGeometryAabbsDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryAabbsDataKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83208,7 +83208,7 @@ unsafe impl Extendable for AccelerationStructureGeometryAabbsDataKHR {
         StructureType::ACCELERATION_STRUCTURE_GEOMETRY_AABBS_DATA_KHR;
 }
 
-/// [`VkAccelerationStructureGeometryInstancesDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryInstancesDataKHR.html)
+/// Struct [`VkAccelerationStructureGeometryInstancesDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryInstancesDataKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83258,7 +83258,7 @@ unsafe impl Extendable for AccelerationStructureGeometryInstancesDataKHR {
         StructureType::ACCELERATION_STRUCTURE_GEOMETRY_INSTANCES_DATA_KHR;
 }
 
-/// [`VkAccelerationStructureGeometryDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryDataKHR.html)
+/// Struct [`VkAccelerationStructureGeometryDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryDataKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83289,7 +83289,7 @@ impl Default for AccelerationStructureGeometryDataKHR {
     }
 }
 
-/// [`VkAccelerationStructureGeometryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryKHR.html)
+/// Struct [`VkAccelerationStructureGeometryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureGeometryKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83348,7 +83348,7 @@ unsafe impl Extendable for AccelerationStructureGeometryKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::ACCELERATION_STRUCTURE_GEOMETRY_KHR;
 }
 
-/// [`VkAccelerationStructureBuildGeometryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureBuildGeometryInfoKHR.html)
+/// Struct [`VkAccelerationStructureBuildGeometryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureBuildGeometryInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83431,7 +83431,7 @@ unsafe impl Extendable for AccelerationStructureBuildGeometryInfoKHR {
         StructureType::ACCELERATION_STRUCTURE_BUILD_GEOMETRY_INFO_KHR;
 }
 
-/// [`VkAccelerationStructureCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCreateInfoKHR.html)
+/// Struct [`VkAccelerationStructureCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83500,7 +83500,7 @@ unsafe impl Extendable for AccelerationStructureCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::ACCELERATION_STRUCTURE_CREATE_INFO_KHR;
 }
 
-/// [`VkWriteDescriptorSetAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSetAccelerationStructureKHR.html)
+/// Struct [`VkWriteDescriptorSetAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWriteDescriptorSetAccelerationStructureKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83553,7 +83553,7 @@ unsafe impl Extendable for WriteDescriptorSetAccelerationStructureKHR {
 }
 unsafe impl Extends<WriteDescriptorSet> for WriteDescriptorSetAccelerationStructureKHR {}
 
-/// [`VkPhysicalDeviceAccelerationStructureFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAccelerationStructureFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceAccelerationStructureFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAccelerationStructureFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83620,7 +83620,7 @@ unsafe impl Extendable for PhysicalDeviceAccelerationStructureFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceAccelerationStructureFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceAccelerationStructureFeaturesKHR {}
 
-/// [`VkPhysicalDeviceAccelerationStructurePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAccelerationStructurePropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceAccelerationStructurePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceAccelerationStructurePropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83701,7 +83701,7 @@ unsafe impl Extends<PhysicalDeviceProperties2>
 {
 }
 
-/// [`VkAccelerationStructureDeviceAddressInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureDeviceAddressInfoKHR.html)
+/// Struct [`VkAccelerationStructureDeviceAddressInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureDeviceAddressInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83747,7 +83747,7 @@ unsafe impl Extendable for AccelerationStructureDeviceAddressInfoKHR {
         StructureType::ACCELERATION_STRUCTURE_DEVICE_ADDRESS_INFO_KHR;
 }
 
-/// [`VkAccelerationStructureVersionInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureVersionInfoKHR.html)
+/// Struct [`VkAccelerationStructureVersionInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureVersionInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83792,7 +83792,7 @@ unsafe impl Extendable for AccelerationStructureVersionInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::ACCELERATION_STRUCTURE_VERSION_INFO_KHR;
 }
 
-/// [`VkCopyAccelerationStructureToMemoryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyAccelerationStructureToMemoryInfoKHR.html)
+/// Struct [`VkCopyAccelerationStructureToMemoryInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyAccelerationStructureToMemoryInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83846,7 +83846,7 @@ unsafe impl Extendable for CopyAccelerationStructureToMemoryInfoKHR {
         StructureType::COPY_ACCELERATION_STRUCTURE_TO_MEMORY_INFO_KHR;
 }
 
-/// [`VkCopyMemoryToAccelerationStructureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToAccelerationStructureInfoKHR.html)
+/// Struct [`VkCopyMemoryToAccelerationStructureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyMemoryToAccelerationStructureInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83900,7 +83900,7 @@ unsafe impl Extendable for CopyMemoryToAccelerationStructureInfoKHR {
         StructureType::COPY_MEMORY_TO_ACCELERATION_STRUCTURE_INFO_KHR;
 }
 
-/// [`VkCopyAccelerationStructureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyAccelerationStructureInfoKHR.html)
+/// Struct [`VkCopyAccelerationStructureInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCopyAccelerationStructureInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -83952,7 +83952,7 @@ unsafe impl Extendable for CopyAccelerationStructureInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::COPY_ACCELERATION_STRUCTURE_INFO_KHR;
 }
 
-/// [`VkRayTracingShaderGroupCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingShaderGroupCreateInfoKHR.html)
+/// Struct [`VkRayTracingShaderGroupCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingShaderGroupCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -84017,7 +84017,7 @@ unsafe impl Extendable for RayTracingShaderGroupCreateInfoKHR {
     const STRUCTURE_TYPE: StructureType = StructureType::RAY_TRACING_SHADER_GROUP_CREATE_INFO_KHR;
 }
 
-/// [`VkRayTracingPipelineInterfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingPipelineInterfaceCreateInfoKHR.html)
+/// Struct [`VkRayTracingPipelineInterfaceCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingPipelineInterfaceCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -84066,7 +84066,7 @@ unsafe impl Extendable for RayTracingPipelineInterfaceCreateInfoKHR {
         StructureType::RAY_TRACING_PIPELINE_INTERFACE_CREATE_INFO_KHR;
 }
 
-/// [`VkRayTracingPipelineCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingPipelineCreateInfoKHR.html)
+/// Struct [`VkRayTracingPipelineCreateInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRayTracingPipelineCreateInfoKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -84171,7 +84171,7 @@ unsafe impl Extendable for RayTracingPipelineCreateInfoKHR {
 }
 unsafe impl Extends<PipelineCreateInfoKHR> for RayTracingPipelineCreateInfoKHR {}
 
-/// [`VkPhysicalDeviceRayTracingPipelineFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingPipelineFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceRayTracingPipelineFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingPipelineFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -84237,7 +84237,7 @@ unsafe impl Extendable for PhysicalDeviceRayTracingPipelineFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceRayTracingPipelineFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayTracingPipelineFeaturesKHR {}
 
-/// [`VkPhysicalDeviceRayTracingPipelinePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingPipelinePropertiesKHR.html)
+/// Struct [`VkPhysicalDeviceRayTracingPipelinePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayTracingPipelinePropertiesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -84310,7 +84310,7 @@ unsafe impl Extendable for PhysicalDeviceRayTracingPipelinePropertiesKHR {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceRayTracingPipelinePropertiesKHR {}
 
-/// [`VkTraceRaysIndirectCommandKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTraceRaysIndirectCommandKHR.html)
+/// Struct [`VkTraceRaysIndirectCommandKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTraceRaysIndirectCommandKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -84347,7 +84347,7 @@ where
     }
 }
 
-/// [`VkPhysicalDeviceRayQueryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayQueryFeaturesKHR.html)
+/// Struct [`VkPhysicalDeviceRayQueryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceRayQueryFeaturesKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -84397,7 +84397,7 @@ unsafe impl Extendable for PhysicalDeviceRayQueryFeaturesKHR {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceRayQueryFeaturesKHR {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceRayQueryFeaturesKHR {}
 
-/// [`VkPhysicalDeviceMeshShaderFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMeshShaderFeaturesEXT.html)
+/// Struct [`VkPhysicalDeviceMeshShaderFeaturesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMeshShaderFeaturesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -84460,7 +84460,7 @@ unsafe impl Extendable for PhysicalDeviceMeshShaderFeaturesEXT {
 unsafe impl Extends<PhysicalDeviceFeatures2> for PhysicalDeviceMeshShaderFeaturesEXT {}
 unsafe impl Extends<DeviceCreateInfo> for PhysicalDeviceMeshShaderFeaturesEXT {}
 
-/// [`VkPhysicalDeviceMeshShaderPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMeshShaderPropertiesEXT.html)
+/// Struct [`VkPhysicalDeviceMeshShaderPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceMeshShaderPropertiesEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -84600,7 +84600,7 @@ unsafe impl Extendable for PhysicalDeviceMeshShaderPropertiesEXT {
 }
 unsafe impl Extends<PhysicalDeviceProperties2> for PhysicalDeviceMeshShaderPropertiesEXT {}
 
-/// [`VkDrawMeshTasksIndirectCommandEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawMeshTasksIndirectCommandEXT.html)
+/// Struct [`VkDrawMeshTasksIndirectCommandEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDrawMeshTasksIndirectCommandEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -84639,7 +84639,7 @@ where
     }
 }
 
-/// [`StdVideoH264SpsVuiFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH264SpsVuiFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH264SpsVuiFlags")]
 #[repr(C)]
@@ -84699,7 +84699,7 @@ where
     }
 }
 
-/// [`StdVideoH264HrdParameters`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH264HrdParameters`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH264HrdParameters")]
 #[repr(C)]
@@ -84758,7 +84758,7 @@ where
     }
 }
 
-/// [`StdVideoH264SequenceParameterSetVui`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH264SequenceParameterSetVui`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH264SequenceParameterSetVui")]
 #[repr(C)]
@@ -84836,7 +84836,7 @@ where
     }
 }
 
-/// [`StdVideoH264SpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH264SpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH264SpsFlags")]
 #[repr(C)]
@@ -84910,7 +84910,7 @@ where
     }
 }
 
-/// [`StdVideoH264ScalingLists`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH264ScalingLists`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH264ScalingLists")]
 #[repr(C)]
@@ -84949,7 +84949,7 @@ where
     }
 }
 
-/// [`StdVideoH264SequenceParameterSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH264SequenceParameterSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH264SequenceParameterSet")]
 #[repr(C)]
@@ -85061,7 +85061,7 @@ where
     }
 }
 
-/// [`StdVideoH264PpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH264PpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH264PpsFlags")]
 #[repr(C)]
@@ -85111,7 +85111,7 @@ where
     }
 }
 
-/// [`StdVideoH264PictureParameterSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH264PictureParameterSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH264PictureParameterSet")]
 #[repr(C)]
@@ -85175,7 +85175,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeH264PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeH264PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeH264PictureInfoFlags")]
 #[repr(C)]
@@ -85217,7 +85217,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeH264PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeH264PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeH264PictureInfo")]
 #[repr(C)]
@@ -85268,7 +85268,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeH264ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeH264ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeH264ReferenceInfoFlags")]
 #[repr(C)]
@@ -85304,7 +85304,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeH264ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeH264ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeH264ReferenceInfo")]
 #[repr(C)]
@@ -85342,7 +85342,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH264WeightTableFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH264WeightTableFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264WeightTableFlags")]
 #[repr(C)]
@@ -85378,7 +85378,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH264WeightTable`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH264WeightTable`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264WeightTable")]
 #[repr(C)]
@@ -85441,7 +85441,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH264SliceHeaderFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH264SliceHeaderFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264SliceHeaderFlags")]
 #[repr(C)]
@@ -85474,7 +85474,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH264PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH264PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264PictureInfoFlags")]
 #[repr(C)]
@@ -85516,7 +85516,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH264ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH264ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264ReferenceInfoFlags")]
 #[repr(C)]
@@ -85546,7 +85546,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH264ReferenceListsInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH264ReferenceListsInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264ReferenceListsInfoFlags")]
 #[repr(C)]
@@ -85579,7 +85579,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH264RefListModEntry`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH264RefListModEntry`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264RefListModEntry")]
 #[repr(C)]
@@ -85613,7 +85613,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH264RefPicMarkingEntry`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH264RefPicMarkingEntry`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264RefPicMarkingEntry")]
 #[repr(C)]
@@ -85653,7 +85653,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH264ReferenceListsInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH264ReferenceListsInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264ReferenceListsInfo")]
 #[repr(C)]
@@ -85716,7 +85716,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH264PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH264PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264PictureInfo")]
 #[repr(C)]
@@ -85777,7 +85777,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH264ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH264ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264ReferenceInfo")]
 #[repr(C)]
@@ -85827,7 +85827,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH264SliceHeader`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH264SliceHeader`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264SliceHeader")]
 #[repr(C)]
@@ -85889,7 +85889,7 @@ where
     }
 }
 
-/// [`StdVideoH265DecPicBufMgr`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265DecPicBufMgr`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265DecPicBufMgr")]
 #[repr(C)]
@@ -85923,7 +85923,7 @@ where
     }
 }
 
-/// [`StdVideoH265SubLayerHrdParameters`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265SubLayerHrdParameters`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265SubLayerHrdParameters")]
 #[repr(C)]
@@ -85962,7 +85962,7 @@ where
     }
 }
 
-/// [`StdVideoH265HrdFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265HrdFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265HrdFlags")]
 #[repr(C)]
@@ -86008,7 +86008,7 @@ where
     }
 }
 
-/// [`StdVideoH265HrdParameters`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265HrdParameters`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265HrdParameters")]
 #[repr(C)]
@@ -86084,7 +86084,7 @@ where
     }
 }
 
-/// [`StdVideoH265VpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265VpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265VpsFlags")]
 #[repr(C)]
@@ -86121,7 +86121,7 @@ where
     }
 }
 
-/// [`StdVideoH265ProfileTierLevelFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265ProfileTierLevelFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265ProfileTierLevelFlags")]
 #[repr(C)]
@@ -86160,7 +86160,7 @@ where
     }
 }
 
-/// [`StdVideoH265ProfileTierLevel`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265ProfileTierLevel`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265ProfileTierLevel")]
 #[repr(C)]
@@ -86195,7 +86195,7 @@ where
     }
 }
 
-/// [`StdVideoH265VideoParameterSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265VideoParameterSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265VideoParameterSet")]
 #[repr(C)]
@@ -86263,7 +86263,7 @@ where
     }
 }
 
-/// [`StdVideoH265ScalingLists`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265ScalingLists`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265ScalingLists")]
 #[repr(C)]
@@ -86309,7 +86309,7 @@ where
     }
 }
 
-/// [`StdVideoH265SpsVuiFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265SpsVuiFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265SpsVuiFlags")]
 #[repr(C)]
@@ -86388,7 +86388,7 @@ where
     }
 }
 
-/// [`StdVideoH265SequenceParameterSetVui`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265SequenceParameterSetVui`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265SequenceParameterSetVui")]
 #[repr(C)]
@@ -86496,7 +86496,7 @@ where
     }
 }
 
-/// [`StdVideoH265PredictorPaletteEntries`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265PredictorPaletteEntries`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265PredictorPaletteEntries")]
 #[repr(C)]
@@ -86525,7 +86525,7 @@ where
     }
 }
 
-/// [`StdVideoH265SpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265SpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265SpsFlags")]
 #[repr(C)]
@@ -86644,7 +86644,7 @@ where
     }
 }
 
-/// [`StdVideoH265ShortTermRefPicSetFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265ShortTermRefPicSetFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265ShortTermRefPicSetFlags")]
 #[repr(C)]
@@ -86674,7 +86674,7 @@ where
     }
 }
 
-/// [`StdVideoH265ShortTermRefPicSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265ShortTermRefPicSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265ShortTermRefPicSet")]
 #[repr(C)]
@@ -86743,7 +86743,7 @@ where
     }
 }
 
-/// [`StdVideoH265LongTermRefPicsSps`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265LongTermRefPicsSps`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265LongTermRefPicsSps")]
 #[repr(C)]
@@ -86773,7 +86773,7 @@ where
     }
 }
 
-/// [`StdVideoH265SequenceParameterSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265SequenceParameterSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265SequenceParameterSet")]
 #[repr(C)]
@@ -86938,7 +86938,7 @@ where
     }
 }
 
-/// [`StdVideoH265PpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265PpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265PpsFlags")]
 #[repr(C)]
@@ -87065,7 +87065,7 @@ where
     }
 }
 
-/// [`StdVideoH265PictureParameterSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoH265PictureParameterSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265PictureParameterSet")]
 #[repr(C)]
@@ -87209,7 +87209,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeH265PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeH265PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeH265PictureInfoFlags")]
 #[repr(C)]
@@ -87245,7 +87245,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeH265PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeH265PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeH265PictureInfo")]
 #[repr(C)]
@@ -87306,7 +87306,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeH265ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeH265ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeH265ReferenceInfoFlags")]
 #[repr(C)]
@@ -87336,7 +87336,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeH265ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeH265ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeH265ReferenceInfo")]
 #[repr(C)]
@@ -87366,7 +87366,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH265WeightTableFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH265WeightTableFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265WeightTableFlags")]
 #[repr(C)]
@@ -87402,7 +87402,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH265WeightTable`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH265WeightTable`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265WeightTable")]
 #[repr(C)]
@@ -87465,7 +87465,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH265SliceSegmentHeaderFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH265SliceSegmentHeaderFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265SliceSegmentHeaderFlags")]
 #[repr(C)]
@@ -87530,7 +87530,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH265SliceSegmentHeader`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH265SliceSegmentHeader`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265SliceSegmentHeader")]
 #[repr(C)]
@@ -87606,7 +87606,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH265ReferenceListsInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH265ReferenceListsInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265ReferenceListsInfoFlags")]
 #[repr(C)]
@@ -87639,7 +87639,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH265ReferenceListsInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH265ReferenceListsInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265ReferenceListsInfo")]
 #[repr(C)]
@@ -87685,7 +87685,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH265PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH265PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265PictureInfoFlags")]
 #[repr(C)]
@@ -87739,7 +87739,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH265LongTermRefPics`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH265LongTermRefPics`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265LongTermRefPics")]
 #[repr(C)]
@@ -87785,7 +87785,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH265PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH265PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265PictureInfo")]
 #[repr(C)]
@@ -87854,7 +87854,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH265ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH265ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265ReferenceInfoFlags")]
 #[repr(C)]
@@ -87887,7 +87887,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeH265ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeH265ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265ReferenceInfo")]
 #[repr(C)]
@@ -87926,7 +87926,7 @@ where
     }
 }
 
-/// [`StdVideoAV1ColorConfigFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1ColorConfigFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1ColorConfigFlags")]
 #[repr(C)]
@@ -87965,7 +87965,7 @@ where
     }
 }
 
-/// [`StdVideoAV1ColorConfig`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1ColorConfig`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1ColorConfig")]
 #[repr(C)]
@@ -88021,7 +88021,7 @@ where
     }
 }
 
-/// [`StdVideoAV1TimingInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1TimingInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1TimingInfoFlags")]
 #[repr(C)]
@@ -88051,7 +88051,7 @@ where
     }
 }
 
-/// [`StdVideoAV1TimingInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1TimingInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1TimingInfo")]
 #[repr(C)]
@@ -88088,7 +88088,7 @@ where
     }
 }
 
-/// [`StdVideoAV1LoopFilterFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1LoopFilterFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1LoopFilterFlags")]
 #[repr(C)]
@@ -88121,7 +88121,7 @@ where
     }
 }
 
-/// [`StdVideoAV1LoopFilter`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1LoopFilter`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1LoopFilter")]
 #[repr(C)]
@@ -88168,7 +88168,7 @@ where
     }
 }
 
-/// [`StdVideoAV1QuantizationFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1QuantizationFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1QuantizationFlags")]
 #[repr(C)]
@@ -88201,7 +88201,7 @@ where
     }
 }
 
-/// [`StdVideoAV1Quantization`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1Quantization`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1Quantization")]
 #[repr(C)]
@@ -88257,7 +88257,7 @@ where
     }
 }
 
-/// [`StdVideoAV1Segmentation`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1Segmentation`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1Segmentation")]
 #[repr(C)]
@@ -88288,7 +88288,7 @@ where
     }
 }
 
-/// [`StdVideoAV1TileInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1TileInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1TileInfoFlags")]
 #[repr(C)]
@@ -88318,7 +88318,7 @@ where
     }
 }
 
-/// [`StdVideoAV1TileInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1TileInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1TileInfo")]
 #[repr(C)]
@@ -88375,7 +88375,7 @@ where
     }
 }
 
-/// [`StdVideoAV1CDEF`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1CDEF`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1CDEF")]
 #[repr(C)]
@@ -88417,7 +88417,7 @@ where
     }
 }
 
-/// [`StdVideoAV1LoopRestoration`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1LoopRestoration`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1LoopRestoration")]
 #[repr(C)]
@@ -88448,7 +88448,7 @@ where
     }
 }
 
-/// [`StdVideoAV1GlobalMotion`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1GlobalMotion`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1GlobalMotion")]
 #[repr(C)]
@@ -88479,7 +88479,7 @@ where
     }
 }
 
-/// [`StdVideoAV1FilmGrainFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1FilmGrainFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1FilmGrainFlags")]
 #[repr(C)]
@@ -88518,7 +88518,7 @@ where
     }
 }
 
-/// [`StdVideoAV1FilmGrain`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1FilmGrain`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1FilmGrain")]
 #[repr(C)]
@@ -88620,7 +88620,7 @@ where
     }
 }
 
-/// [`StdVideoAV1SequenceHeaderFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1SequenceHeaderFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1SequenceHeaderFlags")]
 #[repr(C)]
@@ -88704,7 +88704,7 @@ where
     }
 }
 
-/// [`StdVideoAV1SequenceHeader`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoAV1SequenceHeader`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1SequenceHeader")]
 #[repr(C)]
@@ -88776,7 +88776,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeAV1PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeAV1PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeAV1PictureInfoFlags")]
 #[repr(C)]
@@ -88890,7 +88890,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeAV1PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeAV1PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeAV1PictureInfo")]
 #[repr(C)]
@@ -89003,7 +89003,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeAV1ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeAV1ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeAV1ReferenceInfoFlags")]
 #[repr(C)]
@@ -89036,7 +89036,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeAV1ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeAV1ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeAV1ReferenceInfo")]
 #[repr(C)]
@@ -89076,7 +89076,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeAV1DecoderModelInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeAV1DecoderModelInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeAV1DecoderModelInfo")]
 #[repr(C)]
@@ -89117,7 +89117,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeAV1ExtensionHeader`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeAV1ExtensionHeader`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeAV1ExtensionHeader")]
 #[repr(C)]
@@ -89146,7 +89146,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeAV1OperatingPointInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeAV1OperatingPointInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeAV1OperatingPointInfoFlags")]
 #[repr(C)]
@@ -89183,7 +89183,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeAV1OperatingPointInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeAV1OperatingPointInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeAV1OperatingPointInfo")]
 #[repr(C)]
@@ -89231,7 +89231,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeAV1PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeAV1PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeAV1PictureInfoFlags")]
 #[repr(C)]
@@ -89345,7 +89345,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeAV1PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeAV1PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeAV1PictureInfo")]
 #[repr(C)]
@@ -89472,7 +89472,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeAV1ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeAV1ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeAV1ReferenceInfoFlags")]
 #[repr(C)]
@@ -89505,7 +89505,7 @@ where
     }
 }
 
-/// [`StdVideoEncodeAV1ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoEncodeAV1ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeAV1ReferenceInfo")]
 #[repr(C)]
@@ -89552,7 +89552,7 @@ where
     }
 }
 
-/// [`StdVideoVP9ColorConfigFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoVP9ColorConfigFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoVP9ColorConfigFlags")]
 #[repr(C)]
@@ -89581,7 +89581,7 @@ where
     }
 }
 
-/// [`StdVideoVP9ColorConfig`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoVP9ColorConfig`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoVP9ColorConfig")]
 #[repr(C)]
@@ -89625,7 +89625,7 @@ where
     }
 }
 
-/// [`StdVideoVP9LoopFilterFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoVP9LoopFilterFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoVP9LoopFilterFlags")]
 #[repr(C)]
@@ -89658,7 +89658,7 @@ where
     }
 }
 
-/// [`StdVideoVP9LoopFilter`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoVP9LoopFilter`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoVP9LoopFilter")]
 #[repr(C)]
@@ -89705,7 +89705,7 @@ where
     }
 }
 
-/// [`StdVideoVP9SegmentationFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoVP9SegmentationFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoVP9SegmentationFlags")]
 #[repr(C)]
@@ -89744,7 +89744,7 @@ where
     }
 }
 
-/// [`StdVideoVP9Segmentation`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoVP9Segmentation`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoVP9Segmentation")]
 #[repr(C)]
@@ -89786,7 +89786,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeVP9PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeVP9PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeVP9PictureInfoFlags")]
 #[repr(C)]
@@ -89837,7 +89837,7 @@ where
     }
 }
 
-/// [`StdVideoDecodeVP9PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
+/// Struct [`StdVideoDecodeVP9PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeVP9PictureInfo")]
 #[repr(C)]

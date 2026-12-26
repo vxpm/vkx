@@ -15,14 +15,14 @@ use crate::handles::*;
 use crate::internal::*;
 use crate::structs::*;
 
-/// [`vkCreateInstance`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateInstance.html)
+/// Command function pointer [`vkCreateInstance`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateInstance.html)
 ///
 pub type FnCreateInstance = unsafe extern "C" fn(
     *const InstanceCreateInfo,
     *const AllocationCallbacks,
     *mut InstanceHandle,
 ) -> ResultCode;
-/// [`vkCreateInstance`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateInstance.html)
+/// Command [`vkCreateInstance`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateInstance.html)
 ///
 /// # Errors
 /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -51,11 +51,11 @@ pub unsafe fn create_instance(
     unsafe { (command)(p_create_info, p_allocator.unwrap_or_default(), p_instance) }.success()
 }
 
-/// [`vkDestroyInstance`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyInstance.html)
+/// Command function pointer [`vkDestroyInstance`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyInstance.html)
 ///
 pub type FnDestroyInstance = unsafe extern "C" fn(InstanceHandle, *const AllocationCallbacks);
 impl Instance {
-    /// [`vkDestroyInstance`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyInstance.html)
+    /// Command [`vkDestroyInstance`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyInstance.html)
     ///
     #[doc(alias = "vkDestroyInstance")]
     #[inline(always)]
@@ -70,12 +70,12 @@ impl Instance {
     }
 }
 
-/// [`vkEnumeratePhysicalDevices`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDevices.html)
+/// Command function pointer [`vkEnumeratePhysicalDevices`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDevices.html)
 ///
 pub type FnEnumeratePhysicalDevices =
     unsafe extern "C" fn(InstanceHandle, *mut u32, *mut PhysicalDeviceHandle) -> ResultCode;
 impl Instance {
-    /// [`vkEnumeratePhysicalDevices`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDevices.html)
+    /// Command [`vkEnumeratePhysicalDevices`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDevices.html)
     ///
     /// # Result codes
     /// ## Success
@@ -112,12 +112,12 @@ impl Instance {
     }
 }
 
-/// [`vkGetPhysicalDeviceFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFeatures.html)
+/// Command function pointer [`vkGetPhysicalDeviceFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFeatures.html)
 ///
 pub type FnGetPhysicalDeviceFeatures =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut PhysicalDeviceFeatures);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFeatures.html)
+    /// Command [`vkGetPhysicalDeviceFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFeatures.html)
     ///
     /// # Legacy API (`legacy-gpdp2`)
     /// This command is legacy since version 1.1.
@@ -139,12 +139,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFormatProperties.html)
+/// Command function pointer [`vkGetPhysicalDeviceFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFormatProperties.html)
 ///
 pub type FnGetPhysicalDeviceFormatProperties =
     unsafe extern "C" fn(PhysicalDeviceHandle, Format, *mut FormatProperties);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFormatProperties.html)
+    /// Command [`vkGetPhysicalDeviceFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFormatProperties.html)
     ///
     /// # Legacy API (`legacy-gpdp2`)
     /// This command is legacy since version 1.1.
@@ -170,7 +170,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceImageFormatProperties.html)
+/// Command function pointer [`vkGetPhysicalDeviceImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceImageFormatProperties.html)
 ///
 pub type FnGetPhysicalDeviceImageFormatProperties = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -182,7 +182,7 @@ pub type FnGetPhysicalDeviceImageFormatProperties = unsafe extern "C" fn(
     *mut ImageFormatProperties,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceImageFormatProperties.html)
+    /// Command [`vkGetPhysicalDeviceImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceImageFormatProperties.html)
     ///
     /// # Legacy API (`legacy-gpdp2`)
     /// This command is legacy since version 1.1.
@@ -232,12 +232,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceProperties.html)
+/// Command function pointer [`vkGetPhysicalDeviceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceProperties.html)
 ///
 pub type FnGetPhysicalDeviceProperties =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut PhysicalDeviceProperties);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceProperties.html)
+    /// Command [`vkGetPhysicalDeviceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceProperties.html)
     ///
     /// # Legacy API (`legacy-gpdp2`)
     /// This command is legacy since version 1.1.
@@ -259,12 +259,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceQueueFamilyProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyProperties.html)
+/// Command function pointer [`vkGetPhysicalDeviceQueueFamilyProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyProperties.html)
 ///
 pub type FnGetPhysicalDeviceQueueFamilyProperties =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut u32, *mut QueueFamilyProperties);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceQueueFamilyProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyProperties.html)
+    /// Command [`vkGetPhysicalDeviceQueueFamilyProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyProperties.html)
     ///
     /// # Legacy API (`legacy-gpdp2`)
     /// This command is legacy since version 1.1.
@@ -298,12 +298,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceMemoryProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMemoryProperties.html)
+/// Command function pointer [`vkGetPhysicalDeviceMemoryProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMemoryProperties.html)
 ///
 pub type FnGetPhysicalDeviceMemoryProperties =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut PhysicalDeviceMemoryProperties);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceMemoryProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMemoryProperties.html)
+    /// Command [`vkGetPhysicalDeviceMemoryProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMemoryProperties.html)
     ///
     /// # Legacy API (`legacy-gpdp2`)
     /// This command is legacy since version 1.1.
@@ -328,12 +328,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetInstanceProcAddr`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetInstanceProcAddr.html)
+/// Command function pointer [`vkGetInstanceProcAddr`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetInstanceProcAddr.html)
 ///
 pub type FnGetInstanceProcAddr =
     unsafe extern "C" fn(InstanceHandle, *const c_char) -> Option<FnVoidFunction>;
 impl Instance {
-    /// [`vkGetInstanceProcAddr`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetInstanceProcAddr.html)
+    /// Command [`vkGetInstanceProcAddr`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetInstanceProcAddr.html)
     ///
     #[doc(alias = "vkGetInstanceProcAddr")]
     #[inline(always)]
@@ -348,12 +348,12 @@ impl Instance {
     }
 }
 
-/// [`vkGetDeviceProcAddr`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceProcAddr.html)
+/// Command function pointer [`vkGetDeviceProcAddr`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceProcAddr.html)
 ///
 pub type FnGetDeviceProcAddr =
     unsafe extern "C" fn(DeviceHandle, *const c_char) -> Option<FnVoidFunction>;
 impl Device {
-    /// [`vkGetDeviceProcAddr`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceProcAddr.html)
+    /// Command [`vkGetDeviceProcAddr`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceProcAddr.html)
     ///
     #[doc(alias = "vkGetDeviceProcAddr")]
     #[inline(always)]
@@ -368,7 +368,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateDevice`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDevice.html)
+/// Command function pointer [`vkCreateDevice`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDevice.html)
 ///
 pub type FnCreateDevice = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -377,7 +377,7 @@ pub type FnCreateDevice = unsafe extern "C" fn(
     *mut DeviceHandle,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkCreateDevice`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDevice.html)
+    /// Command [`vkCreateDevice`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDevice.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -416,11 +416,11 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkDestroyDevice`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDevice.html)
+/// Command function pointer [`vkDestroyDevice`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDevice.html)
 ///
 pub type FnDestroyDevice = unsafe extern "C" fn(DeviceHandle, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyDevice`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDevice.html)
+    /// Command [`vkDestroyDevice`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDevice.html)
     ///
     #[doc(alias = "vkDestroyDevice")]
     #[inline(always)]
@@ -435,11 +435,11 @@ impl Device {
     }
 }
 
-/// [`vkEnumerateInstanceExtensionProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateInstanceExtensionProperties.html)
+/// Command function pointer [`vkEnumerateInstanceExtensionProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateInstanceExtensionProperties.html)
 ///
 pub type FnEnumerateInstanceExtensionProperties =
     unsafe extern "C" fn(*const c_char, *mut u32, *mut ExtensionProperties) -> ResultCode;
-/// [`vkEnumerateInstanceExtensionProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateInstanceExtensionProperties.html)
+/// Command [`vkEnumerateInstanceExtensionProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateInstanceExtensionProperties.html)
 ///
 /// # Result codes
 /// ## Success
@@ -476,7 +476,7 @@ pub unsafe fn enumerate_instance_extension_properties(
     .split()
 }
 
-/// [`vkEnumerateDeviceExtensionProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateDeviceExtensionProperties.html)
+/// Command function pointer [`vkEnumerateDeviceExtensionProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateDeviceExtensionProperties.html)
 ///
 pub type FnEnumerateDeviceExtensionProperties = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -485,7 +485,7 @@ pub type FnEnumerateDeviceExtensionProperties = unsafe extern "C" fn(
     *mut ExtensionProperties,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkEnumerateDeviceExtensionProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateDeviceExtensionProperties.html)
+    /// Command [`vkEnumerateDeviceExtensionProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateDeviceExtensionProperties.html)
     ///
     /// # Result codes
     /// ## Success
@@ -524,11 +524,11 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkEnumerateInstanceLayerProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateInstanceLayerProperties.html)
+/// Command function pointer [`vkEnumerateInstanceLayerProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateInstanceLayerProperties.html)
 ///
 pub type FnEnumerateInstanceLayerProperties =
     unsafe extern "C" fn(*mut u32, *mut LayerProperties) -> ResultCode;
-/// [`vkEnumerateInstanceLayerProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateInstanceLayerProperties.html)
+/// Command [`vkEnumerateInstanceLayerProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateInstanceLayerProperties.html)
 ///
 /// # Result codes
 /// ## Success
@@ -556,12 +556,12 @@ pub unsafe fn enumerate_instance_layer_properties(
     unsafe { (command)(p_property_count, p_properties.unwrap_or_default()) }.split()
 }
 
-/// [`vkEnumerateDeviceLayerProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateDeviceLayerProperties.html)
+/// Command function pointer [`vkEnumerateDeviceLayerProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateDeviceLayerProperties.html)
 ///
 pub type FnEnumerateDeviceLayerProperties =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut u32, *mut LayerProperties) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkEnumerateDeviceLayerProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateDeviceLayerProperties.html)
+    /// Command [`vkEnumerateDeviceLayerProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateDeviceLayerProperties.html)
     ///
     /// # Result codes
     /// ## Success
@@ -597,11 +597,11 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetDeviceQueue`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceQueue.html)
+/// Command function pointer [`vkGetDeviceQueue`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceQueue.html)
 ///
 pub type FnGetDeviceQueue = unsafe extern "C" fn(DeviceHandle, u32, u32, *mut QueueHandle);
 impl Device {
-    /// [`vkGetDeviceQueue`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceQueue.html)
+    /// Command [`vkGetDeviceQueue`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceQueue.html)
     ///
     #[doc(alias = "vkGetDeviceQueue")]
     #[inline(always)]
@@ -621,12 +621,12 @@ impl Device {
     }
 }
 
-/// [`vkQueueSubmit`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSubmit.html)
+/// Command function pointer [`vkQueueSubmit`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSubmit.html)
 ///
 pub type FnQueueSubmit =
     unsafe extern "C" fn(QueueHandle, u32, *const SubmitInfo, Fence) -> ResultCode;
 impl Queue {
-    /// [`vkQueueSubmit`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSubmit.html)
+    /// Command [`vkQueueSubmit`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSubmit.html)
     ///
     /// # Legacy API (`deprecation-sync2`)
     /// This command is legacy since version 1.3.
@@ -668,11 +668,11 @@ impl Queue {
     }
 }
 
-/// [`vkQueueWaitIdle`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueWaitIdle.html)
+/// Command function pointer [`vkQueueWaitIdle`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueWaitIdle.html)
 ///
 pub type FnQueueWaitIdle = unsafe extern "C" fn(QueueHandle) -> ResultCode;
 impl Queue {
-    /// [`vkQueueWaitIdle`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueWaitIdle.html)
+    /// Command [`vkQueueWaitIdle`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueWaitIdle.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -694,11 +694,11 @@ impl Queue {
     }
 }
 
-/// [`vkDeviceWaitIdle`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDeviceWaitIdle.html)
+/// Command function pointer [`vkDeviceWaitIdle`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDeviceWaitIdle.html)
 ///
 pub type FnDeviceWaitIdle = unsafe extern "C" fn(DeviceHandle) -> ResultCode;
 impl Device {
-    /// [`vkDeviceWaitIdle`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDeviceWaitIdle.html)
+    /// Command [`vkDeviceWaitIdle`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDeviceWaitIdle.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -720,7 +720,7 @@ impl Device {
     }
 }
 
-/// [`vkAllocateMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAllocateMemory.html)
+/// Command function pointer [`vkAllocateMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAllocateMemory.html)
 ///
 pub type FnAllocateMemory = unsafe extern "C" fn(
     DeviceHandle,
@@ -729,7 +729,7 @@ pub type FnAllocateMemory = unsafe extern "C" fn(
     *mut DeviceMemory,
 ) -> ResultCode;
 impl Device {
-    /// [`vkAllocateMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAllocateMemory.html)
+    /// Command [`vkAllocateMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAllocateMemory.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -765,12 +765,12 @@ impl Device {
     }
 }
 
-/// [`vkFreeMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFreeMemory.html)
+/// Command function pointer [`vkFreeMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFreeMemory.html)
 ///
 pub type FnFreeMemory =
     unsafe extern "C" fn(DeviceHandle, DeviceMemory, *const AllocationCallbacks);
 impl Device {
-    /// [`vkFreeMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFreeMemory.html)
+    /// Command [`vkFreeMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFreeMemory.html)
     ///
     #[doc(alias = "vkFreeMemory")]
     #[inline(always)]
@@ -795,7 +795,7 @@ impl Device {
     }
 }
 
-/// [`vkMapMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMapMemory.html)
+/// Command function pointer [`vkMapMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMapMemory.html)
 ///
 pub type FnMapMemory = unsafe extern "C" fn(
     DeviceHandle,
@@ -806,7 +806,7 @@ pub type FnMapMemory = unsafe extern "C" fn(
     *mut *mut c_void,
 ) -> ResultCode;
 impl Device {
-    /// [`vkMapMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMapMemory.html)
+    /// Command [`vkMapMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMapMemory.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -845,11 +845,11 @@ impl Device {
     }
 }
 
-/// [`vkUnmapMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnmapMemory.html)
+/// Command function pointer [`vkUnmapMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnmapMemory.html)
 ///
 pub type FnUnmapMemory = unsafe extern "C" fn(DeviceHandle, DeviceMemory);
 impl Device {
-    /// [`vkUnmapMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnmapMemory.html)
+    /// Command [`vkUnmapMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnmapMemory.html)
     ///
     #[doc(alias = "vkUnmapMemory")]
     #[inline(always)]
@@ -864,12 +864,12 @@ impl Device {
     }
 }
 
-/// [`vkFlushMappedMemoryRanges`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFlushMappedMemoryRanges.html)
+/// Command function pointer [`vkFlushMappedMemoryRanges`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFlushMappedMemoryRanges.html)
 ///
 pub type FnFlushMappedMemoryRanges =
     unsafe extern "C" fn(DeviceHandle, u32, *const MappedMemoryRange) -> ResultCode;
 impl Device {
-    /// [`vkFlushMappedMemoryRanges`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFlushMappedMemoryRanges.html)
+    /// Command [`vkFlushMappedMemoryRanges`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFlushMappedMemoryRanges.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -894,12 +894,12 @@ impl Device {
     }
 }
 
-/// [`vkInvalidateMappedMemoryRanges`](https://docs.vulkan.org/refpages/latest/refpages/source/vkInvalidateMappedMemoryRanges.html)
+/// Command function pointer [`vkInvalidateMappedMemoryRanges`](https://docs.vulkan.org/refpages/latest/refpages/source/vkInvalidateMappedMemoryRanges.html)
 ///
 pub type FnInvalidateMappedMemoryRanges =
     unsafe extern "C" fn(DeviceHandle, u32, *const MappedMemoryRange) -> ResultCode;
 impl Device {
-    /// [`vkInvalidateMappedMemoryRanges`](https://docs.vulkan.org/refpages/latest/refpages/source/vkInvalidateMappedMemoryRanges.html)
+    /// Command [`vkInvalidateMappedMemoryRanges`](https://docs.vulkan.org/refpages/latest/refpages/source/vkInvalidateMappedMemoryRanges.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -924,12 +924,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceMemoryCommitment`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMemoryCommitment.html)
+/// Command function pointer [`vkGetDeviceMemoryCommitment`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMemoryCommitment.html)
 ///
 pub type FnGetDeviceMemoryCommitment =
     unsafe extern "C" fn(DeviceHandle, DeviceMemory, *mut DeviceSize);
 impl Device {
-    /// [`vkGetDeviceMemoryCommitment`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMemoryCommitment.html)
+    /// Command [`vkGetDeviceMemoryCommitment`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMemoryCommitment.html)
     ///
     #[doc(alias = "vkGetDeviceMemoryCommitment")]
     #[inline(always)]
@@ -948,12 +948,12 @@ impl Device {
     }
 }
 
-/// [`vkBindBufferMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindBufferMemory.html)
+/// Command function pointer [`vkBindBufferMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindBufferMemory.html)
 ///
 pub type FnBindBufferMemory =
     unsafe extern "C" fn(DeviceHandle, Buffer, DeviceMemory, DeviceSize) -> ResultCode;
 impl Device {
-    /// [`vkBindBufferMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindBufferMemory.html)
+    /// Command [`vkBindBufferMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindBufferMemory.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -980,12 +980,12 @@ impl Device {
     }
 }
 
-/// [`vkBindImageMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindImageMemory.html)
+/// Command function pointer [`vkBindImageMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindImageMemory.html)
 ///
 pub type FnBindImageMemory =
     unsafe extern "C" fn(DeviceHandle, Image, DeviceMemory, DeviceSize) -> ResultCode;
 impl Device {
-    /// [`vkBindImageMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindImageMemory.html)
+    /// Command [`vkBindImageMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindImageMemory.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -1011,12 +1011,12 @@ impl Device {
     }
 }
 
-/// [`vkGetBufferMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferMemoryRequirements.html)
+/// Command function pointer [`vkGetBufferMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferMemoryRequirements.html)
 ///
 pub type FnGetBufferMemoryRequirements =
     unsafe extern "C" fn(DeviceHandle, Buffer, *mut MemoryRequirements);
 impl Device {
-    /// [`vkGetBufferMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferMemoryRequirements.html)
+    /// Command [`vkGetBufferMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferMemoryRequirements.html)
     ///
     #[doc(alias = "vkGetBufferMemoryRequirements")]
     #[inline(always)]
@@ -1035,12 +1035,12 @@ impl Device {
     }
 }
 
-/// [`vkGetImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageMemoryRequirements.html)
+/// Command function pointer [`vkGetImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageMemoryRequirements.html)
 ///
 pub type FnGetImageMemoryRequirements =
     unsafe extern "C" fn(DeviceHandle, Image, *mut MemoryRequirements);
 impl Device {
-    /// [`vkGetImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageMemoryRequirements.html)
+    /// Command [`vkGetImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageMemoryRequirements.html)
     ///
     #[doc(alias = "vkGetImageMemoryRequirements")]
     #[inline(always)]
@@ -1059,12 +1059,12 @@ impl Device {
     }
 }
 
-/// [`vkGetImageSparseMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSparseMemoryRequirements.html)
+/// Command function pointer [`vkGetImageSparseMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSparseMemoryRequirements.html)
 ///
 pub type FnGetImageSparseMemoryRequirements =
     unsafe extern "C" fn(DeviceHandle, Image, *mut u32, *mut SparseImageMemoryRequirements);
 impl Device {
-    /// [`vkGetImageSparseMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSparseMemoryRequirements.html)
+    /// Command [`vkGetImageSparseMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSparseMemoryRequirements.html)
     ///
     #[doc(alias = "vkGetImageSparseMemoryRequirements")]
     #[inline(always)]
@@ -1091,7 +1091,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceSparseImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSparseImageFormatProperties.html)
+/// Command function pointer [`vkGetPhysicalDeviceSparseImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSparseImageFormatProperties.html)
 ///
 pub type FnGetPhysicalDeviceSparseImageFormatProperties = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -1104,7 +1104,7 @@ pub type FnGetPhysicalDeviceSparseImageFormatProperties = unsafe extern "C" fn(
     *mut SparseImageFormatProperties,
 );
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceSparseImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSparseImageFormatProperties.html)
+    /// Command [`vkGetPhysicalDeviceSparseImageFormatProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSparseImageFormatProperties.html)
     ///
     /// # Legacy API (`legacy-gpdp2`)
     /// This command is legacy since version 1.1.
@@ -1148,12 +1148,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkQueueBindSparse`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueBindSparse.html)
+/// Command function pointer [`vkQueueBindSparse`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueBindSparse.html)
 ///
 pub type FnQueueBindSparse =
     unsafe extern "C" fn(QueueHandle, u32, *const BindSparseInfo, Fence) -> ResultCode;
 impl Queue {
-    /// [`vkQueueBindSparse`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueBindSparse.html)
+    /// Command [`vkQueueBindSparse`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueBindSparse.html)
     ///
     /// # Allowed queues
     /// - [`SPARSE_BINDING`](QueueFlags::SPARSE_BINDING)
@@ -1191,7 +1191,7 @@ impl Queue {
     }
 }
 
-/// [`vkCreateFence`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateFence.html)
+/// Command function pointer [`vkCreateFence`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateFence.html)
 ///
 pub type FnCreateFence = unsafe extern "C" fn(
     DeviceHandle,
@@ -1200,7 +1200,7 @@ pub type FnCreateFence = unsafe extern "C" fn(
     *mut Fence,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateFence`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateFence.html)
+    /// Command [`vkCreateFence`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateFence.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -1234,11 +1234,11 @@ impl Device {
     }
 }
 
-/// [`vkDestroyFence`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyFence.html)
+/// Command function pointer [`vkDestroyFence`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyFence.html)
 ///
 pub type FnDestroyFence = unsafe extern "C" fn(DeviceHandle, Fence, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyFence`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyFence.html)
+    /// Command [`vkDestroyFence`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyFence.html)
     ///
     #[doc(alias = "vkDestroyFence")]
     #[inline(always)]
@@ -1263,11 +1263,11 @@ impl Device {
     }
 }
 
-/// [`vkResetFences`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetFences.html)
+/// Command function pointer [`vkResetFences`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetFences.html)
 ///
 pub type FnResetFences = unsafe extern "C" fn(DeviceHandle, u32, *const Fence) -> ResultCode;
 impl Device {
-    /// [`vkResetFences`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetFences.html)
+    /// Command [`vkResetFences`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetFences.html)
     ///
     /// # Errors
     /// - [`OUT_OF_DEVICE_MEMORY`](ResultCode::ERROR_OUT_OF_DEVICE_MEMORY)
@@ -1291,11 +1291,11 @@ impl Device {
     }
 }
 
-/// [`vkGetFenceStatus`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFenceStatus.html)
+/// Command function pointer [`vkGetFenceStatus`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFenceStatus.html)
 ///
 pub type FnGetFenceStatus = unsafe extern "C" fn(DeviceHandle, Fence) -> ResultCode;
 impl Device {
-    /// [`vkGetFenceStatus`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFenceStatus.html)
+    /// Command [`vkGetFenceStatus`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFenceStatus.html)
     ///
     /// # Result codes
     /// ## Success
@@ -1321,12 +1321,12 @@ impl Device {
     }
 }
 
-/// [`vkWaitForFences`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitForFences.html)
+/// Command function pointer [`vkWaitForFences`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitForFences.html)
 ///
 pub type FnWaitForFences =
     unsafe extern "C" fn(DeviceHandle, u32, *const Fence, Bool32, u64) -> ResultCode;
 impl Device {
-    /// [`vkWaitForFences`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitForFences.html)
+    /// Command [`vkWaitForFences`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitForFences.html)
     ///
     /// # Result codes
     /// ## Success
@@ -1358,7 +1358,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateSemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSemaphore.html)
+/// Command function pointer [`vkCreateSemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSemaphore.html)
 ///
 pub type FnCreateSemaphore = unsafe extern "C" fn(
     DeviceHandle,
@@ -1367,7 +1367,7 @@ pub type FnCreateSemaphore = unsafe extern "C" fn(
     *mut Semaphore,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateSemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSemaphore.html)
+    /// Command [`vkCreateSemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSemaphore.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -1401,12 +1401,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroySemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySemaphore.html)
+/// Command function pointer [`vkDestroySemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySemaphore.html)
 ///
 pub type FnDestroySemaphore =
     unsafe extern "C" fn(DeviceHandle, Semaphore, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroySemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySemaphore.html)
+    /// Command [`vkDestroySemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySemaphore.html)
     ///
     #[doc(alias = "vkDestroySemaphore")]
     #[inline(always)]
@@ -1431,7 +1431,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateQueryPool.html)
+/// Command function pointer [`vkCreateQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateQueryPool.html)
 ///
 pub type FnCreateQueryPool = unsafe extern "C" fn(
     DeviceHandle,
@@ -1440,7 +1440,7 @@ pub type FnCreateQueryPool = unsafe extern "C" fn(
     *mut QueryPool,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateQueryPool.html)
+    /// Command [`vkCreateQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateQueryPool.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -1474,12 +1474,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyQueryPool.html)
+/// Command function pointer [`vkDestroyQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyQueryPool.html)
 ///
 pub type FnDestroyQueryPool =
     unsafe extern "C" fn(DeviceHandle, QueryPool, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyQueryPool.html)
+    /// Command [`vkDestroyQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyQueryPool.html)
     ///
     #[doc(alias = "vkDestroyQueryPool")]
     #[inline(always)]
@@ -1504,7 +1504,7 @@ impl Device {
     }
 }
 
-/// [`vkGetQueryPoolResults`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueryPoolResults.html)
+/// Command function pointer [`vkGetQueryPoolResults`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueryPoolResults.html)
 ///
 pub type FnGetQueryPoolResults = unsafe extern "C" fn(
     DeviceHandle,
@@ -1517,7 +1517,7 @@ pub type FnGetQueryPoolResults = unsafe extern "C" fn(
     QueryResultFlags,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetQueryPoolResults`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueryPoolResults.html)
+    /// Command [`vkGetQueryPoolResults`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueryPoolResults.html)
     ///
     /// # Result codes
     /// ## Success
@@ -1564,7 +1564,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateBuffer.html)
+/// Command function pointer [`vkCreateBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateBuffer.html)
 ///
 pub type FnCreateBuffer = unsafe extern "C" fn(
     DeviceHandle,
@@ -1573,7 +1573,7 @@ pub type FnCreateBuffer = unsafe extern "C" fn(
     *mut Buffer,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateBuffer.html)
+    /// Command [`vkCreateBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateBuffer.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -1608,11 +1608,11 @@ impl Device {
     }
 }
 
-/// [`vkDestroyBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyBuffer.html)
+/// Command function pointer [`vkDestroyBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyBuffer.html)
 ///
 pub type FnDestroyBuffer = unsafe extern "C" fn(DeviceHandle, Buffer, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyBuffer.html)
+    /// Command [`vkDestroyBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyBuffer.html)
     ///
     #[doc(alias = "vkDestroyBuffer")]
     #[inline(always)]
@@ -1637,7 +1637,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateImage.html)
+/// Command function pointer [`vkCreateImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateImage.html)
 ///
 pub type FnCreateImage = unsafe extern "C" fn(
     DeviceHandle,
@@ -1646,7 +1646,7 @@ pub type FnCreateImage = unsafe extern "C" fn(
     *mut Image,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateImage.html)
+    /// Command [`vkCreateImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateImage.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -1682,11 +1682,11 @@ impl Device {
     }
 }
 
-/// [`vkDestroyImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyImage.html)
+/// Command function pointer [`vkDestroyImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyImage.html)
 ///
 pub type FnDestroyImage = unsafe extern "C" fn(DeviceHandle, Image, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyImage.html)
+    /// Command [`vkDestroyImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyImage.html)
     ///
     #[doc(alias = "vkDestroyImage")]
     #[inline(always)]
@@ -1711,12 +1711,12 @@ impl Device {
     }
 }
 
-/// [`vkGetImageSubresourceLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout.html)
+/// Command function pointer [`vkGetImageSubresourceLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout.html)
 ///
 pub type FnGetImageSubresourceLayout =
     unsafe extern "C" fn(DeviceHandle, Image, *const ImageSubresource, *mut SubresourceLayout);
 impl Device {
-    /// [`vkGetImageSubresourceLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout.html)
+    /// Command [`vkGetImageSubresourceLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout.html)
     ///
     #[doc(alias = "vkGetImageSubresourceLayout")]
     #[inline(always)]
@@ -1736,7 +1736,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateImageView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateImageView.html)
+/// Command function pointer [`vkCreateImageView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateImageView.html)
 ///
 pub type FnCreateImageView = unsafe extern "C" fn(
     DeviceHandle,
@@ -1745,7 +1745,7 @@ pub type FnCreateImageView = unsafe extern "C" fn(
     *mut ImageView,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateImageView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateImageView.html)
+    /// Command [`vkCreateImageView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateImageView.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -1780,12 +1780,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyImageView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyImageView.html)
+/// Command function pointer [`vkDestroyImageView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyImageView.html)
 ///
 pub type FnDestroyImageView =
     unsafe extern "C" fn(DeviceHandle, ImageView, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyImageView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyImageView.html)
+    /// Command [`vkDestroyImageView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyImageView.html)
     ///
     #[doc(alias = "vkDestroyImageView")]
     #[inline(always)]
@@ -1810,7 +1810,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCommandPool.html)
+/// Command function pointer [`vkCreateCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCommandPool.html)
 ///
 pub type FnCreateCommandPool = unsafe extern "C" fn(
     DeviceHandle,
@@ -1819,7 +1819,7 @@ pub type FnCreateCommandPool = unsafe extern "C" fn(
     *mut CommandPool,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCommandPool.html)
+    /// Command [`vkCreateCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCommandPool.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -1853,12 +1853,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCommandPool.html)
+/// Command function pointer [`vkDestroyCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCommandPool.html)
 ///
 pub type FnDestroyCommandPool =
     unsafe extern "C" fn(DeviceHandle, CommandPool, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCommandPool.html)
+    /// Command [`vkDestroyCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCommandPool.html)
     ///
     #[doc(alias = "vkDestroyCommandPool")]
     #[inline(always)]
@@ -1883,12 +1883,12 @@ impl Device {
     }
 }
 
-/// [`vkResetCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetCommandPool.html)
+/// Command function pointer [`vkResetCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetCommandPool.html)
 ///
 pub type FnResetCommandPool =
     unsafe extern "C" fn(DeviceHandle, CommandPool, CommandPoolResetFlags) -> ResultCode;
 impl Device {
-    /// [`vkResetCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetCommandPool.html)
+    /// Command [`vkResetCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetCommandPool.html)
     ///
     /// # Errors
     /// - [`OUT_OF_DEVICE_MEMORY`](ResultCode::ERROR_OUT_OF_DEVICE_MEMORY)
@@ -1912,7 +1912,7 @@ impl Device {
     }
 }
 
-/// [`vkAllocateCommandBuffers`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAllocateCommandBuffers.html)
+/// Command function pointer [`vkAllocateCommandBuffers`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAllocateCommandBuffers.html)
 ///
 pub type FnAllocateCommandBuffers = unsafe extern "C" fn(
     DeviceHandle,
@@ -1920,7 +1920,7 @@ pub type FnAllocateCommandBuffers = unsafe extern "C" fn(
     *mut CommandBufferHandle,
 ) -> ResultCode;
 impl Device {
-    /// [`vkAllocateCommandBuffers`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAllocateCommandBuffers.html)
+    /// Command [`vkAllocateCommandBuffers`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAllocateCommandBuffers.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -1945,12 +1945,12 @@ impl Device {
     }
 }
 
-/// [`vkFreeCommandBuffers`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFreeCommandBuffers.html)
+/// Command function pointer [`vkFreeCommandBuffers`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFreeCommandBuffers.html)
 ///
 pub type FnFreeCommandBuffers =
     unsafe extern "C" fn(DeviceHandle, CommandPool, u32, *const CommandBufferHandle);
 impl Device {
-    /// [`vkFreeCommandBuffers`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFreeCommandBuffers.html)
+    /// Command [`vkFreeCommandBuffers`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFreeCommandBuffers.html)
     ///
     #[doc(alias = "vkFreeCommandBuffers")]
     #[inline(always)]
@@ -1977,12 +1977,12 @@ impl Device {
     }
 }
 
-/// [`vkBeginCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBeginCommandBuffer.html)
+/// Command function pointer [`vkBeginCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBeginCommandBuffer.html)
 ///
 pub type FnBeginCommandBuffer =
     unsafe extern "C" fn(CommandBufferHandle, *const CommandBufferBeginInfo) -> ResultCode;
 impl CommandBuffer {
-    /// [`vkBeginCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBeginCommandBuffer.html)
+    /// Command [`vkBeginCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBeginCommandBuffer.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -2006,11 +2006,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkEndCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEndCommandBuffer.html)
+/// Command function pointer [`vkEndCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEndCommandBuffer.html)
 ///
 pub type FnEndCommandBuffer = unsafe extern "C" fn(CommandBufferHandle) -> ResultCode;
 impl CommandBuffer {
-    /// [`vkEndCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEndCommandBuffer.html)
+    /// Command [`vkEndCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEndCommandBuffer.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -2032,12 +2032,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkResetCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetCommandBuffer.html)
+/// Command function pointer [`vkResetCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetCommandBuffer.html)
 ///
 pub type FnResetCommandBuffer =
     unsafe extern "C" fn(CommandBufferHandle, CommandBufferResetFlags) -> ResultCode;
 impl CommandBuffer {
-    /// [`vkResetCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetCommandBuffer.html)
+    /// Command [`vkResetCommandBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetCommandBuffer.html)
     ///
     /// # Errors
     /// - [`OUT_OF_DEVICE_MEMORY`](ResultCode::ERROR_OUT_OF_DEVICE_MEMORY)
@@ -2057,12 +2057,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBuffer.html)
+/// Command function pointer [`vkCmdCopyBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBuffer.html)
 ///
 pub type FnCmdCopyBuffer =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, Buffer, u32, *const BufferCopy);
 impl CommandBuffer {
-    /// [`vkCmdCopyBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBuffer.html)
+    /// Command [`vkCmdCopyBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBuffer.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -2095,7 +2095,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImage.html)
+/// Command function pointer [`vkCmdCopyImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImage.html)
 ///
 pub type FnCmdCopyImage = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -2107,7 +2107,7 @@ pub type FnCmdCopyImage = unsafe extern "C" fn(
     *const ImageCopy,
 );
 impl CommandBuffer {
-    /// [`vkCmdCopyImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImage.html)
+    /// Command [`vkCmdCopyImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImage.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -2152,7 +2152,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyBufferToImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBufferToImage.html)
+/// Command function pointer [`vkCmdCopyBufferToImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBufferToImage.html)
 ///
 pub type FnCmdCopyBufferToImage = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -2163,7 +2163,7 @@ pub type FnCmdCopyBufferToImage = unsafe extern "C" fn(
     *const BufferImageCopy,
 );
 impl CommandBuffer {
-    /// [`vkCmdCopyBufferToImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBufferToImage.html)
+    /// Command [`vkCmdCopyBufferToImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBufferToImage.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -2206,7 +2206,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyImageToBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToBuffer.html)
+/// Command function pointer [`vkCmdCopyImageToBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToBuffer.html)
 ///
 pub type FnCmdCopyImageToBuffer = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -2217,7 +2217,7 @@ pub type FnCmdCopyImageToBuffer = unsafe extern "C" fn(
     *const BufferImageCopy,
 );
 impl CommandBuffer {
-    /// [`vkCmdCopyImageToBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToBuffer.html)
+    /// Command [`vkCmdCopyImageToBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToBuffer.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -2260,12 +2260,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdUpdateBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdUpdateBuffer.html)
+/// Command function pointer [`vkCmdUpdateBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdUpdateBuffer.html)
 ///
 pub type FnCmdUpdateBuffer =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, DeviceSize, *const c_void);
 impl CommandBuffer {
-    /// [`vkCmdUpdateBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdUpdateBuffer.html)
+    /// Command [`vkCmdUpdateBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdUpdateBuffer.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -2304,12 +2304,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdFillBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdFillBuffer.html)
+/// Command function pointer [`vkCmdFillBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdFillBuffer.html)
 ///
 pub type FnCmdFillBuffer =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, DeviceSize, u32);
 impl CommandBuffer {
-    /// [`vkCmdFillBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdFillBuffer.html)
+    /// Command [`vkCmdFillBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdFillBuffer.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -2348,7 +2348,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdPipelineBarrier`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPipelineBarrier.html)
+/// Command function pointer [`vkCmdPipelineBarrier`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPipelineBarrier.html)
 ///
 pub type FnCmdPipelineBarrier = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -2363,7 +2363,7 @@ pub type FnCmdPipelineBarrier = unsafe extern "C" fn(
     *const ImageMemoryBarrier,
 );
 impl CommandBuffer {
-    /// [`vkCmdPipelineBarrier`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPipelineBarrier.html)
+    /// Command [`vkCmdPipelineBarrier`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPipelineBarrier.html)
     ///
     /// # Legacy API (`deprecation-sync2`)
     /// This command is legacy since version 1.3.
@@ -2423,12 +2423,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBeginQuery`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginQuery.html)
+/// Command function pointer [`vkCmdBeginQuery`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginQuery.html)
 ///
 pub type FnCmdBeginQuery =
     unsafe extern "C" fn(CommandBufferHandle, QueryPool, u32, QueryControlFlags);
 impl CommandBuffer {
-    /// [`vkCmdBeginQuery`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginQuery.html)
+    /// Command [`vkCmdBeginQuery`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginQuery.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -2462,11 +2462,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndQuery`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndQuery.html)
+/// Command function pointer [`vkCmdEndQuery`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndQuery.html)
 ///
 pub type FnCmdEndQuery = unsafe extern "C" fn(CommandBufferHandle, QueryPool, u32);
 impl CommandBuffer {
-    /// [`vkCmdEndQuery`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndQuery.html)
+    /// Command [`vkCmdEndQuery`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndQuery.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -2495,11 +2495,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdResetQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetQueryPool.html)
+/// Command function pointer [`vkCmdResetQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetQueryPool.html)
 ///
 pub type FnCmdResetQueryPool = unsafe extern "C" fn(CommandBufferHandle, QueryPool, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdResetQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetQueryPool.html)
+    /// Command [`vkCmdResetQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetQueryPool.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -2533,12 +2533,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdWriteTimestamp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp.html)
+/// Command function pointer [`vkCmdWriteTimestamp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp.html)
 ///
 pub type FnCmdWriteTimestamp =
     unsafe extern "C" fn(CommandBufferHandle, PipelineStageFlags, QueryPool, u32);
 impl CommandBuffer {
-    /// [`vkCmdWriteTimestamp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp.html)
+    /// Command [`vkCmdWriteTimestamp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp.html)
     ///
     /// # Legacy API (`deprecation-sync2`)
     /// This command is legacy since version 1.3.
@@ -2580,7 +2580,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyQueryPoolResults`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyQueryPoolResults.html)
+/// Command function pointer [`vkCmdCopyQueryPoolResults`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyQueryPoolResults.html)
 ///
 pub type FnCmdCopyQueryPoolResults = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -2593,7 +2593,7 @@ pub type FnCmdCopyQueryPoolResults = unsafe extern "C" fn(
     QueryResultFlags,
 );
 impl CommandBuffer {
-    /// [`vkCmdCopyQueryPoolResults`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyQueryPoolResults.html)
+    /// Command [`vkCmdCopyQueryPoolResults`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyQueryPoolResults.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -2645,12 +2645,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdExecuteCommands`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdExecuteCommands.html)
+/// Command function pointer [`vkCmdExecuteCommands`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdExecuteCommands.html)
 ///
 pub type FnCmdExecuteCommands =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const CommandBufferHandle);
 impl CommandBuffer {
-    /// [`vkCmdExecuteCommands`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdExecuteCommands.html)
+    /// Command [`vkCmdExecuteCommands`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdExecuteCommands.html)
     ///
     /// # Performed tasks
     /// - `indirection`
@@ -2681,7 +2681,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateEvent.html)
+/// Command function pointer [`vkCreateEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateEvent.html)
 ///
 pub type FnCreateEvent = unsafe extern "C" fn(
     DeviceHandle,
@@ -2690,7 +2690,7 @@ pub type FnCreateEvent = unsafe extern "C" fn(
     *mut Event,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateEvent.html)
+    /// Command [`vkCreateEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateEvent.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -2724,11 +2724,11 @@ impl Device {
     }
 }
 
-/// [`vkDestroyEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyEvent.html)
+/// Command function pointer [`vkDestroyEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyEvent.html)
 ///
 pub type FnDestroyEvent = unsafe extern "C" fn(DeviceHandle, Event, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyEvent.html)
+    /// Command [`vkDestroyEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyEvent.html)
     ///
     #[doc(alias = "vkDestroyEvent")]
     #[inline(always)]
@@ -2753,11 +2753,11 @@ impl Device {
     }
 }
 
-/// [`vkGetEventStatus`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetEventStatus.html)
+/// Command function pointer [`vkGetEventStatus`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetEventStatus.html)
 ///
 pub type FnGetEventStatus = unsafe extern "C" fn(DeviceHandle, Event) -> ResultCode;
 impl Device {
-    /// [`vkGetEventStatus`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetEventStatus.html)
+    /// Command [`vkGetEventStatus`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetEventStatus.html)
     ///
     /// # Result codes
     /// ## Success
@@ -2783,11 +2783,11 @@ impl Device {
     }
 }
 
-/// [`vkSetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetEvent.html)
+/// Command function pointer [`vkSetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetEvent.html)
 ///
 pub type FnSetEvent = unsafe extern "C" fn(DeviceHandle, Event) -> ResultCode;
 impl Device {
-    /// [`vkSetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetEvent.html)
+    /// Command [`vkSetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetEvent.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -2808,11 +2808,11 @@ impl Device {
     }
 }
 
-/// [`vkResetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetEvent.html)
+/// Command function pointer [`vkResetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetEvent.html)
 ///
 pub type FnResetEvent = unsafe extern "C" fn(DeviceHandle, Event) -> ResultCode;
 impl Device {
-    /// [`vkResetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetEvent.html)
+    /// Command [`vkResetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetEvent.html)
     ///
     /// # Errors
     /// - [`OUT_OF_DEVICE_MEMORY`](ResultCode::ERROR_OUT_OF_DEVICE_MEMORY)
@@ -2832,7 +2832,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateBufferView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateBufferView.html)
+/// Command function pointer [`vkCreateBufferView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateBufferView.html)
 ///
 pub type FnCreateBufferView = unsafe extern "C" fn(
     DeviceHandle,
@@ -2841,7 +2841,7 @@ pub type FnCreateBufferView = unsafe extern "C" fn(
     *mut BufferView,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateBufferView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateBufferView.html)
+    /// Command [`vkCreateBufferView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateBufferView.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -2879,12 +2879,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyBufferView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyBufferView.html)
+/// Command function pointer [`vkDestroyBufferView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyBufferView.html)
 ///
 pub type FnDestroyBufferView =
     unsafe extern "C" fn(DeviceHandle, BufferView, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyBufferView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyBufferView.html)
+    /// Command [`vkDestroyBufferView`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyBufferView.html)
     ///
     /// # Legacy API (`legacy-resource-objects`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -2913,7 +2913,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateShaderModule`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateShaderModule.html)
+/// Command function pointer [`vkCreateShaderModule`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateShaderModule.html)
 ///
 pub type FnCreateShaderModule = unsafe extern "C" fn(
     DeviceHandle,
@@ -2922,7 +2922,7 @@ pub type FnCreateShaderModule = unsafe extern "C" fn(
     *mut ShaderModule,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateShaderModule`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateShaderModule.html)
+    /// Command [`vkCreateShaderModule`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateShaderModule.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -2957,12 +2957,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyShaderModule`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyShaderModule.html)
+/// Command function pointer [`vkDestroyShaderModule`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyShaderModule.html)
 ///
 pub type FnDestroyShaderModule =
     unsafe extern "C" fn(DeviceHandle, ShaderModule, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyShaderModule`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyShaderModule.html)
+    /// Command [`vkDestroyShaderModule`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyShaderModule.html)
     ///
     #[doc(alias = "vkDestroyShaderModule")]
     #[inline(always)]
@@ -2987,7 +2987,7 @@ impl Device {
     }
 }
 
-/// [`vkCreatePipelineCache`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePipelineCache.html)
+/// Command function pointer [`vkCreatePipelineCache`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePipelineCache.html)
 ///
 pub type FnCreatePipelineCache = unsafe extern "C" fn(
     DeviceHandle,
@@ -2996,7 +2996,7 @@ pub type FnCreatePipelineCache = unsafe extern "C" fn(
     *mut PipelineCache,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreatePipelineCache`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePipelineCache.html)
+    /// Command [`vkCreatePipelineCache`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePipelineCache.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -3030,12 +3030,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyPipelineCache`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipelineCache.html)
+/// Command function pointer [`vkDestroyPipelineCache`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipelineCache.html)
 ///
 pub type FnDestroyPipelineCache =
     unsafe extern "C" fn(DeviceHandle, PipelineCache, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyPipelineCache`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipelineCache.html)
+    /// Command [`vkDestroyPipelineCache`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipelineCache.html)
     ///
     #[doc(alias = "vkDestroyPipelineCache")]
     #[inline(always)]
@@ -3060,12 +3060,12 @@ impl Device {
     }
 }
 
-/// [`vkGetPipelineCacheData`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineCacheData.html)
+/// Command function pointer [`vkGetPipelineCacheData`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineCacheData.html)
 ///
 pub type FnGetPipelineCacheData =
     unsafe extern "C" fn(DeviceHandle, PipelineCache, *mut usize, *mut c_void) -> ResultCode;
 impl Device {
-    /// [`vkGetPipelineCacheData`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineCacheData.html)
+    /// Command [`vkGetPipelineCacheData`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineCacheData.html)
     ///
     /// # Result codes
     /// ## Success
@@ -3103,12 +3103,12 @@ impl Device {
     }
 }
 
-/// [`vkMergePipelineCaches`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMergePipelineCaches.html)
+/// Command function pointer [`vkMergePipelineCaches`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMergePipelineCaches.html)
 ///
 pub type FnMergePipelineCaches =
     unsafe extern "C" fn(DeviceHandle, PipelineCache, u32, *const PipelineCache) -> ResultCode;
 impl Device {
-    /// [`vkMergePipelineCaches`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMergePipelineCaches.html)
+    /// Command [`vkMergePipelineCaches`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMergePipelineCaches.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -3134,7 +3134,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateComputePipelines`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateComputePipelines.html)
+/// Command function pointer [`vkCreateComputePipelines`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateComputePipelines.html)
 ///
 pub type FnCreateComputePipelines = unsafe extern "C" fn(
     DeviceHandle,
@@ -3145,7 +3145,7 @@ pub type FnCreateComputePipelines = unsafe extern "C" fn(
     *mut Pipeline,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateComputePipelines`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateComputePipelines.html)
+    /// Command [`vkCreateComputePipelines`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateComputePipelines.html)
     ///
     /// # Result codes
     /// ## Success
@@ -3188,12 +3188,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyPipeline`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipeline.html)
+/// Command function pointer [`vkDestroyPipeline`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipeline.html)
 ///
 pub type FnDestroyPipeline =
     unsafe extern "C" fn(DeviceHandle, Pipeline, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyPipeline`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipeline.html)
+    /// Command [`vkDestroyPipeline`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipeline.html)
     ///
     #[doc(alias = "vkDestroyPipeline")]
     #[inline(always)]
@@ -3218,7 +3218,7 @@ impl Device {
     }
 }
 
-/// [`vkCreatePipelineLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePipelineLayout.html)
+/// Command function pointer [`vkCreatePipelineLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePipelineLayout.html)
 ///
 pub type FnCreatePipelineLayout = unsafe extern "C" fn(
     DeviceHandle,
@@ -3227,7 +3227,7 @@ pub type FnCreatePipelineLayout = unsafe extern "C" fn(
     *mut PipelineLayout,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreatePipelineLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePipelineLayout.html)
+    /// Command [`vkCreatePipelineLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePipelineLayout.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -3265,12 +3265,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyPipelineLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipelineLayout.html)
+/// Command function pointer [`vkDestroyPipelineLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipelineLayout.html)
 ///
 pub type FnDestroyPipelineLayout =
     unsafe extern "C" fn(DeviceHandle, PipelineLayout, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyPipelineLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipelineLayout.html)
+    /// Command [`vkDestroyPipelineLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipelineLayout.html)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -3299,7 +3299,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateSampler`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSampler.html)
+/// Command function pointer [`vkCreateSampler`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSampler.html)
 ///
 pub type FnCreateSampler = unsafe extern "C" fn(
     DeviceHandle,
@@ -3308,7 +3308,7 @@ pub type FnCreateSampler = unsafe extern "C" fn(
     *mut Sampler,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateSampler`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSampler.html)
+    /// Command [`vkCreateSampler`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSampler.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -3347,11 +3347,11 @@ impl Device {
     }
 }
 
-/// [`vkDestroySampler`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySampler.html)
+/// Command function pointer [`vkDestroySampler`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySampler.html)
 ///
 pub type FnDestroySampler = unsafe extern "C" fn(DeviceHandle, Sampler, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroySampler`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySampler.html)
+    /// Command [`vkDestroySampler`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySampler.html)
     ///
     /// # Legacy API (`legacy-resource-objects`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -3380,7 +3380,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateDescriptorSetLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorSetLayout.html)
+/// Command function pointer [`vkCreateDescriptorSetLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorSetLayout.html)
 ///
 pub type FnCreateDescriptorSetLayout = unsafe extern "C" fn(
     DeviceHandle,
@@ -3389,7 +3389,7 @@ pub type FnCreateDescriptorSetLayout = unsafe extern "C" fn(
     *mut DescriptorSetLayout,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateDescriptorSetLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorSetLayout.html)
+    /// Command [`vkCreateDescriptorSetLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorSetLayout.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -3427,12 +3427,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyDescriptorSetLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorSetLayout.html)
+/// Command function pointer [`vkDestroyDescriptorSetLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorSetLayout.html)
 ///
 pub type FnDestroyDescriptorSetLayout =
     unsafe extern "C" fn(DeviceHandle, DescriptorSetLayout, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyDescriptorSetLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorSetLayout.html)
+    /// Command [`vkDestroyDescriptorSetLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorSetLayout.html)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -3461,7 +3461,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorPool.html)
+/// Command function pointer [`vkCreateDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorPool.html)
 ///
 pub type FnCreateDescriptorPool = unsafe extern "C" fn(
     DeviceHandle,
@@ -3470,7 +3470,7 @@ pub type FnCreateDescriptorPool = unsafe extern "C" fn(
     *mut DescriptorPool,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorPool.html)
+    /// Command [`vkCreateDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorPool.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -3509,12 +3509,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorPool.html)
+/// Command function pointer [`vkDestroyDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorPool.html)
 ///
 pub type FnDestroyDescriptorPool =
     unsafe extern "C" fn(DeviceHandle, DescriptorPool, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorPool.html)
+    /// Command [`vkDestroyDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorPool.html)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -3543,12 +3543,12 @@ impl Device {
     }
 }
 
-/// [`vkResetDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetDescriptorPool.html)
+/// Command function pointer [`vkResetDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetDescriptorPool.html)
 ///
 pub type FnResetDescriptorPool =
     unsafe extern "C" fn(DeviceHandle, DescriptorPool, DescriptorPoolResetFlags) -> ResultCode;
 impl Device {
-    /// [`vkResetDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetDescriptorPool.html)
+    /// Command [`vkResetDescriptorPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetDescriptorPool.html)
     ///
     /// # Errors
     /// - [`UNKNOWN`](ResultCode::ERROR_UNKNOWN)
@@ -3575,7 +3575,7 @@ impl Device {
     }
 }
 
-/// [`vkAllocateDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAllocateDescriptorSets.html)
+/// Command function pointer [`vkAllocateDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAllocateDescriptorSets.html)
 ///
 pub type FnAllocateDescriptorSets = unsafe extern "C" fn(
     DeviceHandle,
@@ -3583,7 +3583,7 @@ pub type FnAllocateDescriptorSets = unsafe extern "C" fn(
     *mut DescriptorSet,
 ) -> ResultCode;
 impl Device {
-    /// [`vkAllocateDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAllocateDescriptorSets.html)
+    /// Command [`vkAllocateDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAllocateDescriptorSets.html)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -3614,12 +3614,12 @@ impl Device {
     }
 }
 
-/// [`vkFreeDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFreeDescriptorSets.html)
+/// Command function pointer [`vkFreeDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFreeDescriptorSets.html)
 ///
 pub type FnFreeDescriptorSets =
     unsafe extern "C" fn(DeviceHandle, DescriptorPool, u32, *const DescriptorSet) -> ResultCode;
 impl Device {
-    /// [`vkFreeDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFreeDescriptorSets.html)
+    /// Command [`vkFreeDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkFreeDescriptorSets.html)
     ///
     /// # Errors
     /// - [`UNKNOWN`](ResultCode::ERROR_UNKNOWN)
@@ -3655,7 +3655,7 @@ impl Device {
     }
 }
 
-/// [`vkUpdateDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateDescriptorSets.html)
+/// Command function pointer [`vkUpdateDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateDescriptorSets.html)
 ///
 pub type FnUpdateDescriptorSets = unsafe extern "C" fn(
     DeviceHandle,
@@ -3665,7 +3665,7 @@ pub type FnUpdateDescriptorSets = unsafe extern "C" fn(
     *const CopyDescriptorSet,
 );
 impl Device {
-    /// [`vkUpdateDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateDescriptorSets.html)
+    /// Command [`vkUpdateDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateDescriptorSets.html)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -3698,11 +3698,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdBindPipeline`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindPipeline.html)
+/// Command function pointer [`vkCmdBindPipeline`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindPipeline.html)
 ///
 pub type FnCmdBindPipeline = unsafe extern "C" fn(CommandBufferHandle, PipelineBindPoint, Pipeline);
 impl CommandBuffer {
-    /// [`vkCmdBindPipeline`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindPipeline.html)
+    /// Command [`vkCmdBindPipeline`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindPipeline.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -3733,7 +3733,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorSets.html)
+/// Command function pointer [`vkCmdBindDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorSets.html)
 ///
 pub type FnCmdBindDescriptorSets = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -3746,7 +3746,7 @@ pub type FnCmdBindDescriptorSets = unsafe extern "C" fn(
     *const u32,
 );
 impl CommandBuffer {
-    /// [`vkCmdBindDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorSets.html)
+    /// Command [`vkCmdBindDescriptorSets`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorSets.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -3797,7 +3797,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdClearColorImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdClearColorImage.html)
+/// Command function pointer [`vkCmdClearColorImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdClearColorImage.html)
 ///
 pub type FnCmdClearColorImage = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -3808,7 +3808,7 @@ pub type FnCmdClearColorImage = unsafe extern "C" fn(
     *const ImageSubresourceRange,
 );
 impl CommandBuffer {
-    /// [`vkCmdClearColorImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdClearColorImage.html)
+    /// Command [`vkCmdClearColorImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdClearColorImage.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -3850,11 +3850,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDispatch`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatch.html)
+/// Command function pointer [`vkCmdDispatch`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatch.html)
 ///
 pub type FnCmdDispatch = unsafe extern "C" fn(CommandBufferHandle, u32, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDispatch`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatch.html)
+    /// Command [`vkCmdDispatch`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatch.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -3879,11 +3879,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDispatchIndirect`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchIndirect.html)
+/// Command function pointer [`vkCmdDispatchIndirect`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchIndirect.html)
 ///
 pub type FnCmdDispatchIndirect = unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize);
 impl CommandBuffer {
-    /// [`vkCmdDispatchIndirect`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchIndirect.html)
+    /// Command [`vkCmdDispatchIndirect`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchIndirect.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -3914,11 +3914,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetEvent.html)
+/// Command function pointer [`vkCmdSetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetEvent.html)
 ///
 pub type FnCmdSetEvent = unsafe extern "C" fn(CommandBufferHandle, Event, PipelineStageFlags);
 impl CommandBuffer {
-    /// [`vkCmdSetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetEvent.html)
+    /// Command [`vkCmdSetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetEvent.html)
     ///
     /// # Legacy API (`deprecation-sync2`)
     /// This command is legacy since version 1.3.
@@ -3953,11 +3953,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdResetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetEvent.html)
+/// Command function pointer [`vkCmdResetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetEvent.html)
 ///
 pub type FnCmdResetEvent = unsafe extern "C" fn(CommandBufferHandle, Event, PipelineStageFlags);
 impl CommandBuffer {
-    /// [`vkCmdResetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetEvent.html)
+    /// Command [`vkCmdResetEvent`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetEvent.html)
     ///
     /// # Legacy API (`deprecation-sync2`)
     /// This command is legacy since version 1.3.
@@ -3992,7 +3992,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdWaitEvents`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWaitEvents.html)
+/// Command function pointer [`vkCmdWaitEvents`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWaitEvents.html)
 ///
 pub type FnCmdWaitEvents = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -4008,7 +4008,7 @@ pub type FnCmdWaitEvents = unsafe extern "C" fn(
     *const ImageMemoryBarrier,
 );
 impl CommandBuffer {
-    /// [`vkCmdWaitEvents`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWaitEvents.html)
+    /// Command [`vkCmdWaitEvents`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWaitEvents.html)
     ///
     /// # Legacy API (`deprecation-sync2`)
     /// This command is legacy since version 1.3.
@@ -4069,7 +4069,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdPushConstants`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushConstants.html)
+/// Command function pointer [`vkCmdPushConstants`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushConstants.html)
 ///
 pub type FnCmdPushConstants = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -4080,7 +4080,7 @@ pub type FnCmdPushConstants = unsafe extern "C" fn(
     *const c_void,
 );
 impl CommandBuffer {
-    /// [`vkCmdPushConstants`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushConstants.html)
+    /// Command [`vkCmdPushConstants`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushConstants.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -4117,7 +4117,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateGraphicsPipelines`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateGraphicsPipelines.html)
+/// Command function pointer [`vkCreateGraphicsPipelines`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateGraphicsPipelines.html)
 ///
 pub type FnCreateGraphicsPipelines = unsafe extern "C" fn(
     DeviceHandle,
@@ -4128,7 +4128,7 @@ pub type FnCreateGraphicsPipelines = unsafe extern "C" fn(
     *mut Pipeline,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateGraphicsPipelines`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateGraphicsPipelines.html)
+    /// Command [`vkCreateGraphicsPipelines`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateGraphicsPipelines.html)
     ///
     /// # Result codes
     /// ## Success
@@ -4171,7 +4171,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateFramebuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateFramebuffer.html)
+/// Command function pointer [`vkCreateFramebuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateFramebuffer.html)
 ///
 pub type FnCreateFramebuffer = unsafe extern "C" fn(
     DeviceHandle,
@@ -4180,7 +4180,7 @@ pub type FnCreateFramebuffer = unsafe extern "C" fn(
     *mut Framebuffer,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateFramebuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateFramebuffer.html)
+    /// Command [`vkCreateFramebuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateFramebuffer.html)
     ///
     /// # Legacy API (`legacy-dynamicrendering`)
     /// This command is legacy since version 1.4.
@@ -4220,12 +4220,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyFramebuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyFramebuffer.html)
+/// Command function pointer [`vkDestroyFramebuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyFramebuffer.html)
 ///
 pub type FnDestroyFramebuffer =
     unsafe extern "C" fn(DeviceHandle, Framebuffer, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyFramebuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyFramebuffer.html)
+    /// Command [`vkDestroyFramebuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyFramebuffer.html)
     ///
     /// # Legacy API (`legacy-dynamicrendering`)
     /// This command is legacy since version 1.4.
@@ -4256,7 +4256,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRenderPass.html)
+/// Command function pointer [`vkCreateRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRenderPass.html)
 ///
 pub type FnCreateRenderPass = unsafe extern "C" fn(
     DeviceHandle,
@@ -4265,7 +4265,7 @@ pub type FnCreateRenderPass = unsafe extern "C" fn(
     *mut RenderPass,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRenderPass.html)
+    /// Command [`vkCreateRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRenderPass.html)
     ///
     /// # Legacy API (`legacy-renderpass2`)
     /// This command is legacy since version 1.2.
@@ -4306,12 +4306,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyRenderPass.html)
+/// Command function pointer [`vkDestroyRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyRenderPass.html)
 ///
 pub type FnDestroyRenderPass =
     unsafe extern "C" fn(DeviceHandle, RenderPass, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyRenderPass.html)
+    /// Command [`vkDestroyRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyRenderPass.html)
     ///
     /// # Legacy API (`legacy-dynamicrendering`)
     /// This command is legacy since version 1.4.
@@ -4342,11 +4342,11 @@ impl Device {
     }
 }
 
-/// [`vkGetRenderAreaGranularity`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRenderAreaGranularity.html)
+/// Command function pointer [`vkGetRenderAreaGranularity`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRenderAreaGranularity.html)
 ///
 pub type FnGetRenderAreaGranularity = unsafe extern "C" fn(DeviceHandle, RenderPass, *mut Extent2D);
 impl Device {
-    /// [`vkGetRenderAreaGranularity`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRenderAreaGranularity.html)
+    /// Command [`vkGetRenderAreaGranularity`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRenderAreaGranularity.html)
     ///
     /// # Legacy API (`legacy-dynamicrendering`)
     /// This command is legacy since version 1.4.
@@ -4371,11 +4371,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetViewport`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewport.html)
+/// Command function pointer [`vkCmdSetViewport`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewport.html)
 ///
 pub type FnCmdSetViewport = unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const Viewport);
 impl CommandBuffer {
-    /// [`vkCmdSetViewport`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewport.html)
+    /// Command [`vkCmdSetViewport`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewport.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -4405,11 +4405,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetScissor`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetScissor.html)
+/// Command function pointer [`vkCmdSetScissor`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetScissor.html)
 ///
 pub type FnCmdSetScissor = unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const Rect2D);
 impl CommandBuffer {
-    /// [`vkCmdSetScissor`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetScissor.html)
+    /// Command [`vkCmdSetScissor`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetScissor.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -4439,11 +4439,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetLineWidth`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineWidth.html)
+/// Command function pointer [`vkCmdSetLineWidth`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineWidth.html)
 ///
 pub type FnCmdSetLineWidth = unsafe extern "C" fn(CommandBufferHandle, f32);
 impl CommandBuffer {
-    /// [`vkCmdSetLineWidth`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineWidth.html)
+    /// Command [`vkCmdSetLineWidth`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineWidth.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -4468,11 +4468,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthBias`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBias.html)
+/// Command function pointer [`vkCmdSetDepthBias`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBias.html)
 ///
 pub type FnCmdSetDepthBias = unsafe extern "C" fn(CommandBufferHandle, f32, f32, f32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthBias`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBias.html)
+    /// Command [`vkCmdSetDepthBias`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBias.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -4509,12 +4509,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetBlendConstants`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetBlendConstants.html)
+/// Command function pointer [`vkCmdSetBlendConstants`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetBlendConstants.html)
 ///
 pub type FnCmdSetBlendConstants =
     unsafe extern "C" fn(CommandBufferHandle, *const [f32; 4 as usize]);
 impl CommandBuffer {
-    /// [`vkCmdSetBlendConstants`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetBlendConstants.html)
+    /// Command [`vkCmdSetBlendConstants`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetBlendConstants.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -4539,11 +4539,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthBounds`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBounds.html)
+/// Command function pointer [`vkCmdSetDepthBounds`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBounds.html)
 ///
 pub type FnCmdSetDepthBounds = unsafe extern "C" fn(CommandBufferHandle, f32, f32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthBounds`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBounds.html)
+    /// Command [`vkCmdSetDepthBounds`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBounds.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -4568,12 +4568,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetStencilCompareMask`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilCompareMask.html)
+/// Command function pointer [`vkCmdSetStencilCompareMask`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilCompareMask.html)
 ///
 pub type FnCmdSetStencilCompareMask =
     unsafe extern "C" fn(CommandBufferHandle, StencilFaceFlags, u32);
 impl CommandBuffer {
-    /// [`vkCmdSetStencilCompareMask`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilCompareMask.html)
+    /// Command [`vkCmdSetStencilCompareMask`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilCompareMask.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -4602,12 +4602,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetStencilWriteMask`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilWriteMask.html)
+/// Command function pointer [`vkCmdSetStencilWriteMask`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilWriteMask.html)
 ///
 pub type FnCmdSetStencilWriteMask =
     unsafe extern "C" fn(CommandBufferHandle, StencilFaceFlags, u32);
 impl CommandBuffer {
-    /// [`vkCmdSetStencilWriteMask`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilWriteMask.html)
+    /// Command [`vkCmdSetStencilWriteMask`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilWriteMask.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -4632,12 +4632,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetStencilReference`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilReference.html)
+/// Command function pointer [`vkCmdSetStencilReference`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilReference.html)
 ///
 pub type FnCmdSetStencilReference =
     unsafe extern "C" fn(CommandBufferHandle, StencilFaceFlags, u32);
 impl CommandBuffer {
-    /// [`vkCmdSetStencilReference`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilReference.html)
+    /// Command [`vkCmdSetStencilReference`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilReference.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -4662,12 +4662,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindIndexBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer.html)
+/// Command function pointer [`vkCmdBindIndexBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer.html)
 ///
 pub type FnCmdBindIndexBuffer =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, IndexType);
 impl CommandBuffer {
-    /// [`vkCmdBindIndexBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer.html)
+    /// Command [`vkCmdBindIndexBuffer`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -4697,12 +4697,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindVertexBuffers`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers.html)
+/// Command function pointer [`vkCmdBindVertexBuffers`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers.html)
 ///
 pub type FnCmdBindVertexBuffers =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const Buffer, *const DeviceSize);
 impl CommandBuffer {
-    /// [`vkCmdBindVertexBuffers`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers.html)
+    /// Command [`vkCmdBindVertexBuffers`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers.html)
     ///
     /// # Performed tasks
     /// - `state`
@@ -4741,11 +4741,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDraw`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDraw.html)
+/// Command function pointer [`vkCmdDraw`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDraw.html)
 ///
 pub type FnCmdDraw = unsafe extern "C" fn(CommandBufferHandle, u32, u32, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDraw`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDraw.html)
+    /// Command [`vkCmdDraw`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDraw.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -4784,11 +4784,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawIndexed`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexed.html)
+/// Command function pointer [`vkCmdDrawIndexed`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexed.html)
 ///
 pub type FnCmdDrawIndexed = unsafe extern "C" fn(CommandBufferHandle, u32, u32, u32, i32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndexed`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexed.html)
+    /// Command [`vkCmdDrawIndexed`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexed.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -4829,12 +4829,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawIndirect`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirect.html)
+/// Command function pointer [`vkCmdDrawIndirect`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirect.html)
 ///
 pub type FnCmdDrawIndirect =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndirect`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirect.html)
+    /// Command [`vkCmdDrawIndirect`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirect.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -4871,12 +4871,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawIndexedIndirect`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirect.html)
+/// Command function pointer [`vkCmdDrawIndexedIndirect`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirect.html)
 ///
 pub type FnCmdDrawIndexedIndirect =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndexedIndirect`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirect.html)
+    /// Command [`vkCmdDrawIndexedIndirect`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirect.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -4913,7 +4913,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBlitImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBlitImage.html)
+/// Command function pointer [`vkCmdBlitImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBlitImage.html)
 ///
 pub type FnCmdBlitImage = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -4926,7 +4926,7 @@ pub type FnCmdBlitImage = unsafe extern "C" fn(
     Filter,
 );
 impl CommandBuffer {
-    /// [`vkCmdBlitImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBlitImage.html)
+    /// Command [`vkCmdBlitImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBlitImage.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -4971,7 +4971,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdClearDepthStencilImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdClearDepthStencilImage.html)
+/// Command function pointer [`vkCmdClearDepthStencilImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdClearDepthStencilImage.html)
 ///
 pub type FnCmdClearDepthStencilImage = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -4982,7 +4982,7 @@ pub type FnCmdClearDepthStencilImage = unsafe extern "C" fn(
     *const ImageSubresourceRange,
 );
 impl CommandBuffer {
-    /// [`vkCmdClearDepthStencilImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdClearDepthStencilImage.html)
+    /// Command [`vkCmdClearDepthStencilImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdClearDepthStencilImage.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -5023,12 +5023,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdClearAttachments`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdClearAttachments.html)
+/// Command function pointer [`vkCmdClearAttachments`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdClearAttachments.html)
 ///
 pub type FnCmdClearAttachments =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const ClearAttachment, u32, *const ClearRect);
 impl CommandBuffer {
-    /// [`vkCmdClearAttachments`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdClearAttachments.html)
+    /// Command [`vkCmdClearAttachments`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdClearAttachments.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -5067,7 +5067,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdResolveImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResolveImage.html)
+/// Command function pointer [`vkCmdResolveImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResolveImage.html)
 ///
 pub type FnCmdResolveImage = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -5079,7 +5079,7 @@ pub type FnCmdResolveImage = unsafe extern "C" fn(
     *const ImageResolve,
 );
 impl CommandBuffer {
-    /// [`vkCmdResolveImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResolveImage.html)
+    /// Command [`vkCmdResolveImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResolveImage.html)
     ///
     /// # Performed tasks
     /// - `action`
@@ -5122,12 +5122,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBeginRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderPass.html)
+/// Command function pointer [`vkCmdBeginRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderPass.html)
 ///
 pub type FnCmdBeginRenderPass =
     unsafe extern "C" fn(CommandBufferHandle, *const RenderPassBeginInfo, SubpassContents);
 impl CommandBuffer {
-    /// [`vkCmdBeginRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderPass.html)
+    /// Command [`vkCmdBeginRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderPass.html)
     ///
     /// # Legacy API (`legacy-renderpass2`)
     /// This command is legacy since version 1.2.
@@ -5164,11 +5164,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdNextSubpass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdNextSubpass.html)
+/// Command function pointer [`vkCmdNextSubpass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdNextSubpass.html)
 ///
 pub type FnCmdNextSubpass = unsafe extern "C" fn(CommandBufferHandle, SubpassContents);
 impl CommandBuffer {
-    /// [`vkCmdNextSubpass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdNextSubpass.html)
+    /// Command [`vkCmdNextSubpass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdNextSubpass.html)
     ///
     /// # Legacy API (`legacy-renderpass2`)
     /// This command is legacy since version 1.2.
@@ -5201,11 +5201,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderPass.html)
+/// Command function pointer [`vkCmdEndRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderPass.html)
 ///
 pub type FnCmdEndRenderPass = unsafe extern "C" fn(CommandBufferHandle);
 impl CommandBuffer {
-    /// [`vkCmdEndRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderPass.html)
+    /// Command [`vkCmdEndRenderPass`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderPass.html)
     ///
     /// # Legacy API (`legacy-renderpass2`)
     /// This command is legacy since version 1.2.
@@ -5238,10 +5238,10 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkEnumerateInstanceVersion`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateInstanceVersion.html)
+/// Command function pointer [`vkEnumerateInstanceVersion`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateInstanceVersion.html)
 ///
 pub type FnEnumerateInstanceVersion = unsafe extern "C" fn(*mut u32) -> ResultCode;
-/// [`vkEnumerateInstanceVersion`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateInstanceVersion.html)
+/// Command [`vkEnumerateInstanceVersion`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumerateInstanceVersion.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -5267,12 +5267,12 @@ pub unsafe fn enumerate_instance_version(p_api_version: *mut u32) -> Result<(), 
     unsafe { (command)(p_api_version) }.success()
 }
 
-/// [`vkBindBufferMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindBufferMemory2.html)
+/// Command function pointer [`vkBindBufferMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindBufferMemory2.html)
 ///
 pub type FnBindBufferMemory2 =
     unsafe extern "C" fn(DeviceHandle, u32, *const BindBufferMemoryInfo) -> ResultCode;
 impl Device {
-    /// [`vkBindBufferMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindBufferMemory2.html)
+    /// Command [`vkBindBufferMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindBufferMemory2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5304,12 +5304,12 @@ impl Device {
     }
 }
 
-/// [`vkBindImageMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindImageMemory2.html)
+/// Command function pointer [`vkBindImageMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindImageMemory2.html)
 ///
 pub type FnBindImageMemory2 =
     unsafe extern "C" fn(DeviceHandle, u32, *const BindImageMemoryInfo) -> ResultCode;
 impl Device {
-    /// [`vkBindImageMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindImageMemory2.html)
+    /// Command [`vkBindImageMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindImageMemory2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5340,12 +5340,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceGroupPeerMemoryFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupPeerMemoryFeatures.html)
+/// Command function pointer [`vkGetDeviceGroupPeerMemoryFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupPeerMemoryFeatures.html)
 ///
 pub type FnGetDeviceGroupPeerMemoryFeatures =
     unsafe extern "C" fn(DeviceHandle, u32, u32, u32, *mut PeerMemoryFeatureFlags);
 impl Device {
-    /// [`vkGetDeviceGroupPeerMemoryFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupPeerMemoryFeatures.html)
+    /// Command [`vkGetDeviceGroupPeerMemoryFeatures`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupPeerMemoryFeatures.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5380,11 +5380,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetDeviceMask`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDeviceMask.html)
+/// Command function pointer [`vkCmdSetDeviceMask`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDeviceMask.html)
 ///
 pub type FnCmdSetDeviceMask = unsafe extern "C" fn(CommandBufferHandle, u32);
 impl CommandBuffer {
-    /// [`vkCmdSetDeviceMask`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDeviceMask.html)
+    /// Command [`vkCmdSetDeviceMask`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDeviceMask.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5417,7 +5417,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkEnumeratePhysicalDeviceGroups`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceGroups.html)
+/// Command function pointer [`vkEnumeratePhysicalDeviceGroups`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceGroups.html)
 ///
 pub type FnEnumeratePhysicalDeviceGroups = unsafe extern "C" fn(
     InstanceHandle,
@@ -5425,7 +5425,7 @@ pub type FnEnumeratePhysicalDeviceGroups = unsafe extern "C" fn(
     *mut PhysicalDeviceGroupProperties,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkEnumeratePhysicalDeviceGroups`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceGroups.html)
+    /// Command [`vkEnumeratePhysicalDeviceGroups`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceGroups.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5468,7 +5468,7 @@ impl Instance {
     }
 }
 
-/// [`vkGetImageMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageMemoryRequirements2.html)
+/// Command function pointer [`vkGetImageMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageMemoryRequirements2.html)
 ///
 pub type FnGetImageMemoryRequirements2 = unsafe extern "C" fn(
     DeviceHandle,
@@ -5476,7 +5476,7 @@ pub type FnGetImageMemoryRequirements2 = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetImageMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageMemoryRequirements2.html)
+    /// Command [`vkGetImageMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageMemoryRequirements2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5501,7 +5501,7 @@ impl Device {
     }
 }
 
-/// [`vkGetBufferMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferMemoryRequirements2.html)
+/// Command function pointer [`vkGetBufferMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferMemoryRequirements2.html)
 ///
 pub type FnGetBufferMemoryRequirements2 = unsafe extern "C" fn(
     DeviceHandle,
@@ -5509,7 +5509,7 @@ pub type FnGetBufferMemoryRequirements2 = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetBufferMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferMemoryRequirements2.html)
+    /// Command [`vkGetBufferMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferMemoryRequirements2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5534,7 +5534,7 @@ impl Device {
     }
 }
 
-/// [`vkGetImageSparseMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSparseMemoryRequirements2.html)
+/// Command function pointer [`vkGetImageSparseMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSparseMemoryRequirements2.html)
 ///
 pub type FnGetImageSparseMemoryRequirements2 = unsafe extern "C" fn(
     DeviceHandle,
@@ -5543,7 +5543,7 @@ pub type FnGetImageSparseMemoryRequirements2 = unsafe extern "C" fn(
     *mut SparseImageMemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetImageSparseMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSparseMemoryRequirements2.html)
+    /// Command [`vkGetImageSparseMemoryRequirements2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSparseMemoryRequirements2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5576,12 +5576,12 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceFeatures2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFeatures2.html)
+/// Command function pointer [`vkGetPhysicalDeviceFeatures2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFeatures2.html)
 ///
 pub type FnGetPhysicalDeviceFeatures2 =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut PhysicalDeviceFeatures2);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceFeatures2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFeatures2.html)
+    /// Command [`vkGetPhysicalDeviceFeatures2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFeatures2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5602,12 +5602,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceProperties2.html)
+/// Command function pointer [`vkGetPhysicalDeviceProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceProperties2.html)
 ///
 pub type FnGetPhysicalDeviceProperties2 =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut PhysicalDeviceProperties2);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceProperties2.html)
+    /// Command [`vkGetPhysicalDeviceProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceProperties2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5628,12 +5628,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFormatProperties2.html)
+/// Command function pointer [`vkGetPhysicalDeviceFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFormatProperties2.html)
 ///
 pub type FnGetPhysicalDeviceFormatProperties2 =
     unsafe extern "C" fn(PhysicalDeviceHandle, Format, *mut FormatProperties2);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFormatProperties2.html)
+    /// Command [`vkGetPhysicalDeviceFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFormatProperties2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5658,7 +5658,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceImageFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceImageFormatProperties2.html)
+/// Command function pointer [`vkGetPhysicalDeviceImageFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceImageFormatProperties2.html)
 ///
 pub type FnGetPhysicalDeviceImageFormatProperties2 = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -5666,7 +5666,7 @@ pub type FnGetPhysicalDeviceImageFormatProperties2 = unsafe extern "C" fn(
     *mut ImageFormatProperties2,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceImageFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceImageFormatProperties2.html)
+    /// Command [`vkGetPhysicalDeviceImageFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceImageFormatProperties2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5705,12 +5705,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceQueueFamilyProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyProperties2.html)
+/// Command function pointer [`vkGetPhysicalDeviceQueueFamilyProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyProperties2.html)
 ///
 pub type FnGetPhysicalDeviceQueueFamilyProperties2 =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut u32, *mut QueueFamilyProperties2);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceQueueFamilyProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyProperties2.html)
+    /// Command [`vkGetPhysicalDeviceQueueFamilyProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyProperties2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5743,12 +5743,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceMemoryProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMemoryProperties2.html)
+/// Command function pointer [`vkGetPhysicalDeviceMemoryProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMemoryProperties2.html)
 ///
 pub type FnGetPhysicalDeviceMemoryProperties2 =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut PhysicalDeviceMemoryProperties2);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceMemoryProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMemoryProperties2.html)
+    /// Command [`vkGetPhysicalDeviceMemoryProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMemoryProperties2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5772,7 +5772,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceSparseImageFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSparseImageFormatProperties2.html)
+/// Command function pointer [`vkGetPhysicalDeviceSparseImageFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSparseImageFormatProperties2.html)
 ///
 pub type FnGetPhysicalDeviceSparseImageFormatProperties2 = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -5781,7 +5781,7 @@ pub type FnGetPhysicalDeviceSparseImageFormatProperties2 = unsafe extern "C" fn(
     *mut SparseImageFormatProperties2,
 );
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceSparseImageFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSparseImageFormatProperties2.html)
+    /// Command [`vkGetPhysicalDeviceSparseImageFormatProperties2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSparseImageFormatProperties2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5816,11 +5816,11 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkTrimCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTrimCommandPool.html)
+/// Command function pointer [`vkTrimCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTrimCommandPool.html)
 ///
 pub type FnTrimCommandPool = unsafe extern "C" fn(DeviceHandle, CommandPool, CommandPoolTrimFlags);
 impl Device {
-    /// [`vkTrimCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTrimCommandPool.html)
+    /// Command [`vkTrimCommandPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTrimCommandPool.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5845,12 +5845,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceQueue2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceQueue2.html)
+/// Command function pointer [`vkGetDeviceQueue2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceQueue2.html)
 ///
 pub type FnGetDeviceQueue2 =
     unsafe extern "C" fn(DeviceHandle, *const DeviceQueueInfo2, *mut QueueHandle);
 impl Device {
-    /// [`vkGetDeviceQueue2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceQueue2.html)
+    /// Command [`vkGetDeviceQueue2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceQueue2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5875,7 +5875,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceExternalBufferProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalBufferProperties.html)
+/// Command function pointer [`vkGetPhysicalDeviceExternalBufferProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalBufferProperties.html)
 ///
 pub type FnGetPhysicalDeviceExternalBufferProperties = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -5883,7 +5883,7 @@ pub type FnGetPhysicalDeviceExternalBufferProperties = unsafe extern "C" fn(
     *mut ExternalBufferProperties,
 );
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceExternalBufferProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalBufferProperties.html)
+    /// Command [`vkGetPhysicalDeviceExternalBufferProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalBufferProperties.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5916,7 +5916,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceExternalFenceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalFenceProperties.html)
+/// Command function pointer [`vkGetPhysicalDeviceExternalFenceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalFenceProperties.html)
 ///
 pub type FnGetPhysicalDeviceExternalFenceProperties = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -5924,7 +5924,7 @@ pub type FnGetPhysicalDeviceExternalFenceProperties = unsafe extern "C" fn(
     *mut ExternalFenceProperties,
 );
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceExternalFenceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalFenceProperties.html)
+    /// Command [`vkGetPhysicalDeviceExternalFenceProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalFenceProperties.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5957,7 +5957,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceExternalSemaphoreProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalSemaphoreProperties.html)
+/// Command function pointer [`vkGetPhysicalDeviceExternalSemaphoreProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalSemaphoreProperties.html)
 ///
 pub type FnGetPhysicalDeviceExternalSemaphoreProperties = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -5965,7 +5965,7 @@ pub type FnGetPhysicalDeviceExternalSemaphoreProperties = unsafe extern "C" fn(
     *mut ExternalSemaphoreProperties,
 );
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceExternalSemaphoreProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalSemaphoreProperties.html)
+    /// Command [`vkGetPhysicalDeviceExternalSemaphoreProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalSemaphoreProperties.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5998,12 +5998,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCmdDispatchBase`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchBase.html)
+/// Command function pointer [`vkCmdDispatchBase`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchBase.html)
 ///
 pub type FnCmdDispatchBase =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, u32, u32, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDispatchBase`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchBase.html)
+    /// Command [`vkCmdDispatchBase`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchBase.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6052,7 +6052,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateDescriptorUpdateTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorUpdateTemplate.html)
+/// Command function pointer [`vkCreateDescriptorUpdateTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorUpdateTemplate.html)
 ///
 pub type FnCreateDescriptorUpdateTemplate = unsafe extern "C" fn(
     DeviceHandle,
@@ -6061,7 +6061,7 @@ pub type FnCreateDescriptorUpdateTemplate = unsafe extern "C" fn(
     *mut DescriptorUpdateTemplate,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateDescriptorUpdateTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorUpdateTemplate.html)
+    /// Command [`vkCreateDescriptorUpdateTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorUpdateTemplate.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6101,12 +6101,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyDescriptorUpdateTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorUpdateTemplate.html)
+/// Command function pointer [`vkDestroyDescriptorUpdateTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorUpdateTemplate.html)
 ///
 pub type FnDestroyDescriptorUpdateTemplate =
     unsafe extern "C" fn(DeviceHandle, DescriptorUpdateTemplate, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyDescriptorUpdateTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorUpdateTemplate.html)
+    /// Command [`vkDestroyDescriptorUpdateTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorUpdateTemplate.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6137,12 +6137,12 @@ impl Device {
     }
 }
 
-/// [`vkUpdateDescriptorSetWithTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateDescriptorSetWithTemplate.html)
+/// Command function pointer [`vkUpdateDescriptorSetWithTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateDescriptorSetWithTemplate.html)
 ///
 pub type FnUpdateDescriptorSetWithTemplate =
     unsafe extern "C" fn(DeviceHandle, DescriptorSet, DescriptorUpdateTemplate, *const c_void);
 impl Device {
-    /// [`vkUpdateDescriptorSetWithTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateDescriptorSetWithTemplate.html)
+    /// Command [`vkUpdateDescriptorSetWithTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateDescriptorSetWithTemplate.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6175,7 +6175,7 @@ impl Device {
     }
 }
 
-/// [`vkGetDescriptorSetLayoutSupport`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutSupport.html)
+/// Command function pointer [`vkGetDescriptorSetLayoutSupport`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutSupport.html)
 ///
 pub type FnGetDescriptorSetLayoutSupport = unsafe extern "C" fn(
     DeviceHandle,
@@ -6183,7 +6183,7 @@ pub type FnGetDescriptorSetLayoutSupport = unsafe extern "C" fn(
     *mut DescriptorSetLayoutSupport,
 );
 impl Device {
-    /// [`vkGetDescriptorSetLayoutSupport`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutSupport.html)
+    /// Command [`vkGetDescriptorSetLayoutSupport`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutSupport.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6208,7 +6208,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateSamplerYcbcrConversion`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSamplerYcbcrConversion.html)
+/// Command function pointer [`vkCreateSamplerYcbcrConversion`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSamplerYcbcrConversion.html)
 ///
 pub type FnCreateSamplerYcbcrConversion = unsafe extern "C" fn(
     DeviceHandle,
@@ -6217,7 +6217,7 @@ pub type FnCreateSamplerYcbcrConversion = unsafe extern "C" fn(
     *mut SamplerYcbcrConversion,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateSamplerYcbcrConversion`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSamplerYcbcrConversion.html)
+    /// Command [`vkCreateSamplerYcbcrConversion`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSamplerYcbcrConversion.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6257,12 +6257,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroySamplerYcbcrConversion`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySamplerYcbcrConversion.html)
+/// Command function pointer [`vkDestroySamplerYcbcrConversion`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySamplerYcbcrConversion.html)
 ///
 pub type FnDestroySamplerYcbcrConversion =
     unsafe extern "C" fn(DeviceHandle, SamplerYcbcrConversion, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroySamplerYcbcrConversion`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySamplerYcbcrConversion.html)
+    /// Command [`vkDestroySamplerYcbcrConversion`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySamplerYcbcrConversion.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6293,11 +6293,11 @@ impl Device {
     }
 }
 
-/// [`vkResetQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetQueryPool.html)
+/// Command function pointer [`vkResetQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetQueryPool.html)
 ///
 pub type FnResetQueryPool = unsafe extern "C" fn(DeviceHandle, QueryPool, u32, u32);
 impl Device {
-    /// [`vkResetQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetQueryPool.html)
+    /// Command [`vkResetQueryPool`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetQueryPool.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6323,12 +6323,12 @@ impl Device {
     }
 }
 
-/// [`vkGetSemaphoreCounterValue`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreCounterValue.html)
+/// Command function pointer [`vkGetSemaphoreCounterValue`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreCounterValue.html)
 ///
 pub type FnGetSemaphoreCounterValue =
     unsafe extern "C" fn(DeviceHandle, Semaphore, *mut u64) -> ResultCode;
 impl Device {
-    /// [`vkGetSemaphoreCounterValue`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreCounterValue.html)
+    /// Command [`vkGetSemaphoreCounterValue`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreCounterValue.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6360,12 +6360,12 @@ impl Device {
     }
 }
 
-/// [`vkWaitSemaphores`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitSemaphores.html)
+/// Command function pointer [`vkWaitSemaphores`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitSemaphores.html)
 ///
 pub type FnWaitSemaphores =
     unsafe extern "C" fn(DeviceHandle, *const SemaphoreWaitInfo, u64) -> ResultCode;
 impl Device {
-    /// [`vkWaitSemaphores`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitSemaphores.html)
+    /// Command [`vkWaitSemaphores`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitSemaphores.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6401,12 +6401,12 @@ impl Device {
     }
 }
 
-/// [`vkSignalSemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSignalSemaphore.html)
+/// Command function pointer [`vkSignalSemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSignalSemaphore.html)
 ///
 pub type FnSignalSemaphore =
     unsafe extern "C" fn(DeviceHandle, *const SemaphoreSignalInfo) -> ResultCode;
 impl Device {
-    /// [`vkSignalSemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSignalSemaphore.html)
+    /// Command [`vkSignalSemaphore`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSignalSemaphore.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6436,12 +6436,12 @@ impl Device {
     }
 }
 
-/// [`vkGetBufferDeviceAddress`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferDeviceAddress.html)
+/// Command function pointer [`vkGetBufferDeviceAddress`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferDeviceAddress.html)
 ///
 pub type FnGetBufferDeviceAddress =
     unsafe extern "C" fn(DeviceHandle, *const BufferDeviceAddressInfo) -> DeviceAddress;
 impl Device {
-    /// [`vkGetBufferDeviceAddress`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferDeviceAddress.html)
+    /// Command [`vkGetBufferDeviceAddress`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferDeviceAddress.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6465,12 +6465,12 @@ impl Device {
     }
 }
 
-/// [`vkGetBufferOpaqueCaptureAddress`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferOpaqueCaptureAddress.html)
+/// Command function pointer [`vkGetBufferOpaqueCaptureAddress`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferOpaqueCaptureAddress.html)
 ///
 pub type FnGetBufferOpaqueCaptureAddress =
     unsafe extern "C" fn(DeviceHandle, *const BufferDeviceAddressInfo) -> u64;
 impl Device {
-    /// [`vkGetBufferOpaqueCaptureAddress`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferOpaqueCaptureAddress.html)
+    /// Command [`vkGetBufferOpaqueCaptureAddress`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferOpaqueCaptureAddress.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6494,12 +6494,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceMemoryOpaqueCaptureAddress`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMemoryOpaqueCaptureAddress.html)
+/// Command function pointer [`vkGetDeviceMemoryOpaqueCaptureAddress`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMemoryOpaqueCaptureAddress.html)
 ///
 pub type FnGetDeviceMemoryOpaqueCaptureAddress =
     unsafe extern "C" fn(DeviceHandle, *const DeviceMemoryOpaqueCaptureAddressInfo) -> u64;
 impl Device {
-    /// [`vkGetDeviceMemoryOpaqueCaptureAddress`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMemoryOpaqueCaptureAddress.html)
+    /// Command [`vkGetDeviceMemoryOpaqueCaptureAddress`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMemoryOpaqueCaptureAddress.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6525,12 +6525,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdDrawIndirectCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCount.html)
+/// Command function pointer [`vkCmdDrawIndirectCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCount.html)
 ///
 pub type FnCmdDrawIndirectCount =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndirectCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCount.html)
+    /// Command [`vkCmdDrawIndirectCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCount.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6585,12 +6585,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawIndexedIndirectCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCount.html)
+/// Command function pointer [`vkCmdDrawIndexedIndirectCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCount.html)
 ///
 pub type FnCmdDrawIndexedIndirectCount =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndexedIndirectCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCount.html)
+    /// Command [`vkCmdDrawIndexedIndirectCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCount.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6645,7 +6645,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateRenderPass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRenderPass2.html)
+/// Command function pointer [`vkCreateRenderPass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRenderPass2.html)
 ///
 pub type FnCreateRenderPass2 = unsafe extern "C" fn(
     DeviceHandle,
@@ -6654,7 +6654,7 @@ pub type FnCreateRenderPass2 = unsafe extern "C" fn(
     *mut RenderPass,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateRenderPass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRenderPass2.html)
+    /// Command [`vkCreateRenderPass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRenderPass2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6700,12 +6700,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBeginRenderPass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderPass2.html)
+/// Command function pointer [`vkCmdBeginRenderPass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderPass2.html)
 ///
 pub type FnCmdBeginRenderPass2 =
     unsafe extern "C" fn(CommandBufferHandle, *const RenderPassBeginInfo, *const SubpassBeginInfo);
 impl CommandBuffer {
-    /// [`vkCmdBeginRenderPass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderPass2.html)
+    /// Command [`vkCmdBeginRenderPass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderPass2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6747,12 +6747,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdNextSubpass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdNextSubpass2.html)
+/// Command function pointer [`vkCmdNextSubpass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdNextSubpass2.html)
 ///
 pub type FnCmdNextSubpass2 =
     unsafe extern "C" fn(CommandBufferHandle, *const SubpassBeginInfo, *const SubpassEndInfo);
 impl CommandBuffer {
-    /// [`vkCmdNextSubpass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdNextSubpass2.html)
+    /// Command [`vkCmdNextSubpass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdNextSubpass2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6794,11 +6794,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndRenderPass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderPass2.html)
+/// Command function pointer [`vkCmdEndRenderPass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderPass2.html)
 ///
 pub type FnCmdEndRenderPass2 = unsafe extern "C" fn(CommandBufferHandle, *const SubpassEndInfo);
 impl CommandBuffer {
-    /// [`vkCmdEndRenderPass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderPass2.html)
+    /// Command [`vkCmdEndRenderPass2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderPass2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6836,7 +6836,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetPhysicalDeviceToolProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceToolProperties.html)
+/// Command function pointer [`vkGetPhysicalDeviceToolProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceToolProperties.html)
 ///
 pub type FnGetPhysicalDeviceToolProperties = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -6844,7 +6844,7 @@ pub type FnGetPhysicalDeviceToolProperties = unsafe extern "C" fn(
     *mut PhysicalDeviceToolProperties,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceToolProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceToolProperties.html)
+    /// Command [`vkGetPhysicalDeviceToolProperties`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceToolProperties.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6885,7 +6885,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreatePrivateDataSlot`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePrivateDataSlot.html)
+/// Command function pointer [`vkCreatePrivateDataSlot`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePrivateDataSlot.html)
 ///
 pub type FnCreatePrivateDataSlot = unsafe extern "C" fn(
     DeviceHandle,
@@ -6894,7 +6894,7 @@ pub type FnCreatePrivateDataSlot = unsafe extern "C" fn(
     *mut PrivateDataSlot,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreatePrivateDataSlot`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePrivateDataSlot.html)
+    /// Command [`vkCreatePrivateDataSlot`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePrivateDataSlot.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6933,12 +6933,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyPrivateDataSlot`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPrivateDataSlot.html)
+/// Command function pointer [`vkDestroyPrivateDataSlot`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPrivateDataSlot.html)
 ///
 pub type FnDestroyPrivateDataSlot =
     unsafe extern "C" fn(DeviceHandle, PrivateDataSlot, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyPrivateDataSlot`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPrivateDataSlot.html)
+    /// Command [`vkDestroyPrivateDataSlot`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPrivateDataSlot.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6969,12 +6969,12 @@ impl Device {
     }
 }
 
-/// [`vkSetPrivateData`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetPrivateData.html)
+/// Command function pointer [`vkSetPrivateData`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetPrivateData.html)
 ///
 pub type FnSetPrivateData =
     unsafe extern "C" fn(DeviceHandle, ObjectType, u64, PrivateDataSlot, u64) -> ResultCode;
 impl Device {
-    /// [`vkSetPrivateData`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetPrivateData.html)
+    /// Command [`vkSetPrivateData`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetPrivateData.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7015,12 +7015,12 @@ impl Device {
     }
 }
 
-/// [`vkGetPrivateData`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPrivateData.html)
+/// Command function pointer [`vkGetPrivateData`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPrivateData.html)
 ///
 pub type FnGetPrivateData =
     unsafe extern "C" fn(DeviceHandle, ObjectType, u64, PrivateDataSlot, *mut u64);
 impl Device {
-    /// [`vkGetPrivateData`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPrivateData.html)
+    /// Command [`vkGetPrivateData`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPrivateData.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7055,11 +7055,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdPipelineBarrier2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPipelineBarrier2.html)
+/// Command function pointer [`vkCmdPipelineBarrier2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPipelineBarrier2.html)
 ///
 pub type FnCmdPipelineBarrier2 = unsafe extern "C" fn(CommandBufferHandle, *const DependencyInfo);
 impl CommandBuffer {
-    /// [`vkCmdPipelineBarrier2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPipelineBarrier2.html)
+    /// Command [`vkCmdPipelineBarrier2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPipelineBarrier2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7094,12 +7094,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdWriteTimestamp2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp2.html)
+/// Command function pointer [`vkCmdWriteTimestamp2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp2.html)
 ///
 pub type FnCmdWriteTimestamp2 =
     unsafe extern "C" fn(CommandBufferHandle, PipelineStageFlags2, QueryPool, u32);
 impl CommandBuffer {
-    /// [`vkCmdWriteTimestamp2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp2.html)
+    /// Command [`vkCmdWriteTimestamp2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7139,12 +7139,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkQueueSubmit2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSubmit2.html)
+/// Command function pointer [`vkQueueSubmit2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSubmit2.html)
 ///
 pub type FnQueueSubmit2 =
     unsafe extern "C" fn(QueueHandle, u32, *const SubmitInfo2, Fence) -> ResultCode;
 impl Queue {
-    /// [`vkQueueSubmit2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSubmit2.html)
+    /// Command [`vkQueueSubmit2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSubmit2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7185,11 +7185,11 @@ impl Queue {
     }
 }
 
-/// [`vkCmdCopyBuffer2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBuffer2.html)
+/// Command function pointer [`vkCmdCopyBuffer2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBuffer2.html)
 ///
 pub type FnCmdCopyBuffer2 = unsafe extern "C" fn(CommandBufferHandle, *const CopyBufferInfo2);
 impl CommandBuffer {
-    /// [`vkCmdCopyBuffer2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBuffer2.html)
+    /// Command [`vkCmdCopyBuffer2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBuffer2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7228,11 +7228,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImage2.html)
+/// Command function pointer [`vkCmdCopyImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImage2.html)
 ///
 pub type FnCmdCopyImage2 = unsafe extern "C" fn(CommandBufferHandle, *const CopyImageInfo2);
 impl CommandBuffer {
-    /// [`vkCmdCopyImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImage2.html)
+    /// Command [`vkCmdCopyImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImage2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7265,12 +7265,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyBufferToImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBufferToImage2.html)
+/// Command function pointer [`vkCmdCopyBufferToImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBufferToImage2.html)
 ///
 pub type FnCmdCopyBufferToImage2 =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyBufferToImageInfo2);
 impl CommandBuffer {
-    /// [`vkCmdCopyBufferToImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBufferToImage2.html)
+    /// Command [`vkCmdCopyBufferToImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBufferToImage2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7312,12 +7312,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyImageToBuffer2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToBuffer2.html)
+/// Command function pointer [`vkCmdCopyImageToBuffer2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToBuffer2.html)
 ///
 pub type FnCmdCopyImageToBuffer2 =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyImageToBufferInfo2);
 impl CommandBuffer {
-    /// [`vkCmdCopyImageToBuffer2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToBuffer2.html)
+    /// Command [`vkCmdCopyImageToBuffer2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToBuffer2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7359,7 +7359,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetDeviceBufferMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceBufferMemoryRequirements.html)
+/// Command function pointer [`vkGetDeviceBufferMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceBufferMemoryRequirements.html)
 ///
 pub type FnGetDeviceBufferMemoryRequirements = unsafe extern "C" fn(
     DeviceHandle,
@@ -7367,7 +7367,7 @@ pub type FnGetDeviceBufferMemoryRequirements = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetDeviceBufferMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceBufferMemoryRequirements.html)
+    /// Command [`vkGetDeviceBufferMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceBufferMemoryRequirements.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7392,7 +7392,7 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageMemoryRequirements.html)
+/// Command function pointer [`vkGetDeviceImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageMemoryRequirements.html)
 ///
 pub type FnGetDeviceImageMemoryRequirements = unsafe extern "C" fn(
     DeviceHandle,
@@ -7400,7 +7400,7 @@ pub type FnGetDeviceImageMemoryRequirements = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetDeviceImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageMemoryRequirements.html)
+    /// Command [`vkGetDeviceImageMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageMemoryRequirements.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7425,7 +7425,7 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceImageSparseMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSparseMemoryRequirements.html)
+/// Command function pointer [`vkGetDeviceImageSparseMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSparseMemoryRequirements.html)
 ///
 pub type FnGetDeviceImageSparseMemoryRequirements = unsafe extern "C" fn(
     DeviceHandle,
@@ -7434,7 +7434,7 @@ pub type FnGetDeviceImageSparseMemoryRequirements = unsafe extern "C" fn(
     *mut SparseImageMemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetDeviceImageSparseMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSparseMemoryRequirements.html)
+    /// Command [`vkGetDeviceImageSparseMemoryRequirements`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSparseMemoryRequirements.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7469,11 +7469,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetEvent2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetEvent2.html)
+/// Command function pointer [`vkCmdSetEvent2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetEvent2.html)
 ///
 pub type FnCmdSetEvent2 = unsafe extern "C" fn(CommandBufferHandle, Event, *const DependencyInfo);
 impl CommandBuffer {
-    /// [`vkCmdSetEvent2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetEvent2.html)
+    /// Command [`vkCmdSetEvent2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetEvent2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7507,11 +7507,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdResetEvent2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetEvent2.html)
+/// Command function pointer [`vkCmdResetEvent2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetEvent2.html)
 ///
 pub type FnCmdResetEvent2 = unsafe extern "C" fn(CommandBufferHandle, Event, PipelineStageFlags2);
 impl CommandBuffer {
-    /// [`vkCmdResetEvent2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetEvent2.html)
+    /// Command [`vkCmdResetEvent2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetEvent2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7545,12 +7545,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdWaitEvents2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWaitEvents2.html)
+/// Command function pointer [`vkCmdWaitEvents2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWaitEvents2.html)
 ///
 pub type FnCmdWaitEvents2 =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const Event, *const DependencyInfo);
 impl CommandBuffer {
-    /// [`vkCmdWaitEvents2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWaitEvents2.html)
+    /// Command [`vkCmdWaitEvents2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWaitEvents2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7589,11 +7589,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBlitImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBlitImage2.html)
+/// Command function pointer [`vkCmdBlitImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBlitImage2.html)
 ///
 pub type FnCmdBlitImage2 = unsafe extern "C" fn(CommandBufferHandle, *const BlitImageInfo2);
 impl CommandBuffer {
-    /// [`vkCmdBlitImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBlitImage2.html)
+    /// Command [`vkCmdBlitImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBlitImage2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7624,11 +7624,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdResolveImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResolveImage2.html)
+/// Command function pointer [`vkCmdResolveImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResolveImage2.html)
 ///
 pub type FnCmdResolveImage2 = unsafe extern "C" fn(CommandBufferHandle, *const ResolveImageInfo2);
 impl CommandBuffer {
-    /// [`vkCmdResolveImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResolveImage2.html)
+    /// Command [`vkCmdResolveImage2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResolveImage2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7659,11 +7659,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBeginRendering`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRendering.html)
+/// Command function pointer [`vkCmdBeginRendering`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRendering.html)
 ///
 pub type FnCmdBeginRendering = unsafe extern "C" fn(CommandBufferHandle, *const RenderingInfo);
 impl CommandBuffer {
-    /// [`vkCmdBeginRendering`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRendering.html)
+    /// Command [`vkCmdBeginRendering`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRendering.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7695,11 +7695,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndRendering`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRendering.html)
+/// Command function pointer [`vkCmdEndRendering`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRendering.html)
 ///
 pub type FnCmdEndRendering = unsafe extern "C" fn(CommandBufferHandle);
 impl CommandBuffer {
-    /// [`vkCmdEndRendering`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRendering.html)
+    /// Command [`vkCmdEndRendering`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRendering.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7731,11 +7731,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetCullMode`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCullMode.html)
+/// Command function pointer [`vkCmdSetCullMode`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCullMode.html)
 ///
 pub type FnCmdSetCullMode = unsafe extern "C" fn(CommandBufferHandle, CullModeFlags);
 impl CommandBuffer {
-    /// [`vkCmdSetCullMode`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCullMode.html)
+    /// Command [`vkCmdSetCullMode`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCullMode.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7766,11 +7766,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetFrontFace`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFrontFace.html)
+/// Command function pointer [`vkCmdSetFrontFace`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFrontFace.html)
 ///
 pub type FnCmdSetFrontFace = unsafe extern "C" fn(CommandBufferHandle, FrontFace);
 impl CommandBuffer {
-    /// [`vkCmdSetFrontFace`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFrontFace.html)
+    /// Command [`vkCmdSetFrontFace`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFrontFace.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7801,11 +7801,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetPrimitiveTopology`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveTopology.html)
+/// Command function pointer [`vkCmdSetPrimitiveTopology`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveTopology.html)
 ///
 pub type FnCmdSetPrimitiveTopology = unsafe extern "C" fn(CommandBufferHandle, PrimitiveTopology);
 impl CommandBuffer {
-    /// [`vkCmdSetPrimitiveTopology`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveTopology.html)
+    /// Command [`vkCmdSetPrimitiveTopology`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveTopology.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7836,12 +7836,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetViewportWithCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWithCount.html)
+/// Command function pointer [`vkCmdSetViewportWithCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWithCount.html)
 ///
 pub type FnCmdSetViewportWithCount =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const Viewport);
 impl CommandBuffer {
-    /// [`vkCmdSetViewportWithCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWithCount.html)
+    /// Command [`vkCmdSetViewportWithCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWithCount.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7876,11 +7876,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetScissorWithCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetScissorWithCount.html)
+/// Command function pointer [`vkCmdSetScissorWithCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetScissorWithCount.html)
 ///
 pub type FnCmdSetScissorWithCount = unsafe extern "C" fn(CommandBufferHandle, u32, *const Rect2D);
 impl CommandBuffer {
-    /// [`vkCmdSetScissorWithCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetScissorWithCount.html)
+    /// Command [`vkCmdSetScissorWithCount`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetScissorWithCount.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7911,7 +7911,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindVertexBuffers2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers2.html)
+/// Command function pointer [`vkCmdBindVertexBuffers2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers2.html)
 ///
 pub type FnCmdBindVertexBuffers2 = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -7923,7 +7923,7 @@ pub type FnCmdBindVertexBuffers2 = unsafe extern "C" fn(
     *const DeviceSize,
 );
 impl CommandBuffer {
-    /// [`vkCmdBindVertexBuffers2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers2.html)
+    /// Command [`vkCmdBindVertexBuffers2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7972,11 +7972,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthTestEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthTestEnable.html)
+/// Command function pointer [`vkCmdSetDepthTestEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthTestEnable.html)
 ///
 pub type FnCmdSetDepthTestEnable = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthTestEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthTestEnable.html)
+    /// Command [`vkCmdSetDepthTestEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthTestEnable.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8007,11 +8007,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthWriteEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthWriteEnable.html)
+/// Command function pointer [`vkCmdSetDepthWriteEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthWriteEnable.html)
 ///
 pub type FnCmdSetDepthWriteEnable = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthWriteEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthWriteEnable.html)
+    /// Command [`vkCmdSetDepthWriteEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthWriteEnable.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8042,11 +8042,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthCompareOp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthCompareOp.html)
+/// Command function pointer [`vkCmdSetDepthCompareOp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthCompareOp.html)
 ///
 pub type FnCmdSetDepthCompareOp = unsafe extern "C" fn(CommandBufferHandle, CompareOp);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthCompareOp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthCompareOp.html)
+    /// Command [`vkCmdSetDepthCompareOp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthCompareOp.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8077,11 +8077,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthBoundsTestEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBoundsTestEnable.html)
+/// Command function pointer [`vkCmdSetDepthBoundsTestEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBoundsTestEnable.html)
 ///
 pub type FnCmdSetDepthBoundsTestEnable = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthBoundsTestEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBoundsTestEnable.html)
+    /// Command [`vkCmdSetDepthBoundsTestEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBoundsTestEnable.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8112,11 +8112,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetStencilTestEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilTestEnable.html)
+/// Command function pointer [`vkCmdSetStencilTestEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilTestEnable.html)
 ///
 pub type FnCmdSetStencilTestEnable = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetStencilTestEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilTestEnable.html)
+    /// Command [`vkCmdSetStencilTestEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilTestEnable.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8147,7 +8147,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetStencilOp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilOp.html)
+/// Command function pointer [`vkCmdSetStencilOp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilOp.html)
 ///
 pub type FnCmdSetStencilOp = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -8158,7 +8158,7 @@ pub type FnCmdSetStencilOp = unsafe extern "C" fn(
     CompareOp,
 );
 impl CommandBuffer {
-    /// [`vkCmdSetStencilOp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilOp.html)
+    /// Command [`vkCmdSetStencilOp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilOp.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8205,11 +8205,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetRasterizerDiscardEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizerDiscardEnable.html)
+/// Command function pointer [`vkCmdSetRasterizerDiscardEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizerDiscardEnable.html)
 ///
 pub type FnCmdSetRasterizerDiscardEnable = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetRasterizerDiscardEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizerDiscardEnable.html)
+    /// Command [`vkCmdSetRasterizerDiscardEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizerDiscardEnable.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8240,11 +8240,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthBiasEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBiasEnable.html)
+/// Command function pointer [`vkCmdSetDepthBiasEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBiasEnable.html)
 ///
 pub type FnCmdSetDepthBiasEnable = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthBiasEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBiasEnable.html)
+    /// Command [`vkCmdSetDepthBiasEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBiasEnable.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8275,11 +8275,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetPrimitiveRestartEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveRestartEnable.html)
+/// Command function pointer [`vkCmdSetPrimitiveRestartEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveRestartEnable.html)
 ///
 pub type FnCmdSetPrimitiveRestartEnable = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetPrimitiveRestartEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveRestartEnable.html)
+    /// Command [`vkCmdSetPrimitiveRestartEnable`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveRestartEnable.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8310,12 +8310,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkMapMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMapMemory2.html)
+/// Command function pointer [`vkMapMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMapMemory2.html)
 ///
 pub type FnMapMemory2 =
     unsafe extern "C" fn(DeviceHandle, *const MemoryMapInfo, *mut *mut c_void) -> ResultCode;
 impl Device {
-    /// [`vkMapMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMapMemory2.html)
+    /// Command [`vkMapMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMapMemory2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8347,11 +8347,11 @@ impl Device {
     }
 }
 
-/// [`vkUnmapMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnmapMemory2.html)
+/// Command function pointer [`vkUnmapMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnmapMemory2.html)
 ///
 pub type FnUnmapMemory2 = unsafe extern "C" fn(DeviceHandle, *const MemoryUnmapInfo) -> ResultCode;
 impl Device {
-    /// [`vkUnmapMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnmapMemory2.html)
+    /// Command [`vkUnmapMemory2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnmapMemory2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8380,12 +8380,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceImageSubresourceLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSubresourceLayout.html)
+/// Command function pointer [`vkGetDeviceImageSubresourceLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSubresourceLayout.html)
 ///
 pub type FnGetDeviceImageSubresourceLayout =
     unsafe extern "C" fn(DeviceHandle, *const DeviceImageSubresourceInfo, *mut SubresourceLayout2);
 impl Device {
-    /// [`vkGetDeviceImageSubresourceLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSubresourceLayout.html)
+    /// Command [`vkGetDeviceImageSubresourceLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSubresourceLayout.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8410,12 +8410,12 @@ impl Device {
     }
 }
 
-/// [`vkGetImageSubresourceLayout2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout2.html)
+/// Command function pointer [`vkGetImageSubresourceLayout2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout2.html)
 ///
 pub type FnGetImageSubresourceLayout2 =
     unsafe extern "C" fn(DeviceHandle, Image, *const ImageSubresource2, *mut SubresourceLayout2);
 impl Device {
-    /// [`vkGetImageSubresourceLayout2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout2.html)
+    /// Command [`vkGetImageSubresourceLayout2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8441,12 +8441,12 @@ impl Device {
     }
 }
 
-/// [`vkCopyMemoryToImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToImage.html)
+/// Command function pointer [`vkCopyMemoryToImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToImage.html)
 ///
 pub type FnCopyMemoryToImage =
     unsafe extern "C" fn(DeviceHandle, *const CopyMemoryToImageInfo) -> ResultCode;
 impl Device {
-    /// [`vkCopyMemoryToImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToImage.html)
+    /// Command [`vkCopyMemoryToImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToImage.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8478,12 +8478,12 @@ impl Device {
     }
 }
 
-/// [`vkCopyImageToMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToMemory.html)
+/// Command function pointer [`vkCopyImageToMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToMemory.html)
 ///
 pub type FnCopyImageToMemory =
     unsafe extern "C" fn(DeviceHandle, *const CopyImageToMemoryInfo) -> ResultCode;
 impl Device {
-    /// [`vkCopyImageToMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToMemory.html)
+    /// Command [`vkCopyImageToMemory`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToMemory.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8515,12 +8515,12 @@ impl Device {
     }
 }
 
-/// [`vkCopyImageToImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToImage.html)
+/// Command function pointer [`vkCopyImageToImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToImage.html)
 ///
 pub type FnCopyImageToImage =
     unsafe extern "C" fn(DeviceHandle, *const CopyImageToImageInfo) -> ResultCode;
 impl Device {
-    /// [`vkCopyImageToImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToImage.html)
+    /// Command [`vkCopyImageToImage`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToImage.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8552,12 +8552,12 @@ impl Device {
     }
 }
 
-/// [`vkTransitionImageLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTransitionImageLayout.html)
+/// Command function pointer [`vkTransitionImageLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTransitionImageLayout.html)
 ///
 pub type FnTransitionImageLayout =
     unsafe extern "C" fn(DeviceHandle, u32, *const HostImageLayoutTransitionInfo) -> ResultCode;
 impl Device {
-    /// [`vkTransitionImageLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTransitionImageLayout.html)
+    /// Command [`vkTransitionImageLayout`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTransitionImageLayout.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8590,7 +8590,7 @@ impl Device {
     }
 }
 
-/// [`vkCmdPushDescriptorSet`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSet.html)
+/// Command function pointer [`vkCmdPushDescriptorSet`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSet.html)
 ///
 pub type FnCmdPushDescriptorSet = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -8601,7 +8601,7 @@ pub type FnCmdPushDescriptorSet = unsafe extern "C" fn(
     *const WriteDescriptorSet,
 );
 impl CommandBuffer {
-    /// [`vkCmdPushDescriptorSet`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSet.html)
+    /// Command [`vkCmdPushDescriptorSet`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSet.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8649,7 +8649,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdPushDescriptorSetWithTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplate.html)
+/// Command function pointer [`vkCmdPushDescriptorSetWithTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplate.html)
 ///
 pub type FnCmdPushDescriptorSetWithTemplate = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -8659,7 +8659,7 @@ pub type FnCmdPushDescriptorSetWithTemplate = unsafe extern "C" fn(
     *const c_void,
 );
 impl CommandBuffer {
-    /// [`vkCmdPushDescriptorSetWithTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplate.html)
+    /// Command [`vkCmdPushDescriptorSetWithTemplate`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplate.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8697,12 +8697,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindDescriptorSets2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorSets2.html)
+/// Command function pointer [`vkCmdBindDescriptorSets2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorSets2.html)
 ///
 pub type FnCmdBindDescriptorSets2 =
     unsafe extern "C" fn(CommandBufferHandle, *const BindDescriptorSetsInfo);
 impl CommandBuffer {
-    /// [`vkCmdBindDescriptorSets2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorSets2.html)
+    /// Command [`vkCmdBindDescriptorSets2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorSets2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8741,11 +8741,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdPushConstants2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushConstants2.html)
+/// Command function pointer [`vkCmdPushConstants2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushConstants2.html)
 ///
 pub type FnCmdPushConstants2 = unsafe extern "C" fn(CommandBufferHandle, *const PushConstantsInfo);
 impl CommandBuffer {
-    /// [`vkCmdPushConstants2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushConstants2.html)
+    /// Command [`vkCmdPushConstants2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushConstants2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8781,12 +8781,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdPushDescriptorSet2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSet2.html)
+/// Command function pointer [`vkCmdPushDescriptorSet2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSet2.html)
 ///
 pub type FnCmdPushDescriptorSet2 =
     unsafe extern "C" fn(CommandBufferHandle, *const PushDescriptorSetInfo);
 impl CommandBuffer {
-    /// [`vkCmdPushDescriptorSet2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSet2.html)
+    /// Command [`vkCmdPushDescriptorSet2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSet2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8821,12 +8821,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdPushDescriptorSetWithTemplate2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplate2.html)
+/// Command function pointer [`vkCmdPushDescriptorSetWithTemplate2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplate2.html)
 ///
 pub type FnCmdPushDescriptorSetWithTemplate2 =
     unsafe extern "C" fn(CommandBufferHandle, *const PushDescriptorSetWithTemplateInfo);
 impl CommandBuffer {
-    /// [`vkCmdPushDescriptorSetWithTemplate2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplate2.html)
+    /// Command [`vkCmdPushDescriptorSetWithTemplate2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplate2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8861,11 +8861,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetLineStipple`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStipple.html)
+/// Command function pointer [`vkCmdSetLineStipple`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStipple.html)
 ///
 pub type FnCmdSetLineStipple = unsafe extern "C" fn(CommandBufferHandle, u32, u16);
 impl CommandBuffer {
-    /// [`vkCmdSetLineStipple`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStipple.html)
+    /// Command [`vkCmdSetLineStipple`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStipple.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8896,12 +8896,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindIndexBuffer2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer2.html)
+/// Command function pointer [`vkCmdBindIndexBuffer2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer2.html)
 ///
 pub type FnCmdBindIndexBuffer2 =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, DeviceSize, IndexType);
 impl CommandBuffer {
-    /// [`vkCmdBindIndexBuffer2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer2.html)
+    /// Command [`vkCmdBindIndexBuffer2`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8952,12 +8952,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetRenderingAreaGranularity`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRenderingAreaGranularity.html)
+/// Command function pointer [`vkGetRenderingAreaGranularity`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRenderingAreaGranularity.html)
 ///
 pub type FnGetRenderingAreaGranularity =
     unsafe extern "C" fn(DeviceHandle, *const RenderingAreaInfo, *mut Extent2D);
 impl Device {
-    /// [`vkGetRenderingAreaGranularity`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRenderingAreaGranularity.html)
+    /// Command [`vkGetRenderingAreaGranularity`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRenderingAreaGranularity.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8982,12 +8982,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetRenderingAttachmentLocations`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingAttachmentLocations.html)
+/// Command function pointer [`vkCmdSetRenderingAttachmentLocations`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingAttachmentLocations.html)
 ///
 pub type FnCmdSetRenderingAttachmentLocations =
     unsafe extern "C" fn(CommandBufferHandle, *const RenderingAttachmentLocationInfo);
 impl CommandBuffer {
-    /// [`vkCmdSetRenderingAttachmentLocations`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingAttachmentLocations.html)
+    /// Command [`vkCmdSetRenderingAttachmentLocations`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingAttachmentLocations.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9021,12 +9021,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetRenderingInputAttachmentIndices`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingInputAttachmentIndices.html)
+/// Command function pointer [`vkCmdSetRenderingInputAttachmentIndices`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingInputAttachmentIndices.html)
 ///
 pub type FnCmdSetRenderingInputAttachmentIndices =
     unsafe extern "C" fn(CommandBufferHandle, *const RenderingInputAttachmentIndexInfo);
 impl CommandBuffer {
-    /// [`vkCmdSetRenderingInputAttachmentIndices`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingInputAttachmentIndices.html)
+    /// Command [`vkCmdSetRenderingInputAttachmentIndices`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingInputAttachmentIndices.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9062,12 +9062,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkDestroySurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySurfaceKHR.html)
+/// Command function pointer [`vkDestroySurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySurfaceKHR.html)
 ///
 pub type FnDestroySurfaceKHR =
     unsafe extern "C" fn(InstanceHandle, SurfaceKHR, *const AllocationCallbacks);
 impl Instance {
-    /// [`vkDestroySurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySurfaceKHR.html)
+    /// Command [`vkDestroySurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySurfaceKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9098,12 +9098,12 @@ impl Instance {
     }
 }
 
-/// [`vkGetPhysicalDeviceSurfaceSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceSupportKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceSurfaceSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceSupportKHR.html)
 ///
 pub type FnGetPhysicalDeviceSurfaceSupportKHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, u32, SurfaceKHR, *mut Bool32) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceSurfaceSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceSupportKHR.html)
+    /// Command [`vkGetPhysicalDeviceSurfaceSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceSupportKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9136,7 +9136,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceSurfaceCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceCapabilitiesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceSurfaceCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceCapabilitiesKHR.html)
 ///
 pub type FnGetPhysicalDeviceSurfaceCapabilitiesKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -9144,7 +9144,7 @@ pub type FnGetPhysicalDeviceSurfaceCapabilitiesKHR = unsafe extern "C" fn(
     *mut SurfaceCapabilitiesKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceSurfaceCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceCapabilitiesKHR.html)
+    /// Command [`vkGetPhysicalDeviceSurfaceCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceCapabilitiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9184,7 +9184,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceSurfaceFormatsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceFormatsKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceSurfaceFormatsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceFormatsKHR.html)
 ///
 pub type FnGetPhysicalDeviceSurfaceFormatsKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -9193,7 +9193,7 @@ pub type FnGetPhysicalDeviceSurfaceFormatsKHR = unsafe extern "C" fn(
     *mut SurfaceFormatKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceSurfaceFormatsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceFormatsKHR.html)
+    /// Command [`vkGetPhysicalDeviceSurfaceFormatsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceFormatsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9244,7 +9244,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceSurfacePresentModesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfacePresentModesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceSurfacePresentModesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfacePresentModesKHR.html)
 ///
 pub type FnGetPhysicalDeviceSurfacePresentModesKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -9253,7 +9253,7 @@ pub type FnGetPhysicalDeviceSurfacePresentModesKHR = unsafe extern "C" fn(
     *mut PresentModeKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceSurfacePresentModesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfacePresentModesKHR.html)
+    /// Command [`vkGetPhysicalDeviceSurfacePresentModesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfacePresentModesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9300,7 +9300,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreateSwapchainKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSwapchainKHR.html)
+/// Command function pointer [`vkCreateSwapchainKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSwapchainKHR.html)
 ///
 pub type FnCreateSwapchainKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -9309,7 +9309,7 @@ pub type FnCreateSwapchainKHR = unsafe extern "C" fn(
     *mut SwapchainKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateSwapchainKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSwapchainKHR.html)
+    /// Command [`vkCreateSwapchainKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSwapchainKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9354,12 +9354,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroySwapchainKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySwapchainKHR.html)
+/// Command function pointer [`vkDestroySwapchainKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySwapchainKHR.html)
 ///
 pub type FnDestroySwapchainKHR =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroySwapchainKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySwapchainKHR.html)
+    /// Command [`vkDestroySwapchainKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySwapchainKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9390,12 +9390,12 @@ impl Device {
     }
 }
 
-/// [`vkGetSwapchainImagesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainImagesKHR.html)
+/// Command function pointer [`vkGetSwapchainImagesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainImagesKHR.html)
 ///
 pub type FnGetSwapchainImagesKHR =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR, *mut u32, *mut Image) -> ResultCode;
 impl Device {
-    /// [`vkGetSwapchainImagesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainImagesKHR.html)
+    /// Command [`vkGetSwapchainImagesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainImagesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9439,12 +9439,12 @@ impl Device {
     }
 }
 
-/// [`vkAcquireNextImageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireNextImageKHR.html)
+/// Command function pointer [`vkAcquireNextImageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireNextImageKHR.html)
 ///
 pub type FnAcquireNextImageKHR =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR, u64, Semaphore, Fence, *mut u32) -> ResultCode;
 impl Device {
-    /// [`vkAcquireNextImageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireNextImageKHR.html)
+    /// Command [`vkAcquireNextImageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireNextImageKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9498,11 +9498,11 @@ impl Device {
     }
 }
 
-/// [`vkQueuePresentKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueuePresentKHR.html)
+/// Command function pointer [`vkQueuePresentKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueuePresentKHR.html)
 ///
 pub type FnQueuePresentKHR = unsafe extern "C" fn(QueueHandle, *const PresentInfoKHR) -> ResultCode;
 impl Queue {
-    /// [`vkQueuePresentKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueuePresentKHR.html)
+    /// Command [`vkQueuePresentKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueuePresentKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9541,12 +9541,12 @@ impl Queue {
     }
 }
 
-/// [`vkGetDeviceGroupPresentCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupPresentCapabilitiesKHR.html)
+/// Command function pointer [`vkGetDeviceGroupPresentCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupPresentCapabilitiesKHR.html)
 ///
 pub type FnGetDeviceGroupPresentCapabilitiesKHR =
     unsafe extern "C" fn(DeviceHandle, *mut DeviceGroupPresentCapabilitiesKHR) -> ResultCode;
 impl Device {
-    /// [`vkGetDeviceGroupPresentCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupPresentCapabilitiesKHR.html)
+    /// Command [`vkGetDeviceGroupPresentCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupPresentCapabilitiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9580,7 +9580,7 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceGroupSurfacePresentModesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupSurfacePresentModesKHR.html)
+/// Command function pointer [`vkGetDeviceGroupSurfacePresentModesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupSurfacePresentModesKHR.html)
 ///
 pub type FnGetDeviceGroupSurfacePresentModesKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -9588,7 +9588,7 @@ pub type FnGetDeviceGroupSurfacePresentModesKHR = unsafe extern "C" fn(
     *mut DeviceGroupPresentModeFlagsKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetDeviceGroupSurfacePresentModesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupSurfacePresentModesKHR.html)
+    /// Command [`vkGetDeviceGroupSurfacePresentModesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupSurfacePresentModesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9624,12 +9624,12 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDevicePresentRectanglesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDevicePresentRectanglesKHR.html)
+/// Command function pointer [`vkGetPhysicalDevicePresentRectanglesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDevicePresentRectanglesKHR.html)
 ///
 pub type FnGetPhysicalDevicePresentRectanglesKHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, SurfaceKHR, *mut u32, *mut Rect2D) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDevicePresentRectanglesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDevicePresentRectanglesKHR.html)
+    /// Command [`vkGetPhysicalDevicePresentRectanglesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDevicePresentRectanglesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9677,12 +9677,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkAcquireNextImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireNextImage2KHR.html)
+/// Command function pointer [`vkAcquireNextImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireNextImage2KHR.html)
 ///
 pub type FnAcquireNextImage2KHR =
     unsafe extern "C" fn(DeviceHandle, *const AcquireNextImageInfoKHR, *mut u32) -> ResultCode;
 impl Device {
-    /// [`vkAcquireNextImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireNextImage2KHR.html)
+    /// Command [`vkAcquireNextImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireNextImage2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9725,12 +9725,12 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceDisplayPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayPropertiesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceDisplayPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayPropertiesKHR.html)
 ///
 pub type FnGetPhysicalDeviceDisplayPropertiesKHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut u32, *mut DisplayPropertiesKHR) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceDisplayPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayPropertiesKHR.html)
+    /// Command [`vkGetPhysicalDeviceDisplayPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayPropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9774,7 +9774,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceDisplayPlanePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayPlanePropertiesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceDisplayPlanePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayPlanePropertiesKHR.html)
 ///
 pub type FnGetPhysicalDeviceDisplayPlanePropertiesKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -9782,7 +9782,7 @@ pub type FnGetPhysicalDeviceDisplayPlanePropertiesKHR = unsafe extern "C" fn(
     *mut DisplayPlanePropertiesKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceDisplayPlanePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayPlanePropertiesKHR.html)
+    /// Command [`vkGetPhysicalDeviceDisplayPlanePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayPlanePropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9826,12 +9826,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetDisplayPlaneSupportedDisplaysKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayPlaneSupportedDisplaysKHR.html)
+/// Command function pointer [`vkGetDisplayPlaneSupportedDisplaysKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayPlaneSupportedDisplaysKHR.html)
 ///
 pub type FnGetDisplayPlaneSupportedDisplaysKHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, u32, *mut u32, *mut DisplayKHR) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetDisplayPlaneSupportedDisplaysKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayPlaneSupportedDisplaysKHR.html)
+    /// Command [`vkGetDisplayPlaneSupportedDisplaysKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayPlaneSupportedDisplaysKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9877,7 +9877,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetDisplayModePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayModePropertiesKHR.html)
+/// Command function pointer [`vkGetDisplayModePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayModePropertiesKHR.html)
 ///
 pub type FnGetDisplayModePropertiesKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -9886,7 +9886,7 @@ pub type FnGetDisplayModePropertiesKHR = unsafe extern "C" fn(
     *mut DisplayModePropertiesKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetDisplayModePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayModePropertiesKHR.html)
+    /// Command [`vkGetDisplayModePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayModePropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9930,7 +9930,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreateDisplayModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDisplayModeKHR.html)
+/// Command function pointer [`vkCreateDisplayModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDisplayModeKHR.html)
 ///
 pub type FnCreateDisplayModeKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -9940,7 +9940,7 @@ pub type FnCreateDisplayModeKHR = unsafe extern "C" fn(
     *mut DisplayModeKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkCreateDisplayModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDisplayModeKHR.html)
+    /// Command [`vkCreateDisplayModeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDisplayModeKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9983,7 +9983,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetDisplayPlaneCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayPlaneCapabilitiesKHR.html)
+/// Command function pointer [`vkGetDisplayPlaneCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayPlaneCapabilitiesKHR.html)
 ///
 pub type FnGetDisplayPlaneCapabilitiesKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -9992,7 +9992,7 @@ pub type FnGetDisplayPlaneCapabilitiesKHR = unsafe extern "C" fn(
     *mut DisplayPlaneCapabilitiesKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetDisplayPlaneCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayPlaneCapabilitiesKHR.html)
+    /// Command [`vkGetDisplayPlaneCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayPlaneCapabilitiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10024,7 +10024,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreateDisplayPlaneSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDisplayPlaneSurfaceKHR.html)
+/// Command function pointer [`vkCreateDisplayPlaneSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDisplayPlaneSurfaceKHR.html)
 ///
 pub type FnCreateDisplayPlaneSurfaceKHR = unsafe extern "C" fn(
     InstanceHandle,
@@ -10033,7 +10033,7 @@ pub type FnCreateDisplayPlaneSurfaceKHR = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateDisplayPlaneSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDisplayPlaneSurfaceKHR.html)
+    /// Command [`vkCreateDisplayPlaneSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDisplayPlaneSurfaceKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10073,7 +10073,7 @@ impl Instance {
     }
 }
 
-/// [`vkCreateSharedSwapchainsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSharedSwapchainsKHR.html)
+/// Command function pointer [`vkCreateSharedSwapchainsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSharedSwapchainsKHR.html)
 ///
 pub type FnCreateSharedSwapchainsKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -10083,7 +10083,7 @@ pub type FnCreateSharedSwapchainsKHR = unsafe extern "C" fn(
     *mut SwapchainKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateSharedSwapchainsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSharedSwapchainsKHR.html)
+    /// Command [`vkCreateSharedSwapchainsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSharedSwapchainsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10128,7 +10128,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateXlibSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateXlibSurfaceKHR.html)
+/// Command function pointer [`vkCreateXlibSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateXlibSurfaceKHR.html)
 ///
 pub type FnCreateXlibSurfaceKHR = unsafe extern "C" fn(
     InstanceHandle,
@@ -10137,7 +10137,7 @@ pub type FnCreateXlibSurfaceKHR = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateXlibSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateXlibSurfaceKHR.html)
+    /// Command [`vkCreateXlibSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateXlibSurfaceKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10177,12 +10177,12 @@ impl Instance {
     }
 }
 
-/// [`vkGetPhysicalDeviceXlibPresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceXlibPresentationSupportKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceXlibPresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceXlibPresentationSupportKHR.html)
 ///
 pub type FnGetPhysicalDeviceXlibPresentationSupportKHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, u32, *mut Display, VisualID) -> Bool32;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceXlibPresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceXlibPresentationSupportKHR.html)
+    /// Command [`vkGetPhysicalDeviceXlibPresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceXlibPresentationSupportKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10210,7 +10210,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreateXcbSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateXcbSurfaceKHR.html)
+/// Command function pointer [`vkCreateXcbSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateXcbSurfaceKHR.html)
 ///
 pub type FnCreateXcbSurfaceKHR = unsafe extern "C" fn(
     InstanceHandle,
@@ -10219,7 +10219,7 @@ pub type FnCreateXcbSurfaceKHR = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateXcbSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateXcbSurfaceKHR.html)
+    /// Command [`vkCreateXcbSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateXcbSurfaceKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10259,7 +10259,7 @@ impl Instance {
     }
 }
 
-/// [`vkGetPhysicalDeviceXcbPresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceXcbPresentationSupportKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceXcbPresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceXcbPresentationSupportKHR.html)
 ///
 pub type FnGetPhysicalDeviceXcbPresentationSupportKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -10268,7 +10268,7 @@ pub type FnGetPhysicalDeviceXcbPresentationSupportKHR = unsafe extern "C" fn(
     xcb_visualid_t,
 ) -> Bool32;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceXcbPresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceXcbPresentationSupportKHR.html)
+    /// Command [`vkGetPhysicalDeviceXcbPresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceXcbPresentationSupportKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10296,7 +10296,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreateWaylandSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateWaylandSurfaceKHR.html)
+/// Command function pointer [`vkCreateWaylandSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateWaylandSurfaceKHR.html)
 ///
 pub type FnCreateWaylandSurfaceKHR = unsafe extern "C" fn(
     InstanceHandle,
@@ -10305,7 +10305,7 @@ pub type FnCreateWaylandSurfaceKHR = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateWaylandSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateWaylandSurfaceKHR.html)
+    /// Command [`vkCreateWaylandSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateWaylandSurfaceKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10345,12 +10345,12 @@ impl Instance {
     }
 }
 
-/// [`vkGetPhysicalDeviceWaylandPresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceWaylandPresentationSupportKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceWaylandPresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceWaylandPresentationSupportKHR.html)
 ///
 pub type FnGetPhysicalDeviceWaylandPresentationSupportKHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, u32, *mut wl_display) -> Bool32;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceWaylandPresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceWaylandPresentationSupportKHR.html)
+    /// Command [`vkGetPhysicalDeviceWaylandPresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceWaylandPresentationSupportKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10377,7 +10377,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreateAndroidSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAndroidSurfaceKHR.html)
+/// Command function pointer [`vkCreateAndroidSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAndroidSurfaceKHR.html)
 ///
 pub type FnCreateAndroidSurfaceKHR = unsafe extern "C" fn(
     InstanceHandle,
@@ -10386,7 +10386,7 @@ pub type FnCreateAndroidSurfaceKHR = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateAndroidSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAndroidSurfaceKHR.html)
+    /// Command [`vkCreateAndroidSurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAndroidSurfaceKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10427,7 +10427,7 @@ impl Instance {
     }
 }
 
-/// [`vkCreateWin32SurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateWin32SurfaceKHR.html)
+/// Command function pointer [`vkCreateWin32SurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateWin32SurfaceKHR.html)
 ///
 pub type FnCreateWin32SurfaceKHR = unsafe extern "C" fn(
     InstanceHandle,
@@ -10436,7 +10436,7 @@ pub type FnCreateWin32SurfaceKHR = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateWin32SurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateWin32SurfaceKHR.html)
+    /// Command [`vkCreateWin32SurfaceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateWin32SurfaceKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10476,12 +10476,12 @@ impl Instance {
     }
 }
 
-/// [`vkGetPhysicalDeviceWin32PresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceWin32PresentationSupportKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceWin32PresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceWin32PresentationSupportKHR.html)
 ///
 pub type FnGetPhysicalDeviceWin32PresentationSupportKHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, u32) -> Bool32;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceWin32PresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceWin32PresentationSupportKHR.html)
+    /// Command [`vkGetPhysicalDeviceWin32PresentationSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceWin32PresentationSupportKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10504,7 +10504,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceVideoCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceVideoCapabilitiesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceVideoCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceVideoCapabilitiesKHR.html)
 ///
 pub type FnGetPhysicalDeviceVideoCapabilitiesKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -10512,7 +10512,7 @@ pub type FnGetPhysicalDeviceVideoCapabilitiesKHR = unsafe extern "C" fn(
     *mut VideoCapabilitiesKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceVideoCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceVideoCapabilitiesKHR.html)
+    /// Command [`vkGetPhysicalDeviceVideoCapabilitiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceVideoCapabilitiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10549,7 +10549,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceVideoFormatPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceVideoFormatPropertiesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceVideoFormatPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceVideoFormatPropertiesKHR.html)
 ///
 pub type FnGetPhysicalDeviceVideoFormatPropertiesKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -10558,7 +10558,7 @@ pub type FnGetPhysicalDeviceVideoFormatPropertiesKHR = unsafe extern "C" fn(
     *mut VideoFormatPropertiesKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceVideoFormatPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceVideoFormatPropertiesKHR.html)
+    /// Command [`vkGetPhysicalDeviceVideoFormatPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceVideoFormatPropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10609,7 +10609,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreateVideoSessionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateVideoSessionKHR.html)
+/// Command function pointer [`vkCreateVideoSessionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateVideoSessionKHR.html)
 ///
 pub type FnCreateVideoSessionKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -10618,7 +10618,7 @@ pub type FnCreateVideoSessionKHR = unsafe extern "C" fn(
     *mut VideoSessionKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateVideoSessionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateVideoSessionKHR.html)
+    /// Command [`vkCreateVideoSessionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateVideoSessionKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10661,12 +10661,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyVideoSessionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyVideoSessionKHR.html)
+/// Command function pointer [`vkDestroyVideoSessionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyVideoSessionKHR.html)
 ///
 pub type FnDestroyVideoSessionKHR =
     unsafe extern "C" fn(DeviceHandle, VideoSessionKHR, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyVideoSessionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyVideoSessionKHR.html)
+    /// Command [`vkDestroyVideoSessionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyVideoSessionKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10697,7 +10697,7 @@ impl Device {
     }
 }
 
-/// [`vkGetVideoSessionMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetVideoSessionMemoryRequirementsKHR.html)
+/// Command function pointer [`vkGetVideoSessionMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetVideoSessionMemoryRequirementsKHR.html)
 ///
 pub type FnGetVideoSessionMemoryRequirementsKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -10706,7 +10706,7 @@ pub type FnGetVideoSessionMemoryRequirementsKHR = unsafe extern "C" fn(
     *mut VideoSessionMemoryRequirementsKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetVideoSessionMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetVideoSessionMemoryRequirementsKHR.html)
+    /// Command [`vkGetVideoSessionMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetVideoSessionMemoryRequirementsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10750,7 +10750,7 @@ impl Device {
     }
 }
 
-/// [`vkBindVideoSessionMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindVideoSessionMemoryKHR.html)
+/// Command function pointer [`vkBindVideoSessionMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindVideoSessionMemoryKHR.html)
 ///
 pub type FnBindVideoSessionMemoryKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -10759,7 +10759,7 @@ pub type FnBindVideoSessionMemoryKHR = unsafe extern "C" fn(
     *const BindVideoSessionMemoryInfoKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkBindVideoSessionMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindVideoSessionMemoryKHR.html)
+    /// Command [`vkBindVideoSessionMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindVideoSessionMemoryKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10799,7 +10799,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateVideoSessionParametersKHR.html)
+/// Command function pointer [`vkCreateVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateVideoSessionParametersKHR.html)
 ///
 pub type FnCreateVideoSessionParametersKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -10808,7 +10808,7 @@ pub type FnCreateVideoSessionParametersKHR = unsafe extern "C" fn(
     *mut VideoSessionParametersKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateVideoSessionParametersKHR.html)
+    /// Command [`vkCreateVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateVideoSessionParametersKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10850,7 +10850,7 @@ impl Device {
     }
 }
 
-/// [`vkUpdateVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateVideoSessionParametersKHR.html)
+/// Command function pointer [`vkUpdateVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateVideoSessionParametersKHR.html)
 ///
 pub type FnUpdateVideoSessionParametersKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -10858,7 +10858,7 @@ pub type FnUpdateVideoSessionParametersKHR = unsafe extern "C" fn(
     *const VideoSessionParametersUpdateInfoKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkUpdateVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateVideoSessionParametersKHR.html)
+    /// Command [`vkUpdateVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateVideoSessionParametersKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10890,12 +10890,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyVideoSessionParametersKHR.html)
+/// Command function pointer [`vkDestroyVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyVideoSessionParametersKHR.html)
 ///
 pub type FnDestroyVideoSessionParametersKHR =
     unsafe extern "C" fn(DeviceHandle, VideoSessionParametersKHR, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyVideoSessionParametersKHR.html)
+    /// Command [`vkDestroyVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyVideoSessionParametersKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10926,12 +10926,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBeginVideoCodingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginVideoCodingKHR.html)
+/// Command function pointer [`vkCmdBeginVideoCodingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginVideoCodingKHR.html)
 ///
 pub type FnCmdBeginVideoCodingKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const VideoBeginCodingInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdBeginVideoCodingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginVideoCodingKHR.html)
+    /// Command [`vkCmdBeginVideoCodingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginVideoCodingKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10963,12 +10963,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndVideoCodingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndVideoCodingKHR.html)
+/// Command function pointer [`vkCmdEndVideoCodingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndVideoCodingKHR.html)
 ///
 pub type FnCmdEndVideoCodingKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const VideoEndCodingInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdEndVideoCodingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndVideoCodingKHR.html)
+    /// Command [`vkCmdEndVideoCodingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndVideoCodingKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11000,12 +11000,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdControlVideoCodingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdControlVideoCodingKHR.html)
+/// Command function pointer [`vkCmdControlVideoCodingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdControlVideoCodingKHR.html)
 ///
 pub type FnCmdControlVideoCodingKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const VideoCodingControlInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdControlVideoCodingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdControlVideoCodingKHR.html)
+    /// Command [`vkCmdControlVideoCodingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdControlVideoCodingKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11039,11 +11039,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDecodeVideoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecodeVideoKHR.html)
+/// Command function pointer [`vkCmdDecodeVideoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecodeVideoKHR.html)
 ///
 pub type FnCmdDecodeVideoKHR = unsafe extern "C" fn(CommandBufferHandle, *const VideoDecodeInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdDecodeVideoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecodeVideoKHR.html)
+    /// Command [`vkCmdDecodeVideoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecodeVideoKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11073,11 +11073,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBeginRenderingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderingKHR.html)
+/// Command function pointer [`vkCmdBeginRenderingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderingKHR.html)
 ///
 pub type FnCmdBeginRenderingKHR = unsafe extern "C" fn(CommandBufferHandle, *const RenderingInfo);
 impl CommandBuffer {
-    /// [`vkCmdBeginRenderingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderingKHR.html)
+    /// Command [`vkCmdBeginRenderingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderingKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11110,11 +11110,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndRenderingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderingKHR.html)
+/// Command function pointer [`vkCmdEndRenderingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderingKHR.html)
 ///
 pub type FnCmdEndRenderingKHR = unsafe extern "C" fn(CommandBufferHandle);
 impl CommandBuffer {
-    /// [`vkCmdEndRenderingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderingKHR.html)
+    /// Command [`vkCmdEndRenderingKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderingKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11147,12 +11147,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetPhysicalDeviceFeatures2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFeatures2KHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceFeatures2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFeatures2KHR.html)
 ///
 pub type FnGetPhysicalDeviceFeatures2KHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut PhysicalDeviceFeatures2);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceFeatures2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFeatures2KHR.html)
+    /// Command [`vkGetPhysicalDeviceFeatures2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFeatures2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11174,12 +11174,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceProperties2KHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceProperties2KHR.html)
 ///
 pub type FnGetPhysicalDeviceProperties2KHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut PhysicalDeviceProperties2);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceProperties2KHR.html)
+    /// Command [`vkGetPhysicalDeviceProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceProperties2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11201,12 +11201,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFormatProperties2KHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFormatProperties2KHR.html)
 ///
 pub type FnGetPhysicalDeviceFormatProperties2KHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, Format, *mut FormatProperties2);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFormatProperties2KHR.html)
+    /// Command [`vkGetPhysicalDeviceFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFormatProperties2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11234,7 +11234,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceImageFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceImageFormatProperties2KHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceImageFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceImageFormatProperties2KHR.html)
 ///
 pub type FnGetPhysicalDeviceImageFormatProperties2KHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -11242,7 +11242,7 @@ pub type FnGetPhysicalDeviceImageFormatProperties2KHR = unsafe extern "C" fn(
     *mut ImageFormatProperties2,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceImageFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceImageFormatProperties2KHR.html)
+    /// Command [`vkGetPhysicalDeviceImageFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceImageFormatProperties2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11282,12 +11282,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceQueueFamilyProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyProperties2KHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceQueueFamilyProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyProperties2KHR.html)
 ///
 pub type FnGetPhysicalDeviceQueueFamilyProperties2KHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut u32, *mut QueueFamilyProperties2);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceQueueFamilyProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyProperties2KHR.html)
+    /// Command [`vkGetPhysicalDeviceQueueFamilyProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyProperties2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11321,12 +11321,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceMemoryProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMemoryProperties2KHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceMemoryProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMemoryProperties2KHR.html)
 ///
 pub type FnGetPhysicalDeviceMemoryProperties2KHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut PhysicalDeviceMemoryProperties2);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceMemoryProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMemoryProperties2KHR.html)
+    /// Command [`vkGetPhysicalDeviceMemoryProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMemoryProperties2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11353,7 +11353,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceSparseImageFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSparseImageFormatProperties2KHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceSparseImageFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSparseImageFormatProperties2KHR.html)
 ///
 pub type FnGetPhysicalDeviceSparseImageFormatProperties2KHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -11362,7 +11362,7 @@ pub type FnGetPhysicalDeviceSparseImageFormatProperties2KHR = unsafe extern "C" 
     *mut SparseImageFormatProperties2,
 );
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceSparseImageFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSparseImageFormatProperties2KHR.html)
+    /// Command [`vkGetPhysicalDeviceSparseImageFormatProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSparseImageFormatProperties2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11398,12 +11398,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetDeviceGroupPeerMemoryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupPeerMemoryFeaturesKHR.html)
+/// Command function pointer [`vkGetDeviceGroupPeerMemoryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupPeerMemoryFeaturesKHR.html)
 ///
 pub type FnGetDeviceGroupPeerMemoryFeaturesKHR =
     unsafe extern "C" fn(DeviceHandle, u32, u32, u32, *mut PeerMemoryFeatureFlags);
 impl Device {
-    /// [`vkGetDeviceGroupPeerMemoryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupPeerMemoryFeaturesKHR.html)
+    /// Command [`vkGetDeviceGroupPeerMemoryFeaturesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupPeerMemoryFeaturesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11441,11 +11441,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetDeviceMaskKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDeviceMaskKHR.html)
+/// Command function pointer [`vkCmdSetDeviceMaskKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDeviceMaskKHR.html)
 ///
 pub type FnCmdSetDeviceMaskKHR = unsafe extern "C" fn(CommandBufferHandle, u32);
 impl CommandBuffer {
-    /// [`vkCmdSetDeviceMaskKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDeviceMaskKHR.html)
+    /// Command [`vkCmdSetDeviceMaskKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDeviceMaskKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11479,12 +11479,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDispatchBaseKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchBaseKHR.html)
+/// Command function pointer [`vkCmdDispatchBaseKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchBaseKHR.html)
 ///
 pub type FnCmdDispatchBaseKHR =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, u32, u32, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDispatchBaseKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchBaseKHR.html)
+    /// Command [`vkCmdDispatchBaseKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchBaseKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11534,12 +11534,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkTrimCommandPoolKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTrimCommandPoolKHR.html)
+/// Command function pointer [`vkTrimCommandPoolKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTrimCommandPoolKHR.html)
 ///
 pub type FnTrimCommandPoolKHR =
     unsafe extern "C" fn(DeviceHandle, CommandPool, CommandPoolTrimFlags);
 impl Device {
-    /// [`vkTrimCommandPoolKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTrimCommandPoolKHR.html)
+    /// Command [`vkTrimCommandPoolKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTrimCommandPoolKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11565,7 +11565,7 @@ impl Device {
     }
 }
 
-/// [`vkEnumeratePhysicalDeviceGroupsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceGroupsKHR.html)
+/// Command function pointer [`vkEnumeratePhysicalDeviceGroupsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceGroupsKHR.html)
 ///
 pub type FnEnumeratePhysicalDeviceGroupsKHR = unsafe extern "C" fn(
     InstanceHandle,
@@ -11573,7 +11573,7 @@ pub type FnEnumeratePhysicalDeviceGroupsKHR = unsafe extern "C" fn(
     *mut PhysicalDeviceGroupProperties,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkEnumeratePhysicalDeviceGroupsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceGroupsKHR.html)
+    /// Command [`vkEnumeratePhysicalDeviceGroupsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceGroupsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11617,7 +11617,7 @@ impl Instance {
     }
 }
 
-/// [`vkGetPhysicalDeviceExternalBufferPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalBufferPropertiesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceExternalBufferPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalBufferPropertiesKHR.html)
 ///
 pub type FnGetPhysicalDeviceExternalBufferPropertiesKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -11625,7 +11625,7 @@ pub type FnGetPhysicalDeviceExternalBufferPropertiesKHR = unsafe extern "C" fn(
     *mut ExternalBufferProperties,
 );
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceExternalBufferPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalBufferPropertiesKHR.html)
+    /// Command [`vkGetPhysicalDeviceExternalBufferPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalBufferPropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11659,7 +11659,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetMemoryWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandleKHR.html)
+/// Command function pointer [`vkGetMemoryWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandleKHR.html)
 ///
 pub type FnGetMemoryWin32HandleKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -11667,7 +11667,7 @@ pub type FnGetMemoryWin32HandleKHR = unsafe extern "C" fn(
     *mut HANDLE,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandleKHR.html)
+    /// Command [`vkGetMemoryWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandleKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11698,7 +11698,7 @@ impl Device {
     }
 }
 
-/// [`vkGetMemoryWin32HandlePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandlePropertiesKHR.html)
+/// Command function pointer [`vkGetMemoryWin32HandlePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandlePropertiesKHR.html)
 ///
 pub type FnGetMemoryWin32HandlePropertiesKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -11707,7 +11707,7 @@ pub type FnGetMemoryWin32HandlePropertiesKHR = unsafe extern "C" fn(
     *mut MemoryWin32HandlePropertiesKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryWin32HandlePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandlePropertiesKHR.html)
+    /// Command [`vkGetMemoryWin32HandlePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandlePropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11747,12 +11747,12 @@ impl Device {
     }
 }
 
-/// [`vkGetMemoryFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryFdKHR.html)
+/// Command function pointer [`vkGetMemoryFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryFdKHR.html)
 ///
 pub type FnGetMemoryFdKHR =
     unsafe extern "C" fn(DeviceHandle, *const MemoryGetFdInfoKHR, *mut c_int) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryFdKHR.html)
+    /// Command [`vkGetMemoryFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryFdKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11783,7 +11783,7 @@ impl Device {
     }
 }
 
-/// [`vkGetMemoryFdPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryFdPropertiesKHR.html)
+/// Command function pointer [`vkGetMemoryFdPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryFdPropertiesKHR.html)
 ///
 pub type FnGetMemoryFdPropertiesKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -11792,7 +11792,7 @@ pub type FnGetMemoryFdPropertiesKHR = unsafe extern "C" fn(
     *mut MemoryFdPropertiesKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryFdPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryFdPropertiesKHR.html)
+    /// Command [`vkGetMemoryFdPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryFdPropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11824,7 +11824,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceExternalSemaphorePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalSemaphorePropertiesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceExternalSemaphorePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalSemaphorePropertiesKHR.html)
 ///
 pub type FnGetPhysicalDeviceExternalSemaphorePropertiesKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -11832,7 +11832,7 @@ pub type FnGetPhysicalDeviceExternalSemaphorePropertiesKHR = unsafe extern "C" f
     *mut ExternalSemaphoreProperties,
 );
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceExternalSemaphorePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalSemaphorePropertiesKHR.html)
+    /// Command [`vkGetPhysicalDeviceExternalSemaphorePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalSemaphorePropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11866,12 +11866,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkImportSemaphoreWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportSemaphoreWin32HandleKHR.html)
+/// Command function pointer [`vkImportSemaphoreWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportSemaphoreWin32HandleKHR.html)
 ///
 pub type FnImportSemaphoreWin32HandleKHR =
     unsafe extern "C" fn(DeviceHandle, *const ImportSemaphoreWin32HandleInfoKHR) -> ResultCode;
 impl Device {
-    /// [`vkImportSemaphoreWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportSemaphoreWin32HandleKHR.html)
+    /// Command [`vkImportSemaphoreWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportSemaphoreWin32HandleKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11901,7 +11901,7 @@ impl Device {
     }
 }
 
-/// [`vkGetSemaphoreWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreWin32HandleKHR.html)
+/// Command function pointer [`vkGetSemaphoreWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreWin32HandleKHR.html)
 ///
 pub type FnGetSemaphoreWin32HandleKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -11909,7 +11909,7 @@ pub type FnGetSemaphoreWin32HandleKHR = unsafe extern "C" fn(
     *mut HANDLE,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetSemaphoreWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreWin32HandleKHR.html)
+    /// Command [`vkGetSemaphoreWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreWin32HandleKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11940,12 +11940,12 @@ impl Device {
     }
 }
 
-/// [`vkImportSemaphoreFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportSemaphoreFdKHR.html)
+/// Command function pointer [`vkImportSemaphoreFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportSemaphoreFdKHR.html)
 ///
 pub type FnImportSemaphoreFdKHR =
     unsafe extern "C" fn(DeviceHandle, *const ImportSemaphoreFdInfoKHR) -> ResultCode;
 impl Device {
-    /// [`vkImportSemaphoreFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportSemaphoreFdKHR.html)
+    /// Command [`vkImportSemaphoreFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportSemaphoreFdKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11975,12 +11975,12 @@ impl Device {
     }
 }
 
-/// [`vkGetSemaphoreFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreFdKHR.html)
+/// Command function pointer [`vkGetSemaphoreFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreFdKHR.html)
 ///
 pub type FnGetSemaphoreFdKHR =
     unsafe extern "C" fn(DeviceHandle, *const SemaphoreGetFdInfoKHR, *mut c_int) -> ResultCode;
 impl Device {
-    /// [`vkGetSemaphoreFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreFdKHR.html)
+    /// Command [`vkGetSemaphoreFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreFdKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12011,7 +12011,7 @@ impl Device {
     }
 }
 
-/// [`vkCmdPushDescriptorSetKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetKHR.html)
+/// Command function pointer [`vkCmdPushDescriptorSetKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetKHR.html)
 ///
 pub type FnCmdPushDescriptorSetKHR = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -12022,7 +12022,7 @@ pub type FnCmdPushDescriptorSetKHR = unsafe extern "C" fn(
     *const WriteDescriptorSet,
 );
 impl CommandBuffer {
-    /// [`vkCmdPushDescriptorSetKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetKHR.html)
+    /// Command [`vkCmdPushDescriptorSetKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12071,7 +12071,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdPushDescriptorSetWithTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplateKHR.html)
+/// Command function pointer [`vkCmdPushDescriptorSetWithTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplateKHR.html)
 ///
 pub type FnCmdPushDescriptorSetWithTemplateKHR = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -12081,7 +12081,7 @@ pub type FnCmdPushDescriptorSetWithTemplateKHR = unsafe extern "C" fn(
     *const c_void,
 );
 impl CommandBuffer {
-    /// [`vkCmdPushDescriptorSetWithTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplateKHR.html)
+    /// Command [`vkCmdPushDescriptorSetWithTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplateKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12123,7 +12123,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateDescriptorUpdateTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorUpdateTemplateKHR.html)
+/// Command function pointer [`vkCreateDescriptorUpdateTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorUpdateTemplateKHR.html)
 ///
 pub type FnCreateDescriptorUpdateTemplateKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -12132,7 +12132,7 @@ pub type FnCreateDescriptorUpdateTemplateKHR = unsafe extern "C" fn(
     *mut DescriptorUpdateTemplate,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateDescriptorUpdateTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorUpdateTemplateKHR.html)
+    /// Command [`vkCreateDescriptorUpdateTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDescriptorUpdateTemplateKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12173,12 +12173,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyDescriptorUpdateTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorUpdateTemplateKHR.html)
+/// Command function pointer [`vkDestroyDescriptorUpdateTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorUpdateTemplateKHR.html)
 ///
 pub type FnDestroyDescriptorUpdateTemplateKHR =
     unsafe extern "C" fn(DeviceHandle, DescriptorUpdateTemplate, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyDescriptorUpdateTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorUpdateTemplateKHR.html)
+    /// Command [`vkDestroyDescriptorUpdateTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDescriptorUpdateTemplateKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12210,12 +12210,12 @@ impl Device {
     }
 }
 
-/// [`vkUpdateDescriptorSetWithTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateDescriptorSetWithTemplateKHR.html)
+/// Command function pointer [`vkUpdateDescriptorSetWithTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateDescriptorSetWithTemplateKHR.html)
 ///
 pub type FnUpdateDescriptorSetWithTemplateKHR =
     unsafe extern "C" fn(DeviceHandle, DescriptorSet, DescriptorUpdateTemplate, *const c_void);
 impl Device {
-    /// [`vkUpdateDescriptorSetWithTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateDescriptorSetWithTemplateKHR.html)
+    /// Command [`vkUpdateDescriptorSetWithTemplateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateDescriptorSetWithTemplateKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12249,7 +12249,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateRenderPass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRenderPass2KHR.html)
+/// Command function pointer [`vkCreateRenderPass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRenderPass2KHR.html)
 ///
 pub type FnCreateRenderPass2KHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -12258,7 +12258,7 @@ pub type FnCreateRenderPass2KHR = unsafe extern "C" fn(
     *mut RenderPass,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateRenderPass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRenderPass2KHR.html)
+    /// Command [`vkCreateRenderPass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRenderPass2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12299,12 +12299,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBeginRenderPass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderPass2KHR.html)
+/// Command function pointer [`vkCmdBeginRenderPass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderPass2KHR.html)
 ///
 pub type FnCmdBeginRenderPass2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const RenderPassBeginInfo, *const SubpassBeginInfo);
 impl CommandBuffer {
-    /// [`vkCmdBeginRenderPass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderPass2KHR.html)
+    /// Command [`vkCmdBeginRenderPass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginRenderPass2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12341,12 +12341,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdNextSubpass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdNextSubpass2KHR.html)
+/// Command function pointer [`vkCmdNextSubpass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdNextSubpass2KHR.html)
 ///
 pub type FnCmdNextSubpass2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const SubpassBeginInfo, *const SubpassEndInfo);
 impl CommandBuffer {
-    /// [`vkCmdNextSubpass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdNextSubpass2KHR.html)
+    /// Command [`vkCmdNextSubpass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdNextSubpass2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12383,11 +12383,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndRenderPass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderPass2KHR.html)
+/// Command function pointer [`vkCmdEndRenderPass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderPass2KHR.html)
 ///
 pub type FnCmdEndRenderPass2KHR = unsafe extern "C" fn(CommandBufferHandle, *const SubpassEndInfo);
 impl CommandBuffer {
-    /// [`vkCmdEndRenderPass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderPass2KHR.html)
+    /// Command [`vkCmdEndRenderPass2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRenderPass2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12420,11 +12420,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetSwapchainStatusKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainStatusKHR.html)
+/// Command function pointer [`vkGetSwapchainStatusKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainStatusKHR.html)
 ///
 pub type FnGetSwapchainStatusKHR = unsafe extern "C" fn(DeviceHandle, SwapchainKHR) -> ResultCode;
 impl Device {
-    /// [`vkGetSwapchainStatusKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainStatusKHR.html)
+    /// Command [`vkGetSwapchainStatusKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainStatusKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12462,7 +12462,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceExternalFencePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalFencePropertiesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceExternalFencePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalFencePropertiesKHR.html)
 ///
 pub type FnGetPhysicalDeviceExternalFencePropertiesKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -12470,7 +12470,7 @@ pub type FnGetPhysicalDeviceExternalFencePropertiesKHR = unsafe extern "C" fn(
     *mut ExternalFenceProperties,
 );
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceExternalFencePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalFencePropertiesKHR.html)
+    /// Command [`vkGetPhysicalDeviceExternalFencePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalFencePropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12504,12 +12504,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkImportFenceWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportFenceWin32HandleKHR.html)
+/// Command function pointer [`vkImportFenceWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportFenceWin32HandleKHR.html)
 ///
 pub type FnImportFenceWin32HandleKHR =
     unsafe extern "C" fn(DeviceHandle, *const ImportFenceWin32HandleInfoKHR) -> ResultCode;
 impl Device {
-    /// [`vkImportFenceWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportFenceWin32HandleKHR.html)
+    /// Command [`vkImportFenceWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportFenceWin32HandleKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12539,7 +12539,7 @@ impl Device {
     }
 }
 
-/// [`vkGetFenceWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFenceWin32HandleKHR.html)
+/// Command function pointer [`vkGetFenceWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFenceWin32HandleKHR.html)
 ///
 pub type FnGetFenceWin32HandleKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -12547,7 +12547,7 @@ pub type FnGetFenceWin32HandleKHR = unsafe extern "C" fn(
     *mut HANDLE,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetFenceWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFenceWin32HandleKHR.html)
+    /// Command [`vkGetFenceWin32HandleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFenceWin32HandleKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12578,12 +12578,12 @@ impl Device {
     }
 }
 
-/// [`vkImportFenceFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportFenceFdKHR.html)
+/// Command function pointer [`vkImportFenceFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportFenceFdKHR.html)
 ///
 pub type FnImportFenceFdKHR =
     unsafe extern "C" fn(DeviceHandle, *const ImportFenceFdInfoKHR) -> ResultCode;
 impl Device {
-    /// [`vkImportFenceFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportFenceFdKHR.html)
+    /// Command [`vkImportFenceFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportFenceFdKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12613,12 +12613,12 @@ impl Device {
     }
 }
 
-/// [`vkGetFenceFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFenceFdKHR.html)
+/// Command function pointer [`vkGetFenceFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFenceFdKHR.html)
 ///
 pub type FnGetFenceFdKHR =
     unsafe extern "C" fn(DeviceHandle, *const FenceGetFdInfoKHR, *mut c_int) -> ResultCode;
 impl Device {
-    /// [`vkGetFenceFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFenceFdKHR.html)
+    /// Command [`vkGetFenceFdKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFenceFdKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12649,7 +12649,7 @@ impl Device {
     }
 }
 
-/// [`vkEnumeratePhysicalDeviceQueueFamilyPerformanceQueryCountersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceQueueFamilyPerformanceQueryCountersKHR.html)
+/// Command function pointer [`vkEnumeratePhysicalDeviceQueueFamilyPerformanceQueryCountersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceQueueFamilyPerformanceQueryCountersKHR.html)
 ///
 pub type FnEnumeratePhysicalDeviceQueueFamilyPerformanceQueryCountersKHR =
     unsafe extern "C" fn(
@@ -12660,7 +12660,7 @@ pub type FnEnumeratePhysicalDeviceQueueFamilyPerformanceQueryCountersKHR =
         *mut PerformanceCounterDescriptionKHR,
     ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkEnumeratePhysicalDeviceQueueFamilyPerformanceQueryCountersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceQueueFamilyPerformanceQueryCountersKHR.html)
+    /// Command [`vkEnumeratePhysicalDeviceQueueFamilyPerformanceQueryCountersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceQueueFamilyPerformanceQueryCountersKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12711,12 +12711,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceQueueFamilyPerformanceQueryPassesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyPerformanceQueryPassesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceQueueFamilyPerformanceQueryPassesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyPerformanceQueryPassesKHR.html)
 ///
 pub type FnGetPhysicalDeviceQueueFamilyPerformanceQueryPassesKHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, *const QueryPoolPerformanceCreateInfoKHR, *mut u32);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceQueueFamilyPerformanceQueryPassesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyPerformanceQueryPassesKHR.html)
+    /// Command [`vkGetPhysicalDeviceQueueFamilyPerformanceQueryPassesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyPerformanceQueryPassesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12744,12 +12744,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkAcquireProfilingLockKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireProfilingLockKHR.html)
+/// Command function pointer [`vkAcquireProfilingLockKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireProfilingLockKHR.html)
 ///
 pub type FnAcquireProfilingLockKHR =
     unsafe extern "C" fn(DeviceHandle, *const AcquireProfilingLockInfoKHR) -> ResultCode;
 impl Device {
-    /// [`vkAcquireProfilingLockKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireProfilingLockKHR.html)
+    /// Command [`vkAcquireProfilingLockKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireProfilingLockKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12779,11 +12779,11 @@ impl Device {
     }
 }
 
-/// [`vkReleaseProfilingLockKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseProfilingLockKHR.html)
+/// Command function pointer [`vkReleaseProfilingLockKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseProfilingLockKHR.html)
 ///
 pub type FnReleaseProfilingLockKHR = unsafe extern "C" fn(DeviceHandle);
 impl Device {
-    /// [`vkReleaseProfilingLockKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseProfilingLockKHR.html)
+    /// Command [`vkReleaseProfilingLockKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseProfilingLockKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12804,7 +12804,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceSurfaceCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceCapabilities2KHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceSurfaceCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceCapabilities2KHR.html)
 ///
 pub type FnGetPhysicalDeviceSurfaceCapabilities2KHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -12812,7 +12812,7 @@ pub type FnGetPhysicalDeviceSurfaceCapabilities2KHR = unsafe extern "C" fn(
     *mut SurfaceCapabilities2KHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceSurfaceCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceCapabilities2KHR.html)
+    /// Command [`vkGetPhysicalDeviceSurfaceCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceCapabilities2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12846,7 +12846,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceSurfaceFormats2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceFormats2KHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceSurfaceFormats2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceFormats2KHR.html)
 ///
 pub type FnGetPhysicalDeviceSurfaceFormats2KHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -12855,7 +12855,7 @@ pub type FnGetPhysicalDeviceSurfaceFormats2KHR = unsafe extern "C" fn(
     *mut SurfaceFormat2KHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceSurfaceFormats2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceFormats2KHR.html)
+    /// Command [`vkGetPhysicalDeviceSurfaceFormats2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceFormats2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12902,12 +12902,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceDisplayProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayProperties2KHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceDisplayProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayProperties2KHR.html)
 ///
 pub type FnGetPhysicalDeviceDisplayProperties2KHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut u32, *mut DisplayProperties2KHR) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceDisplayProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayProperties2KHR.html)
+    /// Command [`vkGetPhysicalDeviceDisplayProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayProperties2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12951,7 +12951,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceDisplayPlaneProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayPlaneProperties2KHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceDisplayPlaneProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayPlaneProperties2KHR.html)
 ///
 pub type FnGetPhysicalDeviceDisplayPlaneProperties2KHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -12959,7 +12959,7 @@ pub type FnGetPhysicalDeviceDisplayPlaneProperties2KHR = unsafe extern "C" fn(
     *mut DisplayPlaneProperties2KHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceDisplayPlaneProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayPlaneProperties2KHR.html)
+    /// Command [`vkGetPhysicalDeviceDisplayPlaneProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDisplayPlaneProperties2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13003,7 +13003,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetDisplayModeProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayModeProperties2KHR.html)
+/// Command function pointer [`vkGetDisplayModeProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayModeProperties2KHR.html)
 ///
 pub type FnGetDisplayModeProperties2KHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -13012,7 +13012,7 @@ pub type FnGetDisplayModeProperties2KHR = unsafe extern "C" fn(
     *mut DisplayModeProperties2KHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetDisplayModeProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayModeProperties2KHR.html)
+    /// Command [`vkGetDisplayModeProperties2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayModeProperties2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13056,7 +13056,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetDisplayPlaneCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayPlaneCapabilities2KHR.html)
+/// Command function pointer [`vkGetDisplayPlaneCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayPlaneCapabilities2KHR.html)
 ///
 pub type FnGetDisplayPlaneCapabilities2KHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -13064,7 +13064,7 @@ pub type FnGetDisplayPlaneCapabilities2KHR = unsafe extern "C" fn(
     *mut DisplayPlaneCapabilities2KHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetDisplayPlaneCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayPlaneCapabilities2KHR.html)
+    /// Command [`vkGetDisplayPlaneCapabilities2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDisplayPlaneCapabilities2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13095,7 +13095,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetImageMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageMemoryRequirements2KHR.html)
+/// Command function pointer [`vkGetImageMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageMemoryRequirements2KHR.html)
 ///
 pub type FnGetImageMemoryRequirements2KHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -13103,7 +13103,7 @@ pub type FnGetImageMemoryRequirements2KHR = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetImageMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageMemoryRequirements2KHR.html)
+    /// Command [`vkGetImageMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageMemoryRequirements2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13129,7 +13129,7 @@ impl Device {
     }
 }
 
-/// [`vkGetBufferMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferMemoryRequirements2KHR.html)
+/// Command function pointer [`vkGetBufferMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferMemoryRequirements2KHR.html)
 ///
 pub type FnGetBufferMemoryRequirements2KHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -13137,7 +13137,7 @@ pub type FnGetBufferMemoryRequirements2KHR = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetBufferMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferMemoryRequirements2KHR.html)
+    /// Command [`vkGetBufferMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferMemoryRequirements2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13163,7 +13163,7 @@ impl Device {
     }
 }
 
-/// [`vkGetImageSparseMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSparseMemoryRequirements2KHR.html)
+/// Command function pointer [`vkGetImageSparseMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSparseMemoryRequirements2KHR.html)
 ///
 pub type FnGetImageSparseMemoryRequirements2KHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -13172,7 +13172,7 @@ pub type FnGetImageSparseMemoryRequirements2KHR = unsafe extern "C" fn(
     *mut SparseImageMemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetImageSparseMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSparseMemoryRequirements2KHR.html)
+    /// Command [`vkGetImageSparseMemoryRequirements2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSparseMemoryRequirements2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13208,7 +13208,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateSamplerYcbcrConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSamplerYcbcrConversionKHR.html)
+/// Command function pointer [`vkCreateSamplerYcbcrConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSamplerYcbcrConversionKHR.html)
 ///
 pub type FnCreateSamplerYcbcrConversionKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -13217,7 +13217,7 @@ pub type FnCreateSamplerYcbcrConversionKHR = unsafe extern "C" fn(
     *mut SamplerYcbcrConversion,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateSamplerYcbcrConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSamplerYcbcrConversionKHR.html)
+    /// Command [`vkCreateSamplerYcbcrConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSamplerYcbcrConversionKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13258,12 +13258,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroySamplerYcbcrConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySamplerYcbcrConversionKHR.html)
+/// Command function pointer [`vkDestroySamplerYcbcrConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySamplerYcbcrConversionKHR.html)
 ///
 pub type FnDestroySamplerYcbcrConversionKHR =
     unsafe extern "C" fn(DeviceHandle, SamplerYcbcrConversion, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroySamplerYcbcrConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySamplerYcbcrConversionKHR.html)
+    /// Command [`vkDestroySamplerYcbcrConversionKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroySamplerYcbcrConversionKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13295,12 +13295,12 @@ impl Device {
     }
 }
 
-/// [`vkBindBufferMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindBufferMemory2KHR.html)
+/// Command function pointer [`vkBindBufferMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindBufferMemory2KHR.html)
 ///
 pub type FnBindBufferMemory2KHR =
     unsafe extern "C" fn(DeviceHandle, u32, *const BindBufferMemoryInfo) -> ResultCode;
 impl Device {
-    /// [`vkBindBufferMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindBufferMemory2KHR.html)
+    /// Command [`vkBindBufferMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindBufferMemory2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13333,12 +13333,12 @@ impl Device {
     }
 }
 
-/// [`vkBindImageMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindImageMemory2KHR.html)
+/// Command function pointer [`vkBindImageMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindImageMemory2KHR.html)
 ///
 pub type FnBindImageMemory2KHR =
     unsafe extern "C" fn(DeviceHandle, u32, *const BindImageMemoryInfo) -> ResultCode;
 impl Device {
-    /// [`vkBindImageMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindImageMemory2KHR.html)
+    /// Command [`vkBindImageMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindImageMemory2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13370,7 +13370,7 @@ impl Device {
     }
 }
 
-/// [`vkGetDescriptorSetLayoutSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutSupportKHR.html)
+/// Command function pointer [`vkGetDescriptorSetLayoutSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutSupportKHR.html)
 ///
 pub type FnGetDescriptorSetLayoutSupportKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -13378,7 +13378,7 @@ pub type FnGetDescriptorSetLayoutSupportKHR = unsafe extern "C" fn(
     *mut DescriptorSetLayoutSupport,
 );
 impl Device {
-    /// [`vkGetDescriptorSetLayoutSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutSupportKHR.html)
+    /// Command [`vkGetDescriptorSetLayoutSupportKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutSupportKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13404,12 +13404,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdDrawIndirectCountKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCountKHR.html)
+/// Command function pointer [`vkCmdDrawIndirectCountKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCountKHR.html)
 ///
 pub type FnCmdDrawIndirectCountKHR =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndirectCountKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCountKHR.html)
+    /// Command [`vkCmdDrawIndirectCountKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCountKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13459,12 +13459,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawIndexedIndirectCountKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCountKHR.html)
+/// Command function pointer [`vkCmdDrawIndexedIndirectCountKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCountKHR.html)
 ///
 pub type FnCmdDrawIndexedIndirectCountKHR =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndexedIndirectCountKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCountKHR.html)
+    /// Command [`vkCmdDrawIndexedIndirectCountKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCountKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13514,12 +13514,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetSemaphoreCounterValueKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreCounterValueKHR.html)
+/// Command function pointer [`vkGetSemaphoreCounterValueKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreCounterValueKHR.html)
 ///
 pub type FnGetSemaphoreCounterValueKHR =
     unsafe extern "C" fn(DeviceHandle, Semaphore, *mut u64) -> ResultCode;
 impl Device {
-    /// [`vkGetSemaphoreCounterValueKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreCounterValueKHR.html)
+    /// Command [`vkGetSemaphoreCounterValueKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreCounterValueKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13552,12 +13552,12 @@ impl Device {
     }
 }
 
-/// [`vkWaitSemaphoresKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitSemaphoresKHR.html)
+/// Command function pointer [`vkWaitSemaphoresKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitSemaphoresKHR.html)
 ///
 pub type FnWaitSemaphoresKHR =
     unsafe extern "C" fn(DeviceHandle, *const SemaphoreWaitInfo, u64) -> ResultCode;
 impl Device {
-    /// [`vkWaitSemaphoresKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitSemaphoresKHR.html)
+    /// Command [`vkWaitSemaphoresKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitSemaphoresKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13594,12 +13594,12 @@ impl Device {
     }
 }
 
-/// [`vkSignalSemaphoreKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSignalSemaphoreKHR.html)
+/// Command function pointer [`vkSignalSemaphoreKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSignalSemaphoreKHR.html)
 ///
 pub type FnSignalSemaphoreKHR =
     unsafe extern "C" fn(DeviceHandle, *const SemaphoreSignalInfo) -> ResultCode;
 impl Device {
-    /// [`vkSignalSemaphoreKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSignalSemaphoreKHR.html)
+    /// Command [`vkSignalSemaphoreKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSignalSemaphoreKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13630,7 +13630,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceFragmentShadingRatesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFragmentShadingRatesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceFragmentShadingRatesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFragmentShadingRatesKHR.html)
 ///
 pub type FnGetPhysicalDeviceFragmentShadingRatesKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -13638,7 +13638,7 @@ pub type FnGetPhysicalDeviceFragmentShadingRatesKHR = unsafe extern "C" fn(
     *mut PhysicalDeviceFragmentShadingRateKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceFragmentShadingRatesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFragmentShadingRatesKHR.html)
+    /// Command [`vkGetPhysicalDeviceFragmentShadingRatesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceFragmentShadingRatesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13681,7 +13681,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCmdSetFragmentShadingRateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFragmentShadingRateKHR.html)
+/// Command function pointer [`vkCmdSetFragmentShadingRateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFragmentShadingRateKHR.html)
 ///
 pub type FnCmdSetFragmentShadingRateKHR = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -13689,7 +13689,7 @@ pub type FnCmdSetFragmentShadingRateKHR = unsafe extern "C" fn(
     *const [FragmentShadingRateCombinerOpKHR; 2 as usize],
 );
 impl CommandBuffer {
-    /// [`vkCmdSetFragmentShadingRateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFragmentShadingRateKHR.html)
+    /// Command [`vkCmdSetFragmentShadingRateKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFragmentShadingRateKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13724,12 +13724,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetRenderingAttachmentLocationsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingAttachmentLocationsKHR.html)
+/// Command function pointer [`vkCmdSetRenderingAttachmentLocationsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingAttachmentLocationsKHR.html)
 ///
 pub type FnCmdSetRenderingAttachmentLocationsKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const RenderingAttachmentLocationInfo);
 impl CommandBuffer {
-    /// [`vkCmdSetRenderingAttachmentLocationsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingAttachmentLocationsKHR.html)
+    /// Command [`vkCmdSetRenderingAttachmentLocationsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingAttachmentLocationsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13766,12 +13766,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetRenderingInputAttachmentIndicesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingInputAttachmentIndicesKHR.html)
+/// Command function pointer [`vkCmdSetRenderingInputAttachmentIndicesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingInputAttachmentIndicesKHR.html)
 ///
 pub type FnCmdSetRenderingInputAttachmentIndicesKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const RenderingInputAttachmentIndexInfo);
 impl CommandBuffer {
-    /// [`vkCmdSetRenderingInputAttachmentIndicesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingInputAttachmentIndicesKHR.html)
+    /// Command [`vkCmdSetRenderingInputAttachmentIndicesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRenderingInputAttachmentIndicesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13808,12 +13808,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkWaitForPresentKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitForPresentKHR.html)
+/// Command function pointer [`vkWaitForPresentKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitForPresentKHR.html)
 ///
 pub type FnWaitForPresentKHR =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR, u64, u64) -> ResultCode;
 impl Device {
-    /// [`vkWaitForPresentKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitForPresentKHR.html)
+    /// Command [`vkWaitForPresentKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitForPresentKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13854,12 +13854,12 @@ impl Device {
     }
 }
 
-/// [`vkGetBufferDeviceAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferDeviceAddressKHR.html)
+/// Command function pointer [`vkGetBufferDeviceAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferDeviceAddressKHR.html)
 ///
 pub type FnGetBufferDeviceAddressKHR =
     unsafe extern "C" fn(DeviceHandle, *const BufferDeviceAddressInfo) -> DeviceAddress;
 impl Device {
-    /// [`vkGetBufferDeviceAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferDeviceAddressKHR.html)
+    /// Command [`vkGetBufferDeviceAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferDeviceAddressKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13884,12 +13884,12 @@ impl Device {
     }
 }
 
-/// [`vkGetBufferOpaqueCaptureAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferOpaqueCaptureAddressKHR.html)
+/// Command function pointer [`vkGetBufferOpaqueCaptureAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferOpaqueCaptureAddressKHR.html)
 ///
 pub type FnGetBufferOpaqueCaptureAddressKHR =
     unsafe extern "C" fn(DeviceHandle, *const BufferDeviceAddressInfo) -> u64;
 impl Device {
-    /// [`vkGetBufferOpaqueCaptureAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferOpaqueCaptureAddressKHR.html)
+    /// Command [`vkGetBufferOpaqueCaptureAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferOpaqueCaptureAddressKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13914,12 +13914,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceMemoryOpaqueCaptureAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMemoryOpaqueCaptureAddressKHR.html)
+/// Command function pointer [`vkGetDeviceMemoryOpaqueCaptureAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMemoryOpaqueCaptureAddressKHR.html)
 ///
 pub type FnGetDeviceMemoryOpaqueCaptureAddressKHR =
     unsafe extern "C" fn(DeviceHandle, *const DeviceMemoryOpaqueCaptureAddressInfo) -> u64;
 impl Device {
-    /// [`vkGetDeviceMemoryOpaqueCaptureAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMemoryOpaqueCaptureAddressKHR.html)
+    /// Command [`vkGetDeviceMemoryOpaqueCaptureAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMemoryOpaqueCaptureAddressKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13946,7 +13946,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateDeferredOperationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDeferredOperationKHR.html)
+/// Command function pointer [`vkCreateDeferredOperationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDeferredOperationKHR.html)
 ///
 pub type FnCreateDeferredOperationKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -13954,7 +13954,7 @@ pub type FnCreateDeferredOperationKHR = unsafe extern "C" fn(
     *mut DeferredOperationKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateDeferredOperationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDeferredOperationKHR.html)
+    /// Command [`vkCreateDeferredOperationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDeferredOperationKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13991,12 +13991,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyDeferredOperationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDeferredOperationKHR.html)
+/// Command function pointer [`vkDestroyDeferredOperationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDeferredOperationKHR.html)
 ///
 pub type FnDestroyDeferredOperationKHR =
     unsafe extern "C" fn(DeviceHandle, DeferredOperationKHR, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyDeferredOperationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDeferredOperationKHR.html)
+    /// Command [`vkDestroyDeferredOperationKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDeferredOperationKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14027,12 +14027,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDeferredOperationMaxConcurrencyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeferredOperationMaxConcurrencyKHR.html)
+/// Command function pointer [`vkGetDeferredOperationMaxConcurrencyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeferredOperationMaxConcurrencyKHR.html)
 ///
 pub type FnGetDeferredOperationMaxConcurrencyKHR =
     unsafe extern "C" fn(DeviceHandle, DeferredOperationKHR) -> u32;
 impl Device {
-    /// [`vkGetDeferredOperationMaxConcurrencyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeferredOperationMaxConcurrencyKHR.html)
+    /// Command [`vkGetDeferredOperationMaxConcurrencyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeferredOperationMaxConcurrencyKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14058,12 +14058,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDeferredOperationResultKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeferredOperationResultKHR.html)
+/// Command function pointer [`vkGetDeferredOperationResultKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeferredOperationResultKHR.html)
 ///
 pub type FnGetDeferredOperationResultKHR =
     unsafe extern "C" fn(DeviceHandle, DeferredOperationKHR) -> ResultCode;
 impl Device {
-    /// [`vkGetDeferredOperationResultKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeferredOperationResultKHR.html)
+    /// Command [`vkGetDeferredOperationResultKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeferredOperationResultKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14095,12 +14095,12 @@ impl Device {
     }
 }
 
-/// [`vkDeferredOperationJoinKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDeferredOperationJoinKHR.html)
+/// Command function pointer [`vkDeferredOperationJoinKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDeferredOperationJoinKHR.html)
 ///
 pub type FnDeferredOperationJoinKHR =
     unsafe extern "C" fn(DeviceHandle, DeferredOperationKHR) -> ResultCode;
 impl Device {
-    /// [`vkDeferredOperationJoinKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDeferredOperationJoinKHR.html)
+    /// Command [`vkDeferredOperationJoinKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDeferredOperationJoinKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14135,7 +14135,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPipelineExecutablePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineExecutablePropertiesKHR.html)
+/// Command function pointer [`vkGetPipelineExecutablePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineExecutablePropertiesKHR.html)
 ///
 pub type FnGetPipelineExecutablePropertiesKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -14144,7 +14144,7 @@ pub type FnGetPipelineExecutablePropertiesKHR = unsafe extern "C" fn(
     *mut PipelineExecutablePropertiesKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetPipelineExecutablePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineExecutablePropertiesKHR.html)
+    /// Command [`vkGetPipelineExecutablePropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineExecutablePropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14188,7 +14188,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPipelineExecutableStatisticsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineExecutableStatisticsKHR.html)
+/// Command function pointer [`vkGetPipelineExecutableStatisticsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineExecutableStatisticsKHR.html)
 ///
 pub type FnGetPipelineExecutableStatisticsKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -14197,7 +14197,7 @@ pub type FnGetPipelineExecutableStatisticsKHR = unsafe extern "C" fn(
     *mut PipelineExecutableStatisticKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetPipelineExecutableStatisticsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineExecutableStatisticsKHR.html)
+    /// Command [`vkGetPipelineExecutableStatisticsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineExecutableStatisticsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14241,7 +14241,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPipelineExecutableInternalRepresentationsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineExecutableInternalRepresentationsKHR.html)
+/// Command function pointer [`vkGetPipelineExecutableInternalRepresentationsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineExecutableInternalRepresentationsKHR.html)
 ///
 pub type FnGetPipelineExecutableInternalRepresentationsKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -14250,7 +14250,7 @@ pub type FnGetPipelineExecutableInternalRepresentationsKHR = unsafe extern "C" f
     *mut PipelineExecutableInternalRepresentationKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetPipelineExecutableInternalRepresentationsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineExecutableInternalRepresentationsKHR.html)
+    /// Command [`vkGetPipelineExecutableInternalRepresentationsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineExecutableInternalRepresentationsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14296,12 +14296,12 @@ impl Device {
     }
 }
 
-/// [`vkMapMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMapMemory2KHR.html)
+/// Command function pointer [`vkMapMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMapMemory2KHR.html)
 ///
 pub type FnMapMemory2KHR =
     unsafe extern "C" fn(DeviceHandle, *const MemoryMapInfo, *mut *mut c_void) -> ResultCode;
 impl Device {
-    /// [`vkMapMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMapMemory2KHR.html)
+    /// Command [`vkMapMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMapMemory2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14334,12 +14334,12 @@ impl Device {
     }
 }
 
-/// [`vkUnmapMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnmapMemory2KHR.html)
+/// Command function pointer [`vkUnmapMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnmapMemory2KHR.html)
 ///
 pub type FnUnmapMemory2KHR =
     unsafe extern "C" fn(DeviceHandle, *const MemoryUnmapInfo) -> ResultCode;
 impl Device {
-    /// [`vkUnmapMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnmapMemory2KHR.html)
+    /// Command [`vkUnmapMemory2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnmapMemory2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14369,7 +14369,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceVideoEncodeQualityLevelPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceVideoEncodeQualityLevelPropertiesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceVideoEncodeQualityLevelPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceVideoEncodeQualityLevelPropertiesKHR.html)
 ///
 pub type FnGetPhysicalDeviceVideoEncodeQualityLevelPropertiesKHR =
     unsafe extern "C" fn(
@@ -14378,7 +14378,7 @@ pub type FnGetPhysicalDeviceVideoEncodeQualityLevelPropertiesKHR =
         *mut VideoEncodeQualityLevelPropertiesKHR,
     ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceVideoEncodeQualityLevelPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceVideoEncodeQualityLevelPropertiesKHR.html)
+    /// Command [`vkGetPhysicalDeviceVideoEncodeQualityLevelPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceVideoEncodeQualityLevelPropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14423,7 +14423,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetEncodedVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetEncodedVideoSessionParametersKHR.html)
+/// Command function pointer [`vkGetEncodedVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetEncodedVideoSessionParametersKHR.html)
 ///
 pub type FnGetEncodedVideoSessionParametersKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -14433,7 +14433,7 @@ pub type FnGetEncodedVideoSessionParametersKHR = unsafe extern "C" fn(
     *mut c_void,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetEncodedVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetEncodedVideoSessionParametersKHR.html)
+    /// Command [`vkGetEncodedVideoSessionParametersKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetEncodedVideoSessionParametersKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14481,11 +14481,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdEncodeVideoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEncodeVideoKHR.html)
+/// Command function pointer [`vkCmdEncodeVideoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEncodeVideoKHR.html)
 ///
 pub type FnCmdEncodeVideoKHR = unsafe extern "C" fn(CommandBufferHandle, *const VideoEncodeInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdEncodeVideoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEncodeVideoKHR.html)
+    /// Command [`vkCmdEncodeVideoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEncodeVideoKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14515,12 +14515,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetEvent2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetEvent2KHR.html)
+/// Command function pointer [`vkCmdSetEvent2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetEvent2KHR.html)
 ///
 pub type FnCmdSetEvent2KHR =
     unsafe extern "C" fn(CommandBufferHandle, Event, *const DependencyInfo);
 impl CommandBuffer {
-    /// [`vkCmdSetEvent2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetEvent2KHR.html)
+    /// Command [`vkCmdSetEvent2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetEvent2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14559,12 +14559,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdResetEvent2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetEvent2KHR.html)
+/// Command function pointer [`vkCmdResetEvent2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetEvent2KHR.html)
 ///
 pub type FnCmdResetEvent2KHR =
     unsafe extern "C" fn(CommandBufferHandle, Event, PipelineStageFlags2);
 impl CommandBuffer {
-    /// [`vkCmdResetEvent2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetEvent2KHR.html)
+    /// Command [`vkCmdResetEvent2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResetEvent2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14603,12 +14603,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdWaitEvents2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWaitEvents2KHR.html)
+/// Command function pointer [`vkCmdWaitEvents2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWaitEvents2KHR.html)
 ///
 pub type FnCmdWaitEvents2KHR =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const Event, *const DependencyInfo);
 impl CommandBuffer {
-    /// [`vkCmdWaitEvents2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWaitEvents2KHR.html)
+    /// Command [`vkCmdWaitEvents2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWaitEvents2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14648,12 +14648,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdPipelineBarrier2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPipelineBarrier2KHR.html)
+/// Command function pointer [`vkCmdPipelineBarrier2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPipelineBarrier2KHR.html)
 ///
 pub type FnCmdPipelineBarrier2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const DependencyInfo);
 impl CommandBuffer {
-    /// [`vkCmdPipelineBarrier2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPipelineBarrier2KHR.html)
+    /// Command [`vkCmdPipelineBarrier2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPipelineBarrier2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14689,12 +14689,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdWriteTimestamp2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp2KHR.html)
+/// Command function pointer [`vkCmdWriteTimestamp2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp2KHR.html)
 ///
 pub type FnCmdWriteTimestamp2KHR =
     unsafe extern "C" fn(CommandBufferHandle, PipelineStageFlags2, QueryPool, u32);
 impl CommandBuffer {
-    /// [`vkCmdWriteTimestamp2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp2KHR.html)
+    /// Command [`vkCmdWriteTimestamp2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14735,12 +14735,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkQueueSubmit2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSubmit2KHR.html)
+/// Command function pointer [`vkQueueSubmit2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSubmit2KHR.html)
 ///
 pub type FnQueueSubmit2KHR =
     unsafe extern "C" fn(QueueHandle, u32, *const SubmitInfo2, Fence) -> ResultCode;
 impl Queue {
-    /// [`vkQueueSubmit2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSubmit2KHR.html)
+    /// Command [`vkQueueSubmit2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSubmit2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14782,12 +14782,12 @@ impl Queue {
     }
 }
 
-/// [`vkCmdBindIndexBuffer3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer3KHR.html)
+/// Command function pointer [`vkCmdBindIndexBuffer3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer3KHR.html)
 ///
 pub type FnCmdBindIndexBuffer3KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const BindIndexBuffer3InfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdBindIndexBuffer3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer3KHR.html)
+    /// Command [`vkCmdBindIndexBuffer3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer3KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14818,12 +14818,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindVertexBuffers3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers3KHR.html)
+/// Command function pointer [`vkCmdBindVertexBuffers3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers3KHR.html)
 ///
 pub type FnCmdBindVertexBuffers3KHR =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const BindVertexBuffer3InfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdBindVertexBuffers3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers3KHR.html)
+    /// Command [`vkCmdBindVertexBuffers3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers3KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14859,12 +14859,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirect2KHR.html)
+/// Command function pointer [`vkCmdDrawIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirect2KHR.html)
 ///
 pub type FnCmdDrawIndirect2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const DrawIndirect2InfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirect2KHR.html)
+    /// Command [`vkCmdDrawIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirect2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14895,12 +14895,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawIndexedIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirect2KHR.html)
+/// Command function pointer [`vkCmdDrawIndexedIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirect2KHR.html)
 ///
 pub type FnCmdDrawIndexedIndirect2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const DrawIndirect2InfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndexedIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirect2KHR.html)
+    /// Command [`vkCmdDrawIndexedIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirect2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14931,12 +14931,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDispatchIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchIndirect2KHR.html)
+/// Command function pointer [`vkCmdDispatchIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchIndirect2KHR.html)
 ///
 pub type FnCmdDispatchIndirect2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const DispatchIndirect2InfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdDispatchIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchIndirect2KHR.html)
+    /// Command [`vkCmdDispatchIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchIndirect2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14967,12 +14967,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryKHR.html)
+/// Command function pointer [`vkCmdCopyMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryKHR.html)
 ///
 pub type FnCmdCopyMemoryKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyDeviceMemoryInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdCopyMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryKHR.html)
+    /// Command [`vkCmdCopyMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15006,12 +15006,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyMemoryToImageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToImageKHR.html)
+/// Command function pointer [`vkCmdCopyMemoryToImageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToImageKHR.html)
 ///
 pub type FnCmdCopyMemoryToImageKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyDeviceMemoryImageInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdCopyMemoryToImageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToImageKHR.html)
+    /// Command [`vkCmdCopyMemoryToImageKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToImageKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15045,12 +15045,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyImageToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToMemoryKHR.html)
+/// Command function pointer [`vkCmdCopyImageToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToMemoryKHR.html)
 ///
 pub type FnCmdCopyImageToMemoryKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyDeviceMemoryImageInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdCopyImageToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToMemoryKHR.html)
+    /// Command [`vkCmdCopyImageToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToMemoryKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15084,7 +15084,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdUpdateMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdUpdateMemoryKHR.html)
+/// Command function pointer [`vkCmdUpdateMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdUpdateMemoryKHR.html)
 ///
 pub type FnCmdUpdateMemoryKHR = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -15094,7 +15094,7 @@ pub type FnCmdUpdateMemoryKHR = unsafe extern "C" fn(
     *const c_void,
 );
 impl CommandBuffer {
-    /// [`vkCmdUpdateMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdUpdateMemoryKHR.html)
+    /// Command [`vkCmdUpdateMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdUpdateMemoryKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15139,7 +15139,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdFillMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdFillMemoryKHR.html)
+/// Command function pointer [`vkCmdFillMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdFillMemoryKHR.html)
 ///
 pub type FnCmdFillMemoryKHR = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -15148,7 +15148,7 @@ pub type FnCmdFillMemoryKHR = unsafe extern "C" fn(
     u32,
 );
 impl CommandBuffer {
-    /// [`vkCmdFillMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdFillMemoryKHR.html)
+    /// Command [`vkCmdFillMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdFillMemoryKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15191,7 +15191,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyQueryPoolResultsToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyQueryPoolResultsToMemoryKHR.html)
+/// Command function pointer [`vkCmdCopyQueryPoolResultsToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyQueryPoolResultsToMemoryKHR.html)
 ///
 pub type FnCmdCopyQueryPoolResultsToMemoryKHR = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -15203,7 +15203,7 @@ pub type FnCmdCopyQueryPoolResultsToMemoryKHR = unsafe extern "C" fn(
     QueryResultFlags,
 );
 impl CommandBuffer {
-    /// [`vkCmdCopyQueryPoolResultsToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyQueryPoolResultsToMemoryKHR.html)
+    /// Command [`vkCmdCopyQueryPoolResultsToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyQueryPoolResultsToMemoryKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15253,12 +15253,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawIndirectCount2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCount2KHR.html)
+/// Command function pointer [`vkCmdDrawIndirectCount2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCount2KHR.html)
 ///
 pub type FnCmdDrawIndirectCount2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const DrawIndirectCount2InfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndirectCount2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCount2KHR.html)
+    /// Command [`vkCmdDrawIndirectCount2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCount2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15289,12 +15289,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawIndexedIndirectCount2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCount2KHR.html)
+/// Command function pointer [`vkCmdDrawIndexedIndirectCount2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCount2KHR.html)
 ///
 pub type FnCmdDrawIndexedIndirectCount2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const DrawIndirectCount2InfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndexedIndirectCount2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCount2KHR.html)
+    /// Command [`vkCmdDrawIndexedIndirectCount2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCount2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15328,12 +15328,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBeginConditionalRendering2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginConditionalRendering2EXT.html)
+/// Command function pointer [`vkCmdBeginConditionalRendering2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginConditionalRendering2EXT.html)
 ///
 pub type FnCmdBeginConditionalRendering2EXT =
     unsafe extern "C" fn(CommandBufferHandle, *const ConditionalRenderingBeginInfo2EXT);
 impl CommandBuffer {
-    /// [`vkCmdBeginConditionalRendering2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginConditionalRendering2EXT.html)
+    /// Command [`vkCmdBeginConditionalRendering2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginConditionalRendering2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15369,12 +15369,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindTransformFeedbackBuffers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTransformFeedbackBuffers2EXT.html)
+/// Command function pointer [`vkCmdBindTransformFeedbackBuffers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTransformFeedbackBuffers2EXT.html)
 ///
 pub type FnCmdBindTransformFeedbackBuffers2EXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const BindTransformFeedbackBuffer2InfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdBindTransformFeedbackBuffers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTransformFeedbackBuffers2EXT.html)
+    /// Command [`vkCmdBindTransformFeedbackBuffers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTransformFeedbackBuffers2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15423,12 +15423,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBeginTransformFeedback2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginTransformFeedback2EXT.html)
+/// Command function pointer [`vkCmdBeginTransformFeedback2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginTransformFeedback2EXT.html)
 ///
 pub type FnCmdBeginTransformFeedback2EXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const BindTransformFeedbackBuffer2InfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdBeginTransformFeedback2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginTransformFeedback2EXT.html)
+    /// Command [`vkCmdBeginTransformFeedback2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginTransformFeedback2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15475,12 +15475,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndTransformFeedback2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndTransformFeedback2EXT.html)
+/// Command function pointer [`vkCmdEndTransformFeedback2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndTransformFeedback2EXT.html)
 ///
 pub type FnCmdEndTransformFeedback2EXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const BindTransformFeedbackBuffer2InfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdEndTransformFeedback2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndTransformFeedback2EXT.html)
+    /// Command [`vkCmdEndTransformFeedback2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndTransformFeedback2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15527,7 +15527,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawIndirectByteCount2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectByteCount2EXT.html)
+/// Command function pointer [`vkCmdDrawIndirectByteCount2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectByteCount2EXT.html)
 ///
 pub type FnCmdDrawIndirectByteCount2EXT = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -15538,7 +15538,7 @@ pub type FnCmdDrawIndirectByteCount2EXT = unsafe extern "C" fn(
     u32,
 );
 impl CommandBuffer {
-    /// [`vkCmdDrawIndirectByteCount2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectByteCount2EXT.html)
+    /// Command [`vkCmdDrawIndirectByteCount2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectByteCount2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15589,12 +15589,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawMeshTasksIndirect2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirect2EXT.html)
+/// Command function pointer [`vkCmdDrawMeshTasksIndirect2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirect2EXT.html)
 ///
 pub type FnCmdDrawMeshTasksIndirect2EXT =
     unsafe extern "C" fn(CommandBufferHandle, *const DrawIndirect2InfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdDrawMeshTasksIndirect2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirect2EXT.html)
+    /// Command [`vkCmdDrawMeshTasksIndirect2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirect2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15625,12 +15625,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawMeshTasksIndirectCount2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectCount2EXT.html)
+/// Command function pointer [`vkCmdDrawMeshTasksIndirectCount2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectCount2EXT.html)
 ///
 pub type FnCmdDrawMeshTasksIndirectCount2EXT =
     unsafe extern "C" fn(CommandBufferHandle, *const DrawIndirectCount2InfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdDrawMeshTasksIndirectCount2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectCount2EXT.html)
+    /// Command [`vkCmdDrawMeshTasksIndirectCount2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectCount2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15664,12 +15664,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdWriteMarkerToMemoryAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteMarkerToMemoryAMD.html)
+/// Command function pointer [`vkCmdWriteMarkerToMemoryAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteMarkerToMemoryAMD.html)
 ///
 pub type FnCmdWriteMarkerToMemoryAMD =
     unsafe extern "C" fn(CommandBufferHandle, *const MemoryMarkerInfoAMD);
 impl CommandBuffer {
-    /// [`vkCmdWriteMarkerToMemoryAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteMarkerToMemoryAMD.html)
+    /// Command [`vkCmdWriteMarkerToMemoryAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteMarkerToMemoryAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15702,7 +15702,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateAccelerationStructure2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAccelerationStructure2KHR.html)
+/// Command function pointer [`vkCreateAccelerationStructure2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAccelerationStructure2KHR.html)
 ///
 pub type FnCreateAccelerationStructure2KHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -15711,7 +15711,7 @@ pub type FnCreateAccelerationStructure2KHR = unsafe extern "C" fn(
     *mut AccelerationStructureKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateAccelerationStructure2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAccelerationStructure2KHR.html)
+    /// Command [`vkCreateAccelerationStructure2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAccelerationStructure2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15751,11 +15751,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdCopyBuffer2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBuffer2KHR.html)
+/// Command function pointer [`vkCmdCopyBuffer2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBuffer2KHR.html)
 ///
 pub type FnCmdCopyBuffer2KHR = unsafe extern "C" fn(CommandBufferHandle, *const CopyBufferInfo2);
 impl CommandBuffer {
-    /// [`vkCmdCopyBuffer2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBuffer2KHR.html)
+    /// Command [`vkCmdCopyBuffer2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBuffer2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15789,11 +15789,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImage2KHR.html)
+/// Command function pointer [`vkCmdCopyImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImage2KHR.html)
 ///
 pub type FnCmdCopyImage2KHR = unsafe extern "C" fn(CommandBufferHandle, *const CopyImageInfo2);
 impl CommandBuffer {
-    /// [`vkCmdCopyImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImage2KHR.html)
+    /// Command [`vkCmdCopyImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImage2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15827,12 +15827,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyBufferToImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBufferToImage2KHR.html)
+/// Command function pointer [`vkCmdCopyBufferToImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBufferToImage2KHR.html)
 ///
 pub type FnCmdCopyBufferToImage2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyBufferToImageInfo2);
 impl CommandBuffer {
-    /// [`vkCmdCopyBufferToImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBufferToImage2KHR.html)
+    /// Command [`vkCmdCopyBufferToImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyBufferToImage2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15869,12 +15869,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyImageToBuffer2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToBuffer2KHR.html)
+/// Command function pointer [`vkCmdCopyImageToBuffer2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToBuffer2KHR.html)
 ///
 pub type FnCmdCopyImageToBuffer2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyImageToBufferInfo2);
 impl CommandBuffer {
-    /// [`vkCmdCopyImageToBuffer2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToBuffer2KHR.html)
+    /// Command [`vkCmdCopyImageToBuffer2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyImageToBuffer2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15911,11 +15911,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBlitImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBlitImage2KHR.html)
+/// Command function pointer [`vkCmdBlitImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBlitImage2KHR.html)
 ///
 pub type FnCmdBlitImage2KHR = unsafe extern "C" fn(CommandBufferHandle, *const BlitImageInfo2);
 impl CommandBuffer {
-    /// [`vkCmdBlitImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBlitImage2KHR.html)
+    /// Command [`vkCmdBlitImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBlitImage2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15947,12 +15947,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdResolveImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResolveImage2KHR.html)
+/// Command function pointer [`vkCmdResolveImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResolveImage2KHR.html)
 ///
 pub type FnCmdResolveImage2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const ResolveImageInfo2);
 impl CommandBuffer {
-    /// [`vkCmdResolveImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResolveImage2KHR.html)
+    /// Command [`vkCmdResolveImage2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdResolveImage2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -15984,11 +15984,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdTraceRaysIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysIndirect2KHR.html)
+/// Command function pointer [`vkCmdTraceRaysIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysIndirect2KHR.html)
 ///
 pub type FnCmdTraceRaysIndirect2KHR = unsafe extern "C" fn(CommandBufferHandle, DeviceAddress);
 impl CommandBuffer {
-    /// [`vkCmdTraceRaysIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysIndirect2KHR.html)
+    /// Command [`vkCmdTraceRaysIndirect2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysIndirect2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16019,7 +16019,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetDeviceBufferMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceBufferMemoryRequirementsKHR.html)
+/// Command function pointer [`vkGetDeviceBufferMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceBufferMemoryRequirementsKHR.html)
 ///
 pub type FnGetDeviceBufferMemoryRequirementsKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -16027,7 +16027,7 @@ pub type FnGetDeviceBufferMemoryRequirementsKHR = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetDeviceBufferMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceBufferMemoryRequirementsKHR.html)
+    /// Command [`vkGetDeviceBufferMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceBufferMemoryRequirementsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16055,7 +16055,7 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceImageMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageMemoryRequirementsKHR.html)
+/// Command function pointer [`vkGetDeviceImageMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageMemoryRequirementsKHR.html)
 ///
 pub type FnGetDeviceImageMemoryRequirementsKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -16063,7 +16063,7 @@ pub type FnGetDeviceImageMemoryRequirementsKHR = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetDeviceImageMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageMemoryRequirementsKHR.html)
+    /// Command [`vkGetDeviceImageMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageMemoryRequirementsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16091,7 +16091,7 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceImageSparseMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSparseMemoryRequirementsKHR.html)
+/// Command function pointer [`vkGetDeviceImageSparseMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSparseMemoryRequirementsKHR.html)
 ///
 pub type FnGetDeviceImageSparseMemoryRequirementsKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -16100,7 +16100,7 @@ pub type FnGetDeviceImageSparseMemoryRequirementsKHR = unsafe extern "C" fn(
     *mut SparseImageMemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetDeviceImageSparseMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSparseMemoryRequirementsKHR.html)
+    /// Command [`vkGetDeviceImageSparseMemoryRequirementsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSparseMemoryRequirementsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16136,12 +16136,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBindIndexBuffer2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer2KHR.html)
+/// Command function pointer [`vkCmdBindIndexBuffer2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer2KHR.html)
 ///
 pub type FnCmdBindIndexBuffer2KHR =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, DeviceSize, IndexType);
 impl CommandBuffer {
-    /// [`vkCmdBindIndexBuffer2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer2KHR.html)
+    /// Command [`vkCmdBindIndexBuffer2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindIndexBuffer2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16187,12 +16187,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetRenderingAreaGranularityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRenderingAreaGranularityKHR.html)
+/// Command function pointer [`vkGetRenderingAreaGranularityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRenderingAreaGranularityKHR.html)
 ///
 pub type FnGetRenderingAreaGranularityKHR =
     unsafe extern "C" fn(DeviceHandle, *const RenderingAreaInfo, *mut Extent2D);
 impl Device {
-    /// [`vkGetRenderingAreaGranularityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRenderingAreaGranularityKHR.html)
+    /// Command [`vkGetRenderingAreaGranularityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRenderingAreaGranularityKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16218,12 +16218,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceImageSubresourceLayoutKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSubresourceLayoutKHR.html)
+/// Command function pointer [`vkGetDeviceImageSubresourceLayoutKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSubresourceLayoutKHR.html)
 ///
 pub type FnGetDeviceImageSubresourceLayoutKHR =
     unsafe extern "C" fn(DeviceHandle, *const DeviceImageSubresourceInfo, *mut SubresourceLayout2);
 impl Device {
-    /// [`vkGetDeviceImageSubresourceLayoutKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSubresourceLayoutKHR.html)
+    /// Command [`vkGetDeviceImageSubresourceLayoutKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceImageSubresourceLayoutKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16249,12 +16249,12 @@ impl Device {
     }
 }
 
-/// [`vkGetImageSubresourceLayout2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout2KHR.html)
+/// Command function pointer [`vkGetImageSubresourceLayout2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout2KHR.html)
 ///
 pub type FnGetImageSubresourceLayout2KHR =
     unsafe extern "C" fn(DeviceHandle, Image, *const ImageSubresource2, *mut SubresourceLayout2);
 impl Device {
-    /// [`vkGetImageSubresourceLayout2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout2KHR.html)
+    /// Command [`vkGetImageSubresourceLayout2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16281,12 +16281,12 @@ impl Device {
     }
 }
 
-/// [`vkWaitForPresent2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitForPresent2KHR.html)
+/// Command function pointer [`vkWaitForPresent2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitForPresent2KHR.html)
 ///
 pub type FnWaitForPresent2KHR =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR, *const PresentWait2InfoKHR) -> ResultCode;
 impl Device {
-    /// [`vkWaitForPresent2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitForPresent2KHR.html)
+    /// Command [`vkWaitForPresent2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWaitForPresent2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16326,7 +16326,7 @@ impl Device {
     }
 }
 
-/// [`vkCreatePipelineBinariesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePipelineBinariesKHR.html)
+/// Command function pointer [`vkCreatePipelineBinariesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePipelineBinariesKHR.html)
 ///
 pub type FnCreatePipelineBinariesKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -16335,7 +16335,7 @@ pub type FnCreatePipelineBinariesKHR = unsafe extern "C" fn(
     *mut PipelineBinaryHandlesInfoKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreatePipelineBinariesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePipelineBinariesKHR.html)
+    /// Command [`vkCreatePipelineBinariesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePipelineBinariesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16381,12 +16381,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyPipelineBinaryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipelineBinaryKHR.html)
+/// Command function pointer [`vkDestroyPipelineBinaryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipelineBinaryKHR.html)
 ///
 pub type FnDestroyPipelineBinaryKHR =
     unsafe extern "C" fn(DeviceHandle, PipelineBinaryKHR, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyPipelineBinaryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipelineBinaryKHR.html)
+    /// Command [`vkDestroyPipelineBinaryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPipelineBinaryKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16417,7 +16417,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPipelineKeyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineKeyKHR.html)
+/// Command function pointer [`vkGetPipelineKeyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineKeyKHR.html)
 ///
 pub type FnGetPipelineKeyKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -16425,7 +16425,7 @@ pub type FnGetPipelineKeyKHR = unsafe extern "C" fn(
     *mut PipelineBinaryKeyKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetPipelineKeyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineKeyKHR.html)
+    /// Command [`vkGetPipelineKeyKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineKeyKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16463,7 +16463,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPipelineBinaryDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineBinaryDataKHR.html)
+/// Command function pointer [`vkGetPipelineBinaryDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineBinaryDataKHR.html)
 ///
 pub type FnGetPipelineBinaryDataKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -16473,7 +16473,7 @@ pub type FnGetPipelineBinaryDataKHR = unsafe extern "C" fn(
     *mut c_void,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetPipelineBinaryDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineBinaryDataKHR.html)
+    /// Command [`vkGetPipelineBinaryDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineBinaryDataKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16516,7 +16516,7 @@ impl Device {
     }
 }
 
-/// [`vkReleaseCapturedPipelineDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseCapturedPipelineDataKHR.html)
+/// Command function pointer [`vkReleaseCapturedPipelineDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseCapturedPipelineDataKHR.html)
 ///
 pub type FnReleaseCapturedPipelineDataKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -16524,7 +16524,7 @@ pub type FnReleaseCapturedPipelineDataKHR = unsafe extern "C" fn(
     *const AllocationCallbacks,
 ) -> ResultCode;
 impl Device {
-    /// [`vkReleaseCapturedPipelineDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseCapturedPipelineDataKHR.html)
+    /// Command [`vkReleaseCapturedPipelineDataKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseCapturedPipelineDataKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16553,12 +16553,12 @@ impl Device {
     }
 }
 
-/// [`vkReleaseSwapchainImagesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseSwapchainImagesKHR.html)
+/// Command function pointer [`vkReleaseSwapchainImagesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseSwapchainImagesKHR.html)
 ///
 pub type FnReleaseSwapchainImagesKHR =
     unsafe extern "C" fn(DeviceHandle, *const ReleaseSwapchainImagesInfoKHR) -> ResultCode;
 impl Device {
-    /// [`vkReleaseSwapchainImagesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseSwapchainImagesKHR.html)
+    /// Command [`vkReleaseSwapchainImagesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseSwapchainImagesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16587,7 +16587,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceCooperativeMatrixPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixPropertiesKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceCooperativeMatrixPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixPropertiesKHR.html)
 ///
 pub type FnGetPhysicalDeviceCooperativeMatrixPropertiesKHR = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -16595,7 +16595,7 @@ pub type FnGetPhysicalDeviceCooperativeMatrixPropertiesKHR = unsafe extern "C" f
     *mut CooperativeMatrixPropertiesKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceCooperativeMatrixPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixPropertiesKHR.html)
+    /// Command [`vkGetPhysicalDeviceCooperativeMatrixPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixPropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16639,11 +16639,11 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCmdSetLineStippleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleKHR.html)
+/// Command function pointer [`vkCmdSetLineStippleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleKHR.html)
 ///
 pub type FnCmdSetLineStippleKHR = unsafe extern "C" fn(CommandBufferHandle, u32, u16);
 impl CommandBuffer {
-    /// [`vkCmdSetLineStippleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleKHR.html)
+    /// Command [`vkCmdSetLineStippleKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16679,12 +16679,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetPhysicalDeviceCalibrateableTimeDomainsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCalibrateableTimeDomainsKHR.html)
+/// Command function pointer [`vkGetPhysicalDeviceCalibrateableTimeDomainsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCalibrateableTimeDomainsKHR.html)
 ///
 pub type FnGetPhysicalDeviceCalibrateableTimeDomainsKHR =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut u32, *mut TimeDomainKHR) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceCalibrateableTimeDomainsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCalibrateableTimeDomainsKHR.html)
+    /// Command [`vkGetPhysicalDeviceCalibrateableTimeDomainsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCalibrateableTimeDomainsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16728,7 +16728,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetCalibratedTimestampsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCalibratedTimestampsKHR.html)
+/// Command function pointer [`vkGetCalibratedTimestampsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCalibratedTimestampsKHR.html)
 ///
 pub type FnGetCalibratedTimestampsKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -16738,7 +16738,7 @@ pub type FnGetCalibratedTimestampsKHR = unsafe extern "C" fn(
     *mut u64,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetCalibratedTimestampsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCalibratedTimestampsKHR.html)
+    /// Command [`vkGetCalibratedTimestampsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCalibratedTimestampsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16780,12 +16780,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBindDescriptorSets2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorSets2KHR.html)
+/// Command function pointer [`vkCmdBindDescriptorSets2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorSets2KHR.html)
 ///
 pub type FnCmdBindDescriptorSets2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const BindDescriptorSetsInfo);
 impl CommandBuffer {
-    /// [`vkCmdBindDescriptorSets2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorSets2KHR.html)
+    /// Command [`vkCmdBindDescriptorSets2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorSets2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16821,12 +16821,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdPushConstants2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushConstants2KHR.html)
+/// Command function pointer [`vkCmdPushConstants2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushConstants2KHR.html)
 ///
 pub type FnCmdPushConstants2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const PushConstantsInfo);
 impl CommandBuffer {
-    /// [`vkCmdPushConstants2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushConstants2KHR.html)
+    /// Command [`vkCmdPushConstants2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushConstants2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16859,12 +16859,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdPushDescriptorSet2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSet2KHR.html)
+/// Command function pointer [`vkCmdPushDescriptorSet2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSet2KHR.html)
 ///
 pub type FnCmdPushDescriptorSet2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const PushDescriptorSetInfo);
 impl CommandBuffer {
-    /// [`vkCmdPushDescriptorSet2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSet2KHR.html)
+    /// Command [`vkCmdPushDescriptorSet2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSet2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16900,12 +16900,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdPushDescriptorSetWithTemplate2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplate2KHR.html)
+/// Command function pointer [`vkCmdPushDescriptorSetWithTemplate2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplate2KHR.html)
 ///
 pub type FnCmdPushDescriptorSetWithTemplate2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const PushDescriptorSetWithTemplateInfo);
 impl CommandBuffer {
-    /// [`vkCmdPushDescriptorSetWithTemplate2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplate2KHR.html)
+    /// Command [`vkCmdPushDescriptorSetWithTemplate2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDescriptorSetWithTemplate2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16943,12 +16943,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDescriptorBufferOffsets2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDescriptorBufferOffsets2EXT.html)
+/// Command function pointer [`vkCmdSetDescriptorBufferOffsets2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDescriptorBufferOffsets2EXT.html)
 ///
 pub type FnCmdSetDescriptorBufferOffsets2EXT =
     unsafe extern "C" fn(CommandBufferHandle, *const SetDescriptorBufferOffsetsInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdSetDescriptorBufferOffsets2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDescriptorBufferOffsets2EXT.html)
+    /// Command [`vkCmdSetDescriptorBufferOffsets2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDescriptorBufferOffsets2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -16989,12 +16989,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindDescriptorBufferEmbeddedSamplers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorBufferEmbeddedSamplers2EXT.html)
+/// Command function pointer [`vkCmdBindDescriptorBufferEmbeddedSamplers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorBufferEmbeddedSamplers2EXT.html)
 ///
 pub type FnCmdBindDescriptorBufferEmbeddedSamplers2EXT =
     unsafe extern "C" fn(CommandBufferHandle, *const BindDescriptorBufferEmbeddedSamplersInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdBindDescriptorBufferEmbeddedSamplers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorBufferEmbeddedSamplers2EXT.html)
+    /// Command [`vkCmdBindDescriptorBufferEmbeddedSamplers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorBufferEmbeddedSamplers2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17036,12 +17036,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyMemoryIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryIndirectKHR.html)
+/// Command function pointer [`vkCmdCopyMemoryIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryIndirectKHR.html)
 ///
 pub type FnCmdCopyMemoryIndirectKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyMemoryIndirectInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdCopyMemoryIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryIndirectKHR.html)
+    /// Command [`vkCmdCopyMemoryIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryIndirectKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17077,12 +17077,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyMemoryToImageIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToImageIndirectKHR.html)
+/// Command function pointer [`vkCmdCopyMemoryToImageIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToImageIndirectKHR.html)
 ///
 pub type FnCmdCopyMemoryToImageIndirectKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyMemoryToImageIndirectInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdCopyMemoryToImageIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToImageIndirectKHR.html)
+    /// Command [`vkCmdCopyMemoryToImageIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToImageIndirectKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17118,12 +17118,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetDeviceFaultReportsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceFaultReportsKHR.html)
+/// Command function pointer [`vkGetDeviceFaultReportsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceFaultReportsKHR.html)
 ///
 pub type FnGetDeviceFaultReportsKHR =
     unsafe extern "C" fn(DeviceHandle, u64, *mut u32, *mut DeviceFaultInfoKHR) -> ResultCode;
 impl Device {
-    /// [`vkGetDeviceFaultReportsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceFaultReportsKHR.html)
+    /// Command [`vkGetDeviceFaultReportsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceFaultReportsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17167,12 +17167,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceFaultDebugInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceFaultDebugInfoKHR.html)
+/// Command function pointer [`vkGetDeviceFaultDebugInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceFaultDebugInfoKHR.html)
 ///
 pub type FnGetDeviceFaultDebugInfoKHR =
     unsafe extern "C" fn(DeviceHandle, *mut DeviceFaultDebugInfoKHR) -> ResultCode;
 impl Device {
-    /// [`vkGetDeviceFaultDebugInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceFaultDebugInfoKHR.html)
+    /// Command [`vkGetDeviceFaultDebugInfoKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceFaultDebugInfoKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17206,12 +17206,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdEndRendering2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRendering2KHR.html)
+/// Command function pointer [`vkCmdEndRendering2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRendering2KHR.html)
 ///
 pub type FnCmdEndRendering2KHR =
     unsafe extern "C" fn(CommandBufferHandle, *const RenderingEndInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdEndRendering2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRendering2KHR.html)
+    /// Command [`vkCmdEndRendering2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRendering2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17246,7 +17246,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateDebugReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDebugReportCallbackEXT.html)
+/// Command function pointer [`vkCreateDebugReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDebugReportCallbackEXT.html)
 ///
 pub type FnCreateDebugReportCallbackEXT = unsafe extern "C" fn(
     InstanceHandle,
@@ -17255,7 +17255,7 @@ pub type FnCreateDebugReportCallbackEXT = unsafe extern "C" fn(
     *mut DebugReportCallbackEXT,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateDebugReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDebugReportCallbackEXT.html)
+    /// Command [`vkCreateDebugReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDebugReportCallbackEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17295,12 +17295,12 @@ impl Instance {
     }
 }
 
-/// [`vkDestroyDebugReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDebugReportCallbackEXT.html)
+/// Command function pointer [`vkDestroyDebugReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDebugReportCallbackEXT.html)
 ///
 pub type FnDestroyDebugReportCallbackEXT =
     unsafe extern "C" fn(InstanceHandle, DebugReportCallbackEXT, *const AllocationCallbacks);
 impl Instance {
-    /// [`vkDestroyDebugReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDebugReportCallbackEXT.html)
+    /// Command [`vkDestroyDebugReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDebugReportCallbackEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17332,7 +17332,7 @@ impl Instance {
     }
 }
 
-/// [`vkDebugReportMessageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDebugReportMessageEXT.html)
+/// Command function pointer [`vkDebugReportMessageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDebugReportMessageEXT.html)
 ///
 pub type FnDebugReportMessageEXT = unsafe extern "C" fn(
     InstanceHandle,
@@ -17345,7 +17345,7 @@ pub type FnDebugReportMessageEXT = unsafe extern "C" fn(
     *const c_char,
 );
 impl Instance {
-    /// [`vkDebugReportMessageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDebugReportMessageEXT.html)
+    /// Command [`vkDebugReportMessageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDebugReportMessageEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17387,12 +17387,12 @@ impl Instance {
     }
 }
 
-/// [`vkDebugMarkerSetObjectTagEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDebugMarkerSetObjectTagEXT.html)
+/// Command function pointer [`vkDebugMarkerSetObjectTagEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDebugMarkerSetObjectTagEXT.html)
 ///
 pub type FnDebugMarkerSetObjectTagEXT =
     unsafe extern "C" fn(DeviceHandle, *const DebugMarkerObjectTagInfoEXT) -> ResultCode;
 impl Device {
-    /// [`vkDebugMarkerSetObjectTagEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDebugMarkerSetObjectTagEXT.html)
+    /// Command [`vkDebugMarkerSetObjectTagEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDebugMarkerSetObjectTagEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17423,12 +17423,12 @@ impl Device {
     }
 }
 
-/// [`vkDebugMarkerSetObjectNameEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDebugMarkerSetObjectNameEXT.html)
+/// Command function pointer [`vkDebugMarkerSetObjectNameEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDebugMarkerSetObjectNameEXT.html)
 ///
 pub type FnDebugMarkerSetObjectNameEXT =
     unsafe extern "C" fn(DeviceHandle, *const DebugMarkerObjectNameInfoEXT) -> ResultCode;
 impl Device {
-    /// [`vkDebugMarkerSetObjectNameEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDebugMarkerSetObjectNameEXT.html)
+    /// Command [`vkDebugMarkerSetObjectNameEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDebugMarkerSetObjectNameEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17459,12 +17459,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdDebugMarkerBeginEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDebugMarkerBeginEXT.html)
+/// Command function pointer [`vkCmdDebugMarkerBeginEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDebugMarkerBeginEXT.html)
 ///
 pub type FnCmdDebugMarkerBeginEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const DebugMarkerMarkerInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdDebugMarkerBeginEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDebugMarkerBeginEXT.html)
+    /// Command [`vkCmdDebugMarkerBeginEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDebugMarkerBeginEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17504,11 +17504,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDebugMarkerEndEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDebugMarkerEndEXT.html)
+/// Command function pointer [`vkCmdDebugMarkerEndEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDebugMarkerEndEXT.html)
 ///
 pub type FnCmdDebugMarkerEndEXT = unsafe extern "C" fn(CommandBufferHandle);
 impl CommandBuffer {
-    /// [`vkCmdDebugMarkerEndEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDebugMarkerEndEXT.html)
+    /// Command [`vkCmdDebugMarkerEndEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDebugMarkerEndEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17545,12 +17545,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDebugMarkerInsertEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDebugMarkerInsertEXT.html)
+/// Command function pointer [`vkCmdDebugMarkerInsertEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDebugMarkerInsertEXT.html)
 ///
 pub type FnCmdDebugMarkerInsertEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const DebugMarkerMarkerInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdDebugMarkerInsertEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDebugMarkerInsertEXT.html)
+    /// Command [`vkCmdDebugMarkerInsertEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDebugMarkerInsertEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17590,7 +17590,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindTransformFeedbackBuffersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTransformFeedbackBuffersEXT.html)
+/// Command function pointer [`vkCmdBindTransformFeedbackBuffersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTransformFeedbackBuffersEXT.html)
 ///
 pub type FnCmdBindTransformFeedbackBuffersEXT = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -17601,7 +17601,7 @@ pub type FnCmdBindTransformFeedbackBuffersEXT = unsafe extern "C" fn(
     *const DeviceSize,
 );
 impl CommandBuffer {
-    /// [`vkCmdBindTransformFeedbackBuffersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTransformFeedbackBuffersEXT.html)
+    /// Command [`vkCmdBindTransformFeedbackBuffersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTransformFeedbackBuffersEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17652,12 +17652,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBeginTransformFeedbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginTransformFeedbackEXT.html)
+/// Command function pointer [`vkCmdBeginTransformFeedbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginTransformFeedbackEXT.html)
 ///
 pub type FnCmdBeginTransformFeedbackEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const Buffer, *const DeviceSize);
 impl CommandBuffer {
-    /// [`vkCmdBeginTransformFeedbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginTransformFeedbackEXT.html)
+    /// Command [`vkCmdBeginTransformFeedbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginTransformFeedbackEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17706,12 +17706,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndTransformFeedbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndTransformFeedbackEXT.html)
+/// Command function pointer [`vkCmdEndTransformFeedbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndTransformFeedbackEXT.html)
 ///
 pub type FnCmdEndTransformFeedbackEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const Buffer, *const DeviceSize);
 impl CommandBuffer {
-    /// [`vkCmdEndTransformFeedbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndTransformFeedbackEXT.html)
+    /// Command [`vkCmdEndTransformFeedbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndTransformFeedbackEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17760,12 +17760,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBeginQueryIndexedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginQueryIndexedEXT.html)
+/// Command function pointer [`vkCmdBeginQueryIndexedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginQueryIndexedEXT.html)
 ///
 pub type FnCmdBeginQueryIndexedEXT =
     unsafe extern "C" fn(CommandBufferHandle, QueryPool, u32, QueryControlFlags, u32);
 impl CommandBuffer {
-    /// [`vkCmdBeginQueryIndexedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginQueryIndexedEXT.html)
+    /// Command [`vkCmdBeginQueryIndexedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginQueryIndexedEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17814,11 +17814,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndQueryIndexedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndQueryIndexedEXT.html)
+/// Command function pointer [`vkCmdEndQueryIndexedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndQueryIndexedEXT.html)
 ///
 pub type FnCmdEndQueryIndexedEXT = unsafe extern "C" fn(CommandBufferHandle, QueryPool, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdEndQueryIndexedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndQueryIndexedEXT.html)
+    /// Command [`vkCmdEndQueryIndexedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndQueryIndexedEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17853,12 +17853,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawIndirectByteCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectByteCountEXT.html)
+/// Command function pointer [`vkCmdDrawIndirectByteCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectByteCountEXT.html)
 ///
 pub type FnCmdDrawIndirectByteCountEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndirectByteCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectByteCountEXT.html)
+    /// Command [`vkCmdDrawIndirectByteCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectByteCountEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17911,7 +17911,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateCuModuleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCuModuleNVX.html)
+/// Command function pointer [`vkCreateCuModuleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCuModuleNVX.html)
 ///
 pub type FnCreateCuModuleNVX = unsafe extern "C" fn(
     DeviceHandle,
@@ -17920,7 +17920,7 @@ pub type FnCreateCuModuleNVX = unsafe extern "C" fn(
     *mut CuModuleNVX,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateCuModuleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCuModuleNVX.html)
+    /// Command [`vkCreateCuModuleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCuModuleNVX.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -17960,7 +17960,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateCuFunctionNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCuFunctionNVX.html)
+/// Command function pointer [`vkCreateCuFunctionNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCuFunctionNVX.html)
 ///
 pub type FnCreateCuFunctionNVX = unsafe extern "C" fn(
     DeviceHandle,
@@ -17969,7 +17969,7 @@ pub type FnCreateCuFunctionNVX = unsafe extern "C" fn(
     *mut CuFunctionNVX,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateCuFunctionNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCuFunctionNVX.html)
+    /// Command [`vkCreateCuFunctionNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCuFunctionNVX.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18009,12 +18009,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyCuModuleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCuModuleNVX.html)
+/// Command function pointer [`vkDestroyCuModuleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCuModuleNVX.html)
 ///
 pub type FnDestroyCuModuleNVX =
     unsafe extern "C" fn(DeviceHandle, CuModuleNVX, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyCuModuleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCuModuleNVX.html)
+    /// Command [`vkDestroyCuModuleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCuModuleNVX.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18039,12 +18039,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyCuFunctionNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCuFunctionNVX.html)
+/// Command function pointer [`vkDestroyCuFunctionNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCuFunctionNVX.html)
 ///
 pub type FnDestroyCuFunctionNVX =
     unsafe extern "C" fn(DeviceHandle, CuFunctionNVX, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyCuFunctionNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCuFunctionNVX.html)
+    /// Command [`vkDestroyCuFunctionNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCuFunctionNVX.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18069,11 +18069,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdCuLaunchKernelNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCuLaunchKernelNVX.html)
+/// Command function pointer [`vkCmdCuLaunchKernelNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCuLaunchKernelNVX.html)
 ///
 pub type FnCmdCuLaunchKernelNVX = unsafe extern "C" fn(CommandBufferHandle, *const CuLaunchInfoNVX);
 impl CommandBuffer {
-    /// [`vkCmdCuLaunchKernelNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCuLaunchKernelNVX.html)
+    /// Command [`vkCmdCuLaunchKernelNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCuLaunchKernelNVX.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18105,12 +18105,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetImageViewHandleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewHandleNVX.html)
+/// Command function pointer [`vkGetImageViewHandleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewHandleNVX.html)
 ///
 pub type FnGetImageViewHandleNVX =
     unsafe extern "C" fn(DeviceHandle, *const ImageViewHandleInfoNVX) -> u32;
 impl Device {
-    /// [`vkGetImageViewHandleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewHandleNVX.html)
+    /// Command [`vkGetImageViewHandleNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewHandleNVX.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18131,12 +18131,12 @@ impl Device {
     }
 }
 
-/// [`vkGetImageViewHandle64NVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewHandle64NVX.html)
+/// Command function pointer [`vkGetImageViewHandle64NVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewHandle64NVX.html)
 ///
 pub type FnGetImageViewHandle64NVX =
     unsafe extern "C" fn(DeviceHandle, *const ImageViewHandleInfoNVX) -> u64;
 impl Device {
-    /// [`vkGetImageViewHandle64NVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewHandle64NVX.html)
+    /// Command [`vkGetImageViewHandle64NVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewHandle64NVX.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18160,12 +18160,12 @@ impl Device {
     }
 }
 
-/// [`vkGetImageViewAddressNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewAddressNVX.html)
+/// Command function pointer [`vkGetImageViewAddressNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewAddressNVX.html)
 ///
 pub type FnGetImageViewAddressNVX =
     unsafe extern "C" fn(DeviceHandle, ImageView, *mut ImageViewAddressPropertiesNVX) -> ResultCode;
 impl Device {
-    /// [`vkGetImageViewAddressNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewAddressNVX.html)
+    /// Command [`vkGetImageViewAddressNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewAddressNVX.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18195,12 +18195,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceCombinedImageSamplerIndexNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceCombinedImageSamplerIndexNVX.html)
+/// Command function pointer [`vkGetDeviceCombinedImageSamplerIndexNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceCombinedImageSamplerIndexNVX.html)
 ///
 pub type FnGetDeviceCombinedImageSamplerIndexNVX =
     unsafe extern "C" fn(DeviceHandle, u64, u64) -> u64;
 impl Device {
-    /// [`vkGetDeviceCombinedImageSamplerIndexNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceCombinedImageSamplerIndexNVX.html)
+    /// Command [`vkGetDeviceCombinedImageSamplerIndexNVX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceCombinedImageSamplerIndexNVX.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18227,12 +18227,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdDrawIndirectCountAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCountAMD.html)
+/// Command function pointer [`vkCmdDrawIndirectCountAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCountAMD.html)
 ///
 pub type FnCmdDrawIndirectCountAMD =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndirectCountAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCountAMD.html)
+    /// Command [`vkCmdDrawIndirectCountAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndirectCountAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18282,12 +18282,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawIndexedIndirectCountAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCountAMD.html)
+/// Command function pointer [`vkCmdDrawIndexedIndirectCountAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCountAMD.html)
 ///
 pub type FnCmdDrawIndexedIndirectCountAMD =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawIndexedIndirectCountAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCountAMD.html)
+    /// Command [`vkCmdDrawIndexedIndirectCountAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawIndexedIndirectCountAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18337,7 +18337,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetShaderInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderInfoAMD.html)
+/// Command function pointer [`vkGetShaderInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderInfoAMD.html)
 ///
 pub type FnGetShaderInfoAMD = unsafe extern "C" fn(
     DeviceHandle,
@@ -18348,7 +18348,7 @@ pub type FnGetShaderInfoAMD = unsafe extern "C" fn(
     *mut c_void,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetShaderInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderInfoAMD.html)
+    /// Command [`vkGetShaderInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderInfoAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18396,7 +18396,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateStreamDescriptorSurfaceGGP`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateStreamDescriptorSurfaceGGP.html)
+/// Command function pointer [`vkCreateStreamDescriptorSurfaceGGP`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateStreamDescriptorSurfaceGGP.html)
 ///
 pub type FnCreateStreamDescriptorSurfaceGGP = unsafe extern "C" fn(
     InstanceHandle,
@@ -18405,7 +18405,7 @@ pub type FnCreateStreamDescriptorSurfaceGGP = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateStreamDescriptorSurfaceGGP`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateStreamDescriptorSurfaceGGP.html)
+    /// Command [`vkCreateStreamDescriptorSurfaceGGP`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateStreamDescriptorSurfaceGGP.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18446,7 +18446,7 @@ impl Instance {
     }
 }
 
-/// [`vkGetPhysicalDeviceExternalImageFormatPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalImageFormatPropertiesNV.html)
+/// Command function pointer [`vkGetPhysicalDeviceExternalImageFormatPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalImageFormatPropertiesNV.html)
 ///
 pub type FnGetPhysicalDeviceExternalImageFormatPropertiesNV = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -18459,7 +18459,7 @@ pub type FnGetPhysicalDeviceExternalImageFormatPropertiesNV = unsafe extern "C" 
     *mut ExternalImageFormatPropertiesNV,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceExternalImageFormatPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalImageFormatPropertiesNV.html)
+    /// Command [`vkGetPhysicalDeviceExternalImageFormatPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalImageFormatPropertiesNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18511,7 +18511,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetMemoryWin32HandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandleNV.html)
+/// Command function pointer [`vkGetMemoryWin32HandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandleNV.html)
 ///
 pub type FnGetMemoryWin32HandleNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -18520,7 +18520,7 @@ pub type FnGetMemoryWin32HandleNV = unsafe extern "C" fn(
     *mut HANDLE,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryWin32HandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandleNV.html)
+    /// Command [`vkGetMemoryWin32HandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandleNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18553,7 +18553,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateViSurfaceNN`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateViSurfaceNN.html)
+/// Command function pointer [`vkCreateViSurfaceNN`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateViSurfaceNN.html)
 ///
 pub type FnCreateViSurfaceNN = unsafe extern "C" fn(
     InstanceHandle,
@@ -18562,7 +18562,7 @@ pub type FnCreateViSurfaceNN = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateViSurfaceNN`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateViSurfaceNN.html)
+    /// Command [`vkCreateViSurfaceNN`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateViSurfaceNN.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18603,12 +18603,12 @@ impl Instance {
     }
 }
 
-/// [`vkCmdBeginConditionalRenderingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginConditionalRenderingEXT.html)
+/// Command function pointer [`vkCmdBeginConditionalRenderingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginConditionalRenderingEXT.html)
 ///
 pub type FnCmdBeginConditionalRenderingEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const ConditionalRenderingBeginInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdBeginConditionalRenderingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginConditionalRenderingEXT.html)
+    /// Command [`vkCmdBeginConditionalRenderingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginConditionalRenderingEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18650,11 +18650,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndConditionalRenderingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndConditionalRenderingEXT.html)
+/// Command function pointer [`vkCmdEndConditionalRenderingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndConditionalRenderingEXT.html)
 ///
 pub type FnCmdEndConditionalRenderingEXT = unsafe extern "C" fn(CommandBufferHandle);
 impl CommandBuffer {
-    /// [`vkCmdEndConditionalRenderingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndConditionalRenderingEXT.html)
+    /// Command [`vkCmdEndConditionalRenderingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndConditionalRenderingEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18687,12 +18687,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetViewportWScalingNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWScalingNV.html)
+/// Command function pointer [`vkCmdSetViewportWScalingNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWScalingNV.html)
 ///
 pub type FnCmdSetViewportWScalingNV =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const ViewportWScalingNV);
 impl CommandBuffer {
-    /// [`vkCmdSetViewportWScalingNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWScalingNV.html)
+    /// Command [`vkCmdSetViewportWScalingNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWScalingNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18735,11 +18735,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkReleaseDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseDisplayEXT.html)
+/// Command function pointer [`vkReleaseDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseDisplayEXT.html)
 ///
 pub type FnReleaseDisplayEXT = unsafe extern "C" fn(PhysicalDeviceHandle, DisplayKHR) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkReleaseDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseDisplayEXT.html)
+    /// Command [`vkReleaseDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseDisplayEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18764,12 +18764,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkAcquireXlibDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireXlibDisplayEXT.html)
+/// Command function pointer [`vkAcquireXlibDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireXlibDisplayEXT.html)
 ///
 pub type FnAcquireXlibDisplayEXT =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut Display, DisplayKHR) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkAcquireXlibDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireXlibDisplayEXT.html)
+    /// Command [`vkAcquireXlibDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireXlibDisplayEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18800,7 +18800,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetRandROutputDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRandROutputDisplayEXT.html)
+/// Command function pointer [`vkGetRandROutputDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRandROutputDisplayEXT.html)
 ///
 pub type FnGetRandROutputDisplayEXT = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -18809,7 +18809,7 @@ pub type FnGetRandROutputDisplayEXT = unsafe extern "C" fn(
     *mut DisplayKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetRandROutputDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRandROutputDisplayEXT.html)
+    /// Command [`vkGetRandROutputDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRandROutputDisplayEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18840,7 +18840,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceSurfaceCapabilities2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceCapabilities2EXT.html)
+/// Command function pointer [`vkGetPhysicalDeviceSurfaceCapabilities2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceCapabilities2EXT.html)
 ///
 pub type FnGetPhysicalDeviceSurfaceCapabilities2EXT = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -18848,7 +18848,7 @@ pub type FnGetPhysicalDeviceSurfaceCapabilities2EXT = unsafe extern "C" fn(
     *mut SurfaceCapabilities2EXT,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceSurfaceCapabilities2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceCapabilities2EXT.html)
+    /// Command [`vkGetPhysicalDeviceSurfaceCapabilities2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfaceCapabilities2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18882,12 +18882,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkDisplayPowerControlEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDisplayPowerControlEXT.html)
+/// Command function pointer [`vkDisplayPowerControlEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDisplayPowerControlEXT.html)
 ///
 pub type FnDisplayPowerControlEXT =
     unsafe extern "C" fn(DeviceHandle, DisplayKHR, *const DisplayPowerInfoEXT) -> ResultCode;
 impl Device {
-    /// [`vkDisplayPowerControlEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDisplayPowerControlEXT.html)
+    /// Command [`vkDisplayPowerControlEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDisplayPowerControlEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18917,7 +18917,7 @@ impl Device {
     }
 }
 
-/// [`vkRegisterDeviceEventEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRegisterDeviceEventEXT.html)
+/// Command function pointer [`vkRegisterDeviceEventEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRegisterDeviceEventEXT.html)
 ///
 pub type FnRegisterDeviceEventEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -18926,7 +18926,7 @@ pub type FnRegisterDeviceEventEXT = unsafe extern "C" fn(
     *mut Fence,
 ) -> ResultCode;
 impl Device {
-    /// [`vkRegisterDeviceEventEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRegisterDeviceEventEXT.html)
+    /// Command [`vkRegisterDeviceEventEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRegisterDeviceEventEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -18965,7 +18965,7 @@ impl Device {
     }
 }
 
-/// [`vkRegisterDisplayEventEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRegisterDisplayEventEXT.html)
+/// Command function pointer [`vkRegisterDisplayEventEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRegisterDisplayEventEXT.html)
 ///
 pub type FnRegisterDisplayEventEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -18975,7 +18975,7 @@ pub type FnRegisterDisplayEventEXT = unsafe extern "C" fn(
     *mut Fence,
 ) -> ResultCode;
 impl Device {
-    /// [`vkRegisterDisplayEventEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRegisterDisplayEventEXT.html)
+    /// Command [`vkRegisterDisplayEventEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRegisterDisplayEventEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19016,7 +19016,7 @@ impl Device {
     }
 }
 
-/// [`vkGetSwapchainCounterEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainCounterEXT.html)
+/// Command function pointer [`vkGetSwapchainCounterEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainCounterEXT.html)
 ///
 pub type FnGetSwapchainCounterEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -19025,7 +19025,7 @@ pub type FnGetSwapchainCounterEXT = unsafe extern "C" fn(
     *mut u64,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetSwapchainCounterEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainCounterEXT.html)
+    /// Command [`vkGetSwapchainCounterEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainCounterEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19058,12 +19058,12 @@ impl Device {
     }
 }
 
-/// [`vkGetRefreshCycleDurationGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRefreshCycleDurationGOOGLE.html)
+/// Command function pointer [`vkGetRefreshCycleDurationGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRefreshCycleDurationGOOGLE.html)
 ///
 pub type FnGetRefreshCycleDurationGOOGLE =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR, *mut RefreshCycleDurationGOOGLE) -> ResultCode;
 impl Device {
-    /// [`vkGetRefreshCycleDurationGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRefreshCycleDurationGOOGLE.html)
+    /// Command [`vkGetRefreshCycleDurationGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRefreshCycleDurationGOOGLE.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19095,7 +19095,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPastPresentationTimingGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPastPresentationTimingGOOGLE.html)
+/// Command function pointer [`vkGetPastPresentationTimingGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPastPresentationTimingGOOGLE.html)
 ///
 pub type FnGetPastPresentationTimingGOOGLE = unsafe extern "C" fn(
     DeviceHandle,
@@ -19104,7 +19104,7 @@ pub type FnGetPastPresentationTimingGOOGLE = unsafe extern "C" fn(
     *mut PastPresentationTimingGOOGLE,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetPastPresentationTimingGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPastPresentationTimingGOOGLE.html)
+    /// Command [`vkGetPastPresentationTimingGOOGLE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPastPresentationTimingGOOGLE.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19150,12 +19150,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetDiscardRectangleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDiscardRectangleEXT.html)
+/// Command function pointer [`vkCmdSetDiscardRectangleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDiscardRectangleEXT.html)
 ///
 pub type FnCmdSetDiscardRectangleEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const Rect2D);
 impl CommandBuffer {
-    /// [`vkCmdSetDiscardRectangleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDiscardRectangleEXT.html)
+    /// Command [`vkCmdSetDiscardRectangleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDiscardRectangleEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19198,11 +19198,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDiscardRectangleEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDiscardRectangleEnableEXT.html)
+/// Command function pointer [`vkCmdSetDiscardRectangleEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDiscardRectangleEnableEXT.html)
 ///
 pub type FnCmdSetDiscardRectangleEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetDiscardRectangleEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDiscardRectangleEnableEXT.html)
+    /// Command [`vkCmdSetDiscardRectangleEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDiscardRectangleEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19233,12 +19233,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDiscardRectangleModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDiscardRectangleModeEXT.html)
+/// Command function pointer [`vkCmdSetDiscardRectangleModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDiscardRectangleModeEXT.html)
 ///
 pub type FnCmdSetDiscardRectangleModeEXT =
     unsafe extern "C" fn(CommandBufferHandle, DiscardRectangleModeEXT);
 impl CommandBuffer {
-    /// [`vkCmdSetDiscardRectangleModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDiscardRectangleModeEXT.html)
+    /// Command [`vkCmdSetDiscardRectangleModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDiscardRectangleModeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19272,12 +19272,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkSetHdrMetadataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetHdrMetadataEXT.html)
+/// Command function pointer [`vkSetHdrMetadataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetHdrMetadataEXT.html)
 ///
 pub type FnSetHdrMetadataEXT =
     unsafe extern "C" fn(DeviceHandle, u32, *const SwapchainKHR, *const HdrMetadataEXT);
 impl Device {
-    /// [`vkSetHdrMetadataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetHdrMetadataEXT.html)
+    /// Command [`vkSetHdrMetadataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetHdrMetadataEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19303,7 +19303,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateIOSSurfaceMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIOSSurfaceMVK.html)
+/// Command function pointer [`vkCreateIOSSurfaceMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIOSSurfaceMVK.html)
 ///
 pub type FnCreateIOSSurfaceMVK = unsafe extern "C" fn(
     InstanceHandle,
@@ -19312,7 +19312,7 @@ pub type FnCreateIOSSurfaceMVK = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateIOSSurfaceMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIOSSurfaceMVK.html)
+    /// Command [`vkCreateIOSSurfaceMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIOSSurfaceMVK.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19354,7 +19354,7 @@ impl Instance {
     }
 }
 
-/// [`vkCreateMacOSSurfaceMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateMacOSSurfaceMVK.html)
+/// Command function pointer [`vkCreateMacOSSurfaceMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateMacOSSurfaceMVK.html)
 ///
 pub type FnCreateMacOSSurfaceMVK = unsafe extern "C" fn(
     InstanceHandle,
@@ -19363,7 +19363,7 @@ pub type FnCreateMacOSSurfaceMVK = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateMacOSSurfaceMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateMacOSSurfaceMVK.html)
+    /// Command [`vkCreateMacOSSurfaceMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateMacOSSurfaceMVK.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19405,12 +19405,12 @@ impl Instance {
     }
 }
 
-/// [`vkSetDebugUtilsObjectNameEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetDebugUtilsObjectNameEXT.html)
+/// Command function pointer [`vkSetDebugUtilsObjectNameEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetDebugUtilsObjectNameEXT.html)
 ///
 pub type FnSetDebugUtilsObjectNameEXT =
     unsafe extern "C" fn(DeviceHandle, *const DebugUtilsObjectNameInfoEXT) -> ResultCode;
 impl Device {
-    /// [`vkSetDebugUtilsObjectNameEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetDebugUtilsObjectNameEXT.html)
+    /// Command [`vkSetDebugUtilsObjectNameEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetDebugUtilsObjectNameEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19440,12 +19440,12 @@ impl Device {
     }
 }
 
-/// [`vkSetDebugUtilsObjectTagEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetDebugUtilsObjectTagEXT.html)
+/// Command function pointer [`vkSetDebugUtilsObjectTagEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetDebugUtilsObjectTagEXT.html)
 ///
 pub type FnSetDebugUtilsObjectTagEXT =
     unsafe extern "C" fn(DeviceHandle, *const DebugUtilsObjectTagInfoEXT) -> ResultCode;
 impl Device {
-    /// [`vkSetDebugUtilsObjectTagEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetDebugUtilsObjectTagEXT.html)
+    /// Command [`vkSetDebugUtilsObjectTagEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetDebugUtilsObjectTagEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19475,12 +19475,12 @@ impl Device {
     }
 }
 
-/// [`vkQueueBeginDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueBeginDebugUtilsLabelEXT.html)
+/// Command function pointer [`vkQueueBeginDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueBeginDebugUtilsLabelEXT.html)
 ///
 pub type FnQueueBeginDebugUtilsLabelEXT =
     unsafe extern "C" fn(QueueHandle, *const DebugUtilsLabelEXT);
 impl Queue {
-    /// [`vkQueueBeginDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueBeginDebugUtilsLabelEXT.html)
+    /// Command [`vkQueueBeginDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueBeginDebugUtilsLabelEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19501,11 +19501,11 @@ impl Queue {
     }
 }
 
-/// [`vkQueueEndDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueEndDebugUtilsLabelEXT.html)
+/// Command function pointer [`vkQueueEndDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueEndDebugUtilsLabelEXT.html)
 ///
 pub type FnQueueEndDebugUtilsLabelEXT = unsafe extern "C" fn(QueueHandle);
 impl Queue {
-    /// [`vkQueueEndDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueEndDebugUtilsLabelEXT.html)
+    /// Command [`vkQueueEndDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueEndDebugUtilsLabelEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19526,12 +19526,12 @@ impl Queue {
     }
 }
 
-/// [`vkQueueInsertDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueInsertDebugUtilsLabelEXT.html)
+/// Command function pointer [`vkQueueInsertDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueInsertDebugUtilsLabelEXT.html)
 ///
 pub type FnQueueInsertDebugUtilsLabelEXT =
     unsafe extern "C" fn(QueueHandle, *const DebugUtilsLabelEXT);
 impl Queue {
-    /// [`vkQueueInsertDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueInsertDebugUtilsLabelEXT.html)
+    /// Command [`vkQueueInsertDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueInsertDebugUtilsLabelEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19552,12 +19552,12 @@ impl Queue {
     }
 }
 
-/// [`vkCmdBeginDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginDebugUtilsLabelEXT.html)
+/// Command function pointer [`vkCmdBeginDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginDebugUtilsLabelEXT.html)
 ///
 pub type FnCmdBeginDebugUtilsLabelEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const DebugUtilsLabelEXT);
 impl CommandBuffer {
-    /// [`vkCmdBeginDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginDebugUtilsLabelEXT.html)
+    /// Command [`vkCmdBeginDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginDebugUtilsLabelEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19593,11 +19593,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndDebugUtilsLabelEXT.html)
+/// Command function pointer [`vkCmdEndDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndDebugUtilsLabelEXT.html)
 ///
 pub type FnCmdEndDebugUtilsLabelEXT = unsafe extern "C" fn(CommandBufferHandle);
 impl CommandBuffer {
-    /// [`vkCmdEndDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndDebugUtilsLabelEXT.html)
+    /// Command [`vkCmdEndDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndDebugUtilsLabelEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19633,12 +19633,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdInsertDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdInsertDebugUtilsLabelEXT.html)
+/// Command function pointer [`vkCmdInsertDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdInsertDebugUtilsLabelEXT.html)
 ///
 pub type FnCmdInsertDebugUtilsLabelEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const DebugUtilsLabelEXT);
 impl CommandBuffer {
-    /// [`vkCmdInsertDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdInsertDebugUtilsLabelEXT.html)
+    /// Command [`vkCmdInsertDebugUtilsLabelEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdInsertDebugUtilsLabelEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19674,7 +19674,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateDebugUtilsMessengerEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDebugUtilsMessengerEXT.html)
+/// Command function pointer [`vkCreateDebugUtilsMessengerEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDebugUtilsMessengerEXT.html)
 ///
 pub type FnCreateDebugUtilsMessengerEXT = unsafe extern "C" fn(
     InstanceHandle,
@@ -19683,7 +19683,7 @@ pub type FnCreateDebugUtilsMessengerEXT = unsafe extern "C" fn(
     *mut DebugUtilsMessengerEXT,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateDebugUtilsMessengerEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDebugUtilsMessengerEXT.html)
+    /// Command [`vkCreateDebugUtilsMessengerEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDebugUtilsMessengerEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19722,12 +19722,12 @@ impl Instance {
     }
 }
 
-/// [`vkDestroyDebugUtilsMessengerEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDebugUtilsMessengerEXT.html)
+/// Command function pointer [`vkDestroyDebugUtilsMessengerEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDebugUtilsMessengerEXT.html)
 ///
 pub type FnDestroyDebugUtilsMessengerEXT =
     unsafe extern "C" fn(InstanceHandle, DebugUtilsMessengerEXT, *const AllocationCallbacks);
 impl Instance {
-    /// [`vkDestroyDebugUtilsMessengerEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDebugUtilsMessengerEXT.html)
+    /// Command [`vkDestroyDebugUtilsMessengerEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDebugUtilsMessengerEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19758,7 +19758,7 @@ impl Instance {
     }
 }
 
-/// [`vkSubmitDebugUtilsMessageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSubmitDebugUtilsMessageEXT.html)
+/// Command function pointer [`vkSubmitDebugUtilsMessageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSubmitDebugUtilsMessageEXT.html)
 ///
 pub type FnSubmitDebugUtilsMessageEXT = unsafe extern "C" fn(
     InstanceHandle,
@@ -19767,7 +19767,7 @@ pub type FnSubmitDebugUtilsMessageEXT = unsafe extern "C" fn(
     *const DebugUtilsMessengerCallbackDataEXT,
 );
 impl Instance {
-    /// [`vkSubmitDebugUtilsMessageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSubmitDebugUtilsMessageEXT.html)
+    /// Command [`vkSubmitDebugUtilsMessageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSubmitDebugUtilsMessageEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19800,7 +19800,7 @@ impl Instance {
     }
 }
 
-/// [`vkGetAndroidHardwareBufferPropertiesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAndroidHardwareBufferPropertiesANDROID.html)
+/// Command function pointer [`vkGetAndroidHardwareBufferPropertiesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAndroidHardwareBufferPropertiesANDROID.html)
 ///
 pub type FnGetAndroidHardwareBufferPropertiesANDROID = unsafe extern "C" fn(
     DeviceHandle,
@@ -19808,7 +19808,7 @@ pub type FnGetAndroidHardwareBufferPropertiesANDROID = unsafe extern "C" fn(
     *mut AndroidHardwareBufferPropertiesANDROID,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetAndroidHardwareBufferPropertiesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAndroidHardwareBufferPropertiesANDROID.html)
+    /// Command [`vkGetAndroidHardwareBufferPropertiesANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAndroidHardwareBufferPropertiesANDROID.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19841,7 +19841,7 @@ impl Device {
     }
 }
 
-/// [`vkGetMemoryAndroidHardwareBufferANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryAndroidHardwareBufferANDROID.html)
+/// Command function pointer [`vkGetMemoryAndroidHardwareBufferANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryAndroidHardwareBufferANDROID.html)
 ///
 pub type FnGetMemoryAndroidHardwareBufferANDROID = unsafe extern "C" fn(
     DeviceHandle,
@@ -19849,7 +19849,7 @@ pub type FnGetMemoryAndroidHardwareBufferANDROID = unsafe extern "C" fn(
     *mut *mut AHardwareBuffer,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryAndroidHardwareBufferANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryAndroidHardwareBufferANDROID.html)
+    /// Command [`vkGetMemoryAndroidHardwareBufferANDROID`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryAndroidHardwareBufferANDROID.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19882,7 +19882,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateGpaSessionAMD.html)
+/// Command function pointer [`vkCreateGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateGpaSessionAMD.html)
 ///
 pub type FnCreateGpaSessionAMD = unsafe extern "C" fn(
     DeviceHandle,
@@ -19891,7 +19891,7 @@ pub type FnCreateGpaSessionAMD = unsafe extern "C" fn(
     *mut GpaSessionAMD,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateGpaSessionAMD.html)
+    /// Command [`vkCreateGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateGpaSessionAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19931,12 +19931,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyGpaSessionAMD.html)
+/// Command function pointer [`vkDestroyGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyGpaSessionAMD.html)
 ///
 pub type FnDestroyGpaSessionAMD =
     unsafe extern "C" fn(DeviceHandle, GpaSessionAMD, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyGpaSessionAMD.html)
+    /// Command [`vkDestroyGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyGpaSessionAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -19967,12 +19967,12 @@ impl Device {
     }
 }
 
-/// [`vkSetGpaDeviceClockModeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetGpaDeviceClockModeAMD.html)
+/// Command function pointer [`vkSetGpaDeviceClockModeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetGpaDeviceClockModeAMD.html)
 ///
 pub type FnSetGpaDeviceClockModeAMD =
     unsafe extern "C" fn(DeviceHandle, *mut GpaDeviceClockModeInfoAMD) -> ResultCode;
 impl Device {
-    /// [`vkSetGpaDeviceClockModeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetGpaDeviceClockModeAMD.html)
+    /// Command [`vkSetGpaDeviceClockModeAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetGpaDeviceClockModeAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20002,12 +20002,12 @@ impl Device {
     }
 }
 
-/// [`vkGetGpaDeviceClockInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGpaDeviceClockInfoAMD.html)
+/// Command function pointer [`vkGetGpaDeviceClockInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGpaDeviceClockInfoAMD.html)
 ///
 pub type FnGetGpaDeviceClockInfoAMD =
     unsafe extern "C" fn(DeviceHandle, *mut GpaDeviceGetClockInfoAMD) -> ResultCode;
 impl Device {
-    /// [`vkGetGpaDeviceClockInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGpaDeviceClockInfoAMD.html)
+    /// Command [`vkGetGpaDeviceClockInfoAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGpaDeviceClockInfoAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20037,12 +20037,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBeginGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginGpaSessionAMD.html)
+/// Command function pointer [`vkCmdBeginGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginGpaSessionAMD.html)
 ///
 pub type FnCmdBeginGpaSessionAMD =
     unsafe extern "C" fn(CommandBufferHandle, GpaSessionAMD) -> ResultCode;
 impl CommandBuffer {
-    /// [`vkCmdBeginGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginGpaSessionAMD.html)
+    /// Command [`vkCmdBeginGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginGpaSessionAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20084,12 +20084,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndGpaSessionAMD.html)
+/// Command function pointer [`vkCmdEndGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndGpaSessionAMD.html)
 ///
 pub type FnCmdEndGpaSessionAMD =
     unsafe extern "C" fn(CommandBufferHandle, GpaSessionAMD) -> ResultCode;
 impl CommandBuffer {
-    /// [`vkCmdEndGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndGpaSessionAMD.html)
+    /// Command [`vkCmdEndGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndGpaSessionAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20131,7 +20131,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBeginGpaSampleAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginGpaSampleAMD.html)
+/// Command function pointer [`vkCmdBeginGpaSampleAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginGpaSampleAMD.html)
 ///
 pub type FnCmdBeginGpaSampleAMD = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -20140,7 +20140,7 @@ pub type FnCmdBeginGpaSampleAMD = unsafe extern "C" fn(
     *mut u32,
 ) -> ResultCode;
 impl CommandBuffer {
-    /// [`vkCmdBeginGpaSampleAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginGpaSampleAMD.html)
+    /// Command [`vkCmdBeginGpaSampleAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginGpaSampleAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20192,11 +20192,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndGpaSampleAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndGpaSampleAMD.html)
+/// Command function pointer [`vkCmdEndGpaSampleAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndGpaSampleAMD.html)
 ///
 pub type FnCmdEndGpaSampleAMD = unsafe extern "C" fn(CommandBufferHandle, GpaSessionAMD, u32);
 impl CommandBuffer {
-    /// [`vkCmdEndGpaSampleAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndGpaSampleAMD.html)
+    /// Command [`vkCmdEndGpaSampleAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndGpaSampleAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20229,11 +20229,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetGpaSessionStatusAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGpaSessionStatusAMD.html)
+/// Command function pointer [`vkGetGpaSessionStatusAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGpaSessionStatusAMD.html)
 ///
 pub type FnGetGpaSessionStatusAMD = unsafe extern "C" fn(DeviceHandle, GpaSessionAMD) -> ResultCode;
 impl Device {
-    /// [`vkGetGpaSessionStatusAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGpaSessionStatusAMD.html)
+    /// Command [`vkGetGpaSessionStatusAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGpaSessionStatusAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20263,12 +20263,12 @@ impl Device {
     }
 }
 
-/// [`vkGetGpaSessionResultsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGpaSessionResultsAMD.html)
+/// Command function pointer [`vkGetGpaSessionResultsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGpaSessionResultsAMD.html)
 ///
 pub type FnGetGpaSessionResultsAMD =
     unsafe extern "C" fn(DeviceHandle, GpaSessionAMD, u32, *mut usize, *mut c_void) -> ResultCode;
 impl Device {
-    /// [`vkGetGpaSessionResultsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGpaSessionResultsAMD.html)
+    /// Command [`vkGetGpaSessionResultsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGpaSessionResultsAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20310,11 +20310,11 @@ impl Device {
     }
 }
 
-/// [`vkResetGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetGpaSessionAMD.html)
+/// Command function pointer [`vkResetGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetGpaSessionAMD.html)
 ///
 pub type FnResetGpaSessionAMD = unsafe extern "C" fn(DeviceHandle, GpaSessionAMD) -> ResultCode;
 impl Device {
-    /// [`vkResetGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetGpaSessionAMD.html)
+    /// Command [`vkResetGpaSessionAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetGpaSessionAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20344,11 +20344,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdCopyGpaSessionResultsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyGpaSessionResultsAMD.html)
+/// Command function pointer [`vkCmdCopyGpaSessionResultsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyGpaSessionResultsAMD.html)
 ///
 pub type FnCmdCopyGpaSessionResultsAMD = unsafe extern "C" fn(CommandBufferHandle, GpaSessionAMD);
 impl CommandBuffer {
-    /// [`vkCmdCopyGpaSessionResultsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyGpaSessionResultsAMD.html)
+    /// Command [`vkCmdCopyGpaSessionResultsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyGpaSessionResultsAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20382,7 +20382,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateExecutionGraphPipelinesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateExecutionGraphPipelinesAMDX.html)
+/// Command function pointer [`vkCreateExecutionGraphPipelinesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateExecutionGraphPipelinesAMDX.html)
 ///
 pub type FnCreateExecutionGraphPipelinesAMDX = unsafe extern "C" fn(
     DeviceHandle,
@@ -20393,7 +20393,7 @@ pub type FnCreateExecutionGraphPipelinesAMDX = unsafe extern "C" fn(
     *mut Pipeline,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateExecutionGraphPipelinesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateExecutionGraphPipelinesAMDX.html)
+    /// Command [`vkCreateExecutionGraphPipelinesAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateExecutionGraphPipelinesAMDX.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -20443,7 +20443,7 @@ impl Device {
     }
 }
 
-/// [`vkGetExecutionGraphPipelineScratchSizeAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExecutionGraphPipelineScratchSizeAMDX.html)
+/// Command function pointer [`vkGetExecutionGraphPipelineScratchSizeAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExecutionGraphPipelineScratchSizeAMDX.html)
 ///
 pub type FnGetExecutionGraphPipelineScratchSizeAMDX = unsafe extern "C" fn(
     DeviceHandle,
@@ -20451,7 +20451,7 @@ pub type FnGetExecutionGraphPipelineScratchSizeAMDX = unsafe extern "C" fn(
     *mut ExecutionGraphPipelineScratchSizeAMDX,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetExecutionGraphPipelineScratchSizeAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExecutionGraphPipelineScratchSizeAMDX.html)
+    /// Command [`vkGetExecutionGraphPipelineScratchSizeAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExecutionGraphPipelineScratchSizeAMDX.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -20485,7 +20485,7 @@ impl Device {
     }
 }
 
-/// [`vkGetExecutionGraphPipelineNodeIndexAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExecutionGraphPipelineNodeIndexAMDX.html)
+/// Command function pointer [`vkGetExecutionGraphPipelineNodeIndexAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExecutionGraphPipelineNodeIndexAMDX.html)
 ///
 pub type FnGetExecutionGraphPipelineNodeIndexAMDX = unsafe extern "C" fn(
     DeviceHandle,
@@ -20494,7 +20494,7 @@ pub type FnGetExecutionGraphPipelineNodeIndexAMDX = unsafe extern "C" fn(
     *mut u32,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetExecutionGraphPipelineNodeIndexAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExecutionGraphPipelineNodeIndexAMDX.html)
+    /// Command [`vkGetExecutionGraphPipelineNodeIndexAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExecutionGraphPipelineNodeIndexAMDX.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -20529,12 +20529,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdInitializeGraphScratchMemoryAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdInitializeGraphScratchMemoryAMDX.html)
+/// Command function pointer [`vkCmdInitializeGraphScratchMemoryAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdInitializeGraphScratchMemoryAMDX.html)
 ///
 pub type FnCmdInitializeGraphScratchMemoryAMDX =
     unsafe extern "C" fn(CommandBufferHandle, Pipeline, DeviceAddress, DeviceSize);
 impl CommandBuffer {
-    /// [`vkCmdInitializeGraphScratchMemoryAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdInitializeGraphScratchMemoryAMDX.html)
+    /// Command [`vkCmdInitializeGraphScratchMemoryAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdInitializeGraphScratchMemoryAMDX.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -20574,7 +20574,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDispatchGraphAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphAMDX.html)
+/// Command function pointer [`vkCmdDispatchGraphAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphAMDX.html)
 ///
 pub type FnCmdDispatchGraphAMDX = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -20583,7 +20583,7 @@ pub type FnCmdDispatchGraphAMDX = unsafe extern "C" fn(
     *const DispatchGraphCountInfoAMDX,
 );
 impl CommandBuffer {
-    /// [`vkCmdDispatchGraphAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphAMDX.html)
+    /// Command [`vkCmdDispatchGraphAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphAMDX.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -20621,7 +20621,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDispatchGraphIndirectAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphIndirectAMDX.html)
+/// Command function pointer [`vkCmdDispatchGraphIndirectAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphIndirectAMDX.html)
 ///
 pub type FnCmdDispatchGraphIndirectAMDX = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -20630,7 +20630,7 @@ pub type FnCmdDispatchGraphIndirectAMDX = unsafe extern "C" fn(
     *const DispatchGraphCountInfoAMDX,
 );
 impl CommandBuffer {
-    /// [`vkCmdDispatchGraphIndirectAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphIndirectAMDX.html)
+    /// Command [`vkCmdDispatchGraphIndirectAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphIndirectAMDX.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -20668,12 +20668,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDispatchGraphIndirectCountAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphIndirectCountAMDX.html)
+/// Command function pointer [`vkCmdDispatchGraphIndirectCountAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphIndirectCountAMDX.html)
 ///
 pub type FnCmdDispatchGraphIndirectCountAMDX =
     unsafe extern "C" fn(CommandBufferHandle, DeviceAddress, DeviceSize, DeviceAddress);
 impl CommandBuffer {
-    /// [`vkCmdDispatchGraphIndirectCountAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphIndirectCountAMDX.html)
+    /// Command [`vkCmdDispatchGraphIndirectCountAMDX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchGraphIndirectCountAMDX.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -20711,7 +20711,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkWriteSamplerDescriptorsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteSamplerDescriptorsEXT.html)
+/// Command function pointer [`vkWriteSamplerDescriptorsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteSamplerDescriptorsEXT.html)
 ///
 pub type FnWriteSamplerDescriptorsEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -20720,7 +20720,7 @@ pub type FnWriteSamplerDescriptorsEXT = unsafe extern "C" fn(
     *const HostAddressRangeEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkWriteSamplerDescriptorsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteSamplerDescriptorsEXT.html)
+    /// Command [`vkWriteSamplerDescriptorsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteSamplerDescriptorsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20752,7 +20752,7 @@ impl Device {
     }
 }
 
-/// [`vkWriteResourceDescriptorsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteResourceDescriptorsEXT.html)
+/// Command function pointer [`vkWriteResourceDescriptorsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteResourceDescriptorsEXT.html)
 ///
 pub type FnWriteResourceDescriptorsEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -20761,7 +20761,7 @@ pub type FnWriteResourceDescriptorsEXT = unsafe extern "C" fn(
     *const HostAddressRangeEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkWriteResourceDescriptorsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteResourceDescriptorsEXT.html)
+    /// Command [`vkWriteResourceDescriptorsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteResourceDescriptorsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20793,12 +20793,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBindSamplerHeapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindSamplerHeapEXT.html)
+/// Command function pointer [`vkCmdBindSamplerHeapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindSamplerHeapEXT.html)
 ///
 pub type FnCmdBindSamplerHeapEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const BindHeapInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdBindSamplerHeapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindSamplerHeapEXT.html)
+    /// Command [`vkCmdBindSamplerHeapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindSamplerHeapEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20830,12 +20830,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindResourceHeapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindResourceHeapEXT.html)
+/// Command function pointer [`vkCmdBindResourceHeapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindResourceHeapEXT.html)
 ///
 pub type FnCmdBindResourceHeapEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const BindHeapInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdBindResourceHeapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindResourceHeapEXT.html)
+    /// Command [`vkCmdBindResourceHeapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindResourceHeapEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20867,11 +20867,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdPushDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDataEXT.html)
+/// Command function pointer [`vkCmdPushDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDataEXT.html)
 ///
 pub type FnCmdPushDataEXT = unsafe extern "C" fn(CommandBufferHandle, *const PushDataInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdPushDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDataEXT.html)
+    /// Command [`vkCmdPushDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPushDataEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20903,12 +20903,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetImageOpaqueCaptureDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageOpaqueCaptureDataEXT.html)
+/// Command function pointer [`vkGetImageOpaqueCaptureDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageOpaqueCaptureDataEXT.html)
 ///
 pub type FnGetImageOpaqueCaptureDataEXT =
     unsafe extern "C" fn(DeviceHandle, u32, *const Image, *mut HostAddressRangeEXT) -> ResultCode;
 impl Device {
-    /// [`vkGetImageOpaqueCaptureDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageOpaqueCaptureDataEXT.html)
+    /// Command [`vkGetImageOpaqueCaptureDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageOpaqueCaptureDataEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20940,12 +20940,12 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceDescriptorSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDescriptorSizeEXT.html)
+/// Command function pointer [`vkGetPhysicalDeviceDescriptorSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDescriptorSizeEXT.html)
 ///
 pub type FnGetPhysicalDeviceDescriptorSizeEXT =
     unsafe extern "C" fn(PhysicalDeviceHandle, DescriptorType) -> DeviceSize;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceDescriptorSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDescriptorSizeEXT.html)
+    /// Command [`vkGetPhysicalDeviceDescriptorSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDescriptorSizeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -20966,7 +20966,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkRegisterCustomBorderColorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRegisterCustomBorderColorEXT.html)
+/// Command function pointer [`vkRegisterCustomBorderColorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRegisterCustomBorderColorEXT.html)
 ///
 pub type FnRegisterCustomBorderColorEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -20975,7 +20975,7 @@ pub type FnRegisterCustomBorderColorEXT = unsafe extern "C" fn(
     *mut u32,
 ) -> ResultCode;
 impl Device {
-    /// [`vkRegisterCustomBorderColorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRegisterCustomBorderColorEXT.html)
+    /// Command [`vkRegisterCustomBorderColorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRegisterCustomBorderColorEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21009,11 +21009,11 @@ impl Device {
     }
 }
 
-/// [`vkUnregisterCustomBorderColorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnregisterCustomBorderColorEXT.html)
+/// Command function pointer [`vkUnregisterCustomBorderColorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnregisterCustomBorderColorEXT.html)
 ///
 pub type FnUnregisterCustomBorderColorEXT = unsafe extern "C" fn(DeviceHandle, u32);
 impl Device {
-    /// [`vkUnregisterCustomBorderColorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnregisterCustomBorderColorEXT.html)
+    /// Command [`vkUnregisterCustomBorderColorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUnregisterCustomBorderColorEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21034,7 +21034,7 @@ impl Device {
     }
 }
 
-/// [`vkGetTensorOpaqueCaptureDataARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorOpaqueCaptureDataARM.html)
+/// Command function pointer [`vkGetTensorOpaqueCaptureDataARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorOpaqueCaptureDataARM.html)
 ///
 pub type FnGetTensorOpaqueCaptureDataARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -21043,7 +21043,7 @@ pub type FnGetTensorOpaqueCaptureDataARM = unsafe extern "C" fn(
     *mut HostAddressRangeEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetTensorOpaqueCaptureDataARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorOpaqueCaptureDataARM.html)
+    /// Command [`vkGetTensorOpaqueCaptureDataARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorOpaqueCaptureDataARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21075,12 +21075,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetSampleLocationsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleLocationsEXT.html)
+/// Command function pointer [`vkCmdSetSampleLocationsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleLocationsEXT.html)
 ///
 pub type FnCmdSetSampleLocationsEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const SampleLocationsInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdSetSampleLocationsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleLocationsEXT.html)
+    /// Command [`vkCmdSetSampleLocationsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleLocationsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21114,12 +21114,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetPhysicalDeviceMultisamplePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMultisamplePropertiesEXT.html)
+/// Command function pointer [`vkGetPhysicalDeviceMultisamplePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMultisamplePropertiesEXT.html)
 ///
 pub type FnGetPhysicalDeviceMultisamplePropertiesEXT =
     unsafe extern "C" fn(PhysicalDeviceHandle, SampleCountFlags, *mut MultisamplePropertiesEXT);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceMultisamplePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMultisamplePropertiesEXT.html)
+    /// Command [`vkGetPhysicalDeviceMultisamplePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMultisamplePropertiesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21146,7 +21146,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetImageDrmFormatModifierPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageDrmFormatModifierPropertiesEXT.html)
+/// Command function pointer [`vkGetImageDrmFormatModifierPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageDrmFormatModifierPropertiesEXT.html)
 ///
 pub type FnGetImageDrmFormatModifierPropertiesEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -21154,7 +21154,7 @@ pub type FnGetImageDrmFormatModifierPropertiesEXT = unsafe extern "C" fn(
     *mut ImageDrmFormatModifierPropertiesEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetImageDrmFormatModifierPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageDrmFormatModifierPropertiesEXT.html)
+    /// Command [`vkGetImageDrmFormatModifierPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageDrmFormatModifierPropertiesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21186,7 +21186,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateValidationCacheEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateValidationCacheEXT.html)
+/// Command function pointer [`vkCreateValidationCacheEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateValidationCacheEXT.html)
 ///
 pub type FnCreateValidationCacheEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -21195,7 +21195,7 @@ pub type FnCreateValidationCacheEXT = unsafe extern "C" fn(
     *mut ValidationCacheEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateValidationCacheEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateValidationCacheEXT.html)
+    /// Command [`vkCreateValidationCacheEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateValidationCacheEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21234,12 +21234,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyValidationCacheEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyValidationCacheEXT.html)
+/// Command function pointer [`vkDestroyValidationCacheEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyValidationCacheEXT.html)
 ///
 pub type FnDestroyValidationCacheEXT =
     unsafe extern "C" fn(DeviceHandle, ValidationCacheEXT, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyValidationCacheEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyValidationCacheEXT.html)
+    /// Command [`vkDestroyValidationCacheEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyValidationCacheEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21270,7 +21270,7 @@ impl Device {
     }
 }
 
-/// [`vkMergeValidationCachesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMergeValidationCachesEXT.html)
+/// Command function pointer [`vkMergeValidationCachesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMergeValidationCachesEXT.html)
 ///
 pub type FnMergeValidationCachesEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -21279,7 +21279,7 @@ pub type FnMergeValidationCachesEXT = unsafe extern "C" fn(
     *const ValidationCacheEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkMergeValidationCachesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMergeValidationCachesEXT.html)
+    /// Command [`vkMergeValidationCachesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkMergeValidationCachesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21311,12 +21311,12 @@ impl Device {
     }
 }
 
-/// [`vkGetValidationCacheDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetValidationCacheDataEXT.html)
+/// Command function pointer [`vkGetValidationCacheDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetValidationCacheDataEXT.html)
 ///
 pub type FnGetValidationCacheDataEXT =
     unsafe extern "C" fn(DeviceHandle, ValidationCacheEXT, *mut usize, *mut c_void) -> ResultCode;
 impl Device {
-    /// [`vkGetValidationCacheDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetValidationCacheDataEXT.html)
+    /// Command [`vkGetValidationCacheDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetValidationCacheDataEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21360,12 +21360,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBindShadingRateImageNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindShadingRateImageNV.html)
+/// Command function pointer [`vkCmdBindShadingRateImageNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindShadingRateImageNV.html)
 ///
 pub type FnCmdBindShadingRateImageNV =
     unsafe extern "C" fn(CommandBufferHandle, ImageView, ImageLayout);
 impl CommandBuffer {
-    /// [`vkCmdBindShadingRateImageNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindShadingRateImageNV.html)
+    /// Command [`vkCmdBindShadingRateImageNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindShadingRateImageNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21400,12 +21400,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetViewportShadingRatePaletteNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportShadingRatePaletteNV.html)
+/// Command function pointer [`vkCmdSetViewportShadingRatePaletteNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportShadingRatePaletteNV.html)
 ///
 pub type FnCmdSetViewportShadingRatePaletteNV =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const ShadingRatePaletteNV);
 impl CommandBuffer {
-    /// [`vkCmdSetViewportShadingRatePaletteNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportShadingRatePaletteNV.html)
+    /// Command [`vkCmdSetViewportShadingRatePaletteNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportShadingRatePaletteNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21448,7 +21448,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetCoarseSampleOrderNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoarseSampleOrderNV.html)
+/// Command function pointer [`vkCmdSetCoarseSampleOrderNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoarseSampleOrderNV.html)
 ///
 pub type FnCmdSetCoarseSampleOrderNV = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -21457,7 +21457,7 @@ pub type FnCmdSetCoarseSampleOrderNV = unsafe extern "C" fn(
     *const CoarseSampleOrderCustomNV,
 );
 impl CommandBuffer {
-    /// [`vkCmdSetCoarseSampleOrderNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoarseSampleOrderNV.html)
+    /// Command [`vkCmdSetCoarseSampleOrderNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoarseSampleOrderNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21500,7 +21500,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAccelerationStructureNV.html)
+/// Command function pointer [`vkCreateAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAccelerationStructureNV.html)
 ///
 pub type FnCreateAccelerationStructureNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -21509,7 +21509,7 @@ pub type FnCreateAccelerationStructureNV = unsafe extern "C" fn(
     *mut AccelerationStructureNV,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAccelerationStructureNV.html)
+    /// Command [`vkCreateAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAccelerationStructureNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21549,12 +21549,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyAccelerationStructureNV.html)
+/// Command function pointer [`vkDestroyAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyAccelerationStructureNV.html)
 ///
 pub type FnDestroyAccelerationStructureNV =
     unsafe extern "C" fn(DeviceHandle, AccelerationStructureNV, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyAccelerationStructureNV.html)
+    /// Command [`vkDestroyAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyAccelerationStructureNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21586,7 +21586,7 @@ impl Device {
     }
 }
 
-/// [`vkGetAccelerationStructureMemoryRequirementsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureMemoryRequirementsNV.html)
+/// Command function pointer [`vkGetAccelerationStructureMemoryRequirementsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureMemoryRequirementsNV.html)
 ///
 pub type FnGetAccelerationStructureMemoryRequirementsNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -21594,7 +21594,7 @@ pub type FnGetAccelerationStructureMemoryRequirementsNV = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetAccelerationStructureMemoryRequirementsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureMemoryRequirementsNV.html)
+    /// Command [`vkGetAccelerationStructureMemoryRequirementsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureMemoryRequirementsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21622,7 +21622,7 @@ impl Device {
     }
 }
 
-/// [`vkBindAccelerationStructureMemoryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindAccelerationStructureMemoryNV.html)
+/// Command function pointer [`vkBindAccelerationStructureMemoryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindAccelerationStructureMemoryNV.html)
 ///
 pub type FnBindAccelerationStructureMemoryNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -21630,7 +21630,7 @@ pub type FnBindAccelerationStructureMemoryNV = unsafe extern "C" fn(
     *const BindAccelerationStructureMemoryInfoNV,
 ) -> ResultCode;
 impl Device {
-    /// [`vkBindAccelerationStructureMemoryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindAccelerationStructureMemoryNV.html)
+    /// Command [`vkBindAccelerationStructureMemoryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindAccelerationStructureMemoryNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21662,7 +21662,7 @@ impl Device {
     }
 }
 
-/// [`vkCmdBuildAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildAccelerationStructureNV.html)
+/// Command function pointer [`vkCmdBuildAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildAccelerationStructureNV.html)
 ///
 pub type FnCmdBuildAccelerationStructureNV = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -21676,7 +21676,7 @@ pub type FnCmdBuildAccelerationStructureNV = unsafe extern "C" fn(
     DeviceSize,
 );
 impl CommandBuffer {
-    /// [`vkCmdBuildAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildAccelerationStructureNV.html)
+    /// Command [`vkCmdBuildAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildAccelerationStructureNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21730,7 +21730,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyAccelerationStructureNV.html)
+/// Command function pointer [`vkCmdCopyAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyAccelerationStructureNV.html)
 ///
 pub type FnCmdCopyAccelerationStructureNV = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -21739,7 +21739,7 @@ pub type FnCmdCopyAccelerationStructureNV = unsafe extern "C" fn(
     CopyAccelerationStructureModeKHR,
 );
 impl CommandBuffer {
-    /// [`vkCmdCopyAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyAccelerationStructureNV.html)
+    /// Command [`vkCmdCopyAccelerationStructureNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyAccelerationStructureNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21776,7 +21776,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdTraceRaysNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysNV.html)
+/// Command function pointer [`vkCmdTraceRaysNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysNV.html)
 ///
 pub type FnCmdTraceRaysNV = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -21796,7 +21796,7 @@ pub type FnCmdTraceRaysNV = unsafe extern "C" fn(
     u32,
 );
 impl CommandBuffer {
-    /// [`vkCmdTraceRaysNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysNV.html)
+    /// Command [`vkCmdTraceRaysNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21862,7 +21862,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateRayTracingPipelinesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRayTracingPipelinesNV.html)
+/// Command function pointer [`vkCreateRayTracingPipelinesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRayTracingPipelinesNV.html)
 ///
 pub type FnCreateRayTracingPipelinesNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -21873,7 +21873,7 @@ pub type FnCreateRayTracingPipelinesNV = unsafe extern "C" fn(
     *mut Pipeline,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateRayTracingPipelinesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRayTracingPipelinesNV.html)
+    /// Command [`vkCreateRayTracingPipelinesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRayTracingPipelinesNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21923,12 +21923,12 @@ impl Device {
     }
 }
 
-/// [`vkGetRayTracingShaderGroupHandlesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingShaderGroupHandlesKHR.html)
+/// Command function pointer [`vkGetRayTracingShaderGroupHandlesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingShaderGroupHandlesKHR.html)
 ///
 pub type FnGetRayTracingShaderGroupHandlesKHR =
     unsafe extern "C" fn(DeviceHandle, Pipeline, u32, u32, usize, *mut c_void) -> ResultCode;
 impl Device {
-    /// [`vkGetRayTracingShaderGroupHandlesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingShaderGroupHandlesKHR.html)
+    /// Command [`vkGetRayTracingShaderGroupHandlesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingShaderGroupHandlesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -21972,12 +21972,12 @@ impl Device {
     }
 }
 
-/// [`vkGetRayTracingShaderGroupHandlesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingShaderGroupHandlesNV.html)
+/// Command function pointer [`vkGetRayTracingShaderGroupHandlesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingShaderGroupHandlesNV.html)
 ///
 pub type FnGetRayTracingShaderGroupHandlesNV =
     unsafe extern "C" fn(DeviceHandle, Pipeline, u32, u32, usize, *mut c_void) -> ResultCode;
 impl Device {
-    /// [`vkGetRayTracingShaderGroupHandlesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingShaderGroupHandlesNV.html)
+    /// Command [`vkGetRayTracingShaderGroupHandlesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingShaderGroupHandlesNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22022,12 +22022,12 @@ impl Device {
     }
 }
 
-/// [`vkGetAccelerationStructureHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureHandleNV.html)
+/// Command function pointer [`vkGetAccelerationStructureHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureHandleNV.html)
 ///
 pub type FnGetAccelerationStructureHandleNV =
     unsafe extern "C" fn(DeviceHandle, AccelerationStructureNV, usize, *mut c_void) -> ResultCode;
 impl Device {
-    /// [`vkGetAccelerationStructureHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureHandleNV.html)
+    /// Command [`vkGetAccelerationStructureHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureHandleNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22060,7 +22060,7 @@ impl Device {
     }
 }
 
-/// [`vkCmdWriteAccelerationStructuresPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteAccelerationStructuresPropertiesNV.html)
+/// Command function pointer [`vkCmdWriteAccelerationStructuresPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteAccelerationStructuresPropertiesNV.html)
 ///
 pub type FnCmdWriteAccelerationStructuresPropertiesNV = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -22071,7 +22071,7 @@ pub type FnCmdWriteAccelerationStructuresPropertiesNV = unsafe extern "C" fn(
     u32,
 );
 impl CommandBuffer {
-    /// [`vkCmdWriteAccelerationStructuresPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteAccelerationStructuresPropertiesNV.html)
+    /// Command [`vkCmdWriteAccelerationStructuresPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteAccelerationStructuresPropertiesNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22121,11 +22121,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCompileDeferredNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCompileDeferredNV.html)
+/// Command function pointer [`vkCompileDeferredNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCompileDeferredNV.html)
 ///
 pub type FnCompileDeferredNV = unsafe extern "C" fn(DeviceHandle, Pipeline, u32) -> ResultCode;
 impl Device {
-    /// [`vkCompileDeferredNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCompileDeferredNV.html)
+    /// Command [`vkCompileDeferredNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCompileDeferredNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22157,7 +22157,7 @@ impl Device {
     }
 }
 
-/// [`vkGetMemoryHostPointerPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryHostPointerPropertiesEXT.html)
+/// Command function pointer [`vkGetMemoryHostPointerPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryHostPointerPropertiesEXT.html)
 ///
 pub type FnGetMemoryHostPointerPropertiesEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -22166,7 +22166,7 @@ pub type FnGetMemoryHostPointerPropertiesEXT = unsafe extern "C" fn(
     *mut MemoryHostPointerPropertiesEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryHostPointerPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryHostPointerPropertiesEXT.html)
+    /// Command [`vkGetMemoryHostPointerPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryHostPointerPropertiesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22206,12 +22206,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdWriteBufferMarkerAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteBufferMarkerAMD.html)
+/// Command function pointer [`vkCmdWriteBufferMarkerAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteBufferMarkerAMD.html)
 ///
 pub type FnCmdWriteBufferMarkerAMD =
     unsafe extern "C" fn(CommandBufferHandle, PipelineStageFlags, Buffer, DeviceSize, u32);
 impl CommandBuffer {
-    /// [`vkCmdWriteBufferMarkerAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteBufferMarkerAMD.html)
+    /// Command [`vkCmdWriteBufferMarkerAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteBufferMarkerAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22258,12 +22258,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdWriteBufferMarker2AMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteBufferMarker2AMD.html)
+/// Command function pointer [`vkCmdWriteBufferMarker2AMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteBufferMarker2AMD.html)
 ///
 pub type FnCmdWriteBufferMarker2AMD =
     unsafe extern "C" fn(CommandBufferHandle, PipelineStageFlags2, Buffer, DeviceSize, u32);
 impl CommandBuffer {
-    /// [`vkCmdWriteBufferMarker2AMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteBufferMarker2AMD.html)
+    /// Command [`vkCmdWriteBufferMarker2AMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteBufferMarker2AMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22316,12 +22316,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetPhysicalDeviceCalibrateableTimeDomainsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCalibrateableTimeDomainsEXT.html)
+/// Command function pointer [`vkGetPhysicalDeviceCalibrateableTimeDomainsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCalibrateableTimeDomainsEXT.html)
 ///
 pub type FnGetPhysicalDeviceCalibrateableTimeDomainsEXT =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut u32, *mut TimeDomainKHR) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceCalibrateableTimeDomainsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCalibrateableTimeDomainsEXT.html)
+    /// Command [`vkGetPhysicalDeviceCalibrateableTimeDomainsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCalibrateableTimeDomainsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22366,7 +22366,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetCalibratedTimestampsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCalibratedTimestampsEXT.html)
+/// Command function pointer [`vkGetCalibratedTimestampsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCalibratedTimestampsEXT.html)
 ///
 pub type FnGetCalibratedTimestampsEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -22376,7 +22376,7 @@ pub type FnGetCalibratedTimestampsEXT = unsafe extern "C" fn(
     *mut u64,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetCalibratedTimestampsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCalibratedTimestampsEXT.html)
+    /// Command [`vkGetCalibratedTimestampsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCalibratedTimestampsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22419,11 +22419,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdDrawMeshTasksNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksNV.html)
+/// Command function pointer [`vkCmdDrawMeshTasksNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksNV.html)
 ///
 pub type FnCmdDrawMeshTasksNV = unsafe extern "C" fn(CommandBufferHandle, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawMeshTasksNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksNV.html)
+    /// Command [`vkCmdDrawMeshTasksNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22454,12 +22454,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawMeshTasksIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectNV.html)
+/// Command function pointer [`vkCmdDrawMeshTasksIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectNV.html)
 ///
 pub type FnCmdDrawMeshTasksIndirectNV =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawMeshTasksIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectNV.html)
+    /// Command [`vkCmdDrawMeshTasksIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22496,12 +22496,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawMeshTasksIndirectCountNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectCountNV.html)
+/// Command function pointer [`vkCmdDrawMeshTasksIndirectCountNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectCountNV.html)
 ///
 pub type FnCmdDrawMeshTasksIndirectCountNV =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawMeshTasksIndirectCountNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectCountNV.html)
+    /// Command [`vkCmdDrawMeshTasksIndirectCountNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectCountNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22550,12 +22550,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetExclusiveScissorEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExclusiveScissorEnableNV.html)
+/// Command function pointer [`vkCmdSetExclusiveScissorEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExclusiveScissorEnableNV.html)
 ///
 pub type FnCmdSetExclusiveScissorEnableNV =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetExclusiveScissorEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExclusiveScissorEnableNV.html)
+    /// Command [`vkCmdSetExclusiveScissorEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExclusiveScissorEnableNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22598,12 +22598,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetExclusiveScissorNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExclusiveScissorNV.html)
+/// Command function pointer [`vkCmdSetExclusiveScissorNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExclusiveScissorNV.html)
 ///
 pub type FnCmdSetExclusiveScissorNV =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const Rect2D);
 impl CommandBuffer {
-    /// [`vkCmdSetExclusiveScissorNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExclusiveScissorNV.html)
+    /// Command [`vkCmdSetExclusiveScissorNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExclusiveScissorNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22646,11 +22646,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetCheckpointNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCheckpointNV.html)
+/// Command function pointer [`vkCmdSetCheckpointNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCheckpointNV.html)
 ///
 pub type FnCmdSetCheckpointNV = unsafe extern "C" fn(CommandBufferHandle, *const c_void);
 impl CommandBuffer {
-    /// [`vkCmdSetCheckpointNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCheckpointNV.html)
+    /// Command [`vkCmdSetCheckpointNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCheckpointNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22683,12 +22683,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetQueueCheckpointDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueCheckpointDataNV.html)
+/// Command function pointer [`vkGetQueueCheckpointDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueCheckpointDataNV.html)
 ///
 pub type FnGetQueueCheckpointDataNV =
     unsafe extern "C" fn(QueueHandle, *mut u32, *mut CheckpointDataNV);
 impl Queue {
-    /// [`vkGetQueueCheckpointDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueCheckpointDataNV.html)
+    /// Command [`vkGetQueueCheckpointDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueCheckpointDataNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22719,12 +22719,12 @@ impl Queue {
     }
 }
 
-/// [`vkGetQueueCheckpointData2NV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueCheckpointData2NV.html)
+/// Command function pointer [`vkGetQueueCheckpointData2NV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueCheckpointData2NV.html)
 ///
 pub type FnGetQueueCheckpointData2NV =
     unsafe extern "C" fn(QueueHandle, *mut u32, *mut CheckpointData2NV);
 impl Queue {
-    /// [`vkGetQueueCheckpointData2NV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueCheckpointData2NV.html)
+    /// Command [`vkGetQueueCheckpointData2NV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueCheckpointData2NV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22755,12 +22755,12 @@ impl Queue {
     }
 }
 
-/// [`vkSetSwapchainPresentTimingQueueSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetSwapchainPresentTimingQueueSizeEXT.html)
+/// Command function pointer [`vkSetSwapchainPresentTimingQueueSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetSwapchainPresentTimingQueueSizeEXT.html)
 ///
 pub type FnSetSwapchainPresentTimingQueueSizeEXT =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR, u32) -> ResultCode;
 impl Device {
-    /// [`vkSetSwapchainPresentTimingQueueSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetSwapchainPresentTimingQueueSizeEXT.html)
+    /// Command [`vkSetSwapchainPresentTimingQueueSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetSwapchainPresentTimingQueueSizeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22797,7 +22797,7 @@ impl Device {
     }
 }
 
-/// [`vkGetSwapchainTimingPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainTimingPropertiesEXT.html)
+/// Command function pointer [`vkGetSwapchainTimingPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainTimingPropertiesEXT.html)
 ///
 pub type FnGetSwapchainTimingPropertiesEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -22806,7 +22806,7 @@ pub type FnGetSwapchainTimingPropertiesEXT = unsafe extern "C" fn(
     *mut u64,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetSwapchainTimingPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainTimingPropertiesEXT.html)
+    /// Command [`vkGetSwapchainTimingPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainTimingPropertiesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22851,7 +22851,7 @@ impl Device {
     }
 }
 
-/// [`vkGetSwapchainTimeDomainPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainTimeDomainPropertiesEXT.html)
+/// Command function pointer [`vkGetSwapchainTimeDomainPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainTimeDomainPropertiesEXT.html)
 ///
 pub type FnGetSwapchainTimeDomainPropertiesEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -22860,7 +22860,7 @@ pub type FnGetSwapchainTimeDomainPropertiesEXT = unsafe extern "C" fn(
     *mut u64,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetSwapchainTimeDomainPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainTimeDomainPropertiesEXT.html)
+    /// Command [`vkGetSwapchainTimeDomainPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainTimeDomainPropertiesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22907,7 +22907,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPastPresentationTimingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPastPresentationTimingEXT.html)
+/// Command function pointer [`vkGetPastPresentationTimingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPastPresentationTimingEXT.html)
 ///
 pub type FnGetPastPresentationTimingEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -22915,7 +22915,7 @@ pub type FnGetPastPresentationTimingEXT = unsafe extern "C" fn(
     *mut PastPresentationTimingPropertiesEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetPastPresentationTimingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPastPresentationTimingEXT.html)
+    /// Command [`vkGetPastPresentationTimingEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPastPresentationTimingEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22958,12 +22958,12 @@ impl Device {
     }
 }
 
-/// [`vkInitializePerformanceApiINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkInitializePerformanceApiINTEL.html)
+/// Command function pointer [`vkInitializePerformanceApiINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkInitializePerformanceApiINTEL.html)
 ///
 pub type FnInitializePerformanceApiINTEL =
     unsafe extern "C" fn(DeviceHandle, *const InitializePerformanceApiInfoINTEL) -> ResultCode;
 impl Device {
-    /// [`vkInitializePerformanceApiINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkInitializePerformanceApiINTEL.html)
+    /// Command [`vkInitializePerformanceApiINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkInitializePerformanceApiINTEL.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -22993,11 +22993,11 @@ impl Device {
     }
 }
 
-/// [`vkUninitializePerformanceApiINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUninitializePerformanceApiINTEL.html)
+/// Command function pointer [`vkUninitializePerformanceApiINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUninitializePerformanceApiINTEL.html)
 ///
 pub type FnUninitializePerformanceApiINTEL = unsafe extern "C" fn(DeviceHandle);
 impl Device {
-    /// [`vkUninitializePerformanceApiINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUninitializePerformanceApiINTEL.html)
+    /// Command [`vkUninitializePerformanceApiINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUninitializePerformanceApiINTEL.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23018,12 +23018,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetPerformanceMarkerINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceMarkerINTEL.html)
+/// Command function pointer [`vkCmdSetPerformanceMarkerINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceMarkerINTEL.html)
 ///
 pub type FnCmdSetPerformanceMarkerINTEL =
     unsafe extern "C" fn(CommandBufferHandle, *const PerformanceMarkerInfoINTEL) -> ResultCode;
 impl CommandBuffer {
-    /// [`vkCmdSetPerformanceMarkerINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceMarkerINTEL.html)
+    /// Command [`vkCmdSetPerformanceMarkerINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceMarkerINTEL.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23066,14 +23066,14 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetPerformanceStreamMarkerINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceStreamMarkerINTEL.html)
+/// Command function pointer [`vkCmdSetPerformanceStreamMarkerINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceStreamMarkerINTEL.html)
 ///
 pub type FnCmdSetPerformanceStreamMarkerINTEL = unsafe extern "C" fn(
     CommandBufferHandle,
     *const PerformanceStreamMarkerInfoINTEL,
 ) -> ResultCode;
 impl CommandBuffer {
-    /// [`vkCmdSetPerformanceStreamMarkerINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceStreamMarkerINTEL.html)
+    /// Command [`vkCmdSetPerformanceStreamMarkerINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceStreamMarkerINTEL.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23116,12 +23116,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetPerformanceOverrideINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceOverrideINTEL.html)
+/// Command function pointer [`vkCmdSetPerformanceOverrideINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceOverrideINTEL.html)
 ///
 pub type FnCmdSetPerformanceOverrideINTEL =
     unsafe extern "C" fn(CommandBufferHandle, *const PerformanceOverrideInfoINTEL) -> ResultCode;
 impl CommandBuffer {
-    /// [`vkCmdSetPerformanceOverrideINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceOverrideINTEL.html)
+    /// Command [`vkCmdSetPerformanceOverrideINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceOverrideINTEL.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23163,7 +23163,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkAcquirePerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquirePerformanceConfigurationINTEL.html)
+/// Command function pointer [`vkAcquirePerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquirePerformanceConfigurationINTEL.html)
 ///
 pub type FnAcquirePerformanceConfigurationINTEL = unsafe extern "C" fn(
     DeviceHandle,
@@ -23171,7 +23171,7 @@ pub type FnAcquirePerformanceConfigurationINTEL = unsafe extern "C" fn(
     *mut PerformanceConfigurationINTEL,
 ) -> ResultCode;
 impl Device {
-    /// [`vkAcquirePerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquirePerformanceConfigurationINTEL.html)
+    /// Command [`vkAcquirePerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquirePerformanceConfigurationINTEL.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23204,12 +23204,12 @@ impl Device {
     }
 }
 
-/// [`vkReleasePerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleasePerformanceConfigurationINTEL.html)
+/// Command function pointer [`vkReleasePerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleasePerformanceConfigurationINTEL.html)
 ///
 pub type FnReleasePerformanceConfigurationINTEL =
     unsafe extern "C" fn(DeviceHandle, PerformanceConfigurationINTEL) -> ResultCode;
 impl Device {
-    /// [`vkReleasePerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleasePerformanceConfigurationINTEL.html)
+    /// Command [`vkReleasePerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleasePerformanceConfigurationINTEL.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23241,12 +23241,12 @@ impl Device {
     }
 }
 
-/// [`vkQueueSetPerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSetPerformanceConfigurationINTEL.html)
+/// Command function pointer [`vkQueueSetPerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSetPerformanceConfigurationINTEL.html)
 ///
 pub type FnQueueSetPerformanceConfigurationINTEL =
     unsafe extern "C" fn(QueueHandle, PerformanceConfigurationINTEL) -> ResultCode;
 impl Queue {
-    /// [`vkQueueSetPerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSetPerformanceConfigurationINTEL.html)
+    /// Command [`vkQueueSetPerformanceConfigurationINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSetPerformanceConfigurationINTEL.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23278,7 +23278,7 @@ impl Queue {
     }
 }
 
-/// [`vkGetPerformanceParameterINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPerformanceParameterINTEL.html)
+/// Command function pointer [`vkGetPerformanceParameterINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPerformanceParameterINTEL.html)
 ///
 pub type FnGetPerformanceParameterINTEL = unsafe extern "C" fn(
     DeviceHandle,
@@ -23286,7 +23286,7 @@ pub type FnGetPerformanceParameterINTEL = unsafe extern "C" fn(
     *mut PerformanceValueINTEL,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetPerformanceParameterINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPerformanceParameterINTEL.html)
+    /// Command [`vkGetPerformanceParameterINTEL`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPerformanceParameterINTEL.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23317,11 +23317,11 @@ impl Device {
     }
 }
 
-/// [`vkSetLocalDimmingAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLocalDimmingAMD.html)
+/// Command function pointer [`vkSetLocalDimmingAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLocalDimmingAMD.html)
 ///
 pub type FnSetLocalDimmingAMD = unsafe extern "C" fn(DeviceHandle, SwapchainKHR, Bool32);
 impl Device {
-    /// [`vkSetLocalDimmingAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLocalDimmingAMD.html)
+    /// Command [`vkSetLocalDimmingAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLocalDimmingAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23346,7 +23346,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateImagePipeSurfaceFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateImagePipeSurfaceFUCHSIA.html)
+/// Command function pointer [`vkCreateImagePipeSurfaceFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateImagePipeSurfaceFUCHSIA.html)
 ///
 pub type FnCreateImagePipeSurfaceFUCHSIA = unsafe extern "C" fn(
     InstanceHandle,
@@ -23355,7 +23355,7 @@ pub type FnCreateImagePipeSurfaceFUCHSIA = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateImagePipeSurfaceFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateImagePipeSurfaceFUCHSIA.html)
+    /// Command [`vkCreateImagePipeSurfaceFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateImagePipeSurfaceFUCHSIA.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23395,7 +23395,7 @@ impl Instance {
     }
 }
 
-/// [`vkCreateMetalSurfaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateMetalSurfaceEXT.html)
+/// Command function pointer [`vkCreateMetalSurfaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateMetalSurfaceEXT.html)
 ///
 pub type FnCreateMetalSurfaceEXT = unsafe extern "C" fn(
     InstanceHandle,
@@ -23404,7 +23404,7 @@ pub type FnCreateMetalSurfaceEXT = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateMetalSurfaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateMetalSurfaceEXT.html)
+    /// Command [`vkCreateMetalSurfaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateMetalSurfaceEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23445,12 +23445,12 @@ impl Instance {
     }
 }
 
-/// [`vkGetBufferDeviceAddressEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferDeviceAddressEXT.html)
+/// Command function pointer [`vkGetBufferDeviceAddressEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferDeviceAddressEXT.html)
 ///
 pub type FnGetBufferDeviceAddressEXT =
     unsafe extern "C" fn(DeviceHandle, *const BufferDeviceAddressInfo) -> DeviceAddress;
 impl Device {
-    /// [`vkGetBufferDeviceAddressEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferDeviceAddressEXT.html)
+    /// Command [`vkGetBufferDeviceAddressEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferDeviceAddressEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23475,7 +23475,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceToolPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceToolPropertiesEXT.html)
+/// Command function pointer [`vkGetPhysicalDeviceToolPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceToolPropertiesEXT.html)
 ///
 pub type FnGetPhysicalDeviceToolPropertiesEXT = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -23483,7 +23483,7 @@ pub type FnGetPhysicalDeviceToolPropertiesEXT = unsafe extern "C" fn(
     *mut PhysicalDeviceToolProperties,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceToolPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceToolPropertiesEXT.html)
+    /// Command [`vkGetPhysicalDeviceToolPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceToolPropertiesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23525,7 +23525,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceCooperativeMatrixPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixPropertiesNV.html)
+/// Command function pointer [`vkGetPhysicalDeviceCooperativeMatrixPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixPropertiesNV.html)
 ///
 pub type FnGetPhysicalDeviceCooperativeMatrixPropertiesNV = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -23533,7 +23533,7 @@ pub type FnGetPhysicalDeviceCooperativeMatrixPropertiesNV = unsafe extern "C" fn
     *mut CooperativeMatrixPropertiesNV,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceCooperativeMatrixPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixPropertiesNV.html)
+    /// Command [`vkGetPhysicalDeviceCooperativeMatrixPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixPropertiesNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23577,7 +23577,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceSupportedFramebufferMixedSamplesCombinationsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSupportedFramebufferMixedSamplesCombinationsNV.html)
+/// Command function pointer [`vkGetPhysicalDeviceSupportedFramebufferMixedSamplesCombinationsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSupportedFramebufferMixedSamplesCombinationsNV.html)
 ///
 pub type FnGetPhysicalDeviceSupportedFramebufferMixedSamplesCombinationsNV =
     unsafe extern "C" fn(
@@ -23586,7 +23586,7 @@ pub type FnGetPhysicalDeviceSupportedFramebufferMixedSamplesCombinationsNV =
         *mut FramebufferMixedSamplesCombinationNV,
     ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceSupportedFramebufferMixedSamplesCombinationsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSupportedFramebufferMixedSamplesCombinationsNV.html)
+    /// Command [`vkGetPhysicalDeviceSupportedFramebufferMixedSamplesCombinationsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSupportedFramebufferMixedSamplesCombinationsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23632,7 +23632,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceSurfacePresentModes2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfacePresentModes2EXT.html)
+/// Command function pointer [`vkGetPhysicalDeviceSurfacePresentModes2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfacePresentModes2EXT.html)
 ///
 pub type FnGetPhysicalDeviceSurfacePresentModes2EXT = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -23641,7 +23641,7 @@ pub type FnGetPhysicalDeviceSurfacePresentModes2EXT = unsafe extern "C" fn(
     *mut PresentModeKHR,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceSurfacePresentModes2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfacePresentModes2EXT.html)
+    /// Command [`vkGetPhysicalDeviceSurfacePresentModes2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceSurfacePresentModes2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23688,12 +23688,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkAcquireFullScreenExclusiveModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireFullScreenExclusiveModeEXT.html)
+/// Command function pointer [`vkAcquireFullScreenExclusiveModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireFullScreenExclusiveModeEXT.html)
 ///
 pub type FnAcquireFullScreenExclusiveModeEXT =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR) -> ResultCode;
 impl Device {
-    /// [`vkAcquireFullScreenExclusiveModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireFullScreenExclusiveModeEXT.html)
+    /// Command [`vkAcquireFullScreenExclusiveModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireFullScreenExclusiveModeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23725,12 +23725,12 @@ impl Device {
     }
 }
 
-/// [`vkReleaseFullScreenExclusiveModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseFullScreenExclusiveModeEXT.html)
+/// Command function pointer [`vkReleaseFullScreenExclusiveModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseFullScreenExclusiveModeEXT.html)
 ///
 pub type FnReleaseFullScreenExclusiveModeEXT =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR) -> ResultCode;
 impl Device {
-    /// [`vkReleaseFullScreenExclusiveModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseFullScreenExclusiveModeEXT.html)
+    /// Command [`vkReleaseFullScreenExclusiveModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseFullScreenExclusiveModeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23761,7 +23761,7 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceGroupSurfacePresentModes2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupSurfacePresentModes2EXT.html)
+/// Command function pointer [`vkGetDeviceGroupSurfacePresentModes2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupSurfacePresentModes2EXT.html)
 ///
 pub type FnGetDeviceGroupSurfacePresentModes2EXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -23769,7 +23769,7 @@ pub type FnGetDeviceGroupSurfacePresentModes2EXT = unsafe extern "C" fn(
     *mut DeviceGroupPresentModeFlagsKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetDeviceGroupSurfacePresentModes2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupSurfacePresentModes2EXT.html)
+    /// Command [`vkGetDeviceGroupSurfacePresentModes2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceGroupSurfacePresentModes2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23803,7 +23803,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateHeadlessSurfaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateHeadlessSurfaceEXT.html)
+/// Command function pointer [`vkCreateHeadlessSurfaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateHeadlessSurfaceEXT.html)
 ///
 pub type FnCreateHeadlessSurfaceEXT = unsafe extern "C" fn(
     InstanceHandle,
@@ -23812,7 +23812,7 @@ pub type FnCreateHeadlessSurfaceEXT = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateHeadlessSurfaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateHeadlessSurfaceEXT.html)
+    /// Command [`vkCreateHeadlessSurfaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateHeadlessSurfaceEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23852,11 +23852,11 @@ impl Instance {
     }
 }
 
-/// [`vkCmdSetLineStippleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleEXT.html)
+/// Command function pointer [`vkCmdSetLineStippleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleEXT.html)
 ///
 pub type FnCmdSetLineStippleEXT = unsafe extern "C" fn(CommandBufferHandle, u32, u16);
 impl CommandBuffer {
-    /// [`vkCmdSetLineStippleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleEXT.html)
+    /// Command [`vkCmdSetLineStippleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23892,11 +23892,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkResetQueryPoolEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetQueryPoolEXT.html)
+/// Command function pointer [`vkResetQueryPoolEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetQueryPoolEXT.html)
 ///
 pub type FnResetQueryPoolEXT = unsafe extern "C" fn(DeviceHandle, QueryPool, u32, u32);
 impl Device {
-    /// [`vkResetQueryPoolEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetQueryPoolEXT.html)
+    /// Command [`vkResetQueryPoolEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkResetQueryPoolEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23923,11 +23923,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetCullModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCullModeEXT.html)
+/// Command function pointer [`vkCmdSetCullModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCullModeEXT.html)
 ///
 pub type FnCmdSetCullModeEXT = unsafe extern "C" fn(CommandBufferHandle, CullModeFlags);
 impl CommandBuffer {
-    /// [`vkCmdSetCullModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCullModeEXT.html)
+    /// Command [`vkCmdSetCullModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCullModeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23960,11 +23960,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetFrontFaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFrontFaceEXT.html)
+/// Command function pointer [`vkCmdSetFrontFaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFrontFaceEXT.html)
 ///
 pub type FnCmdSetFrontFaceEXT = unsafe extern "C" fn(CommandBufferHandle, FrontFace);
 impl CommandBuffer {
-    /// [`vkCmdSetFrontFaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFrontFaceEXT.html)
+    /// Command [`vkCmdSetFrontFaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFrontFaceEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -23997,12 +23997,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetPrimitiveTopologyEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveTopologyEXT.html)
+/// Command function pointer [`vkCmdSetPrimitiveTopologyEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveTopologyEXT.html)
 ///
 pub type FnCmdSetPrimitiveTopologyEXT =
     unsafe extern "C" fn(CommandBufferHandle, PrimitiveTopology);
 impl CommandBuffer {
-    /// [`vkCmdSetPrimitiveTopologyEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveTopologyEXT.html)
+    /// Command [`vkCmdSetPrimitiveTopologyEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveTopologyEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24035,12 +24035,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetViewportWithCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWithCountEXT.html)
+/// Command function pointer [`vkCmdSetViewportWithCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWithCountEXT.html)
 ///
 pub type FnCmdSetViewportWithCountEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const Viewport);
 impl CommandBuffer {
-    /// [`vkCmdSetViewportWithCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWithCountEXT.html)
+    /// Command [`vkCmdSetViewportWithCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWithCountEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24077,12 +24077,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetScissorWithCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetScissorWithCountEXT.html)
+/// Command function pointer [`vkCmdSetScissorWithCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetScissorWithCountEXT.html)
 ///
 pub type FnCmdSetScissorWithCountEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const Rect2D);
 impl CommandBuffer {
-    /// [`vkCmdSetScissorWithCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetScissorWithCountEXT.html)
+    /// Command [`vkCmdSetScissorWithCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetScissorWithCountEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24119,7 +24119,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindVertexBuffers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers2EXT.html)
+/// Command function pointer [`vkCmdBindVertexBuffers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers2EXT.html)
 ///
 pub type FnCmdBindVertexBuffers2EXT = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -24131,7 +24131,7 @@ pub type FnCmdBindVertexBuffers2EXT = unsafe extern "C" fn(
     *const DeviceSize,
 );
 impl CommandBuffer {
-    /// [`vkCmdBindVertexBuffers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers2EXT.html)
+    /// Command [`vkCmdBindVertexBuffers2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindVertexBuffers2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24188,11 +24188,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthTestEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthTestEnableEXT.html)
+/// Command function pointer [`vkCmdSetDepthTestEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthTestEnableEXT.html)
 ///
 pub type FnCmdSetDepthTestEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthTestEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthTestEnableEXT.html)
+    /// Command [`vkCmdSetDepthTestEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthTestEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24225,11 +24225,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthWriteEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthWriteEnableEXT.html)
+/// Command function pointer [`vkCmdSetDepthWriteEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthWriteEnableEXT.html)
 ///
 pub type FnCmdSetDepthWriteEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthWriteEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthWriteEnableEXT.html)
+    /// Command [`vkCmdSetDepthWriteEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthWriteEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24262,11 +24262,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthCompareOpEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthCompareOpEXT.html)
+/// Command function pointer [`vkCmdSetDepthCompareOpEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthCompareOpEXT.html)
 ///
 pub type FnCmdSetDepthCompareOpEXT = unsafe extern "C" fn(CommandBufferHandle, CompareOp);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthCompareOpEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthCompareOpEXT.html)
+    /// Command [`vkCmdSetDepthCompareOpEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthCompareOpEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24299,11 +24299,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthBoundsTestEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBoundsTestEnableEXT.html)
+/// Command function pointer [`vkCmdSetDepthBoundsTestEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBoundsTestEnableEXT.html)
 ///
 pub type FnCmdSetDepthBoundsTestEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthBoundsTestEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBoundsTestEnableEXT.html)
+    /// Command [`vkCmdSetDepthBoundsTestEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBoundsTestEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24336,11 +24336,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetStencilTestEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilTestEnableEXT.html)
+/// Command function pointer [`vkCmdSetStencilTestEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilTestEnableEXT.html)
 ///
 pub type FnCmdSetStencilTestEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetStencilTestEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilTestEnableEXT.html)
+    /// Command [`vkCmdSetStencilTestEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilTestEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24373,7 +24373,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetStencilOpEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilOpEXT.html)
+/// Command function pointer [`vkCmdSetStencilOpEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilOpEXT.html)
 ///
 pub type FnCmdSetStencilOpEXT = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -24384,7 +24384,7 @@ pub type FnCmdSetStencilOpEXT = unsafe extern "C" fn(
     CompareOp,
 );
 impl CommandBuffer {
-    /// [`vkCmdSetStencilOpEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilOpEXT.html)
+    /// Command [`vkCmdSetStencilOpEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetStencilOpEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24433,12 +24433,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCopyMemoryToImageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToImageEXT.html)
+/// Command function pointer [`vkCopyMemoryToImageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToImageEXT.html)
 ///
 pub type FnCopyMemoryToImageEXT =
     unsafe extern "C" fn(DeviceHandle, *const CopyMemoryToImageInfo) -> ResultCode;
 impl Device {
-    /// [`vkCopyMemoryToImageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToImageEXT.html)
+    /// Command [`vkCopyMemoryToImageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToImageEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24471,12 +24471,12 @@ impl Device {
     }
 }
 
-/// [`vkCopyImageToMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToMemoryEXT.html)
+/// Command function pointer [`vkCopyImageToMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToMemoryEXT.html)
 ///
 pub type FnCopyImageToMemoryEXT =
     unsafe extern "C" fn(DeviceHandle, *const CopyImageToMemoryInfo) -> ResultCode;
 impl Device {
-    /// [`vkCopyImageToMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToMemoryEXT.html)
+    /// Command [`vkCopyImageToMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToMemoryEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24509,12 +24509,12 @@ impl Device {
     }
 }
 
-/// [`vkCopyImageToImageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToImageEXT.html)
+/// Command function pointer [`vkCopyImageToImageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToImageEXT.html)
 ///
 pub type FnCopyImageToImageEXT =
     unsafe extern "C" fn(DeviceHandle, *const CopyImageToImageInfo) -> ResultCode;
 impl Device {
-    /// [`vkCopyImageToImageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToImageEXT.html)
+    /// Command [`vkCopyImageToImageEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyImageToImageEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24547,12 +24547,12 @@ impl Device {
     }
 }
 
-/// [`vkTransitionImageLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTransitionImageLayoutEXT.html)
+/// Command function pointer [`vkTransitionImageLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTransitionImageLayoutEXT.html)
 ///
 pub type FnTransitionImageLayoutEXT =
     unsafe extern "C" fn(DeviceHandle, u32, *const HostImageLayoutTransitionInfo) -> ResultCode;
 impl Device {
-    /// [`vkTransitionImageLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTransitionImageLayoutEXT.html)
+    /// Command [`vkTransitionImageLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkTransitionImageLayoutEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24586,12 +24586,12 @@ impl Device {
     }
 }
 
-/// [`vkGetImageSubresourceLayout2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout2EXT.html)
+/// Command function pointer [`vkGetImageSubresourceLayout2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout2EXT.html)
 ///
 pub type FnGetImageSubresourceLayout2EXT =
     unsafe extern "C" fn(DeviceHandle, Image, *const ImageSubresource2, *mut SubresourceLayout2);
 impl Device {
-    /// [`vkGetImageSubresourceLayout2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout2EXT.html)
+    /// Command [`vkGetImageSubresourceLayout2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageSubresourceLayout2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24619,12 +24619,12 @@ impl Device {
     }
 }
 
-/// [`vkReleaseSwapchainImagesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseSwapchainImagesEXT.html)
+/// Command function pointer [`vkReleaseSwapchainImagesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseSwapchainImagesEXT.html)
 ///
 pub type FnReleaseSwapchainImagesEXT =
     unsafe extern "C" fn(DeviceHandle, *const ReleaseSwapchainImagesInfoKHR) -> ResultCode;
 impl Device {
-    /// [`vkReleaseSwapchainImagesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseSwapchainImagesEXT.html)
+    /// Command [`vkReleaseSwapchainImagesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkReleaseSwapchainImagesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24654,7 +24654,7 @@ impl Device {
     }
 }
 
-/// [`vkGetGeneratedCommandsMemoryRequirementsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGeneratedCommandsMemoryRequirementsNV.html)
+/// Command function pointer [`vkGetGeneratedCommandsMemoryRequirementsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGeneratedCommandsMemoryRequirementsNV.html)
 ///
 pub type FnGetGeneratedCommandsMemoryRequirementsNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -24662,7 +24662,7 @@ pub type FnGetGeneratedCommandsMemoryRequirementsNV = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetGeneratedCommandsMemoryRequirementsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGeneratedCommandsMemoryRequirementsNV.html)
+    /// Command [`vkGetGeneratedCommandsMemoryRequirementsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGeneratedCommandsMemoryRequirementsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24689,12 +24689,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdPreprocessGeneratedCommandsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPreprocessGeneratedCommandsNV.html)
+/// Command function pointer [`vkCmdPreprocessGeneratedCommandsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPreprocessGeneratedCommandsNV.html)
 ///
 pub type FnCmdPreprocessGeneratedCommandsNV =
     unsafe extern "C" fn(CommandBufferHandle, *const GeneratedCommandsInfoNV);
 impl CommandBuffer {
-    /// [`vkCmdPreprocessGeneratedCommandsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPreprocessGeneratedCommandsNV.html)
+    /// Command [`vkCmdPreprocessGeneratedCommandsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPreprocessGeneratedCommandsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24729,12 +24729,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdExecuteGeneratedCommandsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdExecuteGeneratedCommandsNV.html)
+/// Command function pointer [`vkCmdExecuteGeneratedCommandsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdExecuteGeneratedCommandsNV.html)
 ///
 pub type FnCmdExecuteGeneratedCommandsNV =
     unsafe extern "C" fn(CommandBufferHandle, Bool32, *const GeneratedCommandsInfoNV);
 impl CommandBuffer {
-    /// [`vkCmdExecuteGeneratedCommandsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdExecuteGeneratedCommandsNV.html)
+    /// Command [`vkCmdExecuteGeneratedCommandsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdExecuteGeneratedCommandsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24771,12 +24771,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindPipelineShaderGroupNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindPipelineShaderGroupNV.html)
+/// Command function pointer [`vkCmdBindPipelineShaderGroupNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindPipelineShaderGroupNV.html)
 ///
 pub type FnCmdBindPipelineShaderGroupNV =
     unsafe extern "C" fn(CommandBufferHandle, PipelineBindPoint, Pipeline, u32);
 impl CommandBuffer {
-    /// [`vkCmdBindPipelineShaderGroupNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindPipelineShaderGroupNV.html)
+    /// Command [`vkCmdBindPipelineShaderGroupNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindPipelineShaderGroupNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24813,7 +24813,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateIndirectCommandsLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIndirectCommandsLayoutNV.html)
+/// Command function pointer [`vkCreateIndirectCommandsLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIndirectCommandsLayoutNV.html)
 ///
 pub type FnCreateIndirectCommandsLayoutNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -24822,7 +24822,7 @@ pub type FnCreateIndirectCommandsLayoutNV = unsafe extern "C" fn(
     *mut IndirectCommandsLayoutNV,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateIndirectCommandsLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIndirectCommandsLayoutNV.html)
+    /// Command [`vkCreateIndirectCommandsLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIndirectCommandsLayoutNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24862,12 +24862,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyIndirectCommandsLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyIndirectCommandsLayoutNV.html)
+/// Command function pointer [`vkDestroyIndirectCommandsLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyIndirectCommandsLayoutNV.html)
 ///
 pub type FnDestroyIndirectCommandsLayoutNV =
     unsafe extern "C" fn(DeviceHandle, IndirectCommandsLayoutNV, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyIndirectCommandsLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyIndirectCommandsLayoutNV.html)
+    /// Command [`vkDestroyIndirectCommandsLayoutNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyIndirectCommandsLayoutNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24898,11 +24898,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetDepthBias2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBias2EXT.html)
+/// Command function pointer [`vkCmdSetDepthBias2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBias2EXT.html)
 ///
 pub type FnCmdSetDepthBias2EXT = unsafe extern "C" fn(CommandBufferHandle, *const DepthBiasInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthBias2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBias2EXT.html)
+    /// Command [`vkCmdSetDepthBias2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBias2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24933,12 +24933,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkAcquireDrmDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireDrmDisplayEXT.html)
+/// Command function pointer [`vkAcquireDrmDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireDrmDisplayEXT.html)
 ///
 pub type FnAcquireDrmDisplayEXT =
     unsafe extern "C" fn(PhysicalDeviceHandle, i32, DisplayKHR) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkAcquireDrmDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireDrmDisplayEXT.html)
+    /// Command [`vkAcquireDrmDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireDrmDisplayEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -24968,12 +24968,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetDrmDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDrmDisplayEXT.html)
+/// Command function pointer [`vkGetDrmDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDrmDisplayEXT.html)
 ///
 pub type FnGetDrmDisplayEXT =
     unsafe extern "C" fn(PhysicalDeviceHandle, i32, u32, *mut DisplayKHR) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetDrmDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDrmDisplayEXT.html)
+    /// Command [`vkGetDrmDisplayEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDrmDisplayEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25005,7 +25005,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreatePrivateDataSlotEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePrivateDataSlotEXT.html)
+/// Command function pointer [`vkCreatePrivateDataSlotEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePrivateDataSlotEXT.html)
 ///
 pub type FnCreatePrivateDataSlotEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -25014,7 +25014,7 @@ pub type FnCreatePrivateDataSlotEXT = unsafe extern "C" fn(
     *mut PrivateDataSlot,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreatePrivateDataSlotEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePrivateDataSlotEXT.html)
+    /// Command [`vkCreatePrivateDataSlotEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreatePrivateDataSlotEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25054,12 +25054,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyPrivateDataSlotEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPrivateDataSlotEXT.html)
+/// Command function pointer [`vkDestroyPrivateDataSlotEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPrivateDataSlotEXT.html)
 ///
 pub type FnDestroyPrivateDataSlotEXT =
     unsafe extern "C" fn(DeviceHandle, PrivateDataSlot, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyPrivateDataSlotEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPrivateDataSlotEXT.html)
+    /// Command [`vkDestroyPrivateDataSlotEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyPrivateDataSlotEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25091,12 +25091,12 @@ impl Device {
     }
 }
 
-/// [`vkSetPrivateDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetPrivateDataEXT.html)
+/// Command function pointer [`vkSetPrivateDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetPrivateDataEXT.html)
 ///
 pub type FnSetPrivateDataEXT =
     unsafe extern "C" fn(DeviceHandle, ObjectType, u64, PrivateDataSlot, u64) -> ResultCode;
 impl Device {
-    /// [`vkSetPrivateDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetPrivateDataEXT.html)
+    /// Command [`vkSetPrivateDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetPrivateDataEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25138,12 +25138,12 @@ impl Device {
     }
 }
 
-/// [`vkGetPrivateDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPrivateDataEXT.html)
+/// Command function pointer [`vkGetPrivateDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPrivateDataEXT.html)
 ///
 pub type FnGetPrivateDataEXT =
     unsafe extern "C" fn(DeviceHandle, ObjectType, u64, PrivateDataSlot, *mut u64);
 impl Device {
-    /// [`vkGetPrivateDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPrivateDataEXT.html)
+    /// Command [`vkGetPrivateDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPrivateDataEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25179,12 +25179,12 @@ impl Device {
     }
 }
 
-/// [`vkQueueSetPerfHintQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSetPerfHintQCOM.html)
+/// Command function pointer [`vkQueueSetPerfHintQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSetPerfHintQCOM.html)
 ///
 pub type FnQueueSetPerfHintQCOM =
     unsafe extern "C" fn(QueueHandle, *const PerfHintInfoQCOM) -> ResultCode;
 impl Queue {
-    /// [`vkQueueSetPerfHintQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSetPerfHintQCOM.html)
+    /// Command [`vkQueueSetPerfHintQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueSetPerfHintQCOM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25213,7 +25213,7 @@ impl Queue {
     }
 }
 
-/// [`vkCreateCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCudaModuleNV.html)
+/// Command function pointer [`vkCreateCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCudaModuleNV.html)
 ///
 pub type FnCreateCudaModuleNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -25222,7 +25222,7 @@ pub type FnCreateCudaModuleNV = unsafe extern "C" fn(
     *mut CudaModuleNV,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCudaModuleNV.html)
+    /// Command [`vkCreateCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCudaModuleNV.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -25264,12 +25264,12 @@ impl Device {
     }
 }
 
-/// [`vkGetCudaModuleCacheNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCudaModuleCacheNV.html)
+/// Command function pointer [`vkGetCudaModuleCacheNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCudaModuleCacheNV.html)
 ///
 pub type FnGetCudaModuleCacheNV =
     unsafe extern "C" fn(DeviceHandle, CudaModuleNV, *mut usize, *mut c_void) -> ResultCode;
 impl Device {
-    /// [`vkGetCudaModuleCacheNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCudaModuleCacheNV.html)
+    /// Command [`vkGetCudaModuleCacheNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCudaModuleCacheNV.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -25314,7 +25314,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCudaFunctionNV.html)
+/// Command function pointer [`vkCreateCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCudaFunctionNV.html)
 ///
 pub type FnCreateCudaFunctionNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -25323,7 +25323,7 @@ pub type FnCreateCudaFunctionNV = unsafe extern "C" fn(
     *mut CudaFunctionNV,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCudaFunctionNV.html)
+    /// Command [`vkCreateCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateCudaFunctionNV.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -25365,12 +25365,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCudaModuleNV.html)
+/// Command function pointer [`vkDestroyCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCudaModuleNV.html)
 ///
 pub type FnDestroyCudaModuleNV =
     unsafe extern "C" fn(DeviceHandle, CudaModuleNV, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCudaModuleNV.html)
+    /// Command [`vkDestroyCudaModuleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCudaModuleNV.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -25397,12 +25397,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCudaFunctionNV.html)
+/// Command function pointer [`vkDestroyCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCudaFunctionNV.html)
 ///
 pub type FnDestroyCudaFunctionNV =
     unsafe extern "C" fn(DeviceHandle, CudaFunctionNV, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCudaFunctionNV.html)
+    /// Command [`vkDestroyCudaFunctionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyCudaFunctionNV.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -25429,12 +25429,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdCudaLaunchKernelNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCudaLaunchKernelNV.html)
+/// Command function pointer [`vkCmdCudaLaunchKernelNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCudaLaunchKernelNV.html)
 ///
 pub type FnCmdCudaLaunchKernelNV =
     unsafe extern "C" fn(CommandBufferHandle, *const CudaLaunchInfoNV);
 impl CommandBuffer {
-    /// [`vkCmdCudaLaunchKernelNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCudaLaunchKernelNV.html)
+    /// Command [`vkCmdCudaLaunchKernelNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCudaLaunchKernelNV.html)
     ///
     /// > **WARNING**: This is a provisional (_beta_) item in the specification and may change in ways that break backwards compatibility. No semver guarantees are provided.
     ///
@@ -25468,12 +25468,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDispatchTileQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchTileQCOM.html)
+/// Command function pointer [`vkCmdDispatchTileQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchTileQCOM.html)
 ///
 pub type FnCmdDispatchTileQCOM =
     unsafe extern "C" fn(CommandBufferHandle, *const DispatchTileInfoQCOM);
 impl CommandBuffer {
-    /// [`vkCmdDispatchTileQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchTileQCOM.html)
+    /// Command [`vkCmdDispatchTileQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchTileQCOM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25504,12 +25504,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBeginPerTileExecutionQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginPerTileExecutionQCOM.html)
+/// Command function pointer [`vkCmdBeginPerTileExecutionQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginPerTileExecutionQCOM.html)
 ///
 pub type FnCmdBeginPerTileExecutionQCOM =
     unsafe extern "C" fn(CommandBufferHandle, *const PerTileBeginInfoQCOM);
 impl CommandBuffer {
-    /// [`vkCmdBeginPerTileExecutionQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginPerTileExecutionQCOM.html)
+    /// Command [`vkCmdBeginPerTileExecutionQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginPerTileExecutionQCOM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25544,12 +25544,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndPerTileExecutionQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndPerTileExecutionQCOM.html)
+/// Command function pointer [`vkCmdEndPerTileExecutionQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndPerTileExecutionQCOM.html)
 ///
 pub type FnCmdEndPerTileExecutionQCOM =
     unsafe extern "C" fn(CommandBufferHandle, *const PerTileEndInfoQCOM);
 impl CommandBuffer {
-    /// [`vkCmdEndPerTileExecutionQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndPerTileExecutionQCOM.html)
+    /// Command [`vkCmdEndPerTileExecutionQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndPerTileExecutionQCOM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25584,11 +25584,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkSetLatencySleepModeLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencySleepModeLegacyNV.html)
+/// Command function pointer [`vkSetLatencySleepModeLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencySleepModeLegacyNV.html)
 ///
 pub type FnSetLatencySleepModeLegacyNV = unsafe extern "C" fn(DeviceHandle, Bool32, Bool32, u32);
 impl Device {
-    /// [`vkSetLatencySleepModeLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencySleepModeLegacyNV.html)
+    /// Command [`vkSetLatencySleepModeLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencySleepModeLegacyNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25622,11 +25622,11 @@ impl Device {
     }
 }
 
-/// [`vkLatencySleepLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkLatencySleepLegacyNV.html)
+/// Command function pointer [`vkLatencySleepLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkLatencySleepLegacyNV.html)
 ///
 pub type FnLatencySleepLegacyNV = unsafe extern "C" fn(DeviceHandle, Semaphore, u64);
 impl Device {
-    /// [`vkLatencySleepLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkLatencySleepLegacyNV.html)
+    /// Command [`vkLatencySleepLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkLatencySleepLegacyNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25648,11 +25648,11 @@ impl Device {
     }
 }
 
-/// [`vkSetLatencyMarkerLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencyMarkerLegacyNV.html)
+/// Command function pointer [`vkSetLatencyMarkerLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencyMarkerLegacyNV.html)
 ///
 pub type FnSetLatencyMarkerLegacyNV = unsafe extern "C" fn(DeviceHandle, u64, u32);
 impl Device {
-    /// [`vkSetLatencyMarkerLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencyMarkerLegacyNV.html)
+    /// Command [`vkSetLatencyMarkerLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencyMarkerLegacyNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25674,11 +25674,11 @@ impl Device {
     }
 }
 
-/// [`vkGetLatencyTimingsLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetLatencyTimingsLegacyNV.html)
+/// Command function pointer [`vkGetLatencyTimingsLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetLatencyTimingsLegacyNV.html)
 ///
 pub type FnGetLatencyTimingsLegacyNV = unsafe extern "C" fn(DeviceHandle, *mut c_void);
 impl Device {
-    /// [`vkGetLatencyTimingsLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetLatencyTimingsLegacyNV.html)
+    /// Command [`vkGetLatencyTimingsLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetLatencyTimingsLegacyNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25700,11 +25700,11 @@ impl Device {
     }
 }
 
-/// [`vkQueueNotifyOutOfBandLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueNotifyOutOfBandLegacyNV.html)
+/// Command function pointer [`vkQueueNotifyOutOfBandLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueNotifyOutOfBandLegacyNV.html)
 ///
 pub type FnQueueNotifyOutOfBandLegacyNV = unsafe extern "C" fn(QueueHandle, u32);
 impl Queue {
-    /// [`vkQueueNotifyOutOfBandLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueNotifyOutOfBandLegacyNV.html)
+    /// Command [`vkQueueNotifyOutOfBandLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueNotifyOutOfBandLegacyNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25726,11 +25726,11 @@ impl Queue {
     }
 }
 
-/// [`vkGetSleepStatusLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSleepStatusLegacyNV.html)
+/// Command function pointer [`vkGetSleepStatusLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSleepStatusLegacyNV.html)
 ///
 pub type FnGetSleepStatusLegacyNV = unsafe extern "C" fn(DeviceHandle, *mut Bool32);
 impl Device {
-    /// [`vkGetSleepStatusLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSleepStatusLegacyNV.html)
+    /// Command [`vkGetSleepStatusLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSleepStatusLegacyNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25752,11 +25752,11 @@ impl Device {
     }
 }
 
-/// [`vkShutdownLatencyDeviceLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkShutdownLatencyDeviceLegacyNV.html)
+/// Command function pointer [`vkShutdownLatencyDeviceLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkShutdownLatencyDeviceLegacyNV.html)
 ///
 pub type FnShutdownLatencyDeviceLegacyNV = unsafe extern "C" fn(DeviceHandle);
 impl Device {
-    /// [`vkShutdownLatencyDeviceLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkShutdownLatencyDeviceLegacyNV.html)
+    /// Command [`vkShutdownLatencyDeviceLegacyNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkShutdownLatencyDeviceLegacyNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25778,12 +25778,12 @@ impl Device {
     }
 }
 
-/// [`vkExportMetalObjectsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkExportMetalObjectsEXT.html)
+/// Command function pointer [`vkExportMetalObjectsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkExportMetalObjectsEXT.html)
 ///
 pub type FnExportMetalObjectsEXT =
     unsafe extern "C" fn(DeviceHandle, *mut ExportMetalObjectsInfoEXT);
 impl Device {
-    /// [`vkExportMetalObjectsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkExportMetalObjectsEXT.html)
+    /// Command [`vkExportMetalObjectsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkExportMetalObjectsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25807,12 +25807,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDescriptorSetLayoutSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutSizeEXT.html)
+/// Command function pointer [`vkGetDescriptorSetLayoutSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutSizeEXT.html)
 ///
 pub type FnGetDescriptorSetLayoutSizeEXT =
     unsafe extern "C" fn(DeviceHandle, DescriptorSetLayout, *mut DeviceSize);
 impl Device {
-    /// [`vkGetDescriptorSetLayoutSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutSizeEXT.html)
+    /// Command [`vkGetDescriptorSetLayoutSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutSizeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25842,12 +25842,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDescriptorSetLayoutBindingOffsetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutBindingOffsetEXT.html)
+/// Command function pointer [`vkGetDescriptorSetLayoutBindingOffsetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutBindingOffsetEXT.html)
 ///
 pub type FnGetDescriptorSetLayoutBindingOffsetEXT =
     unsafe extern "C" fn(DeviceHandle, DescriptorSetLayout, u32, *mut DeviceSize);
 impl Device {
-    /// [`vkGetDescriptorSetLayoutBindingOffsetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutBindingOffsetEXT.html)
+    /// Command [`vkGetDescriptorSetLayoutBindingOffsetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutBindingOffsetEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25880,12 +25880,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDescriptorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorEXT.html)
+/// Command function pointer [`vkGetDescriptorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorEXT.html)
 ///
 pub type FnGetDescriptorEXT =
     unsafe extern "C" fn(DeviceHandle, *const DescriptorGetInfoEXT, usize, *mut c_void);
 impl Device {
-    /// [`vkGetDescriptorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorEXT.html)
+    /// Command [`vkGetDescriptorEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25916,12 +25916,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBindDescriptorBuffersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorBuffersEXT.html)
+/// Command function pointer [`vkCmdBindDescriptorBuffersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorBuffersEXT.html)
 ///
 pub type FnCmdBindDescriptorBuffersEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const DescriptorBufferBindingInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdBindDescriptorBuffersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorBuffersEXT.html)
+    /// Command [`vkCmdBindDescriptorBuffersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorBuffersEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -25963,7 +25963,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDescriptorBufferOffsetsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDescriptorBufferOffsetsEXT.html)
+/// Command function pointer [`vkCmdSetDescriptorBufferOffsetsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDescriptorBufferOffsetsEXT.html)
 ///
 pub type FnCmdSetDescriptorBufferOffsetsEXT = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -25975,7 +25975,7 @@ pub type FnCmdSetDescriptorBufferOffsetsEXT = unsafe extern "C" fn(
     *const DeviceSize,
 );
 impl CommandBuffer {
-    /// [`vkCmdSetDescriptorBufferOffsetsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDescriptorBufferOffsetsEXT.html)
+    /// Command [`vkCmdSetDescriptorBufferOffsetsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDescriptorBufferOffsetsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26031,12 +26031,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindDescriptorBufferEmbeddedSamplersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorBufferEmbeddedSamplersEXT.html)
+/// Command function pointer [`vkCmdBindDescriptorBufferEmbeddedSamplersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorBufferEmbeddedSamplersEXT.html)
 ///
 pub type FnCmdBindDescriptorBufferEmbeddedSamplersEXT =
     unsafe extern "C" fn(CommandBufferHandle, PipelineBindPoint, PipelineLayout, u32);
 impl CommandBuffer {
-    /// [`vkCmdBindDescriptorBufferEmbeddedSamplersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorBufferEmbeddedSamplersEXT.html)
+    /// Command [`vkCmdBindDescriptorBufferEmbeddedSamplersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindDescriptorBufferEmbeddedSamplersEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26080,7 +26080,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetBufferOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferOpaqueCaptureDescriptorDataEXT.html)
+/// Command function pointer [`vkGetBufferOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferOpaqueCaptureDescriptorDataEXT.html)
 ///
 pub type FnGetBufferOpaqueCaptureDescriptorDataEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -26088,7 +26088,7 @@ pub type FnGetBufferOpaqueCaptureDescriptorDataEXT = unsafe extern "C" fn(
     *mut c_void,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetBufferOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferOpaqueCaptureDescriptorDataEXT.html)
+    /// Command [`vkGetBufferOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferOpaqueCaptureDescriptorDataEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26126,7 +26126,7 @@ impl Device {
     }
 }
 
-/// [`vkGetImageOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageOpaqueCaptureDescriptorDataEXT.html)
+/// Command function pointer [`vkGetImageOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageOpaqueCaptureDescriptorDataEXT.html)
 ///
 pub type FnGetImageOpaqueCaptureDescriptorDataEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -26134,7 +26134,7 @@ pub type FnGetImageOpaqueCaptureDescriptorDataEXT = unsafe extern "C" fn(
     *mut c_void,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetImageOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageOpaqueCaptureDescriptorDataEXT.html)
+    /// Command [`vkGetImageOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageOpaqueCaptureDescriptorDataEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26172,7 +26172,7 @@ impl Device {
     }
 }
 
-/// [`vkGetImageViewOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewOpaqueCaptureDescriptorDataEXT.html)
+/// Command function pointer [`vkGetImageViewOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewOpaqueCaptureDescriptorDataEXT.html)
 ///
 pub type FnGetImageViewOpaqueCaptureDescriptorDataEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -26180,7 +26180,7 @@ pub type FnGetImageViewOpaqueCaptureDescriptorDataEXT = unsafe extern "C" fn(
     *mut c_void,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetImageViewOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewOpaqueCaptureDescriptorDataEXT.html)
+    /// Command [`vkGetImageViewOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewOpaqueCaptureDescriptorDataEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26218,7 +26218,7 @@ impl Device {
     }
 }
 
-/// [`vkGetSamplerOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSamplerOpaqueCaptureDescriptorDataEXT.html)
+/// Command function pointer [`vkGetSamplerOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSamplerOpaqueCaptureDescriptorDataEXT.html)
 ///
 pub type FnGetSamplerOpaqueCaptureDescriptorDataEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -26226,7 +26226,7 @@ pub type FnGetSamplerOpaqueCaptureDescriptorDataEXT = unsafe extern "C" fn(
     *mut c_void,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetSamplerOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSamplerOpaqueCaptureDescriptorDataEXT.html)
+    /// Command [`vkGetSamplerOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSamplerOpaqueCaptureDescriptorDataEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26264,7 +26264,7 @@ impl Device {
     }
 }
 
-/// [`vkGetAccelerationStructureOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureOpaqueCaptureDescriptorDataEXT.html)
+/// Command function pointer [`vkGetAccelerationStructureOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureOpaqueCaptureDescriptorDataEXT.html)
 ///
 pub type FnGetAccelerationStructureOpaqueCaptureDescriptorDataEXT =
     unsafe extern "C" fn(
@@ -26273,7 +26273,7 @@ pub type FnGetAccelerationStructureOpaqueCaptureDescriptorDataEXT =
         *mut c_void,
     ) -> ResultCode;
 impl Device {
-    /// [`vkGetAccelerationStructureOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureOpaqueCaptureDescriptorDataEXT.html)
+    /// Command [`vkGetAccelerationStructureOpaqueCaptureDescriptorDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureOpaqueCaptureDescriptorDataEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26312,7 +26312,7 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetFragmentShadingRateEnumNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFragmentShadingRateEnumNV.html)
+/// Command function pointer [`vkCmdSetFragmentShadingRateEnumNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFragmentShadingRateEnumNV.html)
 ///
 pub type FnCmdSetFragmentShadingRateEnumNV = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -26320,7 +26320,7 @@ pub type FnCmdSetFragmentShadingRateEnumNV = unsafe extern "C" fn(
     *const [FragmentShadingRateCombinerOpKHR; 2 as usize],
 );
 impl CommandBuffer {
-    /// [`vkCmdSetFragmentShadingRateEnumNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFragmentShadingRateEnumNV.html)
+    /// Command [`vkCmdSetFragmentShadingRateEnumNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFragmentShadingRateEnumNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26355,7 +26355,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetDeviceFaultInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceFaultInfoEXT.html)
+/// Command function pointer [`vkGetDeviceFaultInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceFaultInfoEXT.html)
 ///
 pub type FnGetDeviceFaultInfoEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -26363,7 +26363,7 @@ pub type FnGetDeviceFaultInfoEXT = unsafe extern "C" fn(
     *mut DeviceFaultInfoEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetDeviceFaultInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceFaultInfoEXT.html)
+    /// Command [`vkGetDeviceFaultInfoEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceFaultInfoEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26405,12 +26405,12 @@ impl Device {
     }
 }
 
-/// [`vkAcquireWinrtDisplayNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireWinrtDisplayNV.html)
+/// Command function pointer [`vkAcquireWinrtDisplayNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireWinrtDisplayNV.html)
 ///
 pub type FnAcquireWinrtDisplayNV =
     unsafe extern "C" fn(PhysicalDeviceHandle, DisplayKHR) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkAcquireWinrtDisplayNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireWinrtDisplayNV.html)
+    /// Command [`vkAcquireWinrtDisplayNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAcquireWinrtDisplayNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26438,12 +26438,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetWinrtDisplayNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetWinrtDisplayNV.html)
+/// Command function pointer [`vkGetWinrtDisplayNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetWinrtDisplayNV.html)
 ///
 pub type FnGetWinrtDisplayNV =
     unsafe extern "C" fn(PhysicalDeviceHandle, u32, *mut DisplayKHR) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetWinrtDisplayNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetWinrtDisplayNV.html)
+    /// Command [`vkGetWinrtDisplayNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetWinrtDisplayNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26475,7 +26475,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreateDirectFBSurfaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDirectFBSurfaceEXT.html)
+/// Command function pointer [`vkCreateDirectFBSurfaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDirectFBSurfaceEXT.html)
 ///
 pub type FnCreateDirectFBSurfaceEXT = unsafe extern "C" fn(
     InstanceHandle,
@@ -26484,7 +26484,7 @@ pub type FnCreateDirectFBSurfaceEXT = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateDirectFBSurfaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDirectFBSurfaceEXT.html)
+    /// Command [`vkCreateDirectFBSurfaceEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDirectFBSurfaceEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26524,12 +26524,12 @@ impl Instance {
     }
 }
 
-/// [`vkGetPhysicalDeviceDirectFBPresentationSupportEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDirectFBPresentationSupportEXT.html)
+/// Command function pointer [`vkGetPhysicalDeviceDirectFBPresentationSupportEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDirectFBPresentationSupportEXT.html)
 ///
 pub type FnGetPhysicalDeviceDirectFBPresentationSupportEXT =
     unsafe extern "C" fn(PhysicalDeviceHandle, u32, *mut IDirectFB) -> Bool32;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceDirectFBPresentationSupportEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDirectFBPresentationSupportEXT.html)
+    /// Command [`vkGetPhysicalDeviceDirectFBPresentationSupportEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceDirectFBPresentationSupportEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26556,7 +26556,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCmdSetVertexInputEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetVertexInputEXT.html)
+/// Command function pointer [`vkCmdSetVertexInputEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetVertexInputEXT.html)
 ///
 pub type FnCmdSetVertexInputEXT = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -26566,7 +26566,7 @@ pub type FnCmdSetVertexInputEXT = unsafe extern "C" fn(
     *const VertexInputAttributeDescription2EXT,
 );
 impl CommandBuffer {
-    /// [`vkCmdSetVertexInputEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetVertexInputEXT.html)
+    /// Command [`vkCmdSetVertexInputEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetVertexInputEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26612,7 +26612,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetMemoryZirconHandleFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryZirconHandleFUCHSIA.html)
+/// Command function pointer [`vkGetMemoryZirconHandleFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryZirconHandleFUCHSIA.html)
 ///
 pub type FnGetMemoryZirconHandleFUCHSIA = unsafe extern "C" fn(
     DeviceHandle,
@@ -26620,7 +26620,7 @@ pub type FnGetMemoryZirconHandleFUCHSIA = unsafe extern "C" fn(
     *mut zx_handle_t,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryZirconHandleFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryZirconHandleFUCHSIA.html)
+    /// Command [`vkGetMemoryZirconHandleFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryZirconHandleFUCHSIA.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26651,7 +26651,7 @@ impl Device {
     }
 }
 
-/// [`vkGetMemoryZirconHandlePropertiesFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryZirconHandlePropertiesFUCHSIA.html)
+/// Command function pointer [`vkGetMemoryZirconHandlePropertiesFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryZirconHandlePropertiesFUCHSIA.html)
 ///
 pub type FnGetMemoryZirconHandlePropertiesFUCHSIA = unsafe extern "C" fn(
     DeviceHandle,
@@ -26660,7 +26660,7 @@ pub type FnGetMemoryZirconHandlePropertiesFUCHSIA = unsafe extern "C" fn(
     *mut MemoryZirconHandlePropertiesFUCHSIA,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryZirconHandlePropertiesFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryZirconHandlePropertiesFUCHSIA.html)
+    /// Command [`vkGetMemoryZirconHandlePropertiesFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryZirconHandlePropertiesFUCHSIA.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26701,12 +26701,12 @@ impl Device {
     }
 }
 
-/// [`vkImportSemaphoreZirconHandleFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportSemaphoreZirconHandleFUCHSIA.html)
+/// Command function pointer [`vkImportSemaphoreZirconHandleFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportSemaphoreZirconHandleFUCHSIA.html)
 ///
 pub type FnImportSemaphoreZirconHandleFUCHSIA =
     unsafe extern "C" fn(DeviceHandle, *const ImportSemaphoreZirconHandleInfoFUCHSIA) -> ResultCode;
 impl Device {
-    /// [`vkImportSemaphoreZirconHandleFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportSemaphoreZirconHandleFUCHSIA.html)
+    /// Command [`vkImportSemaphoreZirconHandleFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkImportSemaphoreZirconHandleFUCHSIA.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26736,7 +26736,7 @@ impl Device {
     }
 }
 
-/// [`vkGetSemaphoreZirconHandleFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreZirconHandleFUCHSIA.html)
+/// Command function pointer [`vkGetSemaphoreZirconHandleFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreZirconHandleFUCHSIA.html)
 ///
 pub type FnGetSemaphoreZirconHandleFUCHSIA = unsafe extern "C" fn(
     DeviceHandle,
@@ -26744,7 +26744,7 @@ pub type FnGetSemaphoreZirconHandleFUCHSIA = unsafe extern "C" fn(
     *mut zx_handle_t,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetSemaphoreZirconHandleFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreZirconHandleFUCHSIA.html)
+    /// Command [`vkGetSemaphoreZirconHandleFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSemaphoreZirconHandleFUCHSIA.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26775,7 +26775,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateBufferCollectionFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateBufferCollectionFUCHSIA.html)
+/// Command function pointer [`vkCreateBufferCollectionFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateBufferCollectionFUCHSIA.html)
 ///
 pub type FnCreateBufferCollectionFUCHSIA = unsafe extern "C" fn(
     DeviceHandle,
@@ -26784,7 +26784,7 @@ pub type FnCreateBufferCollectionFUCHSIA = unsafe extern "C" fn(
     *mut BufferCollectionFUCHSIA,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateBufferCollectionFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateBufferCollectionFUCHSIA.html)
+    /// Command [`vkCreateBufferCollectionFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateBufferCollectionFUCHSIA.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26825,7 +26825,7 @@ impl Device {
     }
 }
 
-/// [`vkSetBufferCollectionImageConstraintsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetBufferCollectionImageConstraintsFUCHSIA.html)
+/// Command function pointer [`vkSetBufferCollectionImageConstraintsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetBufferCollectionImageConstraintsFUCHSIA.html)
 ///
 pub type FnSetBufferCollectionImageConstraintsFUCHSIA = unsafe extern "C" fn(
     DeviceHandle,
@@ -26833,7 +26833,7 @@ pub type FnSetBufferCollectionImageConstraintsFUCHSIA = unsafe extern "C" fn(
     *const ImageConstraintsInfoFUCHSIA,
 ) -> ResultCode;
 impl Device {
-    /// [`vkSetBufferCollectionImageConstraintsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetBufferCollectionImageConstraintsFUCHSIA.html)
+    /// Command [`vkSetBufferCollectionImageConstraintsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetBufferCollectionImageConstraintsFUCHSIA.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26867,7 +26867,7 @@ impl Device {
     }
 }
 
-/// [`vkSetBufferCollectionBufferConstraintsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetBufferCollectionBufferConstraintsFUCHSIA.html)
+/// Command function pointer [`vkSetBufferCollectionBufferConstraintsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetBufferCollectionBufferConstraintsFUCHSIA.html)
 ///
 pub type FnSetBufferCollectionBufferConstraintsFUCHSIA = unsafe extern "C" fn(
     DeviceHandle,
@@ -26875,7 +26875,7 @@ pub type FnSetBufferCollectionBufferConstraintsFUCHSIA = unsafe extern "C" fn(
     *const BufferConstraintsInfoFUCHSIA,
 ) -> ResultCode;
 impl Device {
-    /// [`vkSetBufferCollectionBufferConstraintsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetBufferCollectionBufferConstraintsFUCHSIA.html)
+    /// Command [`vkSetBufferCollectionBufferConstraintsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetBufferCollectionBufferConstraintsFUCHSIA.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26909,12 +26909,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyBufferCollectionFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyBufferCollectionFUCHSIA.html)
+/// Command function pointer [`vkDestroyBufferCollectionFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyBufferCollectionFUCHSIA.html)
 ///
 pub type FnDestroyBufferCollectionFUCHSIA =
     unsafe extern "C" fn(DeviceHandle, BufferCollectionFUCHSIA, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyBufferCollectionFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyBufferCollectionFUCHSIA.html)
+    /// Command [`vkDestroyBufferCollectionFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyBufferCollectionFUCHSIA.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26939,7 +26939,7 @@ impl Device {
     }
 }
 
-/// [`vkGetBufferCollectionPropertiesFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferCollectionPropertiesFUCHSIA.html)
+/// Command function pointer [`vkGetBufferCollectionPropertiesFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferCollectionPropertiesFUCHSIA.html)
 ///
 pub type FnGetBufferCollectionPropertiesFUCHSIA = unsafe extern "C" fn(
     DeviceHandle,
@@ -26947,7 +26947,7 @@ pub type FnGetBufferCollectionPropertiesFUCHSIA = unsafe extern "C" fn(
     *mut BufferCollectionPropertiesFUCHSIA,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetBufferCollectionPropertiesFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferCollectionPropertiesFUCHSIA.html)
+    /// Command [`vkGetBufferCollectionPropertiesFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetBufferCollectionPropertiesFUCHSIA.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -26980,12 +26980,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceSubpassShadingMaxWorkgroupSizeHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceSubpassShadingMaxWorkgroupSizeHUAWEI.html)
+/// Command function pointer [`vkGetDeviceSubpassShadingMaxWorkgroupSizeHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceSubpassShadingMaxWorkgroupSizeHUAWEI.html)
 ///
 pub type FnGetDeviceSubpassShadingMaxWorkgroupSizeHUAWEI =
     unsafe extern "C" fn(DeviceHandle, RenderPass, *mut Extent2D) -> ResultCode;
 impl Device {
-    /// [`vkGetDeviceSubpassShadingMaxWorkgroupSizeHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceSubpassShadingMaxWorkgroupSizeHUAWEI.html)
+    /// Command [`vkGetDeviceSubpassShadingMaxWorkgroupSizeHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceSubpassShadingMaxWorkgroupSizeHUAWEI.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27019,11 +27019,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdSubpassShadingHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSubpassShadingHUAWEI.html)
+/// Command function pointer [`vkCmdSubpassShadingHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSubpassShadingHUAWEI.html)
 ///
 pub type FnCmdSubpassShadingHUAWEI = unsafe extern "C" fn(CommandBufferHandle);
 impl CommandBuffer {
-    /// [`vkCmdSubpassShadingHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSubpassShadingHUAWEI.html)
+    /// Command [`vkCmdSubpassShadingHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSubpassShadingHUAWEI.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27054,12 +27054,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBindInvocationMaskHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindInvocationMaskHUAWEI.html)
+/// Command function pointer [`vkCmdBindInvocationMaskHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindInvocationMaskHUAWEI.html)
 ///
 pub type FnCmdBindInvocationMaskHUAWEI =
     unsafe extern "C" fn(CommandBufferHandle, ImageView, ImageLayout);
 impl CommandBuffer {
-    /// [`vkCmdBindInvocationMaskHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindInvocationMaskHUAWEI.html)
+    /// Command [`vkCmdBindInvocationMaskHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindInvocationMaskHUAWEI.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27094,7 +27094,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetMemoryRemoteAddressNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryRemoteAddressNV.html)
+/// Command function pointer [`vkGetMemoryRemoteAddressNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryRemoteAddressNV.html)
 ///
 pub type FnGetMemoryRemoteAddressNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -27102,7 +27102,7 @@ pub type FnGetMemoryRemoteAddressNV = unsafe extern "C" fn(
     *mut RemoteAddressNV,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryRemoteAddressNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryRemoteAddressNV.html)
+    /// Command [`vkGetMemoryRemoteAddressNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryRemoteAddressNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27132,12 +27132,12 @@ impl Device {
     }
 }
 
-/// [`vkGetPipelinePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelinePropertiesEXT.html)
+/// Command function pointer [`vkGetPipelinePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelinePropertiesEXT.html)
 ///
 pub type FnGetPipelinePropertiesEXT =
     unsafe extern "C" fn(DeviceHandle, *const PipelineInfoKHR, *mut BaseOutStructure) -> ResultCode;
 impl Device {
-    /// [`vkGetPipelinePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelinePropertiesEXT.html)
+    /// Command [`vkGetPipelinePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelinePropertiesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27167,11 +27167,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetPatchControlPointsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPatchControlPointsEXT.html)
+/// Command function pointer [`vkCmdSetPatchControlPointsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPatchControlPointsEXT.html)
 ///
 pub type FnCmdSetPatchControlPointsEXT = unsafe extern "C" fn(CommandBufferHandle, u32);
 impl CommandBuffer {
-    /// [`vkCmdSetPatchControlPointsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPatchControlPointsEXT.html)
+    /// Command [`vkCmdSetPatchControlPointsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPatchControlPointsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27204,11 +27204,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetRasterizerDiscardEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizerDiscardEnableEXT.html)
+/// Command function pointer [`vkCmdSetRasterizerDiscardEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizerDiscardEnableEXT.html)
 ///
 pub type FnCmdSetRasterizerDiscardEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetRasterizerDiscardEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizerDiscardEnableEXT.html)
+    /// Command [`vkCmdSetRasterizerDiscardEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizerDiscardEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27241,11 +27241,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthBiasEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBiasEnableEXT.html)
+/// Command function pointer [`vkCmdSetDepthBiasEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBiasEnableEXT.html)
 ///
 pub type FnCmdSetDepthBiasEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthBiasEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBiasEnableEXT.html)
+    /// Command [`vkCmdSetDepthBiasEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthBiasEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27278,11 +27278,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetLogicOpEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLogicOpEXT.html)
+/// Command function pointer [`vkCmdSetLogicOpEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLogicOpEXT.html)
 ///
 pub type FnCmdSetLogicOpEXT = unsafe extern "C" fn(CommandBufferHandle, LogicOp);
 impl CommandBuffer {
-    /// [`vkCmdSetLogicOpEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLogicOpEXT.html)
+    /// Command [`vkCmdSetLogicOpEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLogicOpEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27315,11 +27315,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetPrimitiveRestartEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveRestartEnableEXT.html)
+/// Command function pointer [`vkCmdSetPrimitiveRestartEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveRestartEnableEXT.html)
 ///
 pub type FnCmdSetPrimitiveRestartEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetPrimitiveRestartEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveRestartEnableEXT.html)
+    /// Command [`vkCmdSetPrimitiveRestartEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveRestartEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27352,7 +27352,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateScreenSurfaceQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateScreenSurfaceQNX.html)
+/// Command function pointer [`vkCreateScreenSurfaceQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateScreenSurfaceQNX.html)
 ///
 pub type FnCreateScreenSurfaceQNX = unsafe extern "C" fn(
     InstanceHandle,
@@ -27361,7 +27361,7 @@ pub type FnCreateScreenSurfaceQNX = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateScreenSurfaceQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateScreenSurfaceQNX.html)
+    /// Command [`vkCreateScreenSurfaceQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateScreenSurfaceQNX.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27401,12 +27401,12 @@ impl Instance {
     }
 }
 
-/// [`vkGetPhysicalDeviceScreenPresentationSupportQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceScreenPresentationSupportQNX.html)
+/// Command function pointer [`vkGetPhysicalDeviceScreenPresentationSupportQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceScreenPresentationSupportQNX.html)
 ///
 pub type FnGetPhysicalDeviceScreenPresentationSupportQNX =
     unsafe extern "C" fn(PhysicalDeviceHandle, u32, *mut _screen_window) -> Bool32;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceScreenPresentationSupportQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceScreenPresentationSupportQNX.html)
+    /// Command [`vkGetPhysicalDeviceScreenPresentationSupportQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceScreenPresentationSupportQNX.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27433,12 +27433,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCmdSetColorWriteEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorWriteEnableEXT.html)
+/// Command function pointer [`vkCmdSetColorWriteEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorWriteEnableEXT.html)
 ///
 pub type FnCmdSetColorWriteEnableEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetColorWriteEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorWriteEnableEXT.html)
+    /// Command [`vkCmdSetColorWriteEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorWriteEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27473,12 +27473,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawMultiEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMultiEXT.html)
+/// Command function pointer [`vkCmdDrawMultiEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMultiEXT.html)
 ///
 pub type FnCmdDrawMultiEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const MultiDrawInfoEXT, u32, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawMultiEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMultiEXT.html)
+    /// Command [`vkCmdDrawMultiEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMultiEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27525,7 +27525,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawMultiIndexedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMultiIndexedEXT.html)
+/// Command function pointer [`vkCmdDrawMultiIndexedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMultiIndexedEXT.html)
 ///
 pub type FnCmdDrawMultiIndexedEXT = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -27537,7 +27537,7 @@ pub type FnCmdDrawMultiIndexedEXT = unsafe extern "C" fn(
     *const i32,
 );
 impl CommandBuffer {
-    /// [`vkCmdDrawMultiIndexedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMultiIndexedEXT.html)
+    /// Command [`vkCmdDrawMultiIndexedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMultiIndexedEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27586,7 +27586,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateMicromapEXT.html)
+/// Command function pointer [`vkCreateMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateMicromapEXT.html)
 ///
 pub type FnCreateMicromapEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -27595,7 +27595,7 @@ pub type FnCreateMicromapEXT = unsafe extern "C" fn(
     *mut MicromapEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateMicromapEXT.html)
+    /// Command [`vkCreateMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateMicromapEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27636,12 +27636,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyMicromapEXT.html)
+/// Command function pointer [`vkDestroyMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyMicromapEXT.html)
 ///
 pub type FnDestroyMicromapEXT =
     unsafe extern "C" fn(DeviceHandle, MicromapEXT, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyMicromapEXT.html)
+    /// Command [`vkDestroyMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyMicromapEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27673,12 +27673,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBuildMicromapsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildMicromapsEXT.html)
+/// Command function pointer [`vkCmdBuildMicromapsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildMicromapsEXT.html)
 ///
 pub type FnCmdBuildMicromapsEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const MicromapBuildInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdBuildMicromapsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildMicromapsEXT.html)
+    /// Command [`vkCmdBuildMicromapsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildMicromapsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27714,7 +27714,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkBuildMicromapsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBuildMicromapsEXT.html)
+/// Command function pointer [`vkBuildMicromapsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBuildMicromapsEXT.html)
 ///
 pub type FnBuildMicromapsEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -27723,7 +27723,7 @@ pub type FnBuildMicromapsEXT = unsafe extern "C" fn(
     *const MicromapBuildInfoEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkBuildMicromapsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBuildMicromapsEXT.html)
+    /// Command [`vkBuildMicromapsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBuildMicromapsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27775,7 +27775,7 @@ impl Device {
     }
 }
 
-/// [`vkCopyMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMicromapEXT.html)
+/// Command function pointer [`vkCopyMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMicromapEXT.html)
 ///
 pub type FnCopyMicromapEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -27783,7 +27783,7 @@ pub type FnCopyMicromapEXT = unsafe extern "C" fn(
     *const CopyMicromapInfoEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCopyMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMicromapEXT.html)
+    /// Command [`vkCopyMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMicromapEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27826,7 +27826,7 @@ impl Device {
     }
 }
 
-/// [`vkCopyMicromapToMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMicromapToMemoryEXT.html)
+/// Command function pointer [`vkCopyMicromapToMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMicromapToMemoryEXT.html)
 ///
 pub type FnCopyMicromapToMemoryEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -27834,7 +27834,7 @@ pub type FnCopyMicromapToMemoryEXT = unsafe extern "C" fn(
     *const CopyMicromapToMemoryInfoEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCopyMicromapToMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMicromapToMemoryEXT.html)
+    /// Command [`vkCopyMicromapToMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMicromapToMemoryEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27877,7 +27877,7 @@ impl Device {
     }
 }
 
-/// [`vkCopyMemoryToMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToMicromapEXT.html)
+/// Command function pointer [`vkCopyMemoryToMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToMicromapEXT.html)
 ///
 pub type FnCopyMemoryToMicromapEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -27885,7 +27885,7 @@ pub type FnCopyMemoryToMicromapEXT = unsafe extern "C" fn(
     *const CopyMemoryToMicromapInfoEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCopyMemoryToMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToMicromapEXT.html)
+    /// Command [`vkCopyMemoryToMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToMicromapEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27928,7 +27928,7 @@ impl Device {
     }
 }
 
-/// [`vkWriteMicromapsPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteMicromapsPropertiesEXT.html)
+/// Command function pointer [`vkWriteMicromapsPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteMicromapsPropertiesEXT.html)
 ///
 pub type FnWriteMicromapsPropertiesEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -27940,7 +27940,7 @@ pub type FnWriteMicromapsPropertiesEXT = unsafe extern "C" fn(
     usize,
 ) -> ResultCode;
 impl Device {
-    /// [`vkWriteMicromapsPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteMicromapsPropertiesEXT.html)
+    /// Command [`vkWriteMicromapsPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteMicromapsPropertiesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -27993,12 +27993,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdCopyMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMicromapEXT.html)
+/// Command function pointer [`vkCmdCopyMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMicromapEXT.html)
 ///
 pub type FnCmdCopyMicromapEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyMicromapInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdCopyMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMicromapEXT.html)
+    /// Command [`vkCmdCopyMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMicromapEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28030,12 +28030,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyMicromapToMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMicromapToMemoryEXT.html)
+/// Command function pointer [`vkCmdCopyMicromapToMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMicromapToMemoryEXT.html)
 ///
 pub type FnCmdCopyMicromapToMemoryEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyMicromapToMemoryInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdCopyMicromapToMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMicromapToMemoryEXT.html)
+    /// Command [`vkCmdCopyMicromapToMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMicromapToMemoryEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28070,12 +28070,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyMemoryToMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToMicromapEXT.html)
+/// Command function pointer [`vkCmdCopyMemoryToMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToMicromapEXT.html)
 ///
 pub type FnCmdCopyMemoryToMicromapEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyMemoryToMicromapInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdCopyMemoryToMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToMicromapEXT.html)
+    /// Command [`vkCmdCopyMemoryToMicromapEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToMicromapEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28110,12 +28110,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdWriteMicromapsPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteMicromapsPropertiesEXT.html)
+/// Command function pointer [`vkCmdWriteMicromapsPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteMicromapsPropertiesEXT.html)
 ///
 pub type FnCmdWriteMicromapsPropertiesEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const MicromapEXT, QueryType, QueryPool, u32);
 impl CommandBuffer {
-    /// [`vkCmdWriteMicromapsPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteMicromapsPropertiesEXT.html)
+    /// Command [`vkCmdWriteMicromapsPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteMicromapsPropertiesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28163,7 +28163,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetDeviceMicromapCompatibilityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMicromapCompatibilityEXT.html)
+/// Command function pointer [`vkGetDeviceMicromapCompatibilityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMicromapCompatibilityEXT.html)
 ///
 pub type FnGetDeviceMicromapCompatibilityEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -28171,7 +28171,7 @@ pub type FnGetDeviceMicromapCompatibilityEXT = unsafe extern "C" fn(
     *mut AccelerationStructureCompatibilityKHR,
 );
 impl Device {
-    /// [`vkGetDeviceMicromapCompatibilityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMicromapCompatibilityEXT.html)
+    /// Command [`vkGetDeviceMicromapCompatibilityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceMicromapCompatibilityEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28197,7 +28197,7 @@ impl Device {
     }
 }
 
-/// [`vkGetMicromapBuildSizesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMicromapBuildSizesEXT.html)
+/// Command function pointer [`vkGetMicromapBuildSizesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMicromapBuildSizesEXT.html)
 ///
 pub type FnGetMicromapBuildSizesEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -28206,7 +28206,7 @@ pub type FnGetMicromapBuildSizesEXT = unsafe extern "C" fn(
     *mut MicromapBuildSizesInfoEXT,
 );
 impl Device {
-    /// [`vkGetMicromapBuildSizesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMicromapBuildSizesEXT.html)
+    /// Command [`vkGetMicromapBuildSizesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMicromapBuildSizesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28233,11 +28233,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdDrawClusterHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawClusterHUAWEI.html)
+/// Command function pointer [`vkCmdDrawClusterHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawClusterHUAWEI.html)
 ///
 pub type FnCmdDrawClusterHUAWEI = unsafe extern "C" fn(CommandBufferHandle, u32, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawClusterHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawClusterHUAWEI.html)
+    /// Command [`vkCmdDrawClusterHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawClusterHUAWEI.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28273,12 +28273,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawClusterIndirectHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawClusterIndirectHUAWEI.html)
+/// Command function pointer [`vkCmdDrawClusterIndirectHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawClusterIndirectHUAWEI.html)
 ///
 pub type FnCmdDrawClusterIndirectHUAWEI =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize);
 impl CommandBuffer {
-    /// [`vkCmdDrawClusterIndirectHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawClusterIndirectHUAWEI.html)
+    /// Command [`vkCmdDrawClusterIndirectHUAWEI`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawClusterIndirectHUAWEI.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28309,11 +28309,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkSetDeviceMemoryPriorityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetDeviceMemoryPriorityEXT.html)
+/// Command function pointer [`vkSetDeviceMemoryPriorityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetDeviceMemoryPriorityEXT.html)
 ///
 pub type FnSetDeviceMemoryPriorityEXT = unsafe extern "C" fn(DeviceHandle, DeviceMemory, f32);
 impl Device {
-    /// [`vkSetDeviceMemoryPriorityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetDeviceMemoryPriorityEXT.html)
+    /// Command [`vkSetDeviceMemoryPriorityEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetDeviceMemoryPriorityEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28334,12 +28334,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetDispatchParametersARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDispatchParametersARM.html)
+/// Command function pointer [`vkCmdSetDispatchParametersARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDispatchParametersARM.html)
 ///
 pub type FnCmdSetDispatchParametersARM =
     unsafe extern "C" fn(CommandBufferHandle, *const DispatchParametersARM);
 impl CommandBuffer {
-    /// [`vkCmdSetDispatchParametersARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDispatchParametersARM.html)
+    /// Command [`vkCmdSetDispatchParametersARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDispatchParametersARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28373,7 +28373,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetDescriptorSetLayoutHostMappingInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutHostMappingInfoVALVE.html)
+/// Command function pointer [`vkGetDescriptorSetLayoutHostMappingInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutHostMappingInfoVALVE.html)
 ///
 pub type FnGetDescriptorSetLayoutHostMappingInfoVALVE = unsafe extern "C" fn(
     DeviceHandle,
@@ -28381,7 +28381,7 @@ pub type FnGetDescriptorSetLayoutHostMappingInfoVALVE = unsafe extern "C" fn(
     *mut DescriptorSetLayoutHostMappingInfoVALVE,
 );
 impl Device {
-    /// [`vkGetDescriptorSetLayoutHostMappingInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutHostMappingInfoVALVE.html)
+    /// Command [`vkGetDescriptorSetLayoutHostMappingInfoVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetLayoutHostMappingInfoVALVE.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28408,12 +28408,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDescriptorSetHostMappingVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetHostMappingVALVE.html)
+/// Command function pointer [`vkGetDescriptorSetHostMappingVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetHostMappingVALVE.html)
 ///
 pub type FnGetDescriptorSetHostMappingVALVE =
     unsafe extern "C" fn(DeviceHandle, DescriptorSet, *mut *mut c_void);
 impl Device {
-    /// [`vkGetDescriptorSetHostMappingVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetHostMappingVALVE.html)
+    /// Command [`vkGetDescriptorSetHostMappingVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDescriptorSetHostMappingVALVE.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28438,12 +28438,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdCopyMemoryIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryIndirectNV.html)
+/// Command function pointer [`vkCmdCopyMemoryIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryIndirectNV.html)
 ///
 pub type FnCmdCopyMemoryIndirectNV =
     unsafe extern "C" fn(CommandBufferHandle, DeviceAddress, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdCopyMemoryIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryIndirectNV.html)
+    /// Command [`vkCmdCopyMemoryIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryIndirectNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28482,7 +28482,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyMemoryToImageIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToImageIndirectNV.html)
+/// Command function pointer [`vkCmdCopyMemoryToImageIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToImageIndirectNV.html)
 ///
 pub type FnCmdCopyMemoryToImageIndirectNV = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -28494,7 +28494,7 @@ pub type FnCmdCopyMemoryToImageIndirectNV = unsafe extern "C" fn(
     *const ImageSubresourceLayers,
 );
 impl CommandBuffer {
-    /// [`vkCmdCopyMemoryToImageIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToImageIndirectNV.html)
+    /// Command [`vkCmdCopyMemoryToImageIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToImageIndirectNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28546,12 +28546,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDecompressMemoryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryNV.html)
+/// Command function pointer [`vkCmdDecompressMemoryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryNV.html)
 ///
 pub type FnCmdDecompressMemoryNV =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const DecompressMemoryRegionNV);
 impl CommandBuffer {
-    /// [`vkCmdDecompressMemoryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryNV.html)
+    /// Command [`vkCmdDecompressMemoryNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28594,12 +28594,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDecompressMemoryIndirectCountNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryIndirectCountNV.html)
+/// Command function pointer [`vkCmdDecompressMemoryIndirectCountNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryIndirectCountNV.html)
 ///
 pub type FnCmdDecompressMemoryIndirectCountNV =
     unsafe extern "C" fn(CommandBufferHandle, DeviceAddress, DeviceAddress, u32);
 impl CommandBuffer {
-    /// [`vkCmdDecompressMemoryIndirectCountNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryIndirectCountNV.html)
+    /// Command [`vkCmdDecompressMemoryIndirectCountNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryIndirectCountNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28644,12 +28644,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetPipelineIndirectMemoryRequirementsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineIndirectMemoryRequirementsNV.html)
+/// Command function pointer [`vkGetPipelineIndirectMemoryRequirementsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineIndirectMemoryRequirementsNV.html)
 ///
 pub type FnGetPipelineIndirectMemoryRequirementsNV =
     unsafe extern "C" fn(DeviceHandle, *const ComputePipelineCreateInfo, *mut MemoryRequirements2);
 impl Device {
-    /// [`vkGetPipelineIndirectMemoryRequirementsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineIndirectMemoryRequirementsNV.html)
+    /// Command [`vkGetPipelineIndirectMemoryRequirementsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineIndirectMemoryRequirementsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28676,12 +28676,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdUpdatePipelineIndirectBufferNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdUpdatePipelineIndirectBufferNV.html)
+/// Command function pointer [`vkCmdUpdatePipelineIndirectBufferNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdUpdatePipelineIndirectBufferNV.html)
 ///
 pub type FnCmdUpdatePipelineIndirectBufferNV =
     unsafe extern "C" fn(CommandBufferHandle, PipelineBindPoint, Pipeline);
 impl CommandBuffer {
-    /// [`vkCmdUpdatePipelineIndirectBufferNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdUpdatePipelineIndirectBufferNV.html)
+    /// Command [`vkCmdUpdatePipelineIndirectBufferNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdUpdatePipelineIndirectBufferNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28718,12 +28718,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetPipelineIndirectDeviceAddressNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineIndirectDeviceAddressNV.html)
+/// Command function pointer [`vkGetPipelineIndirectDeviceAddressNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineIndirectDeviceAddressNV.html)
 ///
 pub type FnGetPipelineIndirectDeviceAddressNV =
     unsafe extern "C" fn(DeviceHandle, *const PipelineIndirectDeviceAddressInfoNV) -> DeviceAddress;
 impl Device {
-    /// [`vkGetPipelineIndirectDeviceAddressNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineIndirectDeviceAddressNV.html)
+    /// Command [`vkGetPipelineIndirectDeviceAddressNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPipelineIndirectDeviceAddressNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28747,12 +28747,12 @@ impl Device {
     }
 }
 
-/// [`vkGetApplicationDriverStateDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetApplicationDriverStateDataNV.html)
+/// Command function pointer [`vkGetApplicationDriverStateDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetApplicationDriverStateDataNV.html)
 ///
 pub type FnGetApplicationDriverStateDataNV =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut usize, *mut c_void) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetApplicationDriverStateDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetApplicationDriverStateDataNV.html)
+    /// Command [`vkGetApplicationDriverStateDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetApplicationDriverStateDataNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28789,14 +28789,14 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkRestoreApplicationDriverStateNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRestoreApplicationDriverStateNV.html)
+/// Command function pointer [`vkRestoreApplicationDriverStateNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRestoreApplicationDriverStateNV.html)
 ///
 pub type FnRestoreApplicationDriverStateNV = unsafe extern "C" fn(
     PhysicalDeviceHandle,
     *const ApplicationDriverStateRestoreInfoNV,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkRestoreApplicationDriverStateNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRestoreApplicationDriverStateNV.html)
+    /// Command [`vkRestoreApplicationDriverStateNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkRestoreApplicationDriverStateNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28829,7 +28829,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetNativeBufferPropertiesOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetNativeBufferPropertiesOHOS.html)
+/// Command function pointer [`vkGetNativeBufferPropertiesOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetNativeBufferPropertiesOHOS.html)
 ///
 pub type FnGetNativeBufferPropertiesOHOS = unsafe extern "C" fn(
     DeviceHandle,
@@ -28837,7 +28837,7 @@ pub type FnGetNativeBufferPropertiesOHOS = unsafe extern "C" fn(
     *mut NativeBufferPropertiesOHOS,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetNativeBufferPropertiesOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetNativeBufferPropertiesOHOS.html)
+    /// Command [`vkGetNativeBufferPropertiesOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetNativeBufferPropertiesOHOS.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28868,7 +28868,7 @@ impl Device {
     }
 }
 
-/// [`vkGetMemoryNativeBufferOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryNativeBufferOHOS.html)
+/// Command function pointer [`vkGetMemoryNativeBufferOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryNativeBufferOHOS.html)
 ///
 pub type FnGetMemoryNativeBufferOHOS = unsafe extern "C" fn(
     DeviceHandle,
@@ -28876,7 +28876,7 @@ pub type FnGetMemoryNativeBufferOHOS = unsafe extern "C" fn(
     *mut *mut OH_NativeBuffer,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryNativeBufferOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryNativeBufferOHOS.html)
+    /// Command [`vkGetMemoryNativeBufferOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryNativeBufferOHOS.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28906,11 +28906,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetDepthClampEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClampEnableEXT.html)
+/// Command function pointer [`vkCmdSetDepthClampEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClampEnableEXT.html)
 ///
 pub type FnCmdSetDepthClampEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthClampEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClampEnableEXT.html)
+    /// Command [`vkCmdSetDepthClampEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClampEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28942,11 +28942,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetPolygonModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPolygonModeEXT.html)
+/// Command function pointer [`vkCmdSetPolygonModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPolygonModeEXT.html)
 ///
 pub type FnCmdSetPolygonModeEXT = unsafe extern "C" fn(CommandBufferHandle, PolygonMode);
 impl CommandBuffer {
-    /// [`vkCmdSetPolygonModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPolygonModeEXT.html)
+    /// Command [`vkCmdSetPolygonModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPolygonModeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -28978,12 +28978,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetRasterizationSamplesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizationSamplesEXT.html)
+/// Command function pointer [`vkCmdSetRasterizationSamplesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizationSamplesEXT.html)
 ///
 pub type FnCmdSetRasterizationSamplesEXT =
     unsafe extern "C" fn(CommandBufferHandle, SampleCountFlags);
 impl CommandBuffer {
-    /// [`vkCmdSetRasterizationSamplesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizationSamplesEXT.html)
+    /// Command [`vkCmdSetRasterizationSamplesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizationSamplesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29018,12 +29018,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetSampleMaskEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleMaskEXT.html)
+/// Command function pointer [`vkCmdSetSampleMaskEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleMaskEXT.html)
 ///
 pub type FnCmdSetSampleMaskEXT =
     unsafe extern "C" fn(CommandBufferHandle, SampleCountFlags, *const SampleMask);
 impl CommandBuffer {
-    /// [`vkCmdSetSampleMaskEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleMaskEXT.html)
+    /// Command [`vkCmdSetSampleMaskEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleMaskEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29059,11 +29059,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetAlphaToCoverageEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetAlphaToCoverageEnableEXT.html)
+/// Command function pointer [`vkCmdSetAlphaToCoverageEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetAlphaToCoverageEnableEXT.html)
 ///
 pub type FnCmdSetAlphaToCoverageEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetAlphaToCoverageEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetAlphaToCoverageEnableEXT.html)
+    /// Command [`vkCmdSetAlphaToCoverageEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetAlphaToCoverageEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29095,11 +29095,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetAlphaToOneEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetAlphaToOneEnableEXT.html)
+/// Command function pointer [`vkCmdSetAlphaToOneEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetAlphaToOneEnableEXT.html)
 ///
 pub type FnCmdSetAlphaToOneEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetAlphaToOneEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetAlphaToOneEnableEXT.html)
+    /// Command [`vkCmdSetAlphaToOneEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetAlphaToOneEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29131,11 +29131,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetLogicOpEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLogicOpEnableEXT.html)
+/// Command function pointer [`vkCmdSetLogicOpEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLogicOpEnableEXT.html)
 ///
 pub type FnCmdSetLogicOpEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetLogicOpEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLogicOpEnableEXT.html)
+    /// Command [`vkCmdSetLogicOpEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLogicOpEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29167,12 +29167,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetColorBlendEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorBlendEnableEXT.html)
+/// Command function pointer [`vkCmdSetColorBlendEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorBlendEnableEXT.html)
 ///
 pub type FnCmdSetColorBlendEnableEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetColorBlendEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorBlendEnableEXT.html)
+    /// Command [`vkCmdSetColorBlendEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorBlendEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29216,12 +29216,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetColorBlendEquationEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorBlendEquationEXT.html)
+/// Command function pointer [`vkCmdSetColorBlendEquationEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorBlendEquationEXT.html)
 ///
 pub type FnCmdSetColorBlendEquationEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const ColorBlendEquationEXT);
 impl CommandBuffer {
-    /// [`vkCmdSetColorBlendEquationEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorBlendEquationEXT.html)
+    /// Command [`vkCmdSetColorBlendEquationEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorBlendEquationEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29265,12 +29265,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetColorWriteMaskEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorWriteMaskEXT.html)
+/// Command function pointer [`vkCmdSetColorWriteMaskEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorWriteMaskEXT.html)
 ///
 pub type FnCmdSetColorWriteMaskEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const ColorComponentFlags);
 impl CommandBuffer {
-    /// [`vkCmdSetColorWriteMaskEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorWriteMaskEXT.html)
+    /// Command [`vkCmdSetColorWriteMaskEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorWriteMaskEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29314,12 +29314,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetTessellationDomainOriginEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetTessellationDomainOriginEXT.html)
+/// Command function pointer [`vkCmdSetTessellationDomainOriginEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetTessellationDomainOriginEXT.html)
 ///
 pub type FnCmdSetTessellationDomainOriginEXT =
     unsafe extern "C" fn(CommandBufferHandle, TessellationDomainOrigin);
 impl CommandBuffer {
-    /// [`vkCmdSetTessellationDomainOriginEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetTessellationDomainOriginEXT.html)
+    /// Command [`vkCmdSetTessellationDomainOriginEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetTessellationDomainOriginEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29354,11 +29354,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetRasterizationStreamEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizationStreamEXT.html)
+/// Command function pointer [`vkCmdSetRasterizationStreamEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizationStreamEXT.html)
 ///
 pub type FnCmdSetRasterizationStreamEXT = unsafe extern "C" fn(CommandBufferHandle, u32);
 impl CommandBuffer {
-    /// [`vkCmdSetRasterizationStreamEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizationStreamEXT.html)
+    /// Command [`vkCmdSetRasterizationStreamEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizationStreamEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29394,12 +29394,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetConservativeRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetConservativeRasterizationModeEXT.html)
+/// Command function pointer [`vkCmdSetConservativeRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetConservativeRasterizationModeEXT.html)
 ///
 pub type FnCmdSetConservativeRasterizationModeEXT =
     unsafe extern "C" fn(CommandBufferHandle, ConservativeRasterizationModeEXT);
 impl CommandBuffer {
-    /// [`vkCmdSetConservativeRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetConservativeRasterizationModeEXT.html)
+    /// Command [`vkCmdSetConservativeRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetConservativeRasterizationModeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29436,12 +29436,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetExtraPrimitiveOverestimationSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExtraPrimitiveOverestimationSizeEXT.html)
+/// Command function pointer [`vkCmdSetExtraPrimitiveOverestimationSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExtraPrimitiveOverestimationSizeEXT.html)
 ///
 pub type FnCmdSetExtraPrimitiveOverestimationSizeEXT =
     unsafe extern "C" fn(CommandBufferHandle, f32);
 impl CommandBuffer {
-    /// [`vkCmdSetExtraPrimitiveOverestimationSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExtraPrimitiveOverestimationSizeEXT.html)
+    /// Command [`vkCmdSetExtraPrimitiveOverestimationSizeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExtraPrimitiveOverestimationSizeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29478,11 +29478,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthClipEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClipEnableEXT.html)
+/// Command function pointer [`vkCmdSetDepthClipEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClipEnableEXT.html)
 ///
 pub type FnCmdSetDepthClipEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthClipEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClipEnableEXT.html)
+    /// Command [`vkCmdSetDepthClipEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClipEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29514,11 +29514,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetSampleLocationsEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleLocationsEnableEXT.html)
+/// Command function pointer [`vkCmdSetSampleLocationsEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleLocationsEnableEXT.html)
 ///
 pub type FnCmdSetSampleLocationsEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetSampleLocationsEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleLocationsEnableEXT.html)
+    /// Command [`vkCmdSetSampleLocationsEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleLocationsEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29550,12 +29550,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetColorBlendAdvancedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorBlendAdvancedEXT.html)
+/// Command function pointer [`vkCmdSetColorBlendAdvancedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorBlendAdvancedEXT.html)
 ///
 pub type FnCmdSetColorBlendAdvancedEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const ColorBlendAdvancedEXT);
 impl CommandBuffer {
-    /// [`vkCmdSetColorBlendAdvancedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorBlendAdvancedEXT.html)
+    /// Command [`vkCmdSetColorBlendAdvancedEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetColorBlendAdvancedEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29599,12 +29599,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetProvokingVertexModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetProvokingVertexModeEXT.html)
+/// Command function pointer [`vkCmdSetProvokingVertexModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetProvokingVertexModeEXT.html)
 ///
 pub type FnCmdSetProvokingVertexModeEXT =
     unsafe extern "C" fn(CommandBufferHandle, ProvokingVertexModeEXT);
 impl CommandBuffer {
-    /// [`vkCmdSetProvokingVertexModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetProvokingVertexModeEXT.html)
+    /// Command [`vkCmdSetProvokingVertexModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetProvokingVertexModeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29639,12 +29639,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetLineRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineRasterizationModeEXT.html)
+/// Command function pointer [`vkCmdSetLineRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineRasterizationModeEXT.html)
 ///
 pub type FnCmdSetLineRasterizationModeEXT =
     unsafe extern "C" fn(CommandBufferHandle, LineRasterizationModeEXT);
 impl CommandBuffer {
-    /// [`vkCmdSetLineRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineRasterizationModeEXT.html)
+    /// Command [`vkCmdSetLineRasterizationModeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineRasterizationModeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29679,11 +29679,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetLineStippleEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleEnableEXT.html)
+/// Command function pointer [`vkCmdSetLineStippleEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleEnableEXT.html)
 ///
 pub type FnCmdSetLineStippleEnableEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetLineStippleEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleEnableEXT.html)
+    /// Command [`vkCmdSetLineStippleEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29715,11 +29715,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthClipNegativeOneToOneEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClipNegativeOneToOneEXT.html)
+/// Command function pointer [`vkCmdSetDepthClipNegativeOneToOneEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClipNegativeOneToOneEXT.html)
 ///
 pub type FnCmdSetDepthClipNegativeOneToOneEXT = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthClipNegativeOneToOneEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClipNegativeOneToOneEXT.html)
+    /// Command [`vkCmdSetDepthClipNegativeOneToOneEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClipNegativeOneToOneEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29751,11 +29751,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetViewportWScalingEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWScalingEnableNV.html)
+/// Command function pointer [`vkCmdSetViewportWScalingEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWScalingEnableNV.html)
 ///
 pub type FnCmdSetViewportWScalingEnableNV = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetViewportWScalingEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWScalingEnableNV.html)
+    /// Command [`vkCmdSetViewportWScalingEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportWScalingEnableNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29787,12 +29787,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetViewportSwizzleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportSwizzleNV.html)
+/// Command function pointer [`vkCmdSetViewportSwizzleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportSwizzleNV.html)
 ///
 pub type FnCmdSetViewportSwizzleNV =
     unsafe extern "C" fn(CommandBufferHandle, u32, u32, *const ViewportSwizzleNV);
 impl CommandBuffer {
-    /// [`vkCmdSetViewportSwizzleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportSwizzleNV.html)
+    /// Command [`vkCmdSetViewportSwizzleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetViewportSwizzleNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29836,11 +29836,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetCoverageToColorEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageToColorEnableNV.html)
+/// Command function pointer [`vkCmdSetCoverageToColorEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageToColorEnableNV.html)
 ///
 pub type FnCmdSetCoverageToColorEnableNV = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetCoverageToColorEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageToColorEnableNV.html)
+    /// Command [`vkCmdSetCoverageToColorEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageToColorEnableNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29872,11 +29872,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetCoverageToColorLocationNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageToColorLocationNV.html)
+/// Command function pointer [`vkCmdSetCoverageToColorLocationNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageToColorLocationNV.html)
 ///
 pub type FnCmdSetCoverageToColorLocationNV = unsafe extern "C" fn(CommandBufferHandle, u32);
 impl CommandBuffer {
-    /// [`vkCmdSetCoverageToColorLocationNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageToColorLocationNV.html)
+    /// Command [`vkCmdSetCoverageToColorLocationNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageToColorLocationNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29908,12 +29908,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetCoverageModulationModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageModulationModeNV.html)
+/// Command function pointer [`vkCmdSetCoverageModulationModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageModulationModeNV.html)
 ///
 pub type FnCmdSetCoverageModulationModeNV =
     unsafe extern "C" fn(CommandBufferHandle, CoverageModulationModeNV);
 impl CommandBuffer {
-    /// [`vkCmdSetCoverageModulationModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageModulationModeNV.html)
+    /// Command [`vkCmdSetCoverageModulationModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageModulationModeNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29948,12 +29948,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetCoverageModulationTableEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageModulationTableEnableNV.html)
+/// Command function pointer [`vkCmdSetCoverageModulationTableEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageModulationTableEnableNV.html)
 ///
 pub type FnCmdSetCoverageModulationTableEnableNV =
     unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetCoverageModulationTableEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageModulationTableEnableNV.html)
+    /// Command [`vkCmdSetCoverageModulationTableEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageModulationTableEnableNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -29990,12 +29990,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetCoverageModulationTableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageModulationTableNV.html)
+/// Command function pointer [`vkCmdSetCoverageModulationTableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageModulationTableNV.html)
 ///
 pub type FnCmdSetCoverageModulationTableNV =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const f32);
 impl CommandBuffer {
-    /// [`vkCmdSetCoverageModulationTableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageModulationTableNV.html)
+    /// Command [`vkCmdSetCoverageModulationTableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageModulationTableNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30037,11 +30037,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetShadingRateImageEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetShadingRateImageEnableNV.html)
+/// Command function pointer [`vkCmdSetShadingRateImageEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetShadingRateImageEnableNV.html)
 ///
 pub type FnCmdSetShadingRateImageEnableNV = unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetShadingRateImageEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetShadingRateImageEnableNV.html)
+    /// Command [`vkCmdSetShadingRateImageEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetShadingRateImageEnableNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30073,12 +30073,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetRepresentativeFragmentTestEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRepresentativeFragmentTestEnableNV.html)
+/// Command function pointer [`vkCmdSetRepresentativeFragmentTestEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRepresentativeFragmentTestEnableNV.html)
 ///
 pub type FnCmdSetRepresentativeFragmentTestEnableNV =
     unsafe extern "C" fn(CommandBufferHandle, Bool32);
 impl CommandBuffer {
-    /// [`vkCmdSetRepresentativeFragmentTestEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRepresentativeFragmentTestEnableNV.html)
+    /// Command [`vkCmdSetRepresentativeFragmentTestEnableNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRepresentativeFragmentTestEnableNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30115,12 +30115,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetCoverageReductionModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageReductionModeNV.html)
+/// Command function pointer [`vkCmdSetCoverageReductionModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageReductionModeNV.html)
 ///
 pub type FnCmdSetCoverageReductionModeNV =
     unsafe extern "C" fn(CommandBufferHandle, CoverageReductionModeNV);
 impl CommandBuffer {
-    /// [`vkCmdSetCoverageReductionModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageReductionModeNV.html)
+    /// Command [`vkCmdSetCoverageReductionModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetCoverageReductionModeNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30155,7 +30155,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateTensorARM.html)
+/// Command function pointer [`vkCreateTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateTensorARM.html)
 ///
 pub type FnCreateTensorARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -30164,7 +30164,7 @@ pub type FnCreateTensorARM = unsafe extern "C" fn(
     *mut TensorARM,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateTensorARM.html)
+    /// Command [`vkCreateTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateTensorARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30204,12 +30204,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyTensorARM.html)
+/// Command function pointer [`vkDestroyTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyTensorARM.html)
 ///
 pub type FnDestroyTensorARM =
     unsafe extern "C" fn(DeviceHandle, TensorARM, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyTensorARM.html)
+    /// Command [`vkDestroyTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyTensorARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30240,7 +30240,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateTensorViewARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateTensorViewARM.html)
+/// Command function pointer [`vkCreateTensorViewARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateTensorViewARM.html)
 ///
 pub type FnCreateTensorViewARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -30249,7 +30249,7 @@ pub type FnCreateTensorViewARM = unsafe extern "C" fn(
     *mut TensorViewARM,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateTensorViewARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateTensorViewARM.html)
+    /// Command [`vkCreateTensorViewARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateTensorViewARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30289,12 +30289,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyTensorViewARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyTensorViewARM.html)
+/// Command function pointer [`vkDestroyTensorViewARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyTensorViewARM.html)
 ///
 pub type FnDestroyTensorViewARM =
     unsafe extern "C" fn(DeviceHandle, TensorViewARM, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyTensorViewARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyTensorViewARM.html)
+    /// Command [`vkDestroyTensorViewARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyTensorViewARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30325,7 +30325,7 @@ impl Device {
     }
 }
 
-/// [`vkGetTensorMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorMemoryRequirementsARM.html)
+/// Command function pointer [`vkGetTensorMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorMemoryRequirementsARM.html)
 ///
 pub type FnGetTensorMemoryRequirementsARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -30333,7 +30333,7 @@ pub type FnGetTensorMemoryRequirementsARM = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetTensorMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorMemoryRequirementsARM.html)
+    /// Command [`vkGetTensorMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorMemoryRequirementsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30358,12 +30358,12 @@ impl Device {
     }
 }
 
-/// [`vkBindTensorMemoryARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindTensorMemoryARM.html)
+/// Command function pointer [`vkBindTensorMemoryARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindTensorMemoryARM.html)
 ///
 pub type FnBindTensorMemoryARM =
     unsafe extern "C" fn(DeviceHandle, u32, *const BindTensorMemoryInfoARM) -> ResultCode;
 impl Device {
-    /// [`vkBindTensorMemoryARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindTensorMemoryARM.html)
+    /// Command [`vkBindTensorMemoryARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindTensorMemoryARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30394,7 +30394,7 @@ impl Device {
     }
 }
 
-/// [`vkGetDeviceTensorMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceTensorMemoryRequirementsARM.html)
+/// Command function pointer [`vkGetDeviceTensorMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceTensorMemoryRequirementsARM.html)
 ///
 pub type FnGetDeviceTensorMemoryRequirementsARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -30402,7 +30402,7 @@ pub type FnGetDeviceTensorMemoryRequirementsARM = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetDeviceTensorMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceTensorMemoryRequirementsARM.html)
+    /// Command [`vkGetDeviceTensorMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceTensorMemoryRequirementsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30429,11 +30429,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdCopyTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyTensorARM.html)
+/// Command function pointer [`vkCmdCopyTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyTensorARM.html)
 ///
 pub type FnCmdCopyTensorARM = unsafe extern "C" fn(CommandBufferHandle, *const CopyTensorInfoARM);
 impl CommandBuffer {
-    /// [`vkCmdCopyTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyTensorARM.html)
+    /// Command [`vkCmdCopyTensorARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyTensorARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30466,7 +30466,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetPhysicalDeviceExternalTensorPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalTensorPropertiesARM.html)
+/// Command function pointer [`vkGetPhysicalDeviceExternalTensorPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalTensorPropertiesARM.html)
 ///
 pub type FnGetPhysicalDeviceExternalTensorPropertiesARM = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -30474,7 +30474,7 @@ pub type FnGetPhysicalDeviceExternalTensorPropertiesARM = unsafe extern "C" fn(
     *mut ExternalTensorPropertiesARM,
 );
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceExternalTensorPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalTensorPropertiesARM.html)
+    /// Command [`vkGetPhysicalDeviceExternalTensorPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceExternalTensorPropertiesARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30507,7 +30507,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetTensorOpaqueCaptureDescriptorDataARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorOpaqueCaptureDescriptorDataARM.html)
+/// Command function pointer [`vkGetTensorOpaqueCaptureDescriptorDataARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorOpaqueCaptureDescriptorDataARM.html)
 ///
 pub type FnGetTensorOpaqueCaptureDescriptorDataARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -30515,7 +30515,7 @@ pub type FnGetTensorOpaqueCaptureDescriptorDataARM = unsafe extern "C" fn(
     *mut c_void,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetTensorOpaqueCaptureDescriptorDataARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorOpaqueCaptureDescriptorDataARM.html)
+    /// Command [`vkGetTensorOpaqueCaptureDescriptorDataARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorOpaqueCaptureDescriptorDataARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30548,7 +30548,7 @@ impl Device {
     }
 }
 
-/// [`vkGetTensorViewOpaqueCaptureDescriptorDataARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorViewOpaqueCaptureDescriptorDataARM.html)
+/// Command function pointer [`vkGetTensorViewOpaqueCaptureDescriptorDataARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorViewOpaqueCaptureDescriptorDataARM.html)
 ///
 pub type FnGetTensorViewOpaqueCaptureDescriptorDataARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -30556,7 +30556,7 @@ pub type FnGetTensorViewOpaqueCaptureDescriptorDataARM = unsafe extern "C" fn(
     *mut c_void,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetTensorViewOpaqueCaptureDescriptorDataARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorViewOpaqueCaptureDescriptorDataARM.html)
+    /// Command [`vkGetTensorViewOpaqueCaptureDescriptorDataARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetTensorViewOpaqueCaptureDescriptorDataARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30589,12 +30589,12 @@ impl Device {
     }
 }
 
-/// [`vkGetShaderModuleIdentifierEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderModuleIdentifierEXT.html)
+/// Command function pointer [`vkGetShaderModuleIdentifierEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderModuleIdentifierEXT.html)
 ///
 pub type FnGetShaderModuleIdentifierEXT =
     unsafe extern "C" fn(DeviceHandle, ShaderModule, *mut ShaderModuleIdentifierEXT);
 impl Device {
-    /// [`vkGetShaderModuleIdentifierEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderModuleIdentifierEXT.html)
+    /// Command [`vkGetShaderModuleIdentifierEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderModuleIdentifierEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30619,7 +30619,7 @@ impl Device {
     }
 }
 
-/// [`vkGetShaderModuleCreateInfoIdentifierEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderModuleCreateInfoIdentifierEXT.html)
+/// Command function pointer [`vkGetShaderModuleCreateInfoIdentifierEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderModuleCreateInfoIdentifierEXT.html)
 ///
 pub type FnGetShaderModuleCreateInfoIdentifierEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -30627,7 +30627,7 @@ pub type FnGetShaderModuleCreateInfoIdentifierEXT = unsafe extern "C" fn(
     *mut ShaderModuleIdentifierEXT,
 );
 impl Device {
-    /// [`vkGetShaderModuleCreateInfoIdentifierEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderModuleCreateInfoIdentifierEXT.html)
+    /// Command [`vkGetShaderModuleCreateInfoIdentifierEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderModuleCreateInfoIdentifierEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30654,7 +30654,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceOpticalFlowImageFormatsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceOpticalFlowImageFormatsNV.html)
+/// Command function pointer [`vkGetPhysicalDeviceOpticalFlowImageFormatsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceOpticalFlowImageFormatsNV.html)
 ///
 pub type FnGetPhysicalDeviceOpticalFlowImageFormatsNV = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -30663,7 +30663,7 @@ pub type FnGetPhysicalDeviceOpticalFlowImageFormatsNV = unsafe extern "C" fn(
     *mut OpticalFlowImageFormatPropertiesNV,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceOpticalFlowImageFormatsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceOpticalFlowImageFormatsNV.html)
+    /// Command [`vkGetPhysicalDeviceOpticalFlowImageFormatsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceOpticalFlowImageFormatsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30710,7 +30710,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreateOpticalFlowSessionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateOpticalFlowSessionNV.html)
+/// Command function pointer [`vkCreateOpticalFlowSessionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateOpticalFlowSessionNV.html)
 ///
 pub type FnCreateOpticalFlowSessionNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -30719,7 +30719,7 @@ pub type FnCreateOpticalFlowSessionNV = unsafe extern "C" fn(
     *mut OpticalFlowSessionNV,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateOpticalFlowSessionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateOpticalFlowSessionNV.html)
+    /// Command [`vkCreateOpticalFlowSessionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateOpticalFlowSessionNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30759,12 +30759,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyOpticalFlowSessionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyOpticalFlowSessionNV.html)
+/// Command function pointer [`vkDestroyOpticalFlowSessionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyOpticalFlowSessionNV.html)
 ///
 pub type FnDestroyOpticalFlowSessionNV =
     unsafe extern "C" fn(DeviceHandle, OpticalFlowSessionNV, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyOpticalFlowSessionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyOpticalFlowSessionNV.html)
+    /// Command [`vkDestroyOpticalFlowSessionNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyOpticalFlowSessionNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30789,7 +30789,7 @@ impl Device {
     }
 }
 
-/// [`vkBindOpticalFlowSessionImageNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindOpticalFlowSessionImageNV.html)
+/// Command function pointer [`vkBindOpticalFlowSessionImageNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindOpticalFlowSessionImageNV.html)
 ///
 pub type FnBindOpticalFlowSessionImageNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -30799,7 +30799,7 @@ pub type FnBindOpticalFlowSessionImageNV = unsafe extern "C" fn(
     ImageLayout,
 ) -> ResultCode;
 impl Device {
-    /// [`vkBindOpticalFlowSessionImageNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindOpticalFlowSessionImageNV.html)
+    /// Command [`vkBindOpticalFlowSessionImageNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindOpticalFlowSessionImageNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30841,7 +30841,7 @@ impl Device {
     }
 }
 
-/// [`vkCmdOpticalFlowExecuteNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdOpticalFlowExecuteNV.html)
+/// Command function pointer [`vkCmdOpticalFlowExecuteNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdOpticalFlowExecuteNV.html)
 ///
 pub type FnCmdOpticalFlowExecuteNV = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -30849,7 +30849,7 @@ pub type FnCmdOpticalFlowExecuteNV = unsafe extern "C" fn(
     *const OpticalFlowExecuteInfoNV,
 );
 impl CommandBuffer {
-    /// [`vkCmdOpticalFlowExecuteNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdOpticalFlowExecuteNV.html)
+    /// Command [`vkCmdOpticalFlowExecuteNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdOpticalFlowExecuteNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30884,11 +30884,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkAntiLagUpdateAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAntiLagUpdateAMD.html)
+/// Command function pointer [`vkAntiLagUpdateAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAntiLagUpdateAMD.html)
 ///
 pub type FnAntiLagUpdateAMD = unsafe extern "C" fn(DeviceHandle, *const AntiLagDataAMD);
 impl Device {
-    /// [`vkAntiLagUpdateAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAntiLagUpdateAMD.html)
+    /// Command [`vkAntiLagUpdateAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkAntiLagUpdateAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30909,7 +30909,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateShadersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateShadersEXT.html)
+/// Command function pointer [`vkCreateShadersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateShadersEXT.html)
 ///
 pub type FnCreateShadersEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -30919,7 +30919,7 @@ pub type FnCreateShadersEXT = unsafe extern "C" fn(
     *mut ShaderEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateShadersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateShadersEXT.html)
+    /// Command [`vkCreateShadersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateShadersEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -30966,12 +30966,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyShaderEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyShaderEXT.html)
+/// Command function pointer [`vkDestroyShaderEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyShaderEXT.html)
 ///
 pub type FnDestroyShaderEXT =
     unsafe extern "C" fn(DeviceHandle, ShaderEXT, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyShaderEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyShaderEXT.html)
+    /// Command [`vkDestroyShaderEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyShaderEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31002,12 +31002,12 @@ impl Device {
     }
 }
 
-/// [`vkGetShaderBinaryDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderBinaryDataEXT.html)
+/// Command function pointer [`vkGetShaderBinaryDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderBinaryDataEXT.html)
 ///
 pub type FnGetShaderBinaryDataEXT =
     unsafe extern "C" fn(DeviceHandle, ShaderEXT, *mut usize, *mut c_void) -> ResultCode;
 impl Device {
-    /// [`vkGetShaderBinaryDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderBinaryDataEXT.html)
+    /// Command [`vkGetShaderBinaryDataEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderBinaryDataEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31043,12 +31043,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBindShadersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindShadersEXT.html)
+/// Command function pointer [`vkCmdBindShadersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindShadersEXT.html)
 ///
 pub type FnCmdBindShadersEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const ShaderStageFlags, *const ShaderEXT);
 impl CommandBuffer {
-    /// [`vkCmdBindShadersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindShadersEXT.html)
+    /// Command [`vkCmdBindShadersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindShadersEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31092,12 +31092,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetDepthClampRangeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClampRangeEXT.html)
+/// Command function pointer [`vkCmdSetDepthClampRangeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClampRangeEXT.html)
 ///
 pub type FnCmdSetDepthClampRangeEXT =
     unsafe extern "C" fn(CommandBufferHandle, DepthClampModeEXT, *const DepthClampRangeEXT);
 impl CommandBuffer {
-    /// [`vkCmdSetDepthClampRangeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClampRangeEXT.html)
+    /// Command [`vkCmdSetDepthClampRangeEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetDepthClampRangeEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31139,7 +31139,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetFramebufferTilePropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFramebufferTilePropertiesQCOM.html)
+/// Command function pointer [`vkGetFramebufferTilePropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFramebufferTilePropertiesQCOM.html)
 ///
 pub type FnGetFramebufferTilePropertiesQCOM = unsafe extern "C" fn(
     DeviceHandle,
@@ -31148,7 +31148,7 @@ pub type FnGetFramebufferTilePropertiesQCOM = unsafe extern "C" fn(
     *mut TilePropertiesQCOM,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetFramebufferTilePropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFramebufferTilePropertiesQCOM.html)
+    /// Command [`vkGetFramebufferTilePropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetFramebufferTilePropertiesQCOM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31190,12 +31190,12 @@ impl Device {
     }
 }
 
-/// [`vkGetDynamicRenderingTilePropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDynamicRenderingTilePropertiesQCOM.html)
+/// Command function pointer [`vkGetDynamicRenderingTilePropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDynamicRenderingTilePropertiesQCOM.html)
 ///
 pub type FnGetDynamicRenderingTilePropertiesQCOM =
     unsafe extern "C" fn(DeviceHandle, *const RenderingInfo, *mut TilePropertiesQCOM) -> ResultCode;
 impl Device {
-    /// [`vkGetDynamicRenderingTilePropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDynamicRenderingTilePropertiesQCOM.html)
+    /// Command [`vkGetDynamicRenderingTilePropertiesQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDynamicRenderingTilePropertiesQCOM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31226,7 +31226,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceCooperativeVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeVectorPropertiesEXT.html)
+/// Command function pointer [`vkGetPhysicalDeviceCooperativeVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeVectorPropertiesEXT.html)
 ///
 pub type FnGetPhysicalDeviceCooperativeVectorPropertiesEXT = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -31234,7 +31234,7 @@ pub type FnGetPhysicalDeviceCooperativeVectorPropertiesEXT = unsafe extern "C" f
     *mut CooperativeVectorPropertiesEXT,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceCooperativeVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeVectorPropertiesEXT.html)
+    /// Command [`vkGetPhysicalDeviceCooperativeVectorPropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeVectorPropertiesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31278,7 +31278,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeVectorPropertiesNV.html)
+/// Command function pointer [`vkGetPhysicalDeviceCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeVectorPropertiesNV.html)
 ///
 pub type FnGetPhysicalDeviceCooperativeVectorPropertiesNV = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -31286,7 +31286,7 @@ pub type FnGetPhysicalDeviceCooperativeVectorPropertiesNV = unsafe extern "C" fn
     *mut CooperativeVectorPropertiesEXT,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeVectorPropertiesNV.html)
+    /// Command [`vkGetPhysicalDeviceCooperativeVectorPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeVectorPropertiesNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31331,12 +31331,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkConvertCooperativeVectorMatrixEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkConvertCooperativeVectorMatrixEXT.html)
+/// Command function pointer [`vkConvertCooperativeVectorMatrixEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkConvertCooperativeVectorMatrixEXT.html)
 ///
 pub type FnConvertCooperativeVectorMatrixEXT =
     unsafe extern "C" fn(DeviceHandle, *const ConvertCooperativeVectorMatrixInfoEXT) -> ResultCode;
 impl Device {
-    /// [`vkConvertCooperativeVectorMatrixEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkConvertCooperativeVectorMatrixEXT.html)
+    /// Command [`vkConvertCooperativeVectorMatrixEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkConvertCooperativeVectorMatrixEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31365,12 +31365,12 @@ impl Device {
     }
 }
 
-/// [`vkConvertCooperativeVectorMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkConvertCooperativeVectorMatrixNV.html)
+/// Command function pointer [`vkConvertCooperativeVectorMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkConvertCooperativeVectorMatrixNV.html)
 ///
 pub type FnConvertCooperativeVectorMatrixNV =
     unsafe extern "C" fn(DeviceHandle, *const ConvertCooperativeVectorMatrixInfoEXT) -> ResultCode;
 impl Device {
-    /// [`vkConvertCooperativeVectorMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkConvertCooperativeVectorMatrixNV.html)
+    /// Command [`vkConvertCooperativeVectorMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkConvertCooperativeVectorMatrixNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31400,12 +31400,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdConvertCooperativeVectorMatrixEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdConvertCooperativeVectorMatrixEXT.html)
+/// Command function pointer [`vkCmdConvertCooperativeVectorMatrixEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdConvertCooperativeVectorMatrixEXT.html)
 ///
 pub type FnCmdConvertCooperativeVectorMatrixEXT =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const ConvertCooperativeVectorMatrixInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdConvertCooperativeVectorMatrixEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdConvertCooperativeVectorMatrixEXT.html)
+    /// Command [`vkCmdConvertCooperativeVectorMatrixEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdConvertCooperativeVectorMatrixEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31443,12 +31443,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdConvertCooperativeVectorMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdConvertCooperativeVectorMatrixNV.html)
+/// Command function pointer [`vkCmdConvertCooperativeVectorMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdConvertCooperativeVectorMatrixNV.html)
 ///
 pub type FnCmdConvertCooperativeVectorMatrixNV =
     unsafe extern "C" fn(CommandBufferHandle, u32, *const ConvertCooperativeVectorMatrixInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdConvertCooperativeVectorMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdConvertCooperativeVectorMatrixNV.html)
+    /// Command [`vkCmdConvertCooperativeVectorMatrixNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdConvertCooperativeVectorMatrixNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31487,12 +31487,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkSetLatencySleepModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencySleepModeNV.html)
+/// Command function pointer [`vkSetLatencySleepModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencySleepModeNV.html)
 ///
 pub type FnSetLatencySleepModeNV =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR, *const LatencySleepModeInfoNV) -> ResultCode;
 impl Device {
-    /// [`vkSetLatencySleepModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencySleepModeNV.html)
+    /// Command [`vkSetLatencySleepModeNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencySleepModeNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31522,12 +31522,12 @@ impl Device {
     }
 }
 
-/// [`vkLatencySleepNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkLatencySleepNV.html)
+/// Command function pointer [`vkLatencySleepNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkLatencySleepNV.html)
 ///
 pub type FnLatencySleepNV =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR, *const LatencySleepInfoNV) -> ResultCode;
 impl Device {
-    /// [`vkLatencySleepNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkLatencySleepNV.html)
+    /// Command [`vkLatencySleepNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkLatencySleepNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31556,12 +31556,12 @@ impl Device {
     }
 }
 
-/// [`vkSetLatencyMarkerNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencyMarkerNV.html)
+/// Command function pointer [`vkSetLatencyMarkerNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencyMarkerNV.html)
 ///
 pub type FnSetLatencyMarkerNV =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR, *const SetLatencyMarkerInfoNV);
 impl Device {
-    /// [`vkSetLatencyMarkerNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencyMarkerNV.html)
+    /// Command [`vkSetLatencyMarkerNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkSetLatencyMarkerNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31586,12 +31586,12 @@ impl Device {
     }
 }
 
-/// [`vkGetLatencyTimingsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetLatencyTimingsNV.html)
+/// Command function pointer [`vkGetLatencyTimingsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetLatencyTimingsNV.html)
 ///
 pub type FnGetLatencyTimingsNV =
     unsafe extern "C" fn(DeviceHandle, SwapchainKHR, *mut GetLatencyMarkerInfoNV);
 impl Device {
-    /// [`vkGetLatencyTimingsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetLatencyTimingsNV.html)
+    /// Command [`vkGetLatencyTimingsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetLatencyTimingsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31616,12 +31616,12 @@ impl Device {
     }
 }
 
-/// [`vkQueueNotifyOutOfBandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueNotifyOutOfBandNV.html)
+/// Command function pointer [`vkQueueNotifyOutOfBandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueNotifyOutOfBandNV.html)
 ///
 pub type FnQueueNotifyOutOfBandNV =
     unsafe extern "C" fn(QueueHandle, *const OutOfBandQueueTypeInfoNV);
 impl Queue {
-    /// [`vkQueueNotifyOutOfBandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueNotifyOutOfBandNV.html)
+    /// Command [`vkQueueNotifyOutOfBandNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueNotifyOutOfBandNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31642,7 +31642,7 @@ impl Queue {
     }
 }
 
-/// [`vkCreateDataGraphPipelinesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDataGraphPipelinesARM.html)
+/// Command function pointer [`vkCreateDataGraphPipelinesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDataGraphPipelinesARM.html)
 ///
 pub type FnCreateDataGraphPipelinesARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -31654,7 +31654,7 @@ pub type FnCreateDataGraphPipelinesARM = unsafe extern "C" fn(
     *mut Pipeline,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateDataGraphPipelinesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDataGraphPipelinesARM.html)
+    /// Command [`vkCreateDataGraphPipelinesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDataGraphPipelinesARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31704,7 +31704,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateDataGraphPipelineSessionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDataGraphPipelineSessionARM.html)
+/// Command function pointer [`vkCreateDataGraphPipelineSessionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDataGraphPipelineSessionARM.html)
 ///
 pub type FnCreateDataGraphPipelineSessionARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -31713,7 +31713,7 @@ pub type FnCreateDataGraphPipelineSessionARM = unsafe extern "C" fn(
     *mut DataGraphPipelineSessionARM,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateDataGraphPipelineSessionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDataGraphPipelineSessionARM.html)
+    /// Command [`vkCreateDataGraphPipelineSessionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateDataGraphPipelineSessionARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31753,7 +31753,7 @@ impl Device {
     }
 }
 
-/// [`vkGetDataGraphPipelineSessionBindPointRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelineSessionBindPointRequirementsARM.html)
+/// Command function pointer [`vkGetDataGraphPipelineSessionBindPointRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelineSessionBindPointRequirementsARM.html)
 ///
 pub type FnGetDataGraphPipelineSessionBindPointRequirementsARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -31763,7 +31763,7 @@ pub type FnGetDataGraphPipelineSessionBindPointRequirementsARM = unsafe extern "
 )
     -> ResultCode;
 impl Device {
-    /// [`vkGetDataGraphPipelineSessionBindPointRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelineSessionBindPointRequirementsARM.html)
+    /// Command [`vkGetDataGraphPipelineSessionBindPointRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelineSessionBindPointRequirementsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31810,7 +31810,7 @@ impl Device {
     }
 }
 
-/// [`vkGetDataGraphPipelineSessionMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelineSessionMemoryRequirementsARM.html)
+/// Command function pointer [`vkGetDataGraphPipelineSessionMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelineSessionMemoryRequirementsARM.html)
 ///
 pub type FnGetDataGraphPipelineSessionMemoryRequirementsARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -31818,7 +31818,7 @@ pub type FnGetDataGraphPipelineSessionMemoryRequirementsARM = unsafe extern "C" 
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetDataGraphPipelineSessionMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelineSessionMemoryRequirementsARM.html)
+    /// Command [`vkGetDataGraphPipelineSessionMemoryRequirementsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelineSessionMemoryRequirementsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31845,7 +31845,7 @@ impl Device {
     }
 }
 
-/// [`vkBindDataGraphPipelineSessionMemoryARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindDataGraphPipelineSessionMemoryARM.html)
+/// Command function pointer [`vkBindDataGraphPipelineSessionMemoryARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindDataGraphPipelineSessionMemoryARM.html)
 ///
 pub type FnBindDataGraphPipelineSessionMemoryARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -31853,7 +31853,7 @@ pub type FnBindDataGraphPipelineSessionMemoryARM = unsafe extern "C" fn(
     *const BindDataGraphPipelineSessionMemoryInfoARM,
 ) -> ResultCode;
 impl Device {
-    /// [`vkBindDataGraphPipelineSessionMemoryARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindDataGraphPipelineSessionMemoryARM.html)
+    /// Command [`vkBindDataGraphPipelineSessionMemoryARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBindDataGraphPipelineSessionMemoryARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31886,12 +31886,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyDataGraphPipelineSessionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDataGraphPipelineSessionARM.html)
+/// Command function pointer [`vkDestroyDataGraphPipelineSessionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDataGraphPipelineSessionARM.html)
 ///
 pub type FnDestroyDataGraphPipelineSessionARM =
     unsafe extern "C" fn(DeviceHandle, DataGraphPipelineSessionARM, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyDataGraphPipelineSessionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDataGraphPipelineSessionARM.html)
+    /// Command [`vkDestroyDataGraphPipelineSessionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyDataGraphPipelineSessionARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31916,7 +31916,7 @@ impl Device {
     }
 }
 
-/// [`vkCmdDispatchDataGraphARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchDataGraphARM.html)
+/// Command function pointer [`vkCmdDispatchDataGraphARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchDataGraphARM.html)
 ///
 pub type FnCmdDispatchDataGraphARM = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -31924,7 +31924,7 @@ pub type FnCmdDispatchDataGraphARM = unsafe extern "C" fn(
     *const DataGraphPipelineDispatchInfoARM,
 );
 impl CommandBuffer {
-    /// [`vkCmdDispatchDataGraphARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchDataGraphARM.html)
+    /// Command [`vkCmdDispatchDataGraphARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDispatchDataGraphARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -31959,7 +31959,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetDataGraphPipelineAvailablePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelineAvailablePropertiesARM.html)
+/// Command function pointer [`vkGetDataGraphPipelineAvailablePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelineAvailablePropertiesARM.html)
 ///
 pub type FnGetDataGraphPipelineAvailablePropertiesARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -31968,7 +31968,7 @@ pub type FnGetDataGraphPipelineAvailablePropertiesARM = unsafe extern "C" fn(
     *mut DataGraphPipelinePropertyARM,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetDataGraphPipelineAvailablePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelineAvailablePropertiesARM.html)
+    /// Command [`vkGetDataGraphPipelineAvailablePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelineAvailablePropertiesARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32014,7 +32014,7 @@ impl Device {
     }
 }
 
-/// [`vkGetDataGraphPipelinePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelinePropertiesARM.html)
+/// Command function pointer [`vkGetDataGraphPipelinePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelinePropertiesARM.html)
 ///
 pub type FnGetDataGraphPipelinePropertiesARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -32023,7 +32023,7 @@ pub type FnGetDataGraphPipelinePropertiesARM = unsafe extern "C" fn(
     *mut DataGraphPipelinePropertyQueryResultARM,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetDataGraphPipelinePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelinePropertiesARM.html)
+    /// Command [`vkGetDataGraphPipelinePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDataGraphPipelinePropertiesARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32059,7 +32059,7 @@ impl Device {
     }
 }
 
-/// [`vkGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM.html)
+/// Command function pointer [`vkGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM.html)
 ///
 pub type FnGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -32068,7 +32068,7 @@ pub type FnGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM = unsafe extern "C
     *mut QueueFamilyDataGraphPropertiesARM,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM.html)
+    /// Command [`vkGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32115,7 +32115,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM.html)
+/// Command function pointer [`vkGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM.html)
 ///
 pub type FnGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM =
     unsafe extern "C" fn(
@@ -32124,7 +32124,7 @@ pub type FnGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM =
         *mut QueueFamilyDataGraphProcessingEnginePropertiesARM,
     );
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM.html)
+    /// Command [`vkGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32152,7 +32152,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM.html)
+/// Command function pointer [`vkGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM.html)
 ///
 pub type FnGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM =
     unsafe extern "C" fn(
@@ -32162,7 +32162,7 @@ pub type FnGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM =
         *mut BaseOutStructure,
     ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM.html)
+    /// Command [`vkGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32207,12 +32207,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCmdSetAttachmentFeedbackLoopEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetAttachmentFeedbackLoopEnableEXT.html)
+/// Command function pointer [`vkCmdSetAttachmentFeedbackLoopEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetAttachmentFeedbackLoopEnableEXT.html)
 ///
 pub type FnCmdSetAttachmentFeedbackLoopEnableEXT =
     unsafe extern "C" fn(CommandBufferHandle, ImageAspectFlags);
 impl CommandBuffer {
-    /// [`vkCmdSetAttachmentFeedbackLoopEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetAttachmentFeedbackLoopEnableEXT.html)
+    /// Command [`vkCmdSetAttachmentFeedbackLoopEnableEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetAttachmentFeedbackLoopEnableEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32248,7 +32248,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetScreenBufferPropertiesQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetScreenBufferPropertiesQNX.html)
+/// Command function pointer [`vkGetScreenBufferPropertiesQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetScreenBufferPropertiesQNX.html)
 ///
 pub type FnGetScreenBufferPropertiesQNX = unsafe extern "C" fn(
     DeviceHandle,
@@ -32256,7 +32256,7 @@ pub type FnGetScreenBufferPropertiesQNX = unsafe extern "C" fn(
     *mut ScreenBufferPropertiesQNX,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetScreenBufferPropertiesQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetScreenBufferPropertiesQNX.html)
+    /// Command [`vkGetScreenBufferPropertiesQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetScreenBufferPropertiesQNX.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32287,12 +32287,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBindTileMemoryQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTileMemoryQCOM.html)
+/// Command function pointer [`vkCmdBindTileMemoryQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTileMemoryQCOM.html)
 ///
 pub type FnCmdBindTileMemoryQCOM =
     unsafe extern "C" fn(CommandBufferHandle, *const TileMemoryBindInfoQCOM);
 impl CommandBuffer {
-    /// [`vkCmdBindTileMemoryQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTileMemoryQCOM.html)
+    /// Command [`vkCmdBindTileMemoryQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindTileMemoryQCOM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32327,12 +32327,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDecompressMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryEXT.html)
+/// Command function pointer [`vkCmdDecompressMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryEXT.html)
 ///
 pub type FnCmdDecompressMemoryEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const DecompressMemoryInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdDecompressMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryEXT.html)
+    /// Command [`vkCmdDecompressMemoryEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32367,7 +32367,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDecompressMemoryIndirectCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryIndirectCountEXT.html)
+/// Command function pointer [`vkCmdDecompressMemoryIndirectCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryIndirectCountEXT.html)
 ///
 pub type FnCmdDecompressMemoryIndirectCountEXT = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -32378,7 +32378,7 @@ pub type FnCmdDecompressMemoryIndirectCountEXT = unsafe extern "C" fn(
     u32,
 );
 impl CommandBuffer {
-    /// [`vkCmdDecompressMemoryIndirectCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryIndirectCountEXT.html)
+    /// Command [`vkCmdDecompressMemoryIndirectCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDecompressMemoryIndirectCountEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32428,7 +32428,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateExternalComputeQueueNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateExternalComputeQueueNV.html)
+/// Command function pointer [`vkCreateExternalComputeQueueNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateExternalComputeQueueNV.html)
 ///
 pub type FnCreateExternalComputeQueueNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -32437,7 +32437,7 @@ pub type FnCreateExternalComputeQueueNV = unsafe extern "C" fn(
     *mut ExternalComputeQueueNV,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateExternalComputeQueueNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateExternalComputeQueueNV.html)
+    /// Command [`vkCreateExternalComputeQueueNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateExternalComputeQueueNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32477,12 +32477,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyExternalComputeQueueNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyExternalComputeQueueNV.html)
+/// Command function pointer [`vkDestroyExternalComputeQueueNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyExternalComputeQueueNV.html)
 ///
 pub type FnDestroyExternalComputeQueueNV =
     unsafe extern "C" fn(DeviceHandle, ExternalComputeQueueNV, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyExternalComputeQueueNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyExternalComputeQueueNV.html)
+    /// Command [`vkDestroyExternalComputeQueueNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyExternalComputeQueueNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32507,14 +32507,14 @@ impl Device {
     }
 }
 
-/// [`vkGetExternalComputeQueueDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExternalComputeQueueDataNV.html)
+/// Command function pointer [`vkGetExternalComputeQueueDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExternalComputeQueueDataNV.html)
 ///
 pub type FnGetExternalComputeQueueDataNV = unsafe extern "C" fn(
     ExternalComputeQueueNV,
     *mut ExternalComputeQueueDataParamsNV,
     *mut c_void,
 );
-/// [`vkGetExternalComputeQueueDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExternalComputeQueueDataNV.html)
+/// Command [`vkGetExternalComputeQueueDataNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetExternalComputeQueueDataNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -32539,7 +32539,7 @@ pub unsafe fn get_external_compute_queue_data_nv(
     unsafe { (command)(external_queue, params, p_data) }
 }
 
-/// [`vkGetClusterAccelerationStructureBuildSizesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetClusterAccelerationStructureBuildSizesNV.html)
+/// Command function pointer [`vkGetClusterAccelerationStructureBuildSizesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetClusterAccelerationStructureBuildSizesNV.html)
 ///
 pub type FnGetClusterAccelerationStructureBuildSizesNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -32547,7 +32547,7 @@ pub type FnGetClusterAccelerationStructureBuildSizesNV = unsafe extern "C" fn(
     *mut AccelerationStructureBuildSizesInfoKHR,
 );
 impl Device {
-    /// [`vkGetClusterAccelerationStructureBuildSizesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetClusterAccelerationStructureBuildSizesNV.html)
+    /// Command [`vkGetClusterAccelerationStructureBuildSizesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetClusterAccelerationStructureBuildSizesNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32574,12 +32574,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBuildClusterAccelerationStructureIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildClusterAccelerationStructureIndirectNV.html)
+/// Command function pointer [`vkCmdBuildClusterAccelerationStructureIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildClusterAccelerationStructureIndirectNV.html)
 ///
 pub type FnCmdBuildClusterAccelerationStructureIndirectNV =
     unsafe extern "C" fn(CommandBufferHandle, *const ClusterAccelerationStructureCommandsInfoNV);
 impl CommandBuffer {
-    /// [`vkCmdBuildClusterAccelerationStructureIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildClusterAccelerationStructureIndirectNV.html)
+    /// Command [`vkCmdBuildClusterAccelerationStructureIndirectNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildClusterAccelerationStructureIndirectNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32615,7 +32615,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetPartitionedAccelerationStructuresBuildSizesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPartitionedAccelerationStructuresBuildSizesNV.html)
+/// Command function pointer [`vkGetPartitionedAccelerationStructuresBuildSizesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPartitionedAccelerationStructuresBuildSizesNV.html)
 ///
 pub type FnGetPartitionedAccelerationStructuresBuildSizesNV = unsafe extern "C" fn(
     DeviceHandle,
@@ -32623,7 +32623,7 @@ pub type FnGetPartitionedAccelerationStructuresBuildSizesNV = unsafe extern "C" 
     *mut AccelerationStructureBuildSizesInfoKHR,
 );
 impl Device {
-    /// [`vkGetPartitionedAccelerationStructuresBuildSizesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPartitionedAccelerationStructuresBuildSizesNV.html)
+    /// Command [`vkGetPartitionedAccelerationStructuresBuildSizesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPartitionedAccelerationStructuresBuildSizesNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32650,12 +32650,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBuildPartitionedAccelerationStructuresNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildPartitionedAccelerationStructuresNV.html)
+/// Command function pointer [`vkCmdBuildPartitionedAccelerationStructuresNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildPartitionedAccelerationStructuresNV.html)
 ///
 pub type FnCmdBuildPartitionedAccelerationStructuresNV =
     unsafe extern "C" fn(CommandBufferHandle, *const BuildPartitionedAccelerationStructureInfoNV);
 impl CommandBuffer {
-    /// [`vkCmdBuildPartitionedAccelerationStructuresNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildPartitionedAccelerationStructuresNV.html)
+    /// Command [`vkCmdBuildPartitionedAccelerationStructuresNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildPartitionedAccelerationStructuresNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32691,7 +32691,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetGeneratedCommandsMemoryRequirementsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGeneratedCommandsMemoryRequirementsEXT.html)
+/// Command function pointer [`vkGetGeneratedCommandsMemoryRequirementsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGeneratedCommandsMemoryRequirementsEXT.html)
 ///
 pub type FnGetGeneratedCommandsMemoryRequirementsEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -32699,7 +32699,7 @@ pub type FnGetGeneratedCommandsMemoryRequirementsEXT = unsafe extern "C" fn(
     *mut MemoryRequirements2,
 );
 impl Device {
-    /// [`vkGetGeneratedCommandsMemoryRequirementsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGeneratedCommandsMemoryRequirementsEXT.html)
+    /// Command [`vkGetGeneratedCommandsMemoryRequirementsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetGeneratedCommandsMemoryRequirementsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32726,12 +32726,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdPreprocessGeneratedCommandsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPreprocessGeneratedCommandsEXT.html)
+/// Command function pointer [`vkCmdPreprocessGeneratedCommandsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPreprocessGeneratedCommandsEXT.html)
 ///
 pub type FnCmdPreprocessGeneratedCommandsEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const GeneratedCommandsInfoEXT, CommandBufferHandle);
 impl CommandBuffer {
-    /// [`vkCmdPreprocessGeneratedCommandsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPreprocessGeneratedCommandsEXT.html)
+    /// Command [`vkCmdPreprocessGeneratedCommandsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdPreprocessGeneratedCommandsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32766,12 +32766,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdExecuteGeneratedCommandsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdExecuteGeneratedCommandsEXT.html)
+/// Command function pointer [`vkCmdExecuteGeneratedCommandsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdExecuteGeneratedCommandsEXT.html)
 ///
 pub type FnCmdExecuteGeneratedCommandsEXT =
     unsafe extern "C" fn(CommandBufferHandle, Bool32, *const GeneratedCommandsInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdExecuteGeneratedCommandsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdExecuteGeneratedCommandsEXT.html)
+    /// Command [`vkCmdExecuteGeneratedCommandsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdExecuteGeneratedCommandsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32807,7 +32807,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateIndirectCommandsLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIndirectCommandsLayoutEXT.html)
+/// Command function pointer [`vkCreateIndirectCommandsLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIndirectCommandsLayoutEXT.html)
 ///
 pub type FnCreateIndirectCommandsLayoutEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -32816,7 +32816,7 @@ pub type FnCreateIndirectCommandsLayoutEXT = unsafe extern "C" fn(
     *mut IndirectCommandsLayoutEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateIndirectCommandsLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIndirectCommandsLayoutEXT.html)
+    /// Command [`vkCreateIndirectCommandsLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIndirectCommandsLayoutEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32856,12 +32856,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyIndirectCommandsLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyIndirectCommandsLayoutEXT.html)
+/// Command function pointer [`vkDestroyIndirectCommandsLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyIndirectCommandsLayoutEXT.html)
 ///
 pub type FnDestroyIndirectCommandsLayoutEXT =
     unsafe extern "C" fn(DeviceHandle, IndirectCommandsLayoutEXT, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyIndirectCommandsLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyIndirectCommandsLayoutEXT.html)
+    /// Command [`vkDestroyIndirectCommandsLayoutEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyIndirectCommandsLayoutEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32892,7 +32892,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateIndirectExecutionSetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIndirectExecutionSetEXT.html)
+/// Command function pointer [`vkCreateIndirectExecutionSetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIndirectExecutionSetEXT.html)
 ///
 pub type FnCreateIndirectExecutionSetEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -32901,7 +32901,7 @@ pub type FnCreateIndirectExecutionSetEXT = unsafe extern "C" fn(
     *mut IndirectExecutionSetEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateIndirectExecutionSetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIndirectExecutionSetEXT.html)
+    /// Command [`vkCreateIndirectExecutionSetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateIndirectExecutionSetEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32941,12 +32941,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyIndirectExecutionSetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyIndirectExecutionSetEXT.html)
+/// Command function pointer [`vkDestroyIndirectExecutionSetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyIndirectExecutionSetEXT.html)
 ///
 pub type FnDestroyIndirectExecutionSetEXT =
     unsafe extern "C" fn(DeviceHandle, IndirectExecutionSetEXT, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyIndirectExecutionSetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyIndirectExecutionSetEXT.html)
+    /// Command [`vkDestroyIndirectExecutionSetEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyIndirectExecutionSetEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -32977,7 +32977,7 @@ impl Device {
     }
 }
 
-/// [`vkUpdateIndirectExecutionSetPipelineEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateIndirectExecutionSetPipelineEXT.html)
+/// Command function pointer [`vkUpdateIndirectExecutionSetPipelineEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateIndirectExecutionSetPipelineEXT.html)
 ///
 pub type FnUpdateIndirectExecutionSetPipelineEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -32986,7 +32986,7 @@ pub type FnUpdateIndirectExecutionSetPipelineEXT = unsafe extern "C" fn(
     *const WriteIndirectExecutionSetPipelineEXT,
 );
 impl Device {
-    /// [`vkUpdateIndirectExecutionSetPipelineEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateIndirectExecutionSetPipelineEXT.html)
+    /// Command [`vkUpdateIndirectExecutionSetPipelineEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateIndirectExecutionSetPipelineEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33021,7 +33021,7 @@ impl Device {
     }
 }
 
-/// [`vkUpdateIndirectExecutionSetShaderEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateIndirectExecutionSetShaderEXT.html)
+/// Command function pointer [`vkUpdateIndirectExecutionSetShaderEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateIndirectExecutionSetShaderEXT.html)
 ///
 pub type FnUpdateIndirectExecutionSetShaderEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -33030,7 +33030,7 @@ pub type FnUpdateIndirectExecutionSetShaderEXT = unsafe extern "C" fn(
     *const WriteIndirectExecutionSetShaderEXT,
 );
 impl Device {
-    /// [`vkUpdateIndirectExecutionSetShaderEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateIndirectExecutionSetShaderEXT.html)
+    /// Command [`vkUpdateIndirectExecutionSetShaderEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkUpdateIndirectExecutionSetShaderEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33065,7 +33065,7 @@ impl Device {
     }
 }
 
-/// [`vkCreateSurfaceOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSurfaceOHOS.html)
+/// Command function pointer [`vkCreateSurfaceOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSurfaceOHOS.html)
 ///
 pub type FnCreateSurfaceOHOS = unsafe extern "C" fn(
     InstanceHandle,
@@ -33074,7 +33074,7 @@ pub type FnCreateSurfaceOHOS = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateSurfaceOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSurfaceOHOS.html)
+    /// Command [`vkCreateSurfaceOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateSurfaceOHOS.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33114,7 +33114,7 @@ impl Instance {
     }
 }
 
-/// [`vkGetPhysicalDeviceCooperativeMatrixFlexibleDimensionsPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixFlexibleDimensionsPropertiesNV.html)
+/// Command function pointer [`vkGetPhysicalDeviceCooperativeMatrixFlexibleDimensionsPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixFlexibleDimensionsPropertiesNV.html)
 ///
 pub type FnGetPhysicalDeviceCooperativeMatrixFlexibleDimensionsPropertiesNV =
     unsafe extern "C" fn(
@@ -33123,7 +33123,7 @@ pub type FnGetPhysicalDeviceCooperativeMatrixFlexibleDimensionsPropertiesNV =
         *mut CooperativeMatrixFlexibleDimensionsPropertiesNV,
     ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceCooperativeMatrixFlexibleDimensionsPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixFlexibleDimensionsPropertiesNV.html)
+    /// Command [`vkGetPhysicalDeviceCooperativeMatrixFlexibleDimensionsPropertiesNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixFlexibleDimensionsPropertiesNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33169,7 +33169,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetMemoryMetalHandleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryMetalHandleEXT.html)
+/// Command function pointer [`vkGetMemoryMetalHandleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryMetalHandleEXT.html)
 ///
 pub type FnGetMemoryMetalHandleEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -33177,7 +33177,7 @@ pub type FnGetMemoryMetalHandleEXT = unsafe extern "C" fn(
     *mut *mut c_void,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryMetalHandleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryMetalHandleEXT.html)
+    /// Command [`vkGetMemoryMetalHandleEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryMetalHandleEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33208,7 +33208,7 @@ impl Device {
     }
 }
 
-/// [`vkGetMemoryMetalHandlePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryMetalHandlePropertiesEXT.html)
+/// Command function pointer [`vkGetMemoryMetalHandlePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryMetalHandlePropertiesEXT.html)
 ///
 pub type FnGetMemoryMetalHandlePropertiesEXT = unsafe extern "C" fn(
     DeviceHandle,
@@ -33217,7 +33217,7 @@ pub type FnGetMemoryMetalHandlePropertiesEXT = unsafe extern "C" fn(
     *mut MemoryMetalHandlePropertiesEXT,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetMemoryMetalHandlePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryMetalHandlePropertiesEXT.html)
+    /// Command [`vkGetMemoryMetalHandlePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryMetalHandlePropertiesEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33257,7 +33257,7 @@ impl Device {
     }
 }
 
-/// [`vkEnumeratePhysicalDeviceQueueFamilyPerformanceCountersByRegionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceQueueFamilyPerformanceCountersByRegionARM.html)
+/// Command function pointer [`vkEnumeratePhysicalDeviceQueueFamilyPerformanceCountersByRegionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceQueueFamilyPerformanceCountersByRegionARM.html)
 ///
 pub type FnEnumeratePhysicalDeviceQueueFamilyPerformanceCountersByRegionARM =
     unsafe extern "C" fn(
@@ -33268,7 +33268,7 @@ pub type FnEnumeratePhysicalDeviceQueueFamilyPerformanceCountersByRegionARM =
         *mut PerformanceCounterDescriptionARM,
     ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkEnumeratePhysicalDeviceQueueFamilyPerformanceCountersByRegionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceQueueFamilyPerformanceCountersByRegionARM.html)
+    /// Command [`vkEnumeratePhysicalDeviceQueueFamilyPerformanceCountersByRegionARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceQueueFamilyPerformanceCountersByRegionARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33319,7 +33319,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkEnumeratePhysicalDeviceShaderInstrumentationMetricsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceShaderInstrumentationMetricsARM.html)
+/// Command function pointer [`vkEnumeratePhysicalDeviceShaderInstrumentationMetricsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceShaderInstrumentationMetricsARM.html)
 ///
 pub type FnEnumeratePhysicalDeviceShaderInstrumentationMetricsARM =
     unsafe extern "C" fn(
@@ -33328,7 +33328,7 @@ pub type FnEnumeratePhysicalDeviceShaderInstrumentationMetricsARM =
         *mut ShaderInstrumentationMetricDescriptionARM,
     ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkEnumeratePhysicalDeviceShaderInstrumentationMetricsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceShaderInstrumentationMetricsARM.html)
+    /// Command [`vkEnumeratePhysicalDeviceShaderInstrumentationMetricsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkEnumeratePhysicalDeviceShaderInstrumentationMetricsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33374,7 +33374,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreateShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateShaderInstrumentationARM.html)
+/// Command function pointer [`vkCreateShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateShaderInstrumentationARM.html)
 ///
 pub type FnCreateShaderInstrumentationARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -33383,7 +33383,7 @@ pub type FnCreateShaderInstrumentationARM = unsafe extern "C" fn(
     *mut ShaderInstrumentationARM,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateShaderInstrumentationARM.html)
+    /// Command [`vkCreateShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateShaderInstrumentationARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33423,12 +33423,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyShaderInstrumentationARM.html)
+/// Command function pointer [`vkDestroyShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyShaderInstrumentationARM.html)
 ///
 pub type FnDestroyShaderInstrumentationARM =
     unsafe extern "C" fn(DeviceHandle, ShaderInstrumentationARM, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyShaderInstrumentationARM.html)
+    /// Command [`vkDestroyShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyShaderInstrumentationARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33459,12 +33459,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdBeginShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginShaderInstrumentationARM.html)
+/// Command function pointer [`vkCmdBeginShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginShaderInstrumentationARM.html)
 ///
 pub type FnCmdBeginShaderInstrumentationARM =
     unsafe extern "C" fn(CommandBufferHandle, ShaderInstrumentationARM);
 impl CommandBuffer {
-    /// [`vkCmdBeginShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginShaderInstrumentationARM.html)
+    /// Command [`vkCmdBeginShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginShaderInstrumentationARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33501,11 +33501,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdEndShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndShaderInstrumentationARM.html)
+/// Command function pointer [`vkCmdEndShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndShaderInstrumentationARM.html)
 ///
 pub type FnCmdEndShaderInstrumentationARM = unsafe extern "C" fn(CommandBufferHandle);
 impl CommandBuffer {
-    /// [`vkCmdEndShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndShaderInstrumentationARM.html)
+    /// Command [`vkCmdEndShaderInstrumentationARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndShaderInstrumentationARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33539,7 +33539,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetShaderInstrumentationValuesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderInstrumentationValuesARM.html)
+/// Command function pointer [`vkGetShaderInstrumentationValuesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderInstrumentationValuesARM.html)
 ///
 pub type FnGetShaderInstrumentationValuesARM = unsafe extern "C" fn(
     DeviceHandle,
@@ -33549,7 +33549,7 @@ pub type FnGetShaderInstrumentationValuesARM = unsafe extern "C" fn(
     ShaderInstrumentationValuesFlagsARM,
 ) -> ResultCode;
 impl Device {
-    /// [`vkGetShaderInstrumentationValuesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderInstrumentationValuesARM.html)
+    /// Command [`vkGetShaderInstrumentationValuesARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetShaderInstrumentationValuesARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33595,12 +33595,12 @@ impl Device {
     }
 }
 
-/// [`vkClearShaderInstrumentationMetricsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkClearShaderInstrumentationMetricsARM.html)
+/// Command function pointer [`vkClearShaderInstrumentationMetricsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkClearShaderInstrumentationMetricsARM.html)
 ///
 pub type FnClearShaderInstrumentationMetricsARM =
     unsafe extern "C" fn(DeviceHandle, ShaderInstrumentationARM);
 impl Device {
-    /// [`vkClearShaderInstrumentationMetricsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkClearShaderInstrumentationMetricsARM.html)
+    /// Command [`vkClearShaderInstrumentationMetricsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkClearShaderInstrumentationMetricsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33626,12 +33626,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdEndRendering2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRendering2EXT.html)
+/// Command function pointer [`vkCmdEndRendering2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRendering2EXT.html)
 ///
 pub type FnCmdEndRendering2EXT =
     unsafe extern "C" fn(CommandBufferHandle, *const RenderingEndInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdEndRendering2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRendering2EXT.html)
+    /// Command [`vkCmdEndRendering2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdEndRendering2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33666,12 +33666,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBeginCustomResolveEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginCustomResolveEXT.html)
+/// Command function pointer [`vkCmdBeginCustomResolveEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginCustomResolveEXT.html)
 ///
 pub type FnCmdBeginCustomResolveEXT =
     unsafe extern "C" fn(CommandBufferHandle, *const BeginCustomResolveInfoEXT);
 impl CommandBuffer {
-    /// [`vkCmdBeginCustomResolveEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginCustomResolveEXT.html)
+    /// Command [`vkCmdBeginCustomResolveEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBeginCustomResolveEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33705,7 +33705,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetPhysicalDeviceQueueFamilyDataGraphOpticalFlowImageFormatsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphOpticalFlowImageFormatsARM.html)
+/// Command function pointer [`vkGetPhysicalDeviceQueueFamilyDataGraphOpticalFlowImageFormatsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphOpticalFlowImageFormatsARM.html)
 ///
 pub type FnGetPhysicalDeviceQueueFamilyDataGraphOpticalFlowImageFormatsARM =
     unsafe extern "C" fn(
@@ -33717,7 +33717,7 @@ pub type FnGetPhysicalDeviceQueueFamilyDataGraphOpticalFlowImageFormatsARM =
         *mut DataGraphOpticalFlowImageFormatPropertiesARM,
     ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceQueueFamilyDataGraphOpticalFlowImageFormatsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphOpticalFlowImageFormatsARM.html)
+    /// Command [`vkGetPhysicalDeviceQueueFamilyDataGraphOpticalFlowImageFormatsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceQueueFamilyDataGraphOpticalFlowImageFormatsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33770,12 +33770,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCmdSetComputeOccupancyPriorityNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetComputeOccupancyPriorityNV.html)
+/// Command function pointer [`vkCmdSetComputeOccupancyPriorityNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetComputeOccupancyPriorityNV.html)
 ///
 pub type FnCmdSetComputeOccupancyPriorityNV =
     unsafe extern "C" fn(CommandBufferHandle, *const ComputeOccupancyPriorityParametersNV);
 impl CommandBuffer {
-    /// [`vkCmdSetComputeOccupancyPriorityNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetComputeOccupancyPriorityNV.html)
+    /// Command [`vkCmdSetComputeOccupancyPriorityNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetComputeOccupancyPriorityNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33809,7 +33809,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetPhysicalDeviceCooperativeMatrixProperties2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixProperties2EXT.html)
+/// Command function pointer [`vkGetPhysicalDeviceCooperativeMatrixProperties2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixProperties2EXT.html)
 ///
 pub type FnGetPhysicalDeviceCooperativeMatrixProperties2EXT = unsafe extern "C" fn(
     PhysicalDeviceHandle,
@@ -33818,7 +33818,7 @@ pub type FnGetPhysicalDeviceCooperativeMatrixProperties2EXT = unsafe extern "C" 
     *mut CooperativeMatrixProperties2EXT,
 ) -> ResultCode;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceCooperativeMatrixProperties2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixProperties2EXT.html)
+    /// Command [`vkGetPhysicalDeviceCooperativeMatrixProperties2EXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceCooperativeMatrixProperties2EXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33864,7 +33864,7 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkCreateUbmSurfaceSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateUbmSurfaceSEC.html)
+/// Command function pointer [`vkCreateUbmSurfaceSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateUbmSurfaceSEC.html)
 ///
 pub type FnCreateUbmSurfaceSEC = unsafe extern "C" fn(
     InstanceHandle,
@@ -33873,7 +33873,7 @@ pub type FnCreateUbmSurfaceSEC = unsafe extern "C" fn(
     *mut SurfaceKHR,
 ) -> ResultCode;
 impl Instance {
-    /// [`vkCreateUbmSurfaceSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateUbmSurfaceSEC.html)
+    /// Command [`vkCreateUbmSurfaceSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateUbmSurfaceSEC.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33913,12 +33913,12 @@ impl Instance {
     }
 }
 
-/// [`vkGetPhysicalDeviceUbmPresentationSupportSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceUbmPresentationSupportSEC.html)
+/// Command function pointer [`vkGetPhysicalDeviceUbmPresentationSupportSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceUbmPresentationSupportSEC.html)
 ///
 pub type FnGetPhysicalDeviceUbmPresentationSupportSEC =
     unsafe extern "C" fn(PhysicalDeviceHandle, u32, *mut ubm_device) -> Bool32;
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceUbmPresentationSupportSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceUbmPresentationSupportSEC.html)
+    /// Command [`vkGetPhysicalDeviceUbmPresentationSupportSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceUbmPresentationSupportSEC.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33945,12 +33945,12 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetPhysicalDeviceInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceInternalHandleNV.html)
+/// Command function pointer [`vkGetPhysicalDeviceInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceInternalHandleNV.html)
 ///
 pub type FnGetPhysicalDeviceInternalHandleNV =
     unsafe extern "C" fn(PhysicalDeviceHandle, *mut InternalHandleNV);
 impl PhysicalDevice {
-    /// [`vkGetPhysicalDeviceInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceInternalHandleNV.html)
+    /// Command [`vkGetPhysicalDeviceInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceInternalHandleNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33971,11 +33971,11 @@ impl PhysicalDevice {
     }
 }
 
-/// [`vkGetDeviceInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceInternalHandleNV.html)
+/// Command function pointer [`vkGetDeviceInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceInternalHandleNV.html)
 ///
 pub type FnGetDeviceInternalHandleNV = unsafe extern "C" fn(DeviceHandle, *mut InternalHandleNV);
 impl Device {
-    /// [`vkGetDeviceInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceInternalHandleNV.html)
+    /// Command [`vkGetDeviceInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceInternalHandleNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -33996,11 +33996,11 @@ impl Device {
     }
 }
 
-/// [`vkGetQueueInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueInternalHandleNV.html)
+/// Command function pointer [`vkGetQueueInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueInternalHandleNV.html)
 ///
 pub type FnGetQueueInternalHandleNV = unsafe extern "C" fn(QueueHandle, *mut InternalHandleNV);
 impl Queue {
-    /// [`vkGetQueueInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueInternalHandleNV.html)
+    /// Command [`vkGetQueueInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetQueueInternalHandleNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34021,12 +34021,12 @@ impl Queue {
     }
 }
 
-/// [`vkGetCommandBufferInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCommandBufferInternalHandleNV.html)
+/// Command function pointer [`vkGetCommandBufferInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCommandBufferInternalHandleNV.html)
 ///
 pub type FnGetCommandBufferInternalHandleNV =
     unsafe extern "C" fn(CommandBufferHandle, *mut InternalHandleNV);
 impl CommandBuffer {
-    /// [`vkGetCommandBufferInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCommandBufferInternalHandleNV.html)
+    /// Command [`vkGetCommandBufferInternalHandleNV`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetCommandBufferInternalHandleNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34047,11 +34047,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdSetPrimitiveRestartIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveRestartIndexEXT.html)
+/// Command function pointer [`vkCmdSetPrimitiveRestartIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveRestartIndexEXT.html)
 ///
 pub type FnCmdSetPrimitiveRestartIndexEXT = unsafe extern "C" fn(CommandBufferHandle, u32);
 impl CommandBuffer {
-    /// [`vkCmdSetPrimitiveRestartIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveRestartIndexEXT.html)
+    /// Command [`vkCmdSetPrimitiveRestartIndexEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPrimitiveRestartIndexEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34082,7 +34082,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAccelerationStructureKHR.html)
+/// Command function pointer [`vkCreateAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAccelerationStructureKHR.html)
 ///
 pub type FnCreateAccelerationStructureKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -34091,7 +34091,7 @@ pub type FnCreateAccelerationStructureKHR = unsafe extern "C" fn(
     *mut AccelerationStructureKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAccelerationStructureKHR.html)
+    /// Command [`vkCreateAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateAccelerationStructureKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34137,12 +34137,12 @@ impl Device {
     }
 }
 
-/// [`vkDestroyAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyAccelerationStructureKHR.html)
+/// Command function pointer [`vkDestroyAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyAccelerationStructureKHR.html)
 ///
 pub type FnDestroyAccelerationStructureKHR =
     unsafe extern "C" fn(DeviceHandle, AccelerationStructureKHR, *const AllocationCallbacks);
 impl Device {
-    /// [`vkDestroyAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyAccelerationStructureKHR.html)
+    /// Command [`vkDestroyAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkDestroyAccelerationStructureKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34173,7 +34173,7 @@ impl Device {
     }
 }
 
-/// [`vkCmdBuildAccelerationStructuresKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildAccelerationStructuresKHR.html)
+/// Command function pointer [`vkCmdBuildAccelerationStructuresKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildAccelerationStructuresKHR.html)
 ///
 pub type FnCmdBuildAccelerationStructuresKHR = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -34182,7 +34182,7 @@ pub type FnCmdBuildAccelerationStructuresKHR = unsafe extern "C" fn(
     *const *const AccelerationStructureBuildRangeInfoKHR,
 );
 impl CommandBuffer {
-    /// [`vkCmdBuildAccelerationStructuresKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildAccelerationStructuresKHR.html)
+    /// Command [`vkCmdBuildAccelerationStructuresKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildAccelerationStructuresKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34218,7 +34218,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdBuildAccelerationStructuresIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildAccelerationStructuresIndirectKHR.html)
+/// Command function pointer [`vkCmdBuildAccelerationStructuresIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildAccelerationStructuresIndirectKHR.html)
 ///
 pub type FnCmdBuildAccelerationStructuresIndirectKHR = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -34229,7 +34229,7 @@ pub type FnCmdBuildAccelerationStructuresIndirectKHR = unsafe extern "C" fn(
     *const *const u32,
 );
 impl CommandBuffer {
-    /// [`vkCmdBuildAccelerationStructuresIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildAccelerationStructuresIndirectKHR.html)
+    /// Command [`vkCmdBuildAccelerationStructuresIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBuildAccelerationStructuresIndirectKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34278,7 +34278,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkBuildAccelerationStructuresKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBuildAccelerationStructuresKHR.html)
+/// Command function pointer [`vkBuildAccelerationStructuresKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBuildAccelerationStructuresKHR.html)
 ///
 pub type FnBuildAccelerationStructuresKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -34288,7 +34288,7 @@ pub type FnBuildAccelerationStructuresKHR = unsafe extern "C" fn(
     *const *const AccelerationStructureBuildRangeInfoKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkBuildAccelerationStructuresKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBuildAccelerationStructuresKHR.html)
+    /// Command [`vkBuildAccelerationStructuresKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkBuildAccelerationStructuresKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34341,7 +34341,7 @@ impl Device {
     }
 }
 
-/// [`vkCopyAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyAccelerationStructureKHR.html)
+/// Command function pointer [`vkCopyAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyAccelerationStructureKHR.html)
 ///
 pub type FnCopyAccelerationStructureKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -34349,7 +34349,7 @@ pub type FnCopyAccelerationStructureKHR = unsafe extern "C" fn(
     *const CopyAccelerationStructureInfoKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCopyAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyAccelerationStructureKHR.html)
+    /// Command [`vkCopyAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyAccelerationStructureKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34391,7 +34391,7 @@ impl Device {
     }
 }
 
-/// [`vkCopyAccelerationStructureToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyAccelerationStructureToMemoryKHR.html)
+/// Command function pointer [`vkCopyAccelerationStructureToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyAccelerationStructureToMemoryKHR.html)
 ///
 pub type FnCopyAccelerationStructureToMemoryKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -34399,7 +34399,7 @@ pub type FnCopyAccelerationStructureToMemoryKHR = unsafe extern "C" fn(
     *const CopyAccelerationStructureToMemoryInfoKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCopyAccelerationStructureToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyAccelerationStructureToMemoryKHR.html)
+    /// Command [`vkCopyAccelerationStructureToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyAccelerationStructureToMemoryKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34443,7 +34443,7 @@ impl Device {
     }
 }
 
-/// [`vkCopyMemoryToAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToAccelerationStructureKHR.html)
+/// Command function pointer [`vkCopyMemoryToAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToAccelerationStructureKHR.html)
 ///
 pub type FnCopyMemoryToAccelerationStructureKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -34451,7 +34451,7 @@ pub type FnCopyMemoryToAccelerationStructureKHR = unsafe extern "C" fn(
     *const CopyMemoryToAccelerationStructureInfoKHR,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCopyMemoryToAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToAccelerationStructureKHR.html)
+    /// Command [`vkCopyMemoryToAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCopyMemoryToAccelerationStructureKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34495,7 +34495,7 @@ impl Device {
     }
 }
 
-/// [`vkWriteAccelerationStructuresPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteAccelerationStructuresPropertiesKHR.html)
+/// Command function pointer [`vkWriteAccelerationStructuresPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteAccelerationStructuresPropertiesKHR.html)
 ///
 pub type FnWriteAccelerationStructuresPropertiesKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -34507,7 +34507,7 @@ pub type FnWriteAccelerationStructuresPropertiesKHR = unsafe extern "C" fn(
     usize,
 ) -> ResultCode;
 impl Device {
-    /// [`vkWriteAccelerationStructuresPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteAccelerationStructuresPropertiesKHR.html)
+    /// Command [`vkWriteAccelerationStructuresPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkWriteAccelerationStructuresPropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34561,12 +34561,12 @@ impl Device {
     }
 }
 
-/// [`vkCmdCopyAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyAccelerationStructureKHR.html)
+/// Command function pointer [`vkCmdCopyAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyAccelerationStructureKHR.html)
 ///
 pub type FnCmdCopyAccelerationStructureKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyAccelerationStructureInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdCopyAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyAccelerationStructureKHR.html)
+    /// Command [`vkCmdCopyAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyAccelerationStructureKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34600,12 +34600,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyAccelerationStructureToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyAccelerationStructureToMemoryKHR.html)
+/// Command function pointer [`vkCmdCopyAccelerationStructureToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyAccelerationStructureToMemoryKHR.html)
 ///
 pub type FnCmdCopyAccelerationStructureToMemoryKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyAccelerationStructureToMemoryInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdCopyAccelerationStructureToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyAccelerationStructureToMemoryKHR.html)
+    /// Command [`vkCmdCopyAccelerationStructureToMemoryKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyAccelerationStructureToMemoryKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34641,12 +34641,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdCopyMemoryToAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToAccelerationStructureKHR.html)
+/// Command function pointer [`vkCmdCopyMemoryToAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToAccelerationStructureKHR.html)
 ///
 pub type FnCmdCopyMemoryToAccelerationStructureKHR =
     unsafe extern "C" fn(CommandBufferHandle, *const CopyMemoryToAccelerationStructureInfoKHR);
 impl CommandBuffer {
-    /// [`vkCmdCopyMemoryToAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToAccelerationStructureKHR.html)
+    /// Command [`vkCmdCopyMemoryToAccelerationStructureKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdCopyMemoryToAccelerationStructureKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34682,14 +34682,14 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetAccelerationStructureDeviceAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureDeviceAddressKHR.html)
+/// Command function pointer [`vkGetAccelerationStructureDeviceAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureDeviceAddressKHR.html)
 ///
 pub type FnGetAccelerationStructureDeviceAddressKHR = unsafe extern "C" fn(
     DeviceHandle,
     *const AccelerationStructureDeviceAddressInfoKHR,
 ) -> DeviceAddress;
 impl Device {
-    /// [`vkGetAccelerationStructureDeviceAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureDeviceAddressKHR.html)
+    /// Command [`vkGetAccelerationStructureDeviceAddressKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureDeviceAddressKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34715,7 +34715,7 @@ impl Device {
     }
 }
 
-/// [`vkCmdWriteAccelerationStructuresPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteAccelerationStructuresPropertiesKHR.html)
+/// Command function pointer [`vkCmdWriteAccelerationStructuresPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteAccelerationStructuresPropertiesKHR.html)
 ///
 pub type FnCmdWriteAccelerationStructuresPropertiesKHR = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -34726,7 +34726,7 @@ pub type FnCmdWriteAccelerationStructuresPropertiesKHR = unsafe extern "C" fn(
     u32,
 );
 impl CommandBuffer {
-    /// [`vkCmdWriteAccelerationStructuresPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteAccelerationStructuresPropertiesKHR.html)
+    /// Command [`vkCmdWriteAccelerationStructuresPropertiesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteAccelerationStructuresPropertiesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34775,7 +34775,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetDeviceAccelerationStructureCompatibilityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceAccelerationStructureCompatibilityKHR.html)
+/// Command function pointer [`vkGetDeviceAccelerationStructureCompatibilityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceAccelerationStructureCompatibilityKHR.html)
 ///
 pub type FnGetDeviceAccelerationStructureCompatibilityKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -34783,7 +34783,7 @@ pub type FnGetDeviceAccelerationStructureCompatibilityKHR = unsafe extern "C" fn
     *mut AccelerationStructureCompatibilityKHR,
 );
 impl Device {
-    /// [`vkGetDeviceAccelerationStructureCompatibilityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceAccelerationStructureCompatibilityKHR.html)
+    /// Command [`vkGetDeviceAccelerationStructureCompatibilityKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetDeviceAccelerationStructureCompatibilityKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34810,7 +34810,7 @@ impl Device {
     }
 }
 
-/// [`vkGetAccelerationStructureBuildSizesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureBuildSizesKHR.html)
+/// Command function pointer [`vkGetAccelerationStructureBuildSizesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureBuildSizesKHR.html)
 ///
 pub type FnGetAccelerationStructureBuildSizesKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -34820,7 +34820,7 @@ pub type FnGetAccelerationStructureBuildSizesKHR = unsafe extern "C" fn(
     *mut AccelerationStructureBuildSizesInfoKHR,
 );
 impl Device {
-    /// [`vkGetAccelerationStructureBuildSizesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureBuildSizesKHR.html)
+    /// Command [`vkGetAccelerationStructureBuildSizesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetAccelerationStructureBuildSizesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34857,7 +34857,7 @@ impl Device {
     }
 }
 
-/// [`vkCmdTraceRaysKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysKHR.html)
+/// Command function pointer [`vkCmdTraceRaysKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysKHR.html)
 ///
 pub type FnCmdTraceRaysKHR = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -34870,7 +34870,7 @@ pub type FnCmdTraceRaysKHR = unsafe extern "C" fn(
     u32,
 );
 impl CommandBuffer {
-    /// [`vkCmdTraceRaysKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysKHR.html)
+    /// Command [`vkCmdTraceRaysKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34921,7 +34921,7 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCreateRayTracingPipelinesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRayTracingPipelinesKHR.html)
+/// Command function pointer [`vkCreateRayTracingPipelinesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRayTracingPipelinesKHR.html)
 ///
 pub type FnCreateRayTracingPipelinesKHR = unsafe extern "C" fn(
     DeviceHandle,
@@ -34933,7 +34933,7 @@ pub type FnCreateRayTracingPipelinesKHR = unsafe extern "C" fn(
     *mut Pipeline,
 ) -> ResultCode;
 impl Device {
-    /// [`vkCreateRayTracingPipelinesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRayTracingPipelinesKHR.html)
+    /// Command [`vkCreateRayTracingPipelinesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCreateRayTracingPipelinesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -34986,12 +34986,12 @@ impl Device {
     }
 }
 
-/// [`vkGetRayTracingCaptureReplayShaderGroupHandlesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingCaptureReplayShaderGroupHandlesKHR.html)
+/// Command function pointer [`vkGetRayTracingCaptureReplayShaderGroupHandlesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingCaptureReplayShaderGroupHandlesKHR.html)
 ///
 pub type FnGetRayTracingCaptureReplayShaderGroupHandlesKHR =
     unsafe extern "C" fn(DeviceHandle, Pipeline, u32, u32, usize, *mut c_void) -> ResultCode;
 impl Device {
-    /// [`vkGetRayTracingCaptureReplayShaderGroupHandlesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingCaptureReplayShaderGroupHandlesKHR.html)
+    /// Command [`vkGetRayTracingCaptureReplayShaderGroupHandlesKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingCaptureReplayShaderGroupHandlesKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -35037,7 +35037,7 @@ impl Device {
     }
 }
 
-/// [`vkCmdTraceRaysIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysIndirectKHR.html)
+/// Command function pointer [`vkCmdTraceRaysIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysIndirectKHR.html)
 ///
 pub type FnCmdTraceRaysIndirectKHR = unsafe extern "C" fn(
     CommandBufferHandle,
@@ -35048,7 +35048,7 @@ pub type FnCmdTraceRaysIndirectKHR = unsafe extern "C" fn(
     DeviceAddress,
 );
 impl CommandBuffer {
-    /// [`vkCmdTraceRaysIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysIndirectKHR.html)
+    /// Command [`vkCmdTraceRaysIndirectKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdTraceRaysIndirectKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -35095,12 +35095,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkGetRayTracingShaderGroupStackSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingShaderGroupStackSizeKHR.html)
+/// Command function pointer [`vkGetRayTracingShaderGroupStackSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingShaderGroupStackSizeKHR.html)
 ///
 pub type FnGetRayTracingShaderGroupStackSizeKHR =
     unsafe extern "C" fn(DeviceHandle, Pipeline, u32, ShaderGroupShaderKHR) -> DeviceSize;
 impl Device {
-    /// [`vkGetRayTracingShaderGroupStackSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingShaderGroupStackSizeKHR.html)
+    /// Command [`vkGetRayTracingShaderGroupStackSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetRayTracingShaderGroupStackSizeKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -35128,11 +35128,11 @@ impl Device {
     }
 }
 
-/// [`vkCmdSetRayTracingPipelineStackSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRayTracingPipelineStackSizeKHR.html)
+/// Command function pointer [`vkCmdSetRayTracingPipelineStackSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRayTracingPipelineStackSizeKHR.html)
 ///
 pub type FnCmdSetRayTracingPipelineStackSizeKHR = unsafe extern "C" fn(CommandBufferHandle, u32);
 impl CommandBuffer {
-    /// [`vkCmdSetRayTracingPipelineStackSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRayTracingPipelineStackSizeKHR.html)
+    /// Command [`vkCmdSetRayTracingPipelineStackSizeKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRayTracingPipelineStackSizeKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -35165,11 +35165,11 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawMeshTasksEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksEXT.html)
+/// Command function pointer [`vkCmdDrawMeshTasksEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksEXT.html)
 ///
 pub type FnCmdDrawMeshTasksEXT = unsafe extern "C" fn(CommandBufferHandle, u32, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawMeshTasksEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksEXT.html)
+    /// Command [`vkCmdDrawMeshTasksEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -35205,12 +35205,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawMeshTasksIndirectEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectEXT.html)
+/// Command function pointer [`vkCmdDrawMeshTasksIndirectEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectEXT.html)
 ///
 pub type FnCmdDrawMeshTasksIndirectEXT =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawMeshTasksIndirectEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectEXT.html)
+    /// Command [`vkCmdDrawMeshTasksIndirectEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -35253,12 +35253,12 @@ impl CommandBuffer {
     }
 }
 
-/// [`vkCmdDrawMeshTasksIndirectCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectCountEXT.html)
+/// Command function pointer [`vkCmdDrawMeshTasksIndirectCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectCountEXT.html)
 ///
 pub type FnCmdDrawMeshTasksIndirectCountEXT =
     unsafe extern "C" fn(CommandBufferHandle, Buffer, DeviceSize, Buffer, DeviceSize, u32, u32);
 impl CommandBuffer {
-    /// [`vkCmdDrawMeshTasksIndirectCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectCountEXT.html)
+    /// Command [`vkCmdDrawMeshTasksIndirectCountEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdDrawMeshTasksIndirectCountEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:

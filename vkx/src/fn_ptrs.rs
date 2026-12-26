@@ -14,30 +14,30 @@ use crate::handles::*;
 use crate::internal::*;
 use crate::structs::*;
 
-/// [`PFN_vkAllocationFunction`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkAllocationFunction.html)
+/// Function pointer [`PFN_vkAllocationFunction`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkAllocationFunction.html)
 ///
 #[doc(alias = "PFN_vkAllocationFunction")]
 pub type FnAllocationFunction =
     unsafe extern "C" fn(*mut c_void, usize, usize, SystemAllocationScope) -> *mut c_void;
 
-/// [`PFN_vkFreeFunction`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkFreeFunction.html)
+/// Function pointer [`PFN_vkFreeFunction`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkFreeFunction.html)
 ///
 #[doc(alias = "PFN_vkFreeFunction")]
 pub type FnFreeFunction = unsafe extern "C" fn(*mut c_void, *mut c_void);
 
-/// [`PFN_vkInternalAllocationNotification`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkInternalAllocationNotification.html)
+/// Function pointer [`PFN_vkInternalAllocationNotification`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkInternalAllocationNotification.html)
 ///
 #[doc(alias = "PFN_vkInternalAllocationNotification")]
 pub type FnInternalAllocationNotification =
     unsafe extern "C" fn(*mut c_void, usize, InternalAllocationType, SystemAllocationScope);
 
-/// [`PFN_vkInternalFreeNotification`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkInternalFreeNotification.html)
+/// Function pointer [`PFN_vkInternalFreeNotification`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkInternalFreeNotification.html)
 ///
 #[doc(alias = "PFN_vkInternalFreeNotification")]
 pub type FnInternalFreeNotification =
     unsafe extern "C" fn(*mut c_void, usize, InternalAllocationType, SystemAllocationScope);
 
-/// [`PFN_vkReallocationFunction`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkReallocationFunction.html)
+/// Function pointer [`PFN_vkReallocationFunction`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkReallocationFunction.html)
 ///
 #[doc(alias = "PFN_vkReallocationFunction")]
 pub type FnReallocationFunction = unsafe extern "C" fn(
@@ -48,12 +48,12 @@ pub type FnReallocationFunction = unsafe extern "C" fn(
     SystemAllocationScope,
 ) -> *mut c_void;
 
-/// [`PFN_vkVoidFunction`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkVoidFunction.html)
+/// Function pointer [`PFN_vkVoidFunction`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkVoidFunction.html)
 ///
 #[doc(alias = "PFN_vkVoidFunction")]
 pub type FnVoidFunction = unsafe extern "C" fn();
 
-/// [`PFN_vkDebugReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkDebugReportCallbackEXT.html)
+/// Function pointer [`PFN_vkDebugReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkDebugReportCallbackEXT.html)
 ///
 #[doc(alias = "PFN_vkDebugReportCallbackEXT")]
 pub type FnDebugReportCallbackEXT = unsafe extern "C" fn(
@@ -67,7 +67,7 @@ pub type FnDebugReportCallbackEXT = unsafe extern "C" fn(
     *mut c_void,
 ) -> Bool32;
 
-/// [`PFN_vkDebugUtilsMessengerCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkDebugUtilsMessengerCallbackEXT.html)
+/// Function pointer [`PFN_vkDebugUtilsMessengerCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkDebugUtilsMessengerCallbackEXT.html)
 ///
 #[doc(alias = "PFN_vkDebugUtilsMessengerCallbackEXT")]
 pub type FnDebugUtilsMessengerCallbackEXT = unsafe extern "C" fn(
@@ -77,13 +77,13 @@ pub type FnDebugUtilsMessengerCallbackEXT = unsafe extern "C" fn(
     *mut c_void,
 ) -> Bool32;
 
-/// [`PFN_vkDeviceMemoryReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkDeviceMemoryReportCallbackEXT.html)
+/// Function pointer [`PFN_vkDeviceMemoryReportCallbackEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkDeviceMemoryReportCallbackEXT.html)
 ///
 #[doc(alias = "PFN_vkDeviceMemoryReportCallbackEXT")]
 pub type FnDeviceMemoryReportCallbackEXT =
     unsafe extern "C" fn(*const DeviceMemoryReportCallbackDataEXT, *mut c_void);
 
-/// [`PFN_vkGetInstanceProcAddrLUNARG`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkGetInstanceProcAddrLUNARG.html)
+/// Function pointer [`PFN_vkGetInstanceProcAddrLUNARG`](https://docs.vulkan.org/refpages/latest/refpages/source/PFN_vkGetInstanceProcAddrLUNARG.html)
 ///
 #[doc(alias = "PFN_vkGetInstanceProcAddrLUNARG")]
 pub type FnGetInstanceProcAddrLUNARG =

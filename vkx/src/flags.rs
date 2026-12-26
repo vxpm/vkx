@@ -11,7 +11,7 @@ use crate::FlagSet;
 use crate::enums::*;
 
 crate::__vkx_internal_flags! {
-    /// [`VkFormatFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatFeatureFlagBits.html)
+    /// Flags [`VkFormatFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatFeatureFlagBits.html)
     ///
     #[doc(alias = "VkFormatFeatureFlagBits")]
     #[doc(alias = "VkFormatFeatureFlags")]
@@ -313,7 +313,7 @@ impl FormatFeatureFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkImageCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCreateFlagBits.html)
+    /// Flags [`VkImageCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCreateFlagBits.html)
     ///
     #[doc(alias = "VkImageCreateFlagBits")]
     #[doc(alias = "VkImageCreateFlags")]
@@ -537,7 +537,7 @@ impl ImageCreateFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSampleCountFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSampleCountFlagBits.html)
+    /// Flags [`VkSampleCountFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSampleCountFlagBits.html)
     ///
     #[doc(alias = "VkSampleCountFlagBits")]
     #[doc(alias = "VkSampleCountFlags")]
@@ -560,7 +560,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkImageUsageFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageUsageFlagBits.html)
+    /// Flags [`VkImageUsageFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageUsageFlagBits.html)
     ///
     #[doc(alias = "VkImageUsageFlagBits")]
     #[doc(alias = "VkImageUsageFlags")]
@@ -744,7 +744,7 @@ impl ImageUsageFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkInstanceCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInstanceCreateFlagBits.html)
+    /// Flags [`VkInstanceCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkInstanceCreateFlagBits.html)
     ///
     #[doc(alias = "VkInstanceCreateFlagBits")]
     #[doc(alias = "VkInstanceCreateFlags")]
@@ -761,7 +761,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkMemoryHeapFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryHeapFlagBits.html)
+    /// Flags [`VkMemoryHeapFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryHeapFlagBits.html)
     ///
     /// # Returned only
     /// This type is only returned by Vulkan, never constructed by the API user.
@@ -803,7 +803,7 @@ impl MemoryHeapFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkMemoryPropertyFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryPropertyFlagBits.html)
+    /// Flags [`VkMemoryPropertyFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryPropertyFlagBits.html)
     ///
     /// # Returned only
     /// This type is only returned by Vulkan, never constructed by the API user.
@@ -850,7 +850,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkQueueFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFlagBits.html)
+    /// Flags [`VkQueueFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueueFlagBits.html)
     ///
     /// # Returned only
     /// This type is only returned by Vulkan, never constructed by the API user.
@@ -903,7 +903,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkShaderStageFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderStageFlagBits.html)
+    /// Flags [`VkShaderStageFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderStageFlagBits.html)
     ///
     #[doc(alias = "VkShaderStageFlagBits")]
     #[doc(alias = "VkShaderStageFlags")]
@@ -1091,7 +1091,7 @@ impl ShaderStageFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDeviceQueueCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueCreateFlagBits.html)
+    /// Flags [`VkDeviceQueueCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceQueueCreateFlagBits.html)
     ///
     #[doc(alias = "VkDeviceQueueCreateFlagBits")]
     #[doc(alias = "VkDeviceQueueCreateFlags")]
@@ -1110,7 +1110,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPipelineStageFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineStageFlagBits.html)
+    /// Flags [`VkPipelineStageFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineStageFlagBits.html)
     ///
     #[doc(alias = "VkPipelineStageFlagBits")]
     #[doc(alias = "VkPipelineStageFlags")]
@@ -1308,7 +1308,7 @@ impl PipelineStageFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkMemoryMapFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryMapFlagBits.html)
+    /// Flags [`VkMemoryMapFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryMapFlagBits.html)
     ///
     #[doc(alias = "VkMemoryMapFlagBits")]
     #[doc(alias = "VkMemoryMapFlags")]
@@ -1325,7 +1325,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkImageAspectFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageAspectFlagBits.html)
+    /// Flags [`VkImageAspectFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageAspectFlagBits.html)
     ///
     #[doc(alias = "VkImageAspectFlagBits")]
     #[doc(alias = "VkImageAspectFlags")]
@@ -1449,7 +1449,7 @@ impl ImageAspectFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSparseImageFormatFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageFormatFlagBits.html)
+    /// Flags [`VkSparseImageFormatFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseImageFormatFlagBits.html)
     ///
     /// # Returned only
     /// This type is only returned by Vulkan, never constructed by the API user.
@@ -1466,7 +1466,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSparseMemoryBindFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseMemoryBindFlagBits.html)
+    /// Flags [`VkSparseMemoryBindFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSparseMemoryBindFlagBits.html)
     ///
     #[doc(alias = "VkSparseMemoryBindFlagBits")]
     #[doc(alias = "VkSparseMemoryBindFlags")]
@@ -1477,7 +1477,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkFenceCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFenceCreateFlagBits.html)
+    /// Flags [`VkFenceCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFenceCreateFlagBits.html)
     ///
     #[doc(alias = "VkFenceCreateFlagBits")]
     #[doc(alias = "VkFenceCreateFlags")]
@@ -1488,7 +1488,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkQueryPoolCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolCreateFlagBits.html)
+    /// Flags [`VkQueryPoolCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPoolCreateFlagBits.html)
     ///
     #[doc(alias = "VkQueryPoolCreateFlagBits")]
     #[doc(alias = "VkQueryPoolCreateFlags")]
@@ -1505,7 +1505,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkQueryPipelineStatisticFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPipelineStatisticFlagBits.html)
+    /// Flags [`VkQueryPipelineStatisticFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryPipelineStatisticFlagBits.html)
     ///
     #[doc(alias = "VkQueryPipelineStatisticFlagBits")]
     #[doc(alias = "VkQueryPipelineStatisticFlags")]
@@ -1560,7 +1560,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkQueryResultFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryResultFlagBits.html)
+    /// Flags [`VkQueryResultFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryResultFlagBits.html)
     ///
     #[doc(alias = "VkQueryResultFlagBits")]
     #[doc(alias = "VkQueryResultFlags")]
@@ -1585,7 +1585,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkBufferCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCreateFlagBits.html)
+    /// Flags [`VkBufferCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferCreateFlagBits.html)
     ///
     #[doc(alias = "VkBufferCreateFlagBits")]
     #[doc(alias = "VkBufferCreateFlags")]
@@ -1652,7 +1652,7 @@ impl BufferCreateFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkBufferUsageFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferUsageFlagBits.html)
+    /// Flags [`VkBufferUsageFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferUsageFlagBits.html)
     ///
     #[doc(alias = "VkBufferUsageFlagBits")]
     #[doc(alias = "VkBufferUsageFlags")]
@@ -1871,7 +1871,7 @@ impl BufferUsageFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkImageViewCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewCreateFlagBits.html)
+    /// Flags [`VkImageViewCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageViewCreateFlagBits.html)
     ///
     #[doc(alias = "VkImageViewCreateFlagBits")]
     #[doc(alias = "VkImageViewCreateFlags")]
@@ -1905,7 +1905,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkAccessFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccessFlagBits.html)
+    /// Flags [`VkAccessFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccessFlagBits.html)
     ///
     #[doc(alias = "VkAccessFlagBits")]
     #[doc(alias = "VkAccessFlags")]
@@ -2111,7 +2111,7 @@ impl AccessFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDependencyFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDependencyFlagBits.html)
+    /// Flags [`VkDependencyFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDependencyFlagBits.html)
     ///
     #[doc(alias = "VkDependencyFlagBits")]
     #[doc(alias = "VkDependencyFlags")]
@@ -2185,7 +2185,7 @@ impl DependencyFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkCommandPoolCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandPoolCreateFlagBits.html)
+    /// Flags [`VkCommandPoolCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandPoolCreateFlagBits.html)
     ///
     #[doc(alias = "VkCommandPoolCreateFlagBits")]
     #[doc(alias = "VkCommandPoolCreateFlags")]
@@ -2200,7 +2200,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkCommandPoolResetFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandPoolResetFlagBits.html)
+    /// Flags [`VkCommandPoolResetFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandPoolResetFlagBits.html)
     ///
     #[doc(alias = "VkCommandPoolResetFlagBits")]
     #[doc(alias = "VkCommandPoolResetFlags")]
@@ -2211,7 +2211,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkQueryControlFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryControlFlagBits.html)
+    /// Flags [`VkQueryControlFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkQueryControlFlagBits.html)
     ///
     #[doc(alias = "VkQueryControlFlagBits")]
     #[doc(alias = "VkQueryControlFlags")]
@@ -2222,7 +2222,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkCommandBufferUsageFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferUsageFlagBits.html)
+    /// Flags [`VkCommandBufferUsageFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferUsageFlagBits.html)
     ///
     #[doc(alias = "VkCommandBufferUsageFlagBits")]
     #[doc(alias = "VkCommandBufferUsageFlags")]
@@ -2237,7 +2237,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkCommandBufferResetFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferResetFlagBits.html)
+    /// Flags [`VkCommandBufferResetFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandBufferResetFlagBits.html)
     ///
     #[doc(alias = "VkCommandBufferResetFlagBits")]
     #[doc(alias = "VkCommandBufferResetFlags")]
@@ -2248,7 +2248,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkEventCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkEventCreateFlagBits.html)
+    /// Flags [`VkEventCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkEventCreateFlagBits.html)
     ///
     #[doc(alias = "VkEventCreateFlagBits")]
     #[doc(alias = "VkEventCreateFlags")]
@@ -2278,7 +2278,7 @@ impl EventCreateFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPipelineCacheCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCacheCreateFlagBits.html)
+    /// Flags [`VkPipelineCacheCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCacheCreateFlagBits.html)
     ///
     #[doc(alias = "VkPipelineCacheCreateFlagBits")]
     #[doc(alias = "VkPipelineCacheCreateFlags")]
@@ -2316,7 +2316,7 @@ impl PipelineCacheCreateFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPipelineCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateFlagBits.html)
+    /// Flags [`VkPipelineCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateFlagBits.html)
     ///
     #[doc(alias = "VkPipelineCreateFlagBits")]
     #[doc(alias = "VkPipelineCreateFlags")]
@@ -2651,7 +2651,7 @@ impl PipelineCreateFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPipelineLayoutCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineLayoutCreateFlagBits.html)
+    /// Flags [`VkPipelineLayoutCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineLayoutCreateFlagBits.html)
     ///
     #[doc(alias = "VkPipelineLayoutCreateFlagBits")]
     #[doc(alias = "VkPipelineLayoutCreateFlags")]
@@ -2677,7 +2677,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPipelineShaderStageCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageCreateFlagBits.html)
+    /// Flags [`VkPipelineShaderStageCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineShaderStageCreateFlagBits.html)
     ///
     #[doc(alias = "VkPipelineShaderStageCreateFlagBits")]
     #[doc(alias = "VkPipelineShaderStageCreateFlags")]
@@ -2725,7 +2725,7 @@ impl PipelineShaderStageCreateFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSamplerCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerCreateFlagBits.html)
+    /// Flags [`VkSamplerCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSamplerCreateFlagBits.html)
     ///
     #[doc(alias = "VkSamplerCreateFlagBits")]
     #[doc(alias = "VkSamplerCreateFlags")]
@@ -2775,7 +2775,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDescriptorPoolCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPoolCreateFlagBits.html)
+    /// Flags [`VkDescriptorPoolCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPoolCreateFlagBits.html)
     ///
     #[doc(alias = "VkDescriptorPoolCreateFlagBits")]
     #[doc(alias = "VkDescriptorPoolCreateFlags")]
@@ -2841,7 +2841,7 @@ impl DescriptorPoolCreateFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDescriptorSetLayoutCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutCreateFlagBits.html)
+    /// Flags [`VkDescriptorSetLayoutCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorSetLayoutCreateFlagBits.html)
     ///
     #[doc(alias = "VkDescriptorSetLayoutCreateFlagBits")]
     #[doc(alias = "VkDescriptorSetLayoutCreateFlags")]
@@ -2942,7 +2942,7 @@ impl DescriptorSetLayoutCreateFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkColorComponentFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkColorComponentFlagBits.html)
+    /// Flags [`VkColorComponentFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkColorComponentFlagBits.html)
     ///
     #[doc(alias = "VkColorComponentFlagBits")]
     #[doc(alias = "VkColorComponentFlags")]
@@ -2959,7 +2959,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkCullModeFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCullModeFlagBits.html)
+    /// Flags [`VkCullModeFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCullModeFlagBits.html)
     ///
     #[doc(alias = "VkCullModeFlagBits")]
     #[doc(alias = "VkCullModeFlags")]
@@ -2976,7 +2976,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPipelineColorBlendStateCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineColorBlendStateCreateFlagBits.html)
+    /// Flags [`VkPipelineColorBlendStateCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineColorBlendStateCreateFlagBits.html)
     ///
     #[doc(alias = "VkPipelineColorBlendStateCreateFlagBits")]
     #[doc(alias = "VkPipelineColorBlendStateCreateFlags")]
@@ -3009,7 +3009,7 @@ impl PipelineColorBlendStateCreateFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPipelineDepthStencilStateCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineDepthStencilStateCreateFlagBits.html)
+    /// Flags [`VkPipelineDepthStencilStateCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineDepthStencilStateCreateFlagBits.html)
     ///
     #[doc(alias = "VkPipelineDepthStencilStateCreateFlagBits")]
     #[doc(alias = "VkPipelineDepthStencilStateCreateFlags")]
@@ -3063,7 +3063,7 @@ impl PipelineDepthStencilStateCreateFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkAttachmentDescriptionFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescriptionFlagBits.html)
+    /// Flags [`VkAttachmentDescriptionFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAttachmentDescriptionFlagBits.html)
     ///
     #[doc(alias = "VkAttachmentDescriptionFlagBits")]
     #[doc(alias = "VkAttachmentDescriptionFlags")]
@@ -3090,7 +3090,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkFramebufferCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferCreateFlagBits.html)
+    /// Flags [`VkFramebufferCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFramebufferCreateFlagBits.html)
     ///
     #[doc(alias = "VkFramebufferCreateFlagBits")]
     #[doc(alias = "VkFramebufferCreateFlags")]
@@ -3120,7 +3120,7 @@ impl FramebufferCreateFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkRenderPassCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreateFlagBits.html)
+    /// Flags [`VkRenderPassCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderPassCreateFlagBits.html)
     ///
     #[doc(alias = "VkRenderPassCreateFlagBits")]
     #[doc(alias = "VkRenderPassCreateFlags")]
@@ -3145,7 +3145,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSubpassDescriptionFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDescriptionFlagBits.html)
+    /// Flags [`VkSubpassDescriptionFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubpassDescriptionFlagBits.html)
     ///
     #[doc(alias = "VkSubpassDescriptionFlagBits")]
     #[doc(alias = "VkSubpassDescriptionFlags")]
@@ -3282,7 +3282,7 @@ impl SubpassDescriptionFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkStencilFaceFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStencilFaceFlagBits.html)
+    /// Flags [`VkStencilFaceFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStencilFaceFlagBits.html)
     ///
     #[doc(alias = "VkStencilFaceFlagBits")]
     #[doc(alias = "VkStencilFaceFlags")]
@@ -3302,7 +3302,7 @@ impl StencilFaceFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSubgroupFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubgroupFeatureFlagBits.html)
+    /// Flags [`VkSubgroupFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubgroupFeatureFlagBits.html)
     ///
     /// # Returned only
     /// This type is only returned by Vulkan, never constructed by the API user.
@@ -3386,7 +3386,7 @@ impl SubgroupFeatureFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPeerMemoryFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPeerMemoryFeatureFlagBits.html)
+    /// Flags [`VkPeerMemoryFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPeerMemoryFeatureFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -3436,7 +3436,7 @@ crate::__vkx_internal_flags! {
         GENERIC_DST = 8,
     }
 }
-/// [`VkPeerMemoryFeatureFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPeerMemoryFeatureFlagBitsKHR.html)
+/// Flags [`VkPeerMemoryFeatureFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPeerMemoryFeatureFlagBitsKHR.html)
 ///
 #[doc(alias = "VkPeerMemoryFeatureFlagBitsKHR")]
 pub type PeerMemoryFeatureFlagsKHR = PeerMemoryFeatureFlags;
@@ -3481,7 +3481,7 @@ impl PeerMemoryFeatureFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkMemoryAllocateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryAllocateFlagBits.html)
+    /// Flags [`VkMemoryAllocateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryAllocateFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -3530,7 +3530,7 @@ crate::__vkx_internal_flags! {
         ZERO_INITIALIZE_EXT = 8,
     }
 }
-/// [`VkMemoryAllocateFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryAllocateFlagBitsKHR.html)
+/// Flags [`VkMemoryAllocateFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryAllocateFlagBitsKHR.html)
 ///
 #[doc(alias = "VkMemoryAllocateFlagBitsKHR")]
 pub type MemoryAllocateFlagsKHR = MemoryAllocateFlags;
@@ -3566,7 +3566,7 @@ impl MemoryAllocateFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkExternalMemoryHandleTypeFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryHandleTypeFlagBits.html)
+    /// Flags [`VkExternalMemoryHandleTypeFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryHandleTypeFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -3731,7 +3731,7 @@ crate::__vkx_internal_flags! {
         MTLHEAP_EXT = 262144,
     }
 }
-/// [`VkExternalMemoryHandleTypeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryHandleTypeFlagBitsKHR.html)
+/// Flags [`VkExternalMemoryHandleTypeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryHandleTypeFlagBitsKHR.html)
 ///
 #[doc(alias = "VkExternalMemoryHandleTypeFlagBitsKHR")]
 pub type ExternalMemoryHandleTypeFlagsKHR = ExternalMemoryHandleTypeFlags;
@@ -3803,7 +3803,7 @@ impl ExternalMemoryHandleTypeFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkExternalMemoryFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryFeatureFlagBits.html)
+    /// Flags [`VkExternalMemoryFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryFeatureFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -3846,7 +3846,7 @@ crate::__vkx_internal_flags! {
         IMPORTABLE = 4,
     }
 }
-/// [`VkExternalMemoryFeatureFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryFeatureFlagBitsKHR.html)
+/// Flags [`VkExternalMemoryFeatureFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryFeatureFlagBitsKHR.html)
 ///
 #[doc(alias = "VkExternalMemoryFeatureFlagBitsKHR")]
 pub type ExternalMemoryFeatureFlagsKHR = ExternalMemoryFeatureFlags;
@@ -3882,7 +3882,7 @@ impl ExternalMemoryFeatureFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkExternalFenceHandleTypeFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFenceHandleTypeFlagBits.html)
+    /// Flags [`VkExternalFenceHandleTypeFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFenceHandleTypeFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -3932,7 +3932,7 @@ crate::__vkx_internal_flags! {
         SYNC_FD = 8,
     }
 }
-/// [`VkExternalFenceHandleTypeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFenceHandleTypeFlagBitsKHR.html)
+/// Flags [`VkExternalFenceHandleTypeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFenceHandleTypeFlagBitsKHR.html)
 ///
 #[doc(alias = "VkExternalFenceHandleTypeFlagBitsKHR")]
 pub type ExternalFenceHandleTypeFlagsKHR = ExternalFenceHandleTypeFlags;
@@ -3977,7 +3977,7 @@ impl ExternalFenceHandleTypeFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkExternalFenceFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFenceFeatureFlagBits.html)
+    /// Flags [`VkExternalFenceFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFenceFeatureFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -4011,7 +4011,7 @@ crate::__vkx_internal_flags! {
         IMPORTABLE = 2,
     }
 }
-/// [`VkExternalFenceFeatureFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFenceFeatureFlagBitsKHR.html)
+/// Flags [`VkExternalFenceFeatureFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalFenceFeatureFlagBitsKHR.html)
 ///
 #[doc(alias = "VkExternalFenceFeatureFlagBitsKHR")]
 pub type ExternalFenceFeatureFlagsKHR = ExternalFenceFeatureFlags;
@@ -4038,7 +4038,7 @@ impl ExternalFenceFeatureFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkFenceImportFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFenceImportFlagBits.html)
+    /// Flags [`VkFenceImportFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFenceImportFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -4061,7 +4061,7 @@ crate::__vkx_internal_flags! {
         TEMPORARY = 1,
     }
 }
-/// [`VkFenceImportFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFenceImportFlagBitsKHR.html)
+/// Flags [`VkFenceImportFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFenceImportFlagBitsKHR.html)
 ///
 #[doc(alias = "VkFenceImportFlagBitsKHR")]
 pub type FenceImportFlagsKHR = FenceImportFlags;
@@ -4079,7 +4079,7 @@ impl FenceImportFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSemaphoreImportFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreImportFlagBits.html)
+    /// Flags [`VkSemaphoreImportFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreImportFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -4102,7 +4102,7 @@ crate::__vkx_internal_flags! {
         TEMPORARY = 1,
     }
 }
-/// [`VkSemaphoreImportFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreImportFlagBitsKHR.html)
+/// Flags [`VkSemaphoreImportFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreImportFlagBitsKHR.html)
 ///
 #[doc(alias = "VkSemaphoreImportFlagBitsKHR")]
 pub type SemaphoreImportFlagsKHR = SemaphoreImportFlags;
@@ -4120,7 +4120,7 @@ impl SemaphoreImportFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkExternalSemaphoreHandleTypeFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphoreHandleTypeFlagBits.html)
+    /// Flags [`VkExternalSemaphoreHandleTypeFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphoreHandleTypeFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -4195,7 +4195,7 @@ crate::__vkx_internal_flags! {
         DRM_SYNCOBJ_EXT = 256,
     }
 }
-/// [`VkExternalSemaphoreHandleTypeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphoreHandleTypeFlagBitsKHR.html)
+/// Flags [`VkExternalSemaphoreHandleTypeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphoreHandleTypeFlagBitsKHR.html)
 ///
 #[doc(alias = "VkExternalSemaphoreHandleTypeFlagBitsKHR")]
 pub type ExternalSemaphoreHandleTypeFlagsKHR = ExternalSemaphoreHandleTypeFlags;
@@ -4258,7 +4258,7 @@ impl ExternalSemaphoreHandleTypeFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkExternalSemaphoreFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphoreFeatureFlagBits.html)
+    /// Flags [`VkExternalSemaphoreFeatureFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphoreFeatureFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -4292,7 +4292,7 @@ crate::__vkx_internal_flags! {
         IMPORTABLE = 2,
     }
 }
-/// [`VkExternalSemaphoreFeatureFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphoreFeatureFlagBitsKHR.html)
+/// Flags [`VkExternalSemaphoreFeatureFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalSemaphoreFeatureFlagBitsKHR.html)
 ///
 #[doc(alias = "VkExternalSemaphoreFeatureFlagBitsKHR")]
 pub type ExternalSemaphoreFeatureFlagsKHR = ExternalSemaphoreFeatureFlags;
@@ -4319,7 +4319,7 @@ impl ExternalSemaphoreFeatureFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkResolveModeFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResolveModeFlagBits.html)
+    /// Flags [`VkResolveModeFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResolveModeFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -4394,7 +4394,7 @@ crate::__vkx_internal_flags! {
         CUSTOM_EXT = 32,
     }
 }
-/// [`VkResolveModeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResolveModeFlagBitsKHR.html)
+/// Flags [`VkResolveModeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResolveModeFlagBitsKHR.html)
 ///
 #[doc(alias = "VkResolveModeFlagBitsKHR")]
 pub type ResolveModeFlagsKHR = ResolveModeFlags;
@@ -4448,7 +4448,7 @@ impl ResolveModeFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSemaphoreWaitFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreWaitFlagBits.html)
+    /// Flags [`VkSemaphoreWaitFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreWaitFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -4471,7 +4471,7 @@ crate::__vkx_internal_flags! {
         ANY = 1,
     }
 }
-/// [`VkSemaphoreWaitFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreWaitFlagBitsKHR.html)
+/// Flags [`VkSemaphoreWaitFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreWaitFlagBitsKHR.html)
 ///
 #[doc(alias = "VkSemaphoreWaitFlagBitsKHR")]
 pub type SemaphoreWaitFlagsKHR = SemaphoreWaitFlags;
@@ -4489,7 +4489,7 @@ impl SemaphoreWaitFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDescriptorBindingFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorBindingFlagBits.html)
+    /// Flags [`VkDescriptorBindingFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorBindingFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -4539,7 +4539,7 @@ crate::__vkx_internal_flags! {
         VARIABLE_DESCRIPTOR_COUNT = 8,
     }
 }
-/// [`VkDescriptorBindingFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorBindingFlagBitsEXT.html)
+/// Flags [`VkDescriptorBindingFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorBindingFlagBitsEXT.html)
 ///
 #[doc(alias = "VkDescriptorBindingFlagBitsEXT")]
 pub type DescriptorBindingFlagsEXT = DescriptorBindingFlags;
@@ -4584,7 +4584,7 @@ impl DescriptorBindingFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkToolPurposeFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkToolPurposeFlagBits.html)
+    /// Flags [`VkToolPurposeFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkToolPurposeFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -4663,7 +4663,7 @@ crate::__vkx_internal_flags! {
         DEBUG_MARKERS_EXT = 64,
     }
 }
-/// [`VkToolPurposeFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkToolPurposeFlagBitsEXT.html)
+/// Flags [`VkToolPurposeFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkToolPurposeFlagBitsEXT.html)
 ///
 #[doc(alias = "VkToolPurposeFlagBitsEXT")]
 pub type ToolPurposeFlagsEXT = ToolPurposeFlags;
@@ -4717,7 +4717,7 @@ impl ToolPurposeFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPrivateDataSlotCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrivateDataSlotCreateFlagBits.html)
+    /// Flags [`VkPrivateDataSlotCreateFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrivateDataSlotCreateFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -4739,13 +4739,13 @@ crate::__vkx_internal_flags! {
         BASE_OBJECT_HANDLE_NV = 1,
     }
 }
-/// [`VkPrivateDataSlotCreateFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrivateDataSlotCreateFlagBitsEXT.html)
+/// Flags [`VkPrivateDataSlotCreateFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPrivateDataSlotCreateFlagBitsEXT.html)
 ///
 #[doc(alias = "VkPrivateDataSlotCreateFlagBitsEXT")]
 pub type PrivateDataSlotCreateFlagsEXT = PrivateDataSlotCreateFlags;
 
 crate::__vkx_internal_flags! {
-    /// [`VkPipelineStageFlagBits2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineStageFlagBits2.html)
+    /// Flags [`VkPipelineStageFlagBits2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineStageFlagBits2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5163,7 +5163,7 @@ crate::__vkx_internal_flags! {
         CONVERT_COOPERATIVE_VECTOR_MATRIX_EXT = 17592186044416,
     }
 }
-/// [`VkPipelineStageFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineStageFlagBits2KHR.html)
+/// Flags [`VkPipelineStageFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineStageFlagBits2KHR.html)
 ///
 #[doc(alias = "VkPipelineStageFlagBits2KHR")]
 pub type PipelineStageFlags2KHR = PipelineStageFlags2;
@@ -5487,7 +5487,7 @@ impl PipelineStageFlags2 {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkAccessFlagBits2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccessFlagBits2.html)
+    /// Flags [`VkAccessFlagBits2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccessFlagBits2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -5944,7 +5944,7 @@ crate::__vkx_internal_flags! {
         MEMORY_DECOMPRESSION_WRITE_EXT = 72057594037927936,
     }
 }
-/// [`VkAccessFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccessFlagBits2KHR.html)
+/// Flags [`VkAccessFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccessFlagBits2KHR.html)
 ///
 #[doc(alias = "VkAccessFlagBits2KHR")]
 pub type AccessFlags2KHR = AccessFlags2;
@@ -6187,7 +6187,7 @@ impl AccessFlags2 {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSubmitFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubmitFlagBits.html)
+    /// Flags [`VkSubmitFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubmitFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6210,7 +6210,7 @@ crate::__vkx_internal_flags! {
         PROTECTED = 1,
     }
 }
-/// [`VkSubmitFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubmitFlagBitsKHR.html)
+/// Flags [`VkSubmitFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSubmitFlagBitsKHR.html)
 ///
 #[doc(alias = "VkSubmitFlagBitsKHR")]
 pub type SubmitFlagsKHR = SubmitFlags;
@@ -6228,7 +6228,7 @@ impl SubmitFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkFormatFeatureFlagBits2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatFeatureFlagBits2.html)
+    /// Flags [`VkFormatFeatureFlagBits2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatFeatureFlagBits2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -6744,7 +6744,7 @@ crate::__vkx_internal_flags! {
         DATA_GRAPH_OPTICAL_FLOW_COST_ARM = 288230376151711744,
     }
 }
-/// [`VkFormatFeatureFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatFeatureFlagBits2KHR.html)
+/// Flags [`VkFormatFeatureFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatFeatureFlagBits2KHR.html)
 ///
 #[doc(alias = "VkFormatFeatureFlagBits2KHR")]
 pub type FormatFeatureFlags2KHR = FormatFeatureFlags2;
@@ -7015,7 +7015,7 @@ impl FormatFeatureFlags2 {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPipelineCreationFeedbackFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreationFeedbackFlagBits.html)
+    /// Flags [`VkPipelineCreationFeedbackFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreationFeedbackFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7058,7 +7058,7 @@ crate::__vkx_internal_flags! {
         BASE_PIPELINE_ACCELERATION = 4,
     }
 }
-/// [`VkPipelineCreationFeedbackFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreationFeedbackFlagBitsEXT.html)
+/// Flags [`VkPipelineCreationFeedbackFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreationFeedbackFlagBitsEXT.html)
 ///
 #[doc(alias = "VkPipelineCreationFeedbackFlagBitsEXT")]
 pub type PipelineCreationFeedbackFlagsEXT = PipelineCreationFeedbackFlags;
@@ -7094,7 +7094,7 @@ impl PipelineCreationFeedbackFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkRenderingFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingFlagBits.html)
+    /// Flags [`VkRenderingFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7184,7 +7184,7 @@ crate::__vkx_internal_flags! {
         LOCAL_READ_CONCURRENT_ACCESS_CONTROL_KHR = 256,
     }
 }
-/// [`VkRenderingFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingFlagBitsKHR.html)
+/// Flags [`VkRenderingFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingFlagBitsKHR.html)
 ///
 #[doc(alias = "VkRenderingFlagBitsKHR")]
 pub type RenderingFlagsKHR = RenderingFlags;
@@ -7230,7 +7230,7 @@ impl RenderingFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkMemoryUnmapFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryUnmapFlagBits.html)
+    /// Flags [`VkMemoryUnmapFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryUnmapFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7252,13 +7252,13 @@ crate::__vkx_internal_flags! {
         RESERVE_EXT = 1,
     }
 }
-/// [`VkMemoryUnmapFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryUnmapFlagBitsKHR.html)
+/// Flags [`VkMemoryUnmapFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryUnmapFlagBitsKHR.html)
 ///
 #[doc(alias = "VkMemoryUnmapFlagBitsKHR")]
 pub type MemoryUnmapFlagsKHR = MemoryUnmapFlags;
 
 crate::__vkx_internal_flags! {
-    /// [`VkBufferUsageFlagBits2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferUsageFlagBits2.html)
+    /// Flags [`VkBufferUsageFlagBits2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferUsageFlagBits2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7579,7 +7579,7 @@ crate::__vkx_internal_flags! {
         PREPROCESS_BUFFER_EXT = 2147483648,
     }
 }
-/// [`VkBufferUsageFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferUsageFlagBits2KHR.html)
+/// Flags [`VkBufferUsageFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferUsageFlagBits2KHR.html)
 ///
 #[doc(alias = "VkBufferUsageFlagBits2KHR")]
 pub type BufferUsageFlags2KHR = BufferUsageFlags2;
@@ -7698,7 +7698,7 @@ impl BufferUsageFlags2 {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkHostImageCopyFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostImageCopyFlagBits.html)
+    /// Flags [`VkHostImageCopyFlagBits`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostImageCopyFlagBits.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -7721,7 +7721,7 @@ crate::__vkx_internal_flags! {
         MEMCPY = 1,
     }
 }
-/// [`VkHostImageCopyFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostImageCopyFlagBitsEXT.html)
+/// Flags [`VkHostImageCopyFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHostImageCopyFlagBitsEXT.html)
 ///
 #[doc(alias = "VkHostImageCopyFlagBitsEXT")]
 pub type HostImageCopyFlagsEXT = HostImageCopyFlags;
@@ -7739,7 +7739,7 @@ impl HostImageCopyFlags {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPipelineCreateFlagBits2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateFlagBits2.html)
+    /// Flags [`VkPipelineCreateFlagBits2`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateFlagBits2.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8164,7 +8164,7 @@ crate::__vkx_internal_flags! {
         RAY_TRACING_ALLOW_MULTI_LEVEL_ACCELERATION_STRUCTURES_AMDX = 140737488355328,
     }
 }
-/// [`VkPipelineCreateFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateFlagBits2KHR.html)
+/// Flags [`VkPipelineCreateFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCreateFlagBits2KHR.html)
 ///
 #[doc(alias = "VkPipelineCreateFlagBits2KHR")]
 pub type PipelineCreateFlags2KHR = PipelineCreateFlags2;
@@ -8282,7 +8282,7 @@ impl PipelineCreateFlags2 {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSurfaceTransformFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceTransformFlagBitsKHR.html)
+    /// Flags [`VkSurfaceTransformFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceTransformFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8379,7 +8379,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkCompositeAlphaFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCompositeAlphaFlagBitsKHR.html)
+    /// Flags [`VkCompositeAlphaFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCompositeAlphaFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8426,7 +8426,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSwapchainCreateFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainCreateFlagBitsKHR.html)
+    /// Flags [`VkSwapchainCreateFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSwapchainCreateFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8520,7 +8520,7 @@ impl SwapchainCreateFlagsKHR {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDeviceGroupPresentModeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupPresentModeFlagBitsKHR.html)
+    /// Flags [`VkDeviceGroupPresentModeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceGroupPresentModeFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8577,7 +8577,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDisplayPlaneAlphaFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPlaneAlphaFlagBitsKHR.html)
+    /// Flags [`VkDisplayPlaneAlphaFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayPlaneAlphaFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8624,7 +8624,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoCodecOperationFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoCodecOperationFlagBitsKHR.html)
+    /// Flags [`VkVideoCodecOperationFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoCodecOperationFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8703,7 +8703,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoChromaSubsamplingFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoChromaSubsamplingFlagBitsKHR.html)
+    /// Flags [`VkVideoChromaSubsamplingFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoChromaSubsamplingFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8758,7 +8758,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoComponentBitDepthFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoComponentBitDepthFlagBitsKHR.html)
+    /// Flags [`VkVideoComponentBitDepthFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoComponentBitDepthFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8805,7 +8805,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoCapabilityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoCapabilityFlagBitsKHR.html)
+    /// Flags [`VkVideoCapabilityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoCapabilityFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8838,7 +8838,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoSessionCreateFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionCreateFlagBitsKHR.html)
+    /// Flags [`VkVideoSessionCreateFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionCreateFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8909,7 +8909,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoSessionParametersCreateFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionParametersCreateFlagBitsKHR.html)
+    /// Flags [`VkVideoSessionParametersCreateFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoSessionParametersCreateFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8932,7 +8932,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoCodingControlFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoCodingControlFlagBitsKHR.html)
+    /// Flags [`VkVideoCodingControlFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoCodingControlFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -8971,7 +8971,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoDecodeCapabilityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeCapabilityFlagBitsKHR.html)
+    /// Flags [`VkVideoDecodeCapabilityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeCapabilityFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9004,7 +9004,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoDecodeUsageFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeUsageFlagBitsKHR.html)
+    /// Flags [`VkVideoDecodeUsageFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeUsageFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9051,7 +9051,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeH264CapabilityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264CapabilityFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeH264CapabilityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264CapabilityFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9156,7 +9156,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeH264StdFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264StdFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeH264StdFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264StdFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9333,7 +9333,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeH264RateControlFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264RateControlFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeH264RateControlFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH264RateControlFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9388,7 +9388,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeH265CapabilityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265CapabilityFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeH265CapabilityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265CapabilityFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9501,7 +9501,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeH265StdFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265StdFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeH265StdFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265StdFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9686,7 +9686,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeH265CtbSizeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265CtbSizeFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeH265CtbSizeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265CtbSizeFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9727,7 +9727,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeH265TransformBlockSizeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265TransformBlockSizeFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeH265TransformBlockSizeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265TransformBlockSizeFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9776,7 +9776,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeH265RateControlFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265RateControlFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeH265RateControlFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeH265RateControlFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9831,7 +9831,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoDecodeH264PictureLayoutFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264PictureLayoutFlagBitsKHR.html)
+    /// Flags [`VkVideoDecodeH264PictureLayoutFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeH264PictureLayoutFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9870,7 +9870,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPerformanceCounterDescriptionFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterDescriptionFlagBitsKHR.html)
+    /// Flags [`VkPerformanceCounterDescriptionFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterDescriptionFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9905,7 +9905,7 @@ crate::__vkx_internal_flags! {
 impl PerformanceCounterDescriptionFlagsKHR {}
 
 crate::__vkx_internal_flags! {
-    /// [`VkAcquireProfilingLockFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAcquireProfilingLockFlagBitsKHR.html)
+    /// Flags [`VkAcquireProfilingLockFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAcquireProfilingLockFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9920,7 +9920,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -9959,7 +9959,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeCapabilityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeCapabilityFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeCapabilityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeCapabilityFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10008,7 +10008,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeRateControlModeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateControlModeFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeRateControlModeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateControlModeFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10055,7 +10055,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeFeedbackFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeFeedbackFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeFeedbackFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeFeedbackFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10150,7 +10150,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeUsageFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeUsageFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeUsageFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeUsageFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10205,7 +10205,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeContentFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeContentFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeContentFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeContentFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10252,7 +10252,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkAddressCommandFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAddressCommandFlagBitsKHR.html)
+    /// Flags [`VkAddressCommandFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAddressCommandFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10315,7 +10315,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkConditionalRenderingFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConditionalRenderingFlagBitsEXT.html)
+    /// Flags [`VkConditionalRenderingFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkConditionalRenderingFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10338,7 +10338,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkAccelerationStructureCreateFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCreateFlagBitsKHR.html)
+    /// Flags [`VkAccelerationStructureCreateFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureCreateFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10378,7 +10378,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPresentScalingFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentScalingFlagBitsKHR.html)
+    /// Flags [`VkPresentScalingFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentScalingFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10416,7 +10416,7 @@ crate::__vkx_internal_flags! {
         STRETCH_KHR = 4,
     }
 }
-/// [`VkPresentScalingFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentScalingFlagBitsEXT.html)
+/// Flags [`VkPresentScalingFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentScalingFlagBitsEXT.html)
 ///
 #[doc(alias = "VkPresentScalingFlagBitsEXT")]
 pub type PresentScalingFlagsEXT = PresentScalingFlagsKHR;
@@ -10449,7 +10449,7 @@ impl PresentScalingFlagsKHR {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPresentGravityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentGravityFlagBitsKHR.html)
+    /// Flags [`VkPresentGravityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentGravityFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10487,7 +10487,7 @@ crate::__vkx_internal_flags! {
         CENTERED_KHR = 4,
     }
 }
-/// [`VkPresentGravityFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentGravityFlagBitsEXT.html)
+/// Flags [`VkPresentGravityFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentGravityFlagBitsEXT.html)
 ///
 #[doc(alias = "VkPresentGravityFlagBitsEXT")]
 pub type PresentGravityFlagsEXT = PresentGravityFlagsKHR;
@@ -10520,7 +10520,7 @@ impl PresentGravityFlagsKHR {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeAV1CapabilityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1CapabilityFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeAV1CapabilityFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1CapabilityFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10585,7 +10585,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeAV1StdFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1StdFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeAV1StdFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1StdFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10634,7 +10634,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeAV1SuperblockSizeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1SuperblockSizeFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeAV1SuperblockSizeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1SuperblockSizeFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10667,7 +10667,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeAV1RateControlFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1RateControlFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeAV1RateControlFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeAV1RateControlFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10714,7 +10714,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkAddressCopyFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAddressCopyFlagBitsKHR.html)
+    /// Flags [`VkAddressCopyFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAddressCopyFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10753,7 +10753,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeIntraRefreshModeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeIntraRefreshModeFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodeIntraRefreshModeFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeIntraRefreshModeFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10808,7 +10808,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDeviceFaultFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultFlagBitsKHR.html)
+    /// Flags [`VkDeviceFaultFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceFaultFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10873,7 +10873,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkAccessFlagBits3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccessFlagBits3KHR.html)
+    /// Flags [`VkAccessFlagBits3KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccessFlagBits3KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10896,7 +10896,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodePerPartitionFeedbackFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodePerPartitionFeedbackFlagBitsKHR.html)
+    /// Flags [`VkVideoEncodePerPartitionFeedbackFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodePerPartitionFeedbackFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10935,7 +10935,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkRenderingAttachmentFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAttachmentFlagBitsKHR.html)
+    /// Flags [`VkRenderingAttachmentFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkRenderingAttachmentFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -10974,7 +10974,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkResolveImageFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResolveImageFlagBitsKHR.html)
+    /// Flags [`VkResolveImageFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkResolveImageFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11005,7 +11005,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkFormatFeatureFlagBits4KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatFeatureFlagBits4KHR.html)
+    /// Flags [`VkFormatFeatureFlagBits4KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFormatFeatureFlagBits4KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11022,7 +11022,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkImageUsageFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageUsageFlagBits2KHR.html)
+    /// Flags [`VkImageUsageFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageUsageFlagBits2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11237,7 +11237,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkImageCreateFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCreateFlagBits2KHR.html)
+    /// Flags [`VkImageCreateFlagBits2KHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCreateFlagBits2KHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11420,7 +11420,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDebugReportFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugReportFlagBitsEXT.html)
+    /// Flags [`VkDebugReportFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugReportFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11481,7 +11481,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkExternalMemoryHandleTypeFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryHandleTypeFlagBitsNV.html)
+    /// Flags [`VkExternalMemoryHandleTypeFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryHandleTypeFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11533,7 +11533,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkExternalMemoryFeatureFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryFeatureFlagBitsNV.html)
+    /// Flags [`VkExternalMemoryFeatureFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExternalMemoryFeatureFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11578,7 +11578,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSurfaceCounterFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCounterFlagBitsEXT.html)
+    /// Flags [`VkSurfaceCounterFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCounterFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11603,7 +11603,7 @@ crate::__vkx_internal_flags! {
 impl SurfaceCounterFlagsEXT {}
 
 crate::__vkx_internal_flags! {
-    /// [`VkDebugUtilsMessageSeverityFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessageSeverityFlagBitsEXT.html)
+    /// Flags [`VkDebugUtilsMessageSeverityFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessageSeverityFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11650,7 +11650,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDebugUtilsMessageTypeFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessageTypeFlagBitsEXT.html)
+    /// Flags [`VkDebugUtilsMessageTypeFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessageTypeFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11697,7 +11697,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkGpaSqShaderStageFlagBitsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaSqShaderStageFlagBitsAMD.html)
+    /// Flags [`VkGpaSqShaderStageFlagBitsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaSqShaderStageFlagBitsAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11768,7 +11768,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkTensorViewCreateFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorViewCreateFlagBitsARM.html)
+    /// Flags [`VkTensorViewCreateFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorViewCreateFlagBitsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11792,7 +11792,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkSpirvResourceTypeFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSpirvResourceTypeFlagBitsEXT.html)
+    /// Flags [`VkSpirvResourceTypeFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSpirvResourceTypeFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11895,7 +11895,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkGeometryFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryFlagBitsKHR.html)
+    /// Flags [`VkGeometryFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -11930,7 +11930,7 @@ crate::__vkx_internal_flags! {
         NO_DUPLICATE_ANY_HIT_INVOCATION_KHR = 2,
     }
 }
-/// [`VkGeometryFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryFlagBitsNV.html)
+/// Flags [`VkGeometryFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryFlagBitsNV.html)
 ///
 #[doc(alias = "VkGeometryFlagBitsNV")]
 pub type GeometryFlagsNV = GeometryFlagsKHR;
@@ -11959,7 +11959,7 @@ impl GeometryFlagsKHR {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkGeometryInstanceFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryInstanceFlagBitsKHR.html)
+    /// Flags [`VkGeometryInstanceFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryInstanceFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12032,7 +12032,7 @@ crate::__vkx_internal_flags! {
         DISABLE_OPACITY_MICROMAPS_KHR = 32,
     }
 }
-/// [`VkGeometryInstanceFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryInstanceFlagBitsNV.html)
+/// Flags [`VkGeometryInstanceFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGeometryInstanceFlagBitsNV.html)
 ///
 #[doc(alias = "VkGeometryInstanceFlagBitsNV")]
 pub type GeometryInstanceFlagsNV = GeometryInstanceFlagsKHR;
@@ -12109,7 +12109,7 @@ impl GeometryInstanceFlagsKHR {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkBuildAccelerationStructureFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildAccelerationStructureFlagBitsKHR.html)
+    /// Flags [`VkBuildAccelerationStructureFlagBitsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildAccelerationStructureFlagBitsKHR.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12242,7 +12242,7 @@ crate::__vkx_internal_flags! {
         MICROMAP_LOSSY_KHR = 1024,
     }
 }
-/// [`VkBuildAccelerationStructureFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildAccelerationStructureFlagBitsNV.html)
+/// Flags [`VkBuildAccelerationStructureFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildAccelerationStructureFlagBitsNV.html)
 ///
 #[doc(alias = "VkBuildAccelerationStructureFlagBitsNV")]
 pub type BuildAccelerationStructureFlagsNV = BuildAccelerationStructureFlagsKHR;
@@ -12319,7 +12319,7 @@ impl BuildAccelerationStructureFlagsKHR {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPipelineCompilerControlFlagBitsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCompilerControlFlagBitsAMD.html)
+    /// Flags [`VkPipelineCompilerControlFlagBitsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCompilerControlFlagBitsAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12334,7 +12334,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPresentStageFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentStageFlagBitsEXT.html)
+    /// Flags [`VkPresentStageFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentStageFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12381,7 +12381,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPastPresentationTimingFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPastPresentationTimingFlagBitsEXT.html)
+    /// Flags [`VkPastPresentationTimingFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPastPresentationTimingFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12412,7 +12412,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPresentTimingInfoFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentTimingInfoFlagBitsEXT.html)
+    /// Flags [`VkPresentTimingInfoFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPresentTimingInfoFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12443,7 +12443,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkShaderCorePropertiesFlagBitsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderCorePropertiesFlagBitsAMD.html)
+    /// Flags [`VkShaderCorePropertiesFlagBitsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderCorePropertiesFlagBitsAMD.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12460,7 +12460,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkIndirectStateFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectStateFlagBitsNV.html)
+    /// Flags [`VkIndirectStateFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectStateFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12483,7 +12483,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkIndirectCommandsLayoutUsageFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutUsageFlagBitsNV.html)
+    /// Flags [`VkIndirectCommandsLayoutUsageFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutUsageFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12522,7 +12522,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDeviceDiagnosticsConfigFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceDiagnosticsConfigFlagBitsNV.html)
+    /// Flags [`VkDeviceDiagnosticsConfigFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceDiagnosticsConfigFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12569,7 +12569,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkTileShadingRenderPassFlagBitsQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTileShadingRenderPassFlagBitsQCOM.html)
+    /// Flags [`VkTileShadingRenderPassFlagBitsQCOM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTileShadingRenderPassFlagBitsQCOM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12600,7 +12600,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkExportMetalObjectTypeFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalObjectTypeFlagBitsEXT.html)
+    /// Flags [`VkExportMetalObjectTypeFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExportMetalObjectTypeFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12663,7 +12663,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkGraphicsPipelineLibraryFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGraphicsPipelineLibraryFlagBitsEXT.html)
+    /// Flags [`VkGraphicsPipelineLibraryFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGraphicsPipelineLibraryFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12710,7 +12710,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkImageCompressionFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCompressionFlagBitsEXT.html)
+    /// Flags [`VkImageCompressionFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCompressionFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12757,7 +12757,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkImageCompressionFixedRateFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCompressionFixedRateFlagBitsEXT.html)
+    /// Flags [`VkImageCompressionFixedRateFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageCompressionFixedRateFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12972,7 +12972,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDeviceAddressBindingFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceAddressBindingFlagBitsEXT.html)
+    /// Flags [`VkDeviceAddressBindingFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceAddressBindingFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -12995,7 +12995,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkImageConstraintsInfoFlagBitsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageConstraintsInfoFlagBitsFUCHSIA.html)
+    /// Flags [`VkImageConstraintsInfoFlagBitsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageConstraintsInfoFlagBitsFUCHSIA.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13050,7 +13050,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkFrameBoundaryFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFrameBoundaryFlagBitsEXT.html)
+    /// Flags [`VkFrameBoundaryFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkFrameBoundaryFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13073,7 +13073,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeRgbModelConversionFlagBitsVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRgbModelConversionFlagBitsVALVE.html)
+    /// Flags [`VkVideoEncodeRgbModelConversionFlagBitsVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRgbModelConversionFlagBitsVALVE.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13128,7 +13128,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeRgbRangeCompressionFlagBitsVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRgbRangeCompressionFlagBitsVALVE.html)
+    /// Flags [`VkVideoEncodeRgbRangeCompressionFlagBitsVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRgbRangeCompressionFlagBitsVALVE.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13159,7 +13159,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeRgbChromaOffsetFlagBitsVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRgbChromaOffsetFlagBitsVALVE.html)
+    /// Flags [`VkVideoEncodeRgbChromaOffsetFlagBitsVALVE`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRgbChromaOffsetFlagBitsVALVE.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13190,7 +13190,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkBuildMicromapFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildMicromapFlagBitsEXT.html)
+    /// Flags [`VkBuildMicromapFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBuildMicromapFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13233,7 +13233,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkMicromapCreateFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapCreateFlagBitsEXT.html)
+    /// Flags [`VkMicromapCreateFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMicromapCreateFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13258,7 +13258,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPhysicalDeviceSchedulingControlsFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSchedulingControlsFlagBitsARM.html)
+    /// Flags [`VkPhysicalDeviceSchedulingControlsFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceSchedulingControlsFlagBitsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13291,7 +13291,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkMemoryDecompressionMethodFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDecompressionMethodFlagBitsEXT.html)
+    /// Flags [`VkMemoryDecompressionMethodFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDecompressionMethodFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13313,7 +13313,7 @@ crate::__vkx_internal_flags! {
         GDEFLATE_1_0_EXT = 1,
     }
 }
-/// [`VkMemoryDecompressionMethodFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDecompressionMethodFlagBitsNV.html)
+/// Flags [`VkMemoryDecompressionMethodFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMemoryDecompressionMethodFlagBitsNV.html)
 ///
 #[doc(alias = "VkMemoryDecompressionMethodFlagBitsNV")]
 pub type MemoryDecompressionMethodFlagsNV = MemoryDecompressionMethodFlagsEXT;
@@ -13330,7 +13330,7 @@ impl MemoryDecompressionMethodFlagsEXT {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkTensorCreateFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorCreateFlagBitsARM.html)
+    /// Flags [`VkTensorCreateFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorCreateFlagBitsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13377,7 +13377,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkTensorUsageFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorUsageFlagBitsARM.html)
+    /// Flags [`VkTensorUsageFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkTensorUsageFlagBitsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13432,7 +13432,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkOpticalFlowGridSizeFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowGridSizeFlagBitsNV.html)
+    /// Flags [`VkOpticalFlowGridSizeFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowGridSizeFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13487,7 +13487,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkOpticalFlowUsageFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowUsageFlagBitsNV.html)
+    /// Flags [`VkOpticalFlowUsageFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowUsageFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13550,7 +13550,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkOpticalFlowSessionCreateFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowSessionCreateFlagBitsNV.html)
+    /// Flags [`VkOpticalFlowSessionCreateFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowSessionCreateFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13605,7 +13605,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkOpticalFlowExecuteFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowExecuteFlagBitsNV.html)
+    /// Flags [`VkOpticalFlowExecuteFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkOpticalFlowExecuteFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13628,7 +13628,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkShaderCreateFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderCreateFlagBitsEXT.html)
+    /// Flags [`VkShaderCreateFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderCreateFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13749,7 +13749,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDataGraphPipelineSessionCreateFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionCreateFlagBitsARM.html)
+    /// Flags [`VkDataGraphPipelineSessionCreateFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineSessionCreateFlagBitsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13780,7 +13780,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDataGraphPipelineDispatchFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineDispatchFlagBitsARM.html)
+    /// Flags [`VkDataGraphPipelineDispatchFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphPipelineDispatchFlagBitsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13795,7 +13795,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDataGraphTOSAQualityFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphTOSAQualityFlagBitsARM.html)
+    /// Flags [`VkDataGraphTOSAQualityFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphTOSAQualityFlagBitsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13844,7 +13844,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkClusterAccelerationStructureAddressResolutionFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureAddressResolutionFlagBitsNV.html)
+    /// Flags [`VkClusterAccelerationStructureAddressResolutionFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureAddressResolutionFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13915,7 +13915,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkClusterAccelerationStructureClusterFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureClusterFlagBitsNV.html)
+    /// Flags [`VkClusterAccelerationStructureClusterFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureClusterFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13938,7 +13938,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkClusterAccelerationStructureGeometryFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureGeometryFlagBitsNV.html)
+    /// Flags [`VkClusterAccelerationStructureGeometryFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureGeometryFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -13979,7 +13979,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkClusterAccelerationStructureIndexFormatFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureIndexFormatFlagBitsNV.html)
+    /// Flags [`VkClusterAccelerationStructureIndexFormatFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureIndexFormatFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14020,7 +14020,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkPartitionedAccelerationStructureInstanceFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureInstanceFlagBitsNV.html)
+    /// Flags [`VkPartitionedAccelerationStructureInstanceFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPartitionedAccelerationStructureInstanceFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14075,7 +14075,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkIndirectCommandsInputModeFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsInputModeFlagBitsEXT.html)
+    /// Flags [`VkIndirectCommandsInputModeFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsInputModeFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14106,7 +14106,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkIndirectCommandsLayoutUsageFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutUsageFlagBitsEXT.html)
+    /// Flags [`VkIndirectCommandsLayoutUsageFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIndirectCommandsLayoutUsageFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14137,7 +14137,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDataGraphOpticalFlowGridSizeFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowGridSizeFlagBitsARM.html)
+    /// Flags [`VkDataGraphOpticalFlowGridSizeFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowGridSizeFlagBitsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14192,7 +14192,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDataGraphOpticalFlowCreateFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowCreateFlagBitsARM.html)
+    /// Flags [`VkDataGraphOpticalFlowCreateFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowCreateFlagBitsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14231,7 +14231,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDataGraphOpticalFlowImageUsageFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowImageUsageFlagBitsARM.html)
+    /// Flags [`VkDataGraphOpticalFlowImageUsageFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowImageUsageFlagBitsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14286,7 +14286,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkDataGraphOpticalFlowExecuteFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowExecuteFlagBitsARM.html)
+    /// Flags [`VkDataGraphOpticalFlowExecuteFlagBitsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDataGraphOpticalFlowExecuteFlagBitsARM.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14341,7 +14341,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkCooperativeMatrixFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeMatrixFlagBitsEXT.html)
+    /// Flags [`VkCooperativeMatrixFlagBitsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCooperativeMatrixFlagBitsEXT.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14364,7 +14364,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeDownsampledPicturesCapabilityFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesCapabilityFlagBitsNV.html)
+    /// Flags [`VkVideoEncodeDownsampledPicturesCapabilityFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPicturesCapabilityFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14413,7 +14413,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeDownsampledReferenceSourceFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledReferenceSourceFlagBitsNV.html)
+    /// Flags [`VkVideoEncodeDownsampledReferenceSourceFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledReferenceSourceFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14444,7 +14444,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeDownsampleFactorFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampleFactorFlagBitsNV.html)
+    /// Flags [`VkVideoEncodeDownsampleFactorFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampleFactorFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14491,7 +14491,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeDownsampledPictureComponentFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPictureComponentFlagBitsNV.html)
+    /// Flags [`VkVideoEncodeDownsampledPictureComponentFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeDownsampledPictureComponentFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14522,7 +14522,7 @@ crate::__vkx_internal_flags! {
 }
 
 crate::__vkx_internal_flags! {
-    /// [`VkVideoEncodeRateLimitedQuantizationMapFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateLimitedQuantizationMapFlagBitsNV.html)
+    /// Flags [`VkVideoEncodeRateLimitedQuantizationMapFlagBitsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateLimitedQuantizationMapFlagBitsNV.html)
     ///
     /// # Requirements
     /// This requires _at least_ one of the following:
@@ -14554,85 +14554,85 @@ crate::__vkx_internal_flags! {
     }
 }
 
-/// [`VkDeviceCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceCreateFlags.html)
+/// Flags [`VkDeviceCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceCreateFlags.html)
 ///
 #[doc(alias = "VkDeviceCreateFlags")]
 pub type DeviceCreateFlags = u32;
 
-/// [`VkSemaphoreCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreCreateFlags.html)
+/// Flags [`VkSemaphoreCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSemaphoreCreateFlags.html)
 ///
 #[doc(alias = "VkSemaphoreCreateFlags")]
 pub type SemaphoreCreateFlags = u32;
 
-/// [`VkBufferViewCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferViewCreateFlags.html)
+/// Flags [`VkBufferViewCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkBufferViewCreateFlags.html)
 ///
 #[doc(alias = "VkBufferViewCreateFlags")]
 pub type BufferViewCreateFlags = u32;
 
-/// [`VkShaderModuleCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderModuleCreateFlags.html)
+/// Flags [`VkShaderModuleCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderModuleCreateFlags.html)
 ///
 #[doc(alias = "VkShaderModuleCreateFlags")]
 pub type ShaderModuleCreateFlags = u32;
 
-/// [`VkDescriptorPoolResetFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPoolResetFlags.html)
+/// Flags [`VkDescriptorPoolResetFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorPoolResetFlags.html)
 ///
 #[doc(alias = "VkDescriptorPoolResetFlags")]
 pub type DescriptorPoolResetFlags = u32;
 
-/// [`VkPipelineDynamicStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineDynamicStateCreateFlags.html)
+/// Flags [`VkPipelineDynamicStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineDynamicStateCreateFlags.html)
 ///
 #[doc(alias = "VkPipelineDynamicStateCreateFlags")]
 pub type PipelineDynamicStateCreateFlags = u32;
 
-/// [`VkPipelineInputAssemblyStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineInputAssemblyStateCreateFlags.html)
+/// Flags [`VkPipelineInputAssemblyStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineInputAssemblyStateCreateFlags.html)
 ///
 #[doc(alias = "VkPipelineInputAssemblyStateCreateFlags")]
 pub type PipelineInputAssemblyStateCreateFlags = u32;
 
-/// [`VkPipelineMultisampleStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineMultisampleStateCreateFlags.html)
+/// Flags [`VkPipelineMultisampleStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineMultisampleStateCreateFlags.html)
 ///
 #[doc(alias = "VkPipelineMultisampleStateCreateFlags")]
 pub type PipelineMultisampleStateCreateFlags = u32;
 
-/// [`VkPipelineRasterizationStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationStateCreateFlags.html)
+/// Flags [`VkPipelineRasterizationStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationStateCreateFlags.html)
 ///
 #[doc(alias = "VkPipelineRasterizationStateCreateFlags")]
 pub type PipelineRasterizationStateCreateFlags = u32;
 
-/// [`VkPipelineTessellationStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineTessellationStateCreateFlags.html)
+/// Flags [`VkPipelineTessellationStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineTessellationStateCreateFlags.html)
 ///
 #[doc(alias = "VkPipelineTessellationStateCreateFlags")]
 pub type PipelineTessellationStateCreateFlags = u32;
 
-/// [`VkPipelineVertexInputStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineVertexInputStateCreateFlags.html)
+/// Flags [`VkPipelineVertexInputStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineVertexInputStateCreateFlags.html)
 ///
 #[doc(alias = "VkPipelineVertexInputStateCreateFlags")]
 pub type PipelineVertexInputStateCreateFlags = u32;
 
-/// [`VkPipelineViewportStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportStateCreateFlags.html)
+/// Flags [`VkPipelineViewportStateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportStateCreateFlags.html)
 ///
 #[doc(alias = "VkPipelineViewportStateCreateFlags")]
 pub type PipelineViewportStateCreateFlags = u32;
 
-/// [`VkCommandPoolTrimFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandPoolTrimFlags.html)
+/// Flags [`VkCommandPoolTrimFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandPoolTrimFlags.html)
 ///
 #[doc(alias = "VkCommandPoolTrimFlags")]
 pub type CommandPoolTrimFlags = u32;
-/// [`VkCommandPoolTrimFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandPoolTrimFlagsKHR.html)
+/// Flags [`VkCommandPoolTrimFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkCommandPoolTrimFlagsKHR.html)
 ///
 #[doc(alias = "VkCommandPoolTrimFlagsKHR")]
 pub type CommandPoolTrimFlagsKHR = CommandPoolTrimFlags;
 
-/// [`VkDescriptorUpdateTemplateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateCreateFlags.html)
+/// Flags [`VkDescriptorUpdateTemplateCreateFlags`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateCreateFlags.html)
 ///
 #[doc(alias = "VkDescriptorUpdateTemplateCreateFlags")]
 pub type DescriptorUpdateTemplateCreateFlags = u32;
-/// [`VkDescriptorUpdateTemplateCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateCreateFlagsKHR.html)
+/// Flags [`VkDescriptorUpdateTemplateCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDescriptorUpdateTemplateCreateFlagsKHR.html)
 ///
 #[doc(alias = "VkDescriptorUpdateTemplateCreateFlagsKHR")]
 pub type DescriptorUpdateTemplateCreateFlagsKHR = DescriptorUpdateTemplateCreateFlags;
 
-/// [`VkDisplayModeCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModeCreateFlagsKHR.html)
+/// Flags [`VkDisplayModeCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplayModeCreateFlagsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14643,7 +14643,7 @@ pub type DescriptorUpdateTemplateCreateFlagsKHR = DescriptorUpdateTemplateCreate
 #[doc(alias = "VkDisplayModeCreateFlagsKHR")]
 pub type DisplayModeCreateFlagsKHR = u32;
 
-/// [`VkDisplaySurfaceCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplaySurfaceCreateFlagsKHR.html)
+/// Flags [`VkDisplaySurfaceCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDisplaySurfaceCreateFlagsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14654,7 +14654,7 @@ pub type DisplayModeCreateFlagsKHR = u32;
 #[doc(alias = "VkDisplaySurfaceCreateFlagsKHR")]
 pub type DisplaySurfaceCreateFlagsKHR = u32;
 
-/// [`VkXlibSurfaceCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkXlibSurfaceCreateFlagsKHR.html)
+/// Flags [`VkXlibSurfaceCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkXlibSurfaceCreateFlagsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14665,7 +14665,7 @@ pub type DisplaySurfaceCreateFlagsKHR = u32;
 #[doc(alias = "VkXlibSurfaceCreateFlagsKHR")]
 pub type XlibSurfaceCreateFlagsKHR = u32;
 
-/// [`VkXcbSurfaceCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkXcbSurfaceCreateFlagsKHR.html)
+/// Flags [`VkXcbSurfaceCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkXcbSurfaceCreateFlagsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14676,7 +14676,7 @@ pub type XlibSurfaceCreateFlagsKHR = u32;
 #[doc(alias = "VkXcbSurfaceCreateFlagsKHR")]
 pub type XcbSurfaceCreateFlagsKHR = u32;
 
-/// [`VkWaylandSurfaceCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWaylandSurfaceCreateFlagsKHR.html)
+/// Flags [`VkWaylandSurfaceCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWaylandSurfaceCreateFlagsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14687,7 +14687,7 @@ pub type XcbSurfaceCreateFlagsKHR = u32;
 #[doc(alias = "VkWaylandSurfaceCreateFlagsKHR")]
 pub type WaylandSurfaceCreateFlagsKHR = u32;
 
-/// [`VkAndroidSurfaceCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidSurfaceCreateFlagsKHR.html)
+/// Flags [`VkAndroidSurfaceCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAndroidSurfaceCreateFlagsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14698,7 +14698,7 @@ pub type WaylandSurfaceCreateFlagsKHR = u32;
 #[doc(alias = "VkAndroidSurfaceCreateFlagsKHR")]
 pub type AndroidSurfaceCreateFlagsKHR = u32;
 
-/// [`VkWin32SurfaceCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWin32SurfaceCreateFlagsKHR.html)
+/// Flags [`VkWin32SurfaceCreateFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkWin32SurfaceCreateFlagsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14709,7 +14709,7 @@ pub type AndroidSurfaceCreateFlagsKHR = u32;
 #[doc(alias = "VkWin32SurfaceCreateFlagsKHR")]
 pub type Win32SurfaceCreateFlagsKHR = u32;
 
-/// [`VkVideoBeginCodingFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoBeginCodingFlagsKHR.html)
+/// Flags [`VkVideoBeginCodingFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoBeginCodingFlagsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14720,7 +14720,7 @@ pub type Win32SurfaceCreateFlagsKHR = u32;
 #[doc(alias = "VkVideoBeginCodingFlagsKHR")]
 pub type VideoBeginCodingFlagsKHR = u32;
 
-/// [`VkVideoEndCodingFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEndCodingFlagsKHR.html)
+/// Flags [`VkVideoEndCodingFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEndCodingFlagsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14731,7 +14731,7 @@ pub type VideoBeginCodingFlagsKHR = u32;
 #[doc(alias = "VkVideoEndCodingFlagsKHR")]
 pub type VideoEndCodingFlagsKHR = u32;
 
-/// [`VkVideoDecodeFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeFlagsKHR.html)
+/// Flags [`VkVideoDecodeFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoDecodeFlagsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14742,7 +14742,7 @@ pub type VideoEndCodingFlagsKHR = u32;
 #[doc(alias = "VkVideoDecodeFlagsKHR")]
 pub type VideoDecodeFlagsKHR = u32;
 
-/// [`VkVideoEncodeRateControlFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateControlFlagsKHR.html)
+/// Flags [`VkVideoEncodeRateControlFlagsKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkVideoEncodeRateControlFlagsKHR.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14753,7 +14753,7 @@ pub type VideoDecodeFlagsKHR = u32;
 #[doc(alias = "VkVideoEncodeRateControlFlagsKHR")]
 pub type VideoEncodeRateControlFlagsKHR = u32;
 
-/// [`VkPipelineRasterizationStateStreamCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationStateStreamCreateFlagsEXT.html)
+/// Flags [`VkPipelineRasterizationStateStreamCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationStateStreamCreateFlagsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14764,7 +14764,7 @@ pub type VideoEncodeRateControlFlagsKHR = u32;
 #[doc(alias = "VkPipelineRasterizationStateStreamCreateFlagsEXT")]
 pub type PipelineRasterizationStateStreamCreateFlagsEXT = u32;
 
-/// [`VkStreamDescriptorSurfaceCreateFlagsGGP`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStreamDescriptorSurfaceCreateFlagsGGP.html)
+/// Flags [`VkStreamDescriptorSurfaceCreateFlagsGGP`](https://docs.vulkan.org/refpages/latest/refpages/source/VkStreamDescriptorSurfaceCreateFlagsGGP.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14775,7 +14775,7 @@ pub type PipelineRasterizationStateStreamCreateFlagsEXT = u32;
 #[doc(alias = "VkStreamDescriptorSurfaceCreateFlagsGGP")]
 pub type StreamDescriptorSurfaceCreateFlagsGGP = u32;
 
-/// [`VkViSurfaceCreateFlagsNN`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViSurfaceCreateFlagsNN.html)
+/// Flags [`VkViSurfaceCreateFlagsNN`](https://docs.vulkan.org/refpages/latest/refpages/source/VkViSurfaceCreateFlagsNN.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14786,7 +14786,7 @@ pub type StreamDescriptorSurfaceCreateFlagsGGP = u32;
 #[doc(alias = "VkViSurfaceCreateFlagsNN")]
 pub type ViSurfaceCreateFlagsNN = u32;
 
-/// [`VkPipelineViewportSwizzleStateCreateFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportSwizzleStateCreateFlagsNV.html)
+/// Flags [`VkPipelineViewportSwizzleStateCreateFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineViewportSwizzleStateCreateFlagsNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14797,7 +14797,7 @@ pub type ViSurfaceCreateFlagsNN = u32;
 #[doc(alias = "VkPipelineViewportSwizzleStateCreateFlagsNV")]
 pub type PipelineViewportSwizzleStateCreateFlagsNV = u32;
 
-/// [`VkPipelineDiscardRectangleStateCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineDiscardRectangleStateCreateFlagsEXT.html)
+/// Flags [`VkPipelineDiscardRectangleStateCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineDiscardRectangleStateCreateFlagsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14808,7 +14808,7 @@ pub type PipelineViewportSwizzleStateCreateFlagsNV = u32;
 #[doc(alias = "VkPipelineDiscardRectangleStateCreateFlagsEXT")]
 pub type PipelineDiscardRectangleStateCreateFlagsEXT = u32;
 
-/// [`VkPipelineRasterizationConservativeStateCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationConservativeStateCreateFlagsEXT.html)
+/// Flags [`VkPipelineRasterizationConservativeStateCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationConservativeStateCreateFlagsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14819,7 +14819,7 @@ pub type PipelineDiscardRectangleStateCreateFlagsEXT = u32;
 #[doc(alias = "VkPipelineRasterizationConservativeStateCreateFlagsEXT")]
 pub type PipelineRasterizationConservativeStateCreateFlagsEXT = u32;
 
-/// [`VkPipelineRasterizationDepthClipStateCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationDepthClipStateCreateFlagsEXT.html)
+/// Flags [`VkPipelineRasterizationDepthClipStateCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineRasterizationDepthClipStateCreateFlagsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14830,7 +14830,7 @@ pub type PipelineRasterizationConservativeStateCreateFlagsEXT = u32;
 #[doc(alias = "VkPipelineRasterizationDepthClipStateCreateFlagsEXT")]
 pub type PipelineRasterizationDepthClipStateCreateFlagsEXT = u32;
 
-/// [`VkIOSSurfaceCreateFlagsMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIOSSurfaceCreateFlagsMVK.html)
+/// Flags [`VkIOSSurfaceCreateFlagsMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/VkIOSSurfaceCreateFlagsMVK.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14842,7 +14842,7 @@ pub type PipelineRasterizationDepthClipStateCreateFlagsEXT = u32;
 #[doc(alias = "VkIOSSurfaceCreateFlagsMVK")]
 pub type IOSSurfaceCreateFlagsMVK = u32;
 
-/// [`VkMacOSSurfaceCreateFlagsMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMacOSSurfaceCreateFlagsMVK.html)
+/// Flags [`VkMacOSSurfaceCreateFlagsMVK`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMacOSSurfaceCreateFlagsMVK.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14854,7 +14854,7 @@ pub type IOSSurfaceCreateFlagsMVK = u32;
 #[doc(alias = "VkMacOSSurfaceCreateFlagsMVK")]
 pub type MacOSSurfaceCreateFlagsMVK = u32;
 
-/// [`VkDebugUtilsMessengerCallbackDataFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessengerCallbackDataFlagsEXT.html)
+/// Flags [`VkDebugUtilsMessengerCallbackDataFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessengerCallbackDataFlagsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14865,7 +14865,7 @@ pub type MacOSSurfaceCreateFlagsMVK = u32;
 #[doc(alias = "VkDebugUtilsMessengerCallbackDataFlagsEXT")]
 pub type DebugUtilsMessengerCallbackDataFlagsEXT = u32;
 
-/// [`VkDebugUtilsMessengerCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessengerCreateFlagsEXT.html)
+/// Flags [`VkDebugUtilsMessengerCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDebugUtilsMessengerCreateFlagsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14876,7 +14876,7 @@ pub type DebugUtilsMessengerCallbackDataFlagsEXT = u32;
 #[doc(alias = "VkDebugUtilsMessengerCreateFlagsEXT")]
 pub type DebugUtilsMessengerCreateFlagsEXT = u32;
 
-/// [`VkGpaPerfBlockPropertiesFlagsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaPerfBlockPropertiesFlagsAMD.html)
+/// Flags [`VkGpaPerfBlockPropertiesFlagsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkGpaPerfBlockPropertiesFlagsAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14887,7 +14887,7 @@ pub type DebugUtilsMessengerCreateFlagsEXT = u32;
 #[doc(alias = "VkGpaPerfBlockPropertiesFlagsAMD")]
 pub type GpaPerfBlockPropertiesFlagsAMD = u32;
 
-/// [`VkPhysicalDeviceGpaPropertiesFlagsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGpaPropertiesFlagsAMD.html)
+/// Flags [`VkPhysicalDeviceGpaPropertiesFlagsAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceGpaPropertiesFlagsAMD.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14900,7 +14900,7 @@ pub type GpaPerfBlockPropertiesFlagsAMD = u32;
 #[doc(alias = "VkPhysicalDeviceGpaPropertiesFlagsAMD")]
 pub type PhysicalDeviceGpaPropertiesFlagsAMD = u32;
 
-/// [`VkPipelineCoverageToColorStateCreateFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCoverageToColorStateCreateFlagsNV.html)
+/// Flags [`VkPipelineCoverageToColorStateCreateFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCoverageToColorStateCreateFlagsNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14911,7 +14911,7 @@ pub type PhysicalDeviceGpaPropertiesFlagsAMD = u32;
 #[doc(alias = "VkPipelineCoverageToColorStateCreateFlagsNV")]
 pub type PipelineCoverageToColorStateCreateFlagsNV = u32;
 
-/// [`VkPipelineCoverageModulationStateCreateFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCoverageModulationStateCreateFlagsNV.html)
+/// Flags [`VkPipelineCoverageModulationStateCreateFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCoverageModulationStateCreateFlagsNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14922,7 +14922,7 @@ pub type PipelineCoverageToColorStateCreateFlagsNV = u32;
 #[doc(alias = "VkPipelineCoverageModulationStateCreateFlagsNV")]
 pub type PipelineCoverageModulationStateCreateFlagsNV = u32;
 
-/// [`VkValidationCacheCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationCacheCreateFlagsEXT.html)
+/// Flags [`VkValidationCacheCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkValidationCacheCreateFlagsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14933,7 +14933,7 @@ pub type PipelineCoverageModulationStateCreateFlagsNV = u32;
 #[doc(alias = "VkValidationCacheCreateFlagsEXT")]
 pub type ValidationCacheCreateFlagsEXT = u32;
 
-/// [`VkImagePipeSurfaceCreateFlagsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImagePipeSurfaceCreateFlagsFUCHSIA.html)
+/// Flags [`VkImagePipeSurfaceCreateFlagsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImagePipeSurfaceCreateFlagsFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14944,7 +14944,7 @@ pub type ValidationCacheCreateFlagsEXT = u32;
 #[doc(alias = "VkImagePipeSurfaceCreateFlagsFUCHSIA")]
 pub type ImagePipeSurfaceCreateFlagsFUCHSIA = u32;
 
-/// [`VkMetalSurfaceCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMetalSurfaceCreateFlagsEXT.html)
+/// Flags [`VkMetalSurfaceCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkMetalSurfaceCreateFlagsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14955,7 +14955,7 @@ pub type ImagePipeSurfaceCreateFlagsFUCHSIA = u32;
 #[doc(alias = "VkMetalSurfaceCreateFlagsEXT")]
 pub type MetalSurfaceCreateFlagsEXT = u32;
 
-/// [`VkPipelineCoverageReductionStateCreateFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCoverageReductionStateCreateFlagsNV.html)
+/// Flags [`VkPipelineCoverageReductionStateCreateFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPipelineCoverageReductionStateCreateFlagsNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14966,7 +14966,7 @@ pub type MetalSurfaceCreateFlagsEXT = u32;
 #[doc(alias = "VkPipelineCoverageReductionStateCreateFlagsNV")]
 pub type PipelineCoverageReductionStateCreateFlagsNV = u32;
 
-/// [`VkHeadlessSurfaceCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHeadlessSurfaceCreateFlagsEXT.html)
+/// Flags [`VkHeadlessSurfaceCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkHeadlessSurfaceCreateFlagsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14977,7 +14977,7 @@ pub type PipelineCoverageReductionStateCreateFlagsNV = u32;
 #[doc(alias = "VkHeadlessSurfaceCreateFlagsEXT")]
 pub type HeadlessSurfaceCreateFlagsEXT = u32;
 
-/// [`VkDeviceMemoryReportFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryReportFlagsEXT.html)
+/// Flags [`VkDeviceMemoryReportFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDeviceMemoryReportFlagsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14988,7 +14988,7 @@ pub type HeadlessSurfaceCreateFlagsEXT = u32;
 #[doc(alias = "VkDeviceMemoryReportFlagsEXT")]
 pub type DeviceMemoryReportFlagsEXT = u32;
 
-/// [`VkAccelerationStructureMotionInfoFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInfoFlagsNV.html)
+/// Flags [`VkAccelerationStructureMotionInfoFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInfoFlagsNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -14999,7 +14999,7 @@ pub type DeviceMemoryReportFlagsEXT = u32;
 #[doc(alias = "VkAccelerationStructureMotionInfoFlagsNV")]
 pub type AccelerationStructureMotionInfoFlagsNV = u32;
 
-/// [`VkAccelerationStructureMotionInstanceFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInstanceFlagsNV.html)
+/// Flags [`VkAccelerationStructureMotionInstanceFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMotionInstanceFlagsNV.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15010,7 +15010,7 @@ pub type AccelerationStructureMotionInfoFlagsNV = u32;
 #[doc(alias = "VkAccelerationStructureMotionInstanceFlagsNV")]
 pub type AccelerationStructureMotionInstanceFlagsNV = u32;
 
-/// [`VkDirectFBSurfaceCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectFBSurfaceCreateFlagsEXT.html)
+/// Flags [`VkDirectFBSurfaceCreateFlagsEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectFBSurfaceCreateFlagsEXT.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15021,7 +15021,7 @@ pub type AccelerationStructureMotionInstanceFlagsNV = u32;
 #[doc(alias = "VkDirectFBSurfaceCreateFlagsEXT")]
 pub type DirectFBSurfaceCreateFlagsEXT = u32;
 
-/// [`VkImageFormatConstraintsFlagsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatConstraintsFlagsFUCHSIA.html)
+/// Flags [`VkImageFormatConstraintsFlagsFUCHSIA`](https://docs.vulkan.org/refpages/latest/refpages/source/VkImageFormatConstraintsFlagsFUCHSIA.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15032,7 +15032,7 @@ pub type DirectFBSurfaceCreateFlagsEXT = u32;
 #[doc(alias = "VkImageFormatConstraintsFlagsFUCHSIA")]
 pub type ImageFormatConstraintsFlagsFUCHSIA = u32;
 
-/// [`VkScreenSurfaceCreateFlagsQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScreenSurfaceCreateFlagsQNX.html)
+/// Flags [`VkScreenSurfaceCreateFlagsQNX`](https://docs.vulkan.org/refpages/latest/refpages/source/VkScreenSurfaceCreateFlagsQNX.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15043,7 +15043,7 @@ pub type ImageFormatConstraintsFlagsFUCHSIA = u32;
 #[doc(alias = "VkScreenSurfaceCreateFlagsQNX")]
 pub type ScreenSurfaceCreateFlagsQNX = u32;
 
-/// [`VkDirectDriverLoadingFlagsLUNARG`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectDriverLoadingFlagsLUNARG.html)
+/// Flags [`VkDirectDriverLoadingFlagsLUNARG`](https://docs.vulkan.org/refpages/latest/refpages/source/VkDirectDriverLoadingFlagsLUNARG.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15054,7 +15054,7 @@ pub type ScreenSurfaceCreateFlagsQNX = u32;
 #[doc(alias = "VkDirectDriverLoadingFlagsLUNARG")]
 pub type DirectDriverLoadingFlagsLUNARG = u32;
 
-/// [`VkSurfaceCreateFlagsOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCreateFlagsOHOS.html)
+/// Flags [`VkSurfaceCreateFlagsOHOS`](https://docs.vulkan.org/refpages/latest/refpages/source/VkSurfaceCreateFlagsOHOS.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15065,7 +15065,7 @@ pub type DirectDriverLoadingFlagsLUNARG = u32;
 #[doc(alias = "VkSurfaceCreateFlagsOHOS")]
 pub type SurfaceCreateFlagsOHOS = u32;
 
-/// [`VkPerformanceCounterDescriptionFlagsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterDescriptionFlagsARM.html)
+/// Flags [`VkPerformanceCounterDescriptionFlagsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkPerformanceCounterDescriptionFlagsARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15078,7 +15078,7 @@ pub type SurfaceCreateFlagsOHOS = u32;
 #[doc(alias = "VkPerformanceCounterDescriptionFlagsARM")]
 pub type PerformanceCounterDescriptionFlagsARM = u32;
 
-/// [`VkShaderInstrumentationValuesFlagsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInstrumentationValuesFlagsARM.html)
+/// Flags [`VkShaderInstrumentationValuesFlagsARM`](https://docs.vulkan.org/refpages/latest/refpages/source/VkShaderInstrumentationValuesFlagsARM.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:
@@ -15089,7 +15089,7 @@ pub type PerformanceCounterDescriptionFlagsARM = u32;
 #[doc(alias = "VkShaderInstrumentationValuesFlagsARM")]
 pub type ShaderInstrumentationValuesFlagsARM = u32;
 
-/// [`VkUbmSurfaceCreateFlagsSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkUbmSurfaceCreateFlagsSEC.html)
+/// Flags [`VkUbmSurfaceCreateFlagsSEC`](https://docs.vulkan.org/refpages/latest/refpages/source/VkUbmSurfaceCreateFlagsSEC.html)
 ///
 /// # Requirements
 /// This requires _at least_ one of the following:

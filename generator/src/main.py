@@ -236,13 +236,15 @@ class Context:
                 f"https://docs.vulkan.org/refpages/latest/refpages/source/{name}.html"
             )
 
-    def vulkan_doc_header(self, out: CodeWriter, name: str, video: bool = False):
+    def vulkan_doc_header(
+        self, out: CodeWriter, desc: str, name: str, video: bool = False
+    ):
         if video:
             out.writeln(
-                f"/// [`{name}`]({self.vulkan_doc_link(name, True)}) (Vulkan Video)"
+                f"/// {desc} [`{name}`]({self.vulkan_doc_link(name, True)}) (Vulkan Video)"
             )
         else:
-            out.writeln(f"/// [`{name}`]({self.vulkan_doc_link(name, False)})")
+            out.writeln(f"/// {desc} [`{name}`]({self.vulkan_doc_link(name, False)})")
 
         out.writeln("///")
 
@@ -453,18 +455,13 @@ class Context:
     def generate_struct(self, x: vkobj.Struct) -> str:
         out = CodeWriter()
 
-        # for member in x.members:
-        #     if member.bitFieldWidth is not None:
-        #         print(x.name)
-        #         break
-
         type_name = names.struct(x.name)
         s_type = (
             x.sType.removeprefix("VK_STRUCTURE_TYPE_") if x.sType is not None else None
         )
 
         # docs
-        self.vulkan_doc_header(out, x.name, x.videoStdHeader is not None)
+        self.vulkan_doc_header(out, "Struct", x.name, x.videoStdHeader is not None)
         self.requirements_doc_header(out, x.version, x.extensions, x.protect)
         self.returned_only_doc_header(out, x.returnedOnly)
 
@@ -645,7 +642,7 @@ class Context:
         # aliases
         for alias in x.aliases:
             alias_name = names.struct(alias)
-            self.vulkan_doc_header(out, alias)
+            self.vulkan_doc_header(out, "Struct", alias)
             out.writeln(f'#[doc(alias = "{alias}")]')
             out.writeln(f"pub type {alias_name} = {type_name};")
 
@@ -657,7 +654,7 @@ class Context:
         handle_name = names.handle(x.name)
 
         # docs
-        self.vulkan_doc_header(out, x.name)
+        self.vulkan_doc_header(out, "Handle", x.name)
         self.requirements_doc_header(out, None, x.extensions, x.protect)
 
         out.writeln("/// # About")
@@ -716,7 +713,7 @@ class Context:
         # aliases
         for alias in x.aliases:
             alias_name = names.handle(alias)
-            self.vulkan_doc_header(out, alias)
+            self.vulkan_doc_header(out, "Handle", alias)
             out.writeln(f'#[doc(alias = "{alias}")]')
             out.writeln(f"pub type {alias_name} = {raw_handle_name};")
 
@@ -798,7 +795,7 @@ class Context:
             self.result_variants = x.fields
 
         # docs
-        self.vulkan_doc_header(out, x.name, x.videoStdHeader is not None)
+        self.vulkan_doc_header(out, "Enum", x.name, x.videoStdHeader is not None)
         self.requirements_doc_header(out, None, x.extensions, x.protect)
         self.returned_only_doc_header(out, x.returnedOnly)
 
@@ -835,7 +832,7 @@ class Context:
         # aliases
         for alias in x.aliases:
             alias_name = names.enum(alias)
-            self.vulkan_doc_header(out, alias)
+            self.vulkan_doc_header(out, "Enum", alias)
             out.writeln(f'#[doc(alias = "{alias}")]')
             out.writeln(f"pub type {alias_name} = {enum_name};")
 
@@ -883,7 +880,7 @@ class Context:
         out.indent()
 
         # docs
-        self.vulkan_doc_header(out, x.name)
+        self.vulkan_doc_header(out, "Flags", x.name)
         self.requirements_doc_header(out, None, x.extensions, x.protect)
         self.returned_only_doc_header(out, x.returnedOnly)
 
@@ -911,7 +908,7 @@ class Context:
         # aliases
         for alias in x.aliases:
             alias_name = names.flags(alias)
-            self.vulkan_doc_header(out, alias)
+            self.vulkan_doc_header(out, "Flags", alias)
             out.writeln(f'#[doc(alias = "{alias}")]')
             out.writeln(f"pub type {alias_name} = {flags_name};")
 
@@ -938,14 +935,14 @@ class Context:
 
         return out.content
 
-    def generate_anon_flag_set(self, x: vkobj.Flags) -> str:
+    def generate_anon_flags(self, x: vkobj.Flags) -> str:
         out = CodeWriter()
 
         flag_set_name = names.flags(x.name)
         repr_type = "u32" if x.bitWidth == 32 else "u64"
 
         # docs
-        self.vulkan_doc_header(out, x.name)
+        self.vulkan_doc_header(out, "Flags", x.name)
         self.requirements_doc_header(out, None, x.extensions, x.protect)
         self.returned_only_doc_header(out, x.returnedOnly)
 
@@ -956,7 +953,7 @@ class Context:
         # aliases
         for alias in x.aliases:
             alias_name = names.flags(alias)
-            self.vulkan_doc_header(out, alias)
+            self.vulkan_doc_header(out, "Flags", alias)
             self.requirements_doc_header(out, None, x.extensions, x.protect)
             self.returned_only_doc_header(out, x.returnedOnly)
             out.writeln(f'#[doc(alias = "{alias}")]')
@@ -970,7 +967,7 @@ class Context:
         type_name = names.fnptr(x.name)
 
         # docs
-        self.vulkan_doc_header(out, x.name)
+        self.vulkan_doc_header(out, "Function pointer", x.name)
 
         # definition
         out.writeln(f'#[doc(alias = "{x.name}")]')
@@ -994,7 +991,7 @@ class Context:
         const_value = x.value
 
         # docs
-        self.vulkan_doc_header(out, x.name)
+        self.vulkan_doc_header(out, "Constant", x.name)
 
         # definition
         out.writeln(f"pub const {const_name}: {const_ty} = {const_value};")
@@ -1008,7 +1005,7 @@ class Context:
         const_ty = self.ty_parser.parse(x.type)
 
         # docs
-        self.vulkan_doc_header(out, x.name, x.videoStdHeader is not None)
+        self.vulkan_doc_header(out, "Constant", x.name, x.videoStdHeader is not None)
 
         # definition
         out.writeln(f'#[doc(alias = "{x.name}")]')
@@ -1097,7 +1094,7 @@ class Context:
             else:
                 self.instance_commands.append(x.name)
 
-            self.vulkan_doc_header(out, x.name)
+            self.vulkan_doc_header(out, "Command function pointer", x.name)
             out.writeln(
                 f'pub type {command_fn_type_name} = unsafe extern "C" fn({handle}Handle, {", ".join(str(x[1]) for x in params)}) {return_str_raw};'
             )
@@ -1115,7 +1112,7 @@ class Context:
             out.indent()
 
             # docs
-            self.vulkan_doc_header(out, x.name)
+            self.vulkan_doc_header(out, "Command", x.name)
             self.requirements_doc_header(out, x.version, x.extensions, x.protect)
             self.command_doc_header(out, x)
 
@@ -1152,7 +1149,7 @@ class Context:
         else:
             # free function
             self.global_commands.append(x.name)
-            self.vulkan_doc_header(out, x.name)
+            self.vulkan_doc_header(out, "Command function pointer", x.name)
             out.writeln(
                 f'pub type {command_fn_type_name} = unsafe extern "C" fn({", ".join(str(x[1]) for x in params)}) {return_str_raw};'
             )
@@ -1160,7 +1157,7 @@ class Context:
             signature = f"pub unsafe fn {command_name}({', '.join(params_with_option)}) {return_str}"
 
             # docs
-            self.vulkan_doc_header(out, x.name)
+            self.vulkan_doc_header(out, "Command", x.name)
             self.requirements_doc_header(out, x.version, x.extensions, x.protect)
             self.command_doc_header(out, x)
 
@@ -1462,12 +1459,12 @@ class Context:
             flags = self.generate_flags(flags)
             self.reg.flags.append(flags)
 
-        # anon flag sets
+        # anon flags
         for flags in self.vk.flags.values():
             if flags.bitmaskName is not None:
                 continue
 
-            flags = self.generate_anon_flag_set(flags)
+            flags = self.generate_anon_flags(flags)
             self.reg.flags.append(flags)
 
         # function pointers
