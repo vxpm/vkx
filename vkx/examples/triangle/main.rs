@@ -211,7 +211,7 @@ impl App {
                             let is_graphics = family
                                 .queue_family_properties
                                 .queue_flags
-                                .contains(vkx::QueueFlag::GRAPHICS);
+                                .contains(vkx::QueueFlags::GRAPHICS);
 
                             // we also need it to support presentation
                             let supports_presentation = unsafe {
@@ -286,7 +286,7 @@ impl App {
             device
                 .create_command_pool(
                     &vkx::CommandPoolCreateInfo {
-                        flags: vkx::CommandPoolCreateFlag::RESET_COMMAND_BUFFER.into(),
+                        flags: vkx::CommandPoolCreateFlags::RESET_COMMAND_BUFFER,
                         queue_family_index: family_idx,
                         ..Default::default()
                     },
@@ -316,7 +316,7 @@ impl App {
             device
                 .create_fence(
                     &vkx::FenceCreateInfo {
-                        flags: vkx::FenceCreateFlag::SIGNALED.into(),
+                        flags: vkx::FenceCreateFlags::SIGNALED,
                         ..Default::default()
                     },
                     None,
@@ -367,10 +367,10 @@ impl App {
                             height: window_size.height,
                         },
                         image_array_layers: 1,
-                        image_usage: vkx::ImageUsageFlag::COLOR_ATTACHMENT.into(),
+                        image_usage: vkx::ImageUsageFlags::COLOR_ATTACHMENT,
                         image_sharing_mode: vkx::SharingMode::EXCLUSIVE,
                         pre_transform: window.surface_caps.current_transform,
-                        composite_alpha: vkx::CompositeAlphaFlagKHR::OPAQUE_KHR.into(),
+                        composite_alpha: vkx::CompositeAlphaFlagsKHR::OPAQUE_KHR,
                         present_mode: vkx::PresentModeKHR::MAILBOX_KHR,
                         old_swapchain: self
                             .swapchain
@@ -405,7 +405,7 @@ impl App {
                                 view_type: vkx::ImageViewType::_2D,
                                 format: vkx::Format::B8G8R8A8_SRGB,
                                 subresource_range: vkx::ImageSubresourceRange {
-                                    aspect_mask: vkx::ImageAspectFlag::COLOR.into(),
+                                    aspect_mask: vkx::ImageAspectFlags::COLOR,
                                     level_count: 1,
                                     layer_count: 1,
                                     ..Default::default()
@@ -519,13 +519,13 @@ impl App {
 
         let stages = [
             vkx::PipelineShaderStageCreateInfo {
-                stage: vkx::ShaderStageFlag::VERTEX.into(),
+                stage: vkx::ShaderStageFlags::VERTEX,
                 p_name: c"main".as_ptr(),
                 module: vertex_shader_mod,
                 ..Default::default()
             },
             vkx::PipelineShaderStageCreateInfo {
-                stage: vkx::ShaderStageFlag::FRAGMENT.into(),
+                stage: vkx::ShaderStageFlags::FRAGMENT,
                 p_name: c"main".as_ptr(),
                 module: fragment_shader_mod,
                 ..Default::default()
@@ -552,7 +552,7 @@ impl App {
                 ..Default::default()
             },
             p_multisample_state: &vkx::PipelineMultisampleStateCreateInfo {
-                rasterization_samples: vkx::SampleCountFlag::_1.into(),
+                rasterization_samples: vkx::SampleCountFlags::_1,
                 ..Default::default()
             },
             p_depth_stencil_state: &vkx::PipelineDepthStencilStateCreateInfo::default(),
@@ -621,7 +621,7 @@ impl App {
         // and start recording
         unsafe {
             self.cmdbuf.begin(&vkx::CommandBufferBeginInfo {
-                flags: vkx::CommandBufferUsageFlag::ONE_TIME_SUBMIT.into(),
+                flags: vkx::CommandBufferUsageFlags::ONE_TIME_SUBMIT,
                 ..Default::default()
             })?
         };
@@ -629,18 +629,18 @@ impl App {
         // synchronize and transition the swapchain image into an optimal layout for attachments
         let image_barrier = vkx::ImageMemoryBarrier2 {
             // wait until all uses of the image are done before using it
-            src_stage_mask: vkx::PipelineStageFlag2::COLOR_ATTACHMENT_OUTPUT.into(),
-            dst_stage_mask: vkx::PipelineStageFlag2::COLOR_ATTACHMENT_OUTPUT.into(),
+            src_stage_mask: vkx::PipelineStageFlags2::COLOR_ATTACHMENT_OUTPUT,
+            dst_stage_mask: vkx::PipelineStageFlags2::COLOR_ATTACHMENT_OUTPUT,
             // we could make previous writes available to the layout transition, but since we are
             // transitioning from UNDEFINED, we dont care
             src_access_mask: Default::default(),
             // signal we plan to write to the image. this makes the layout transition visible
-            dst_access_mask: vkx::AccessFlag2::COLOR_ATTACHMENT_WRITE.into(),
+            dst_access_mask: vkx::AccessFlags2::COLOR_ATTACHMENT_WRITE,
             old_layout: vkx::ImageLayout::UNDEFINED,
             new_layout: vkx::ImageLayout::ATTACHMENT_OPTIMAL,
             image: swapchain.images[swapchain_img_idx as usize],
             subresource_range: vkx::ImageSubresourceRange {
-                aspect_mask: vkx::ImageAspectFlag::COLOR.into(),
+                aspect_mask: vkx::ImageAspectFlags::COLOR,
                 base_mip_level: 0,
                 level_count: 1,
                 base_array_layer: 0,
@@ -724,16 +724,16 @@ impl App {
         // synchronize and transition the swapchain image into an optimal layout for presentation
         let image_barrier = vkx::ImageMemoryBarrier2 {
             // wait until all uses of the image are done
-            src_stage_mask: vkx::PipelineStageFlag2::COLOR_ATTACHMENT_OUTPUT.into(),
+            src_stage_mask: vkx::PipelineStageFlags2::COLOR_ATTACHMENT_OUTPUT,
             // make previous writes available to the layout transition
-            src_access_mask: vkx::AccessFlag2::COLOR_ATTACHMENT_WRITE.into(),
+            src_access_mask: vkx::AccessFlags2::COLOR_ATTACHMENT_WRITE,
             // ensure the 2nd sync scope waits until the layout transition is complete
-            dst_stage_mask: vkx::PipelineStageFlag2::COLOR_ATTACHMENT_OUTPUT.into(),
+            dst_stage_mask: vkx::PipelineStageFlags2::COLOR_ATTACHMENT_OUTPUT,
             old_layout: vkx::ImageLayout::ATTACHMENT_OPTIMAL,
             new_layout: vkx::ImageLayout::PRESENT_SRC_KHR,
             image: swapchain.images[swapchain_img_idx as usize],
             subresource_range: vkx::ImageSubresourceRange {
-                aspect_mask: vkx::ImageAspectFlag::COLOR.into(),
+                aspect_mask: vkx::ImageAspectFlags::COLOR,
                 base_mip_level: 0,
                 level_count: 1,
                 base_array_layer: 0,
@@ -762,7 +762,7 @@ impl App {
                     p_wait_semaphore_infos: &vkx::SemaphoreSubmitInfo {
                         semaphore: self.swapchain_acquire_semaphore,
                         // stage to wait for the sempahore
-                        stage_mask: vkx::PipelineStageFlag2::COLOR_ATTACHMENT_OUTPUT.into(),
+                        stage_mask: vkx::PipelineStageFlags2::COLOR_ATTACHMENT_OUTPUT,
                         ..Default::default()
                     },
                     command_buffer_info_count: 1,
@@ -775,7 +775,7 @@ impl App {
                         semaphore: swapchain.rendering_finished_semaphores
                             [swapchain_img_idx as usize],
                         // stage to signal the semaphore
-                        stage_mask: vkx::PipelineStageFlag2::COLOR_ATTACHMENT_OUTPUT.into(),
+                        stage_mask: vkx::PipelineStageFlags2::COLOR_ATTACHMENT_OUTPUT,
                         ..Default::default()
                     },
                     ..Default::default()

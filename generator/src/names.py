@@ -46,8 +46,13 @@ def enum_variant(
     return result
 
 
-def flag_enum(name: str) -> str:
-    return name.removeprefix("Vk").replace("FlagBits", "Flag")
+def flags(name: str) -> str:
+    return name.removeprefix("Vk").replace("FlagBits", "Flags")
+
+
+def flags_prefix(name: str) -> str:
+    prefix = name.removeprefix("Vk").replace("FlagBits", "")
+    return textcase.snake(prefix).upper()
 
 
 def flag_variant(name: str, prefix: str) -> str:
@@ -61,10 +66,6 @@ def flag_variant(name: str, prefix: str) -> str:
         result = result.replace("_BIT_", "_")
 
     return result
-
-
-def flag_set(name: str) -> str:
-    return name.removeprefix("Vk")
 
 
 def const(name: str) -> str:

@@ -2713,7 +2713,7 @@ pub struct ImageCreateInfo {
     pub extent: Extent3D,
     pub mip_levels: u32,
     pub array_layers: u32,
-    pub samples: SampleCountFlag,
+    pub samples: SampleCountFlags,
     pub tiling: ImageTiling,
     pub usage: ImageUsageFlags,
     pub sharing_mode: SharingMode,
@@ -2755,7 +2755,7 @@ where
     for<'hack> Format: PartialEq,
     for<'hack> Extent3D: PartialEq,
     for<'hack> u32: PartialEq,
-    for<'hack> SampleCountFlag: PartialEq,
+    for<'hack> SampleCountFlags: PartialEq,
     for<'hack> ImageTiling: PartialEq,
     for<'hack> ImageUsageFlags: PartialEq,
     for<'hack> SharingMode: PartialEq,
@@ -3885,7 +3885,7 @@ pub struct PipelineShaderStageCreateInfo {
     pub p_next: *const c_void,
     /// Optional
     pub flags: PipelineShaderStageCreateFlags,
-    pub stage: ShaderStageFlag,
+    pub stage: ShaderStageFlags,
     /// Optional
     pub module: ShaderModule,
     /// Null terminated
@@ -3914,7 +3914,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> PipelineShaderStageCreateFlags: PartialEq,
-    for<'hack> ShaderStageFlag: PartialEq,
+    for<'hack> ShaderStageFlags: PartialEq,
     for<'hack> ShaderModule: PartialEq,
     for<'hack> *const c_char: PartialEq,
     for<'hack> *const SpecializationInfo: PartialEq,
@@ -5201,7 +5201,7 @@ pub struct PipelineMultisampleStateCreateInfo {
     pub p_next: *const c_void,
     /// Optional
     pub flags: PipelineMultisampleStateCreateFlags,
-    pub rasterization_samples: SampleCountFlag,
+    pub rasterization_samples: SampleCountFlags,
     pub sample_shading_enable: Bool32,
     pub min_sample_shading: f32,
     /// Optional
@@ -5232,7 +5232,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> PipelineMultisampleStateCreateFlags: PartialEq,
-    for<'hack> SampleCountFlag: PartialEq,
+    for<'hack> SampleCountFlags: PartialEq,
     for<'hack> Bool32: PartialEq,
     for<'hack> f32: PartialEq,
     for<'hack> *const SampleMask: PartialEq,
@@ -5661,7 +5661,7 @@ pub struct AttachmentDescription {
     /// Optional
     pub flags: AttachmentDescriptionFlags,
     pub format: Format,
-    pub samples: SampleCountFlag,
+    pub samples: SampleCountFlags,
     pub load_op: AttachmentLoadOp,
     pub store_op: AttachmentStoreOp,
     pub stencil_load_op: AttachmentLoadOp,
@@ -5691,7 +5691,7 @@ impl PartialEq for AttachmentDescription
 where
     for<'hack> AttachmentDescriptionFlags: PartialEq,
     for<'hack> Format: PartialEq,
-    for<'hack> SampleCountFlag: PartialEq,
+    for<'hack> SampleCountFlags: PartialEq,
     for<'hack> AttachmentLoadOp: PartialEq,
     for<'hack> AttachmentStoreOp: PartialEq,
     for<'hack> ImageLayout: PartialEq,
@@ -8147,7 +8147,7 @@ pub struct PhysicalDeviceSparseImageFormatInfo2 {
     pub p_next: *const c_void,
     pub format: Format,
     pub type_: ImageType,
-    pub samples: SampleCountFlag,
+    pub samples: SampleCountFlags,
     pub usage: ImageUsageFlags,
     pub tiling: ImageTiling,
 }
@@ -8173,7 +8173,7 @@ where
     for<'hack> *const c_void: PartialEq,
     for<'hack> Format: PartialEq,
     for<'hack> ImageType: PartialEq,
-    for<'hack> SampleCountFlag: PartialEq,
+    for<'hack> SampleCountFlags: PartialEq,
     for<'hack> ImageUsageFlags: PartialEq,
     for<'hack> ImageTiling: PartialEq,
 {
@@ -8466,7 +8466,7 @@ pub struct BindImagePlaneMemoryInfo {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub plane_aspect: ImageAspectFlag,
+    pub plane_aspect: ImageAspectFlags,
 }
 unsafe impl Send for BindImagePlaneMemoryInfo {}
 unsafe impl Sync for BindImagePlaneMemoryInfo {}
@@ -8484,7 +8484,7 @@ impl PartialEq for BindImagePlaneMemoryInfo
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ImageAspectFlag: PartialEq,
+    for<'hack> ImageAspectFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -8519,7 +8519,7 @@ pub struct ImagePlaneMemoryRequirementsInfo {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub plane_aspect: ImageAspectFlag,
+    pub plane_aspect: ImageAspectFlags,
 }
 unsafe impl Send for ImagePlaneMemoryRequirementsInfo {}
 unsafe impl Sync for ImagePlaneMemoryRequirementsInfo {}
@@ -8537,7 +8537,7 @@ impl PartialEq for ImagePlaneMemoryRequirementsInfo
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ImageAspectFlag: PartialEq,
+    for<'hack> ImageAspectFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -8621,7 +8621,7 @@ pub struct PhysicalDeviceExternalImageFormatInfo {
     /// Optional
     pub p_next: *const c_void,
     /// Optional
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
 }
 unsafe impl Send for PhysicalDeviceExternalImageFormatInfo {}
 unsafe impl Sync for PhysicalDeviceExternalImageFormatInfo {}
@@ -8639,7 +8639,7 @@ impl PartialEq for PhysicalDeviceExternalImageFormatInfo
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -8733,7 +8733,7 @@ pub struct PhysicalDeviceExternalBufferInfo {
     pub flags: BufferCreateFlags,
     /// Optional
     pub usage: BufferUsageFlags,
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
 }
 unsafe impl Send for PhysicalDeviceExternalBufferInfo {}
 unsafe impl Sync for PhysicalDeviceExternalBufferInfo {}
@@ -8755,7 +8755,7 @@ where
     for<'hack> *const c_void: PartialEq,
     for<'hack> BufferCreateFlags: PartialEq,
     for<'hack> BufferUsageFlags: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -9074,7 +9074,7 @@ pub struct PhysicalDeviceExternalFenceInfo {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub handle_type: ExternalFenceHandleTypeFlag,
+    pub handle_type: ExternalFenceHandleTypeFlags,
 }
 unsafe impl Send for PhysicalDeviceExternalFenceInfo {}
 unsafe impl Sync for PhysicalDeviceExternalFenceInfo {}
@@ -9092,7 +9092,7 @@ impl PartialEq for PhysicalDeviceExternalFenceInfo
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ExternalFenceHandleTypeFlag: PartialEq,
+    for<'hack> ExternalFenceHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -9294,7 +9294,7 @@ pub struct PhysicalDeviceExternalSemaphoreInfo {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub handle_type: ExternalSemaphoreHandleTypeFlag,
+    pub handle_type: ExternalSemaphoreHandleTypeFlags,
 }
 unsafe impl Send for PhysicalDeviceExternalSemaphoreInfo {}
 unsafe impl Sync for PhysicalDeviceExternalSemaphoreInfo {}
@@ -9312,7 +9312,7 @@ impl PartialEq for PhysicalDeviceExternalSemaphoreInfo
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ExternalSemaphoreHandleTypeFlag: PartialEq,
+    for<'hack> ExternalSemaphoreHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -13225,7 +13225,7 @@ pub struct AttachmentDescription2 {
     /// Optional
     pub flags: AttachmentDescriptionFlags,
     pub format: Format,
-    pub samples: SampleCountFlag,
+    pub samples: SampleCountFlags,
     pub load_op: AttachmentLoadOp,
     pub store_op: AttachmentStoreOp,
     pub stencil_load_op: AttachmentLoadOp,
@@ -13259,7 +13259,7 @@ where
     for<'hack> *const c_void: PartialEq,
     for<'hack> AttachmentDescriptionFlags: PartialEq,
     for<'hack> Format: PartialEq,
-    for<'hack> SampleCountFlag: PartialEq,
+    for<'hack> SampleCountFlags: PartialEq,
     for<'hack> AttachmentLoadOp: PartialEq,
     for<'hack> AttachmentStoreOp: PartialEq,
     for<'hack> ImageLayout: PartialEq,
@@ -13729,8 +13729,8 @@ pub struct SubpassDescriptionDepthStencilResolve {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub depth_resolve_mode: ResolveModeFlag,
-    pub stencil_resolve_mode: ResolveModeFlag,
+    pub depth_resolve_mode: ResolveModeFlags,
+    pub stencil_resolve_mode: ResolveModeFlags,
     /// Optional
     pub p_depth_stencil_resolve_attachment: *const AttachmentReference2,
 }
@@ -13754,7 +13754,7 @@ impl PartialEq for SubpassDescriptionDepthStencilResolve
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ResolveModeFlag: PartialEq,
+    for<'hack> ResolveModeFlags: PartialEq,
     for<'hack> *const AttachmentReference2: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -16148,7 +16148,7 @@ pub struct DeviceImageMemoryRequirements {
     pub p_next: *const c_void,
     pub p_create_info: *const ImageCreateInfo,
     /// Optional
-    pub plane_aspect: ImageAspectFlag,
+    pub plane_aspect: ImageAspectFlags,
 }
 unsafe impl Send for DeviceImageMemoryRequirements {}
 unsafe impl Sync for DeviceImageMemoryRequirements {}
@@ -16168,7 +16168,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> *const ImageCreateInfo: PartialEq,
-    for<'hack> ImageAspectFlag: PartialEq,
+    for<'hack> ImageAspectFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -17595,7 +17595,7 @@ pub struct RenderingAttachmentInfo {
     pub image_view: ImageView,
     pub image_layout: ImageLayout,
     /// Optional
-    pub resolve_mode: ResolveModeFlag,
+    pub resolve_mode: ResolveModeFlags,
     /// Optional
     pub resolve_image_view: ImageView,
     pub resolve_image_layout: ImageLayout,
@@ -17628,7 +17628,7 @@ where
     for<'hack> *const c_void: PartialEq,
     for<'hack> ImageView: PartialEq,
     for<'hack> ImageLayout: PartialEq,
-    for<'hack> ResolveModeFlag: PartialEq,
+    for<'hack> ResolveModeFlags: PartialEq,
     for<'hack> AttachmentLoadOp: PartialEq,
     for<'hack> AttachmentStoreOp: PartialEq,
     for<'hack> ClearValue: PartialEq,
@@ -17894,7 +17894,7 @@ pub struct CommandBufferInheritanceRenderingInfo {
     pub depth_attachment_format: Format,
     pub stencil_attachment_format: Format,
     /// Optional
-    pub rasterization_samples: SampleCountFlag,
+    pub rasterization_samples: SampleCountFlags,
 }
 unsafe impl Send for CommandBufferInheritanceRenderingInfo {}
 unsafe impl Sync for CommandBufferInheritanceRenderingInfo {}
@@ -17922,7 +17922,7 @@ where
     for<'hack> u32: PartialEq,
     for<'hack> *const Format: PartialEq,
     for<'hack> Format: PartialEq,
-    for<'hack> SampleCountFlag: PartialEq,
+    for<'hack> SampleCountFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -21280,7 +21280,7 @@ pub struct SurfaceCapabilitiesKHR {
     pub max_image_extent: Extent2D,
     pub max_image_array_layers: u32,
     pub supported_transforms: SurfaceTransformFlagsKHR,
-    pub current_transform: SurfaceTransformFlagKHR,
+    pub current_transform: SurfaceTransformFlagsKHR,
     pub supported_composite_alpha: CompositeAlphaFlagsKHR,
     pub supported_usage_flags: ImageUsageFlags,
 }
@@ -21308,7 +21308,6 @@ where
     for<'hack> u32: PartialEq,
     for<'hack> Extent2D: PartialEq,
     for<'hack> SurfaceTransformFlagsKHR: PartialEq,
-    for<'hack> SurfaceTransformFlagKHR: PartialEq,
     for<'hack> CompositeAlphaFlagsKHR: PartialEq,
     for<'hack> ImageUsageFlags: PartialEq,
 {
@@ -21405,8 +21404,8 @@ pub struct SwapchainCreateInfoKHR {
     /// Optional
     pub queue_family_index_count: u32,
     pub p_queue_family_indices: *const u32,
-    pub pre_transform: SurfaceTransformFlagKHR,
-    pub composite_alpha: CompositeAlphaFlagKHR,
+    pub pre_transform: SurfaceTransformFlagsKHR,
+    pub composite_alpha: CompositeAlphaFlagsKHR,
     pub present_mode: PresentModeKHR,
     pub clipped: Bool32,
     /// Optional
@@ -21452,8 +21451,8 @@ where
     for<'hack> ImageUsageFlags: PartialEq,
     for<'hack> SharingMode: PartialEq,
     for<'hack> *const u32: PartialEq,
-    for<'hack> SurfaceTransformFlagKHR: PartialEq,
-    for<'hack> CompositeAlphaFlagKHR: PartialEq,
+    for<'hack> SurfaceTransformFlagsKHR: PartialEq,
+    for<'hack> CompositeAlphaFlagsKHR: PartialEq,
     for<'hack> PresentModeKHR: PartialEq,
     for<'hack> Bool32: PartialEq,
     for<'hack> SwapchainKHR: PartialEq,
@@ -21808,7 +21807,7 @@ pub struct DeviceGroupPresentInfoKHR {
     /// Optional
     pub swapchain_count: u32,
     pub p_device_masks: *const u32,
-    pub mode: DeviceGroupPresentModeFlagKHR,
+    pub mode: DeviceGroupPresentModeFlagsKHR,
 }
 unsafe impl Send for DeviceGroupPresentInfoKHR {}
 unsafe impl Sync for DeviceGroupPresentInfoKHR {}
@@ -21830,7 +21829,7 @@ where
     for<'hack> *const c_void: PartialEq,
     for<'hack> u32: PartialEq,
     for<'hack> *const u32: PartialEq,
-    for<'hack> DeviceGroupPresentModeFlagKHR: PartialEq,
+    for<'hack> DeviceGroupPresentModeFlagsKHR: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -22199,9 +22198,9 @@ pub struct DisplaySurfaceCreateInfoKHR {
     pub display_mode: DisplayModeKHR,
     pub plane_index: u32,
     pub plane_stack_index: u32,
-    pub transform: SurfaceTransformFlagKHR,
+    pub transform: SurfaceTransformFlagsKHR,
     pub global_alpha: f32,
-    pub alpha_mode: DisplayPlaneAlphaFlagKHR,
+    pub alpha_mode: DisplayPlaneAlphaFlagsKHR,
     pub image_extent: Extent2D,
 }
 unsafe impl Send for DisplaySurfaceCreateInfoKHR {}
@@ -22230,9 +22229,9 @@ where
     for<'hack> DisplaySurfaceCreateFlagsKHR: PartialEq,
     for<'hack> DisplayModeKHR: PartialEq,
     for<'hack> u32: PartialEq,
-    for<'hack> SurfaceTransformFlagKHR: PartialEq,
+    for<'hack> SurfaceTransformFlagsKHR: PartialEq,
     for<'hack> f32: PartialEq,
-    for<'hack> DisplayPlaneAlphaFlagKHR: PartialEq,
+    for<'hack> DisplayPlaneAlphaFlagsKHR: PartialEq,
     for<'hack> Extent2D: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -22702,7 +22701,7 @@ pub struct VideoProfileInfoKHR {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub video_codec_operation: VideoCodecOperationFlagKHR,
+    pub video_codec_operation: VideoCodecOperationFlagsKHR,
     pub chroma_subsampling: VideoChromaSubsamplingFlagsKHR,
     pub luma_bit_depth: VideoComponentBitDepthFlagsKHR,
     /// Optional
@@ -22727,7 +22726,7 @@ impl PartialEq for VideoProfileInfoKHR
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> VideoCodecOperationFlagKHR: PartialEq,
+    for<'hack> VideoCodecOperationFlagsKHR: PartialEq,
     for<'hack> VideoChromaSubsamplingFlagsKHR: PartialEq,
     for<'hack> VideoComponentBitDepthFlagsKHR: PartialEq,
 {
@@ -25718,7 +25717,7 @@ pub struct VideoDecodeH264ProfileInfoKHR {
     pub p_next: *const c_void,
     pub std_profile_idc: H264ProfileIdc,
     /// Optional
-    pub picture_layout: VideoDecodeH264PictureLayoutFlagKHR,
+    pub picture_layout: VideoDecodeH264PictureLayoutFlagsKHR,
 }
 unsafe impl Send for VideoDecodeH264ProfileInfoKHR {}
 unsafe impl Sync for VideoDecodeH264ProfileInfoKHR {}
@@ -25738,7 +25737,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> H264ProfileIdc: PartialEq,
-    for<'hack> VideoDecodeH264PictureLayoutFlagKHR: PartialEq,
+    for<'hack> VideoDecodeH264PictureLayoutFlagsKHR: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -26054,7 +26053,7 @@ pub struct ImportMemoryWin32HandleInfoKHR {
     /// Optional
     pub p_next: *const c_void,
     /// Optional
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
     /// Optional
     pub handle: HANDLE,
     /// Optional
@@ -26078,7 +26077,7 @@ impl PartialEq for ImportMemoryWin32HandleInfoKHR
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
     for<'hack> HANDLE: PartialEq,
     for<'hack> LPCWSTR: PartialEq,
 {
@@ -26215,7 +26214,7 @@ pub struct MemoryGetWin32HandleInfoKHR {
     /// Optional
     pub p_next: *const c_void,
     pub memory: DeviceMemory,
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
 }
 unsafe impl Send for MemoryGetWin32HandleInfoKHR {}
 unsafe impl Sync for MemoryGetWin32HandleInfoKHR {}
@@ -26235,7 +26234,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> DeviceMemory: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -26266,7 +26265,7 @@ pub struct ImportMemoryFdInfoKHR {
     /// Optional
     pub p_next: *const c_void,
     /// Optional
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
     pub fd: c_int,
 }
 unsafe impl Send for ImportMemoryFdInfoKHR {}
@@ -26286,7 +26285,7 @@ impl PartialEq for ImportMemoryFdInfoKHR
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
     for<'hack> c_int: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -26364,7 +26363,7 @@ pub struct MemoryGetFdInfoKHR {
     /// Optional
     pub p_next: *const c_void,
     pub memory: DeviceMemory,
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
 }
 unsafe impl Send for MemoryGetFdInfoKHR {}
 unsafe impl Sync for MemoryGetFdInfoKHR {}
@@ -26384,7 +26383,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> DeviceMemory: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -26488,7 +26487,7 @@ pub struct ImportSemaphoreWin32HandleInfoKHR {
     pub semaphore: Semaphore,
     /// Optional
     pub flags: SemaphoreImportFlags,
-    pub handle_type: ExternalSemaphoreHandleTypeFlag,
+    pub handle_type: ExternalSemaphoreHandleTypeFlags,
     /// Optional
     pub handle: HANDLE,
     /// Optional
@@ -26516,7 +26515,7 @@ where
     for<'hack> *const c_void: PartialEq,
     for<'hack> Semaphore: PartialEq,
     for<'hack> SemaphoreImportFlags: PartialEq,
-    for<'hack> ExternalSemaphoreHandleTypeFlag: PartialEq,
+    for<'hack> ExternalSemaphoreHandleTypeFlags: PartialEq,
     for<'hack> HANDLE: PartialEq,
     for<'hack> LPCWSTR: PartialEq,
 {
@@ -26669,7 +26668,7 @@ pub struct SemaphoreGetWin32HandleInfoKHR {
     /// Optional
     pub p_next: *const c_void,
     pub semaphore: Semaphore,
-    pub handle_type: ExternalSemaphoreHandleTypeFlag,
+    pub handle_type: ExternalSemaphoreHandleTypeFlags,
 }
 unsafe impl Send for SemaphoreGetWin32HandleInfoKHR {}
 unsafe impl Sync for SemaphoreGetWin32HandleInfoKHR {}
@@ -26689,7 +26688,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> Semaphore: PartialEq,
-    for<'hack> ExternalSemaphoreHandleTypeFlag: PartialEq,
+    for<'hack> ExternalSemaphoreHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -26720,7 +26719,7 @@ pub struct ImportSemaphoreFdInfoKHR {
     pub semaphore: Semaphore,
     /// Optional
     pub flags: SemaphoreImportFlags,
-    pub handle_type: ExternalSemaphoreHandleTypeFlag,
+    pub handle_type: ExternalSemaphoreHandleTypeFlags,
     pub fd: c_int,
 }
 unsafe impl Send for ImportSemaphoreFdInfoKHR {}
@@ -26744,7 +26743,7 @@ where
     for<'hack> *const c_void: PartialEq,
     for<'hack> Semaphore: PartialEq,
     for<'hack> SemaphoreImportFlags: PartialEq,
-    for<'hack> ExternalSemaphoreHandleTypeFlag: PartialEq,
+    for<'hack> ExternalSemaphoreHandleTypeFlags: PartialEq,
     for<'hack> c_int: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -26776,7 +26775,7 @@ pub struct SemaphoreGetFdInfoKHR {
     /// Optional
     pub p_next: *const c_void,
     pub semaphore: Semaphore,
-    pub handle_type: ExternalSemaphoreHandleTypeFlag,
+    pub handle_type: ExternalSemaphoreHandleTypeFlags,
 }
 unsafe impl Send for SemaphoreGetFdInfoKHR {}
 unsafe impl Sync for SemaphoreGetFdInfoKHR {}
@@ -26796,7 +26795,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> Semaphore: PartialEq,
-    for<'hack> ExternalSemaphoreHandleTypeFlag: PartialEq,
+    for<'hack> ExternalSemaphoreHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -27009,7 +27008,7 @@ pub struct ImportFenceWin32HandleInfoKHR {
     pub fence: Fence,
     /// Optional
     pub flags: FenceImportFlags,
-    pub handle_type: ExternalFenceHandleTypeFlag,
+    pub handle_type: ExternalFenceHandleTypeFlags,
     /// Optional
     pub handle: HANDLE,
     /// Optional
@@ -27037,7 +27036,7 @@ where
     for<'hack> *const c_void: PartialEq,
     for<'hack> Fence: PartialEq,
     for<'hack> FenceImportFlags: PartialEq,
-    for<'hack> ExternalFenceHandleTypeFlag: PartialEq,
+    for<'hack> ExternalFenceHandleTypeFlags: PartialEq,
     for<'hack> HANDLE: PartialEq,
     for<'hack> LPCWSTR: PartialEq,
 {
@@ -27128,7 +27127,7 @@ pub struct FenceGetWin32HandleInfoKHR {
     /// Optional
     pub p_next: *const c_void,
     pub fence: Fence,
-    pub handle_type: ExternalFenceHandleTypeFlag,
+    pub handle_type: ExternalFenceHandleTypeFlags,
 }
 unsafe impl Send for FenceGetWin32HandleInfoKHR {}
 unsafe impl Sync for FenceGetWin32HandleInfoKHR {}
@@ -27148,7 +27147,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> Fence: PartialEq,
-    for<'hack> ExternalFenceHandleTypeFlag: PartialEq,
+    for<'hack> ExternalFenceHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -27179,7 +27178,7 @@ pub struct ImportFenceFdInfoKHR {
     pub fence: Fence,
     /// Optional
     pub flags: FenceImportFlags,
-    pub handle_type: ExternalFenceHandleTypeFlag,
+    pub handle_type: ExternalFenceHandleTypeFlags,
     pub fd: c_int,
 }
 unsafe impl Send for ImportFenceFdInfoKHR {}
@@ -27203,7 +27202,7 @@ where
     for<'hack> *const c_void: PartialEq,
     for<'hack> Fence: PartialEq,
     for<'hack> FenceImportFlags: PartialEq,
-    for<'hack> ExternalFenceHandleTypeFlag: PartialEq,
+    for<'hack> ExternalFenceHandleTypeFlags: PartialEq,
     for<'hack> c_int: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -27235,7 +27234,7 @@ pub struct FenceGetFdInfoKHR {
     /// Optional
     pub p_next: *const c_void,
     pub fence: Fence,
-    pub handle_type: ExternalFenceHandleTypeFlag,
+    pub handle_type: ExternalFenceHandleTypeFlags,
 }
 unsafe impl Send for FenceGetFdInfoKHR {}
 unsafe impl Sync for FenceGetFdInfoKHR {}
@@ -27255,7 +27254,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> Fence: PartialEq,
-    for<'hack> ExternalFenceHandleTypeFlag: PartialEq,
+    for<'hack> ExternalFenceHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -28726,7 +28725,7 @@ pub struct PhysicalDeviceFragmentShadingRatePropertiesKHR {
     pub max_fragment_size: Extent2D,
     pub max_fragment_size_aspect_ratio: u32,
     pub max_fragment_shading_rate_coverage_samples: u32,
-    pub max_fragment_shading_rate_rasterization_samples: SampleCountFlag,
+    pub max_fragment_shading_rate_rasterization_samples: SampleCountFlags,
     pub fragment_shading_rate_with_shader_depth_stencil_writes: Bool32,
     pub fragment_shading_rate_with_sample_mask: Bool32,
     pub fragment_shading_rate_with_shader_sample_mask: Bool32,
@@ -28770,7 +28769,7 @@ where
     for<'hack> Extent2D: PartialEq,
     for<'hack> u32: PartialEq,
     for<'hack> Bool32: PartialEq,
-    for<'hack> SampleCountFlag: PartialEq,
+    for<'hack> SampleCountFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -30156,7 +30155,7 @@ pub struct VideoEncodeRateControlInfoKHR {
     /// Optional
     pub flags: VideoEncodeRateControlFlagsKHR,
     /// Optional
-    pub rate_control_mode: VideoEncodeRateControlModeFlagKHR,
+    pub rate_control_mode: VideoEncodeRateControlModeFlagsKHR,
     /// Optional
     pub layer_count: u32,
     pub p_layers: *const VideoEncodeRateControlLayerInfoKHR,
@@ -30185,7 +30184,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> VideoEncodeRateControlFlagsKHR: PartialEq,
-    for<'hack> VideoEncodeRateControlModeFlagKHR: PartialEq,
+    for<'hack> VideoEncodeRateControlModeFlagsKHR: PartialEq,
     for<'hack> u32: PartialEq,
     for<'hack> *const VideoEncodeRateControlLayerInfoKHR: PartialEq,
 {
@@ -30278,7 +30277,7 @@ pub struct VideoEncodeQualityLevelPropertiesKHR {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *mut c_void,
-    pub preferred_rate_control_mode: VideoEncodeRateControlModeFlagKHR,
+    pub preferred_rate_control_mode: VideoEncodeRateControlModeFlagsKHR,
     pub preferred_rate_control_layer_count: u32,
 }
 unsafe impl Send for VideoEncodeQualityLevelPropertiesKHR {}
@@ -30298,7 +30297,7 @@ impl PartialEq for VideoEncodeQualityLevelPropertiesKHR
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *mut c_void: PartialEq,
-    for<'hack> VideoEncodeRateControlModeFlagKHR: PartialEq,
+    for<'hack> VideoEncodeRateControlModeFlagsKHR: PartialEq,
     for<'hack> u32: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -35897,7 +35896,7 @@ pub struct VideoEncodeSessionIntraRefreshCreateInfoKHR {
     /// Optional
     pub p_next: *const c_void,
     /// Optional
-    pub intra_refresh_mode: VideoEncodeIntraRefreshModeFlagKHR,
+    pub intra_refresh_mode: VideoEncodeIntraRefreshModeFlagsKHR,
 }
 unsafe impl Send for VideoEncodeSessionIntraRefreshCreateInfoKHR {}
 unsafe impl Sync for VideoEncodeSessionIntraRefreshCreateInfoKHR {}
@@ -35915,7 +35914,7 @@ impl PartialEq for VideoEncodeSessionIntraRefreshCreateInfoKHR
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> VideoEncodeIntraRefreshModeFlagKHR: PartialEq,
+    for<'hack> VideoEncodeIntraRefreshModeFlagsKHR: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -38871,9 +38870,9 @@ pub struct ResolveImageModeInfoKHR {
     /// Optional
     pub flags: ResolveImageFlagsKHR,
     /// Optional
-    pub resolve_mode: ResolveModeFlag,
+    pub resolve_mode: ResolveModeFlags,
     /// Optional
-    pub stencil_resolve_mode: ResolveModeFlag,
+    pub stencil_resolve_mode: ResolveModeFlags,
 }
 unsafe impl Send for ResolveImageModeInfoKHR {}
 unsafe impl Sync for ResolveImageModeInfoKHR {}
@@ -38894,7 +38893,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> ResolveImageFlagsKHR: PartialEq,
-    for<'hack> ResolveModeFlag: PartialEq,
+    for<'hack> ResolveModeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -41582,7 +41581,7 @@ pub struct SurfaceCapabilities2EXT {
     pub max_image_extent: Extent2D,
     pub max_image_array_layers: u32,
     pub supported_transforms: SurfaceTransformFlagsKHR,
-    pub current_transform: SurfaceTransformFlagKHR,
+    pub current_transform: SurfaceTransformFlagsKHR,
     pub supported_composite_alpha: CompositeAlphaFlagsKHR,
     pub supported_usage_flags: ImageUsageFlags,
     /// Optional
@@ -41617,7 +41616,6 @@ where
     for<'hack> u32: PartialEq,
     for<'hack> Extent2D: PartialEq,
     for<'hack> SurfaceTransformFlagsKHR: PartialEq,
-    for<'hack> SurfaceTransformFlagKHR: PartialEq,
     for<'hack> CompositeAlphaFlagsKHR: PartialEq,
     for<'hack> ImageUsageFlags: PartialEq,
     for<'hack> SurfaceCounterFlagsEXT: PartialEq,
@@ -46037,9 +46035,9 @@ pub struct AttachmentSampleCountInfoAMD {
     pub p_next: *const c_void,
     /// Optional
     pub color_attachment_count: u32,
-    pub p_color_attachment_samples: *const SampleCountFlag,
+    pub p_color_attachment_samples: *const SampleCountFlags,
     /// Optional
-    pub depth_stencil_attachment_samples: SampleCountFlag,
+    pub depth_stencil_attachment_samples: SampleCountFlags,
 }
 unsafe impl Send for AttachmentSampleCountInfoAMD {}
 unsafe impl Sync for AttachmentSampleCountInfoAMD {}
@@ -46060,8 +46058,8 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> u32: PartialEq,
-    for<'hack> *const SampleCountFlag: PartialEq,
-    for<'hack> SampleCountFlag: PartialEq,
+    for<'hack> *const SampleCountFlags: PartialEq,
+    for<'hack> SampleCountFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -46134,7 +46132,7 @@ pub struct SampleLocationsInfoEXT {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub sample_locations_per_pixel: SampleCountFlag,
+    pub sample_locations_per_pixel: SampleCountFlags,
     pub sample_location_grid_size: Extent2D,
     /// Optional
     pub sample_locations_count: u32,
@@ -46159,7 +46157,7 @@ impl PartialEq for SampleLocationsInfoEXT
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> SampleCountFlag: PartialEq,
+    for<'hack> SampleCountFlags: PartialEq,
     for<'hack> Extent2D: PartialEq,
     for<'hack> u32: PartialEq,
     for<'hack> *const SampleLocationEXT: PartialEq,
@@ -49008,7 +49006,7 @@ pub struct ImportMemoryHostPointerInfoEXT {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
     pub p_host_pointer: *mut c_void,
 }
 unsafe impl Send for ImportMemoryHostPointerInfoEXT {}
@@ -49028,7 +49026,7 @@ impl PartialEq for ImportMemoryHostPointerInfoEXT
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
     for<'hack> *mut c_void: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -49836,7 +49834,7 @@ pub struct CheckpointDataNV {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *mut c_void,
-    pub stage: PipelineStageFlag,
+    pub stage: PipelineStageFlags,
     pub p_checkpoint_marker: *mut c_void,
 }
 unsafe impl Send for CheckpointDataNV {}
@@ -49856,7 +49854,7 @@ impl PartialEq for CheckpointDataNV
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *mut c_void: PartialEq,
-    for<'hack> PipelineStageFlag: PartialEq,
+    for<'hack> PipelineStageFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -52324,7 +52322,7 @@ pub struct FramebufferMixedSamplesCombinationNV {
     /// Optional
     pub p_next: *mut c_void,
     pub coverage_reduction_mode: CoverageReductionModeNV,
-    pub rasterization_samples: SampleCountFlag,
+    pub rasterization_samples: SampleCountFlags,
     pub depth_stencil_samples: SampleCountFlags,
     pub color_samples: SampleCountFlags,
 }
@@ -52348,7 +52346,6 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *mut c_void: PartialEq,
     for<'hack> CoverageReductionModeNV: PartialEq,
-    for<'hack> SampleCountFlag: PartialEq,
     for<'hack> SampleCountFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -54139,7 +54136,7 @@ pub struct RenderPassTransformBeginInfoQCOM {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub transform: SurfaceTransformFlagKHR,
+    pub transform: SurfaceTransformFlagsKHR,
 }
 unsafe impl Send for RenderPassTransformBeginInfoQCOM {}
 unsafe impl Sync for RenderPassTransformBeginInfoQCOM {}
@@ -54157,7 +54154,7 @@ impl PartialEq for RenderPassTransformBeginInfoQCOM
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> SurfaceTransformFlagKHR: PartialEq,
+    for<'hack> SurfaceTransformFlagsKHR: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -54187,7 +54184,7 @@ pub struct CommandBufferInheritanceRenderPassTransformInfoQCOM {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub transform: SurfaceTransformFlagKHR,
+    pub transform: SurfaceTransformFlagsKHR,
     pub render_area: Rect2D,
 }
 unsafe impl Send for CommandBufferInheritanceRenderPassTransformInfoQCOM {}
@@ -54207,7 +54204,7 @@ impl PartialEq for CommandBufferInheritanceRenderPassTransformInfoQCOM
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> SurfaceTransformFlagKHR: PartialEq,
+    for<'hack> SurfaceTransformFlagsKHR: PartialEq,
     for<'hack> Rect2D: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -56104,7 +56101,7 @@ pub struct ExportMetalObjectCreateInfoEXT {
     /// Optional
     pub p_next: *const c_void,
     /// Optional
-    pub export_object_type: ExportMetalObjectTypeFlagEXT,
+    pub export_object_type: ExportMetalObjectTypeFlagsEXT,
 }
 unsafe impl Send for ExportMetalObjectCreateInfoEXT {}
 unsafe impl Sync for ExportMetalObjectCreateInfoEXT {}
@@ -56122,7 +56119,7 @@ impl PartialEq for ExportMetalObjectCreateInfoEXT
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ExportMetalObjectTypeFlagEXT: PartialEq,
+    for<'hack> ExportMetalObjectTypeFlagsEXT: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -56414,7 +56411,7 @@ pub struct ExportMetalTextureInfoEXT {
     pub image_view: ImageView,
     /// Optional
     pub buffer_view: BufferView,
-    pub plane: ImageAspectFlag,
+    pub plane: ImageAspectFlags,
     pub mtl_texture: MTLTexture_id,
 }
 unsafe impl Send for ExportMetalTextureInfoEXT {}
@@ -56440,7 +56437,7 @@ where
     for<'hack> Image: PartialEq,
     for<'hack> ImageView: PartialEq,
     for<'hack> BufferView: PartialEq,
-    for<'hack> ImageAspectFlag: PartialEq,
+    for<'hack> ImageAspectFlags: PartialEq,
     for<'hack> MTLTexture_id: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -56476,7 +56473,7 @@ pub struct ImportMetalTextureInfoEXT {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub plane: ImageAspectFlag,
+    pub plane: ImageAspectFlags,
     pub mtl_texture: MTLTexture_id,
 }
 unsafe impl Send for ImportMetalTextureInfoEXT {}
@@ -56496,7 +56493,7 @@ impl PartialEq for ImportMetalTextureInfoEXT
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ImageAspectFlag: PartialEq,
+    for<'hack> ImageAspectFlags: PartialEq,
     for<'hack> MTLTexture_id: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -57866,7 +57863,7 @@ pub struct PhysicalDeviceFragmentShadingRateEnumsPropertiesNV {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *mut c_void,
-    pub max_fragment_shading_rate_invocation_count: SampleCountFlag,
+    pub max_fragment_shading_rate_invocation_count: SampleCountFlags,
 }
 unsafe impl Send for PhysicalDeviceFragmentShadingRateEnumsPropertiesNV {}
 unsafe impl Sync for PhysicalDeviceFragmentShadingRateEnumsPropertiesNV {}
@@ -57884,7 +57881,7 @@ impl PartialEq for PhysicalDeviceFragmentShadingRateEnumsPropertiesNV
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *mut c_void: PartialEq,
-    for<'hack> SampleCountFlag: PartialEq,
+    for<'hack> SampleCountFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -58598,7 +58595,7 @@ pub struct CopyCommandTransformInfoQCOM {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub transform: SurfaceTransformFlagKHR,
+    pub transform: SurfaceTransformFlagsKHR,
 }
 unsafe impl Send for CopyCommandTransformInfoQCOM {}
 unsafe impl Sync for CopyCommandTransformInfoQCOM {}
@@ -58616,7 +58613,7 @@ impl PartialEq for CopyCommandTransformInfoQCOM
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> SurfaceTransformFlagKHR: PartialEq,
+    for<'hack> SurfaceTransformFlagsKHR: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -59941,7 +59938,7 @@ pub struct ImportMemoryZirconHandleInfoFUCHSIA {
     /// Optional
     pub p_next: *const c_void,
     /// Optional
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
     /// Optional
     pub handle: zx_handle_t,
 }
@@ -59962,7 +59959,7 @@ impl PartialEq for ImportMemoryZirconHandleInfoFUCHSIA
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
     for<'hack> zx_handle_t: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -60040,7 +60037,7 @@ pub struct MemoryGetZirconHandleInfoFUCHSIA {
     /// Optional
     pub p_next: *const c_void,
     pub memory: DeviceMemory,
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
 }
 unsafe impl Send for MemoryGetZirconHandleInfoFUCHSIA {}
 unsafe impl Sync for MemoryGetZirconHandleInfoFUCHSIA {}
@@ -60060,7 +60057,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> DeviceMemory: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -60091,7 +60088,7 @@ pub struct ImportSemaphoreZirconHandleInfoFUCHSIA {
     pub semaphore: Semaphore,
     /// Optional
     pub flags: SemaphoreImportFlags,
-    pub handle_type: ExternalSemaphoreHandleTypeFlag,
+    pub handle_type: ExternalSemaphoreHandleTypeFlags,
     pub zircon_handle: zx_handle_t,
 }
 unsafe impl Send for ImportSemaphoreZirconHandleInfoFUCHSIA {}
@@ -60115,7 +60112,7 @@ where
     for<'hack> *const c_void: PartialEq,
     for<'hack> Semaphore: PartialEq,
     for<'hack> SemaphoreImportFlags: PartialEq,
-    for<'hack> ExternalSemaphoreHandleTypeFlag: PartialEq,
+    for<'hack> ExternalSemaphoreHandleTypeFlags: PartialEq,
     for<'hack> zx_handle_t: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -60148,7 +60145,7 @@ pub struct SemaphoreGetZirconHandleInfoFUCHSIA {
     /// Optional
     pub p_next: *const c_void,
     pub semaphore: Semaphore,
-    pub handle_type: ExternalSemaphoreHandleTypeFlag,
+    pub handle_type: ExternalSemaphoreHandleTypeFlags,
 }
 unsafe impl Send for SemaphoreGetZirconHandleInfoFUCHSIA {}
 unsafe impl Sync for SemaphoreGetZirconHandleInfoFUCHSIA {}
@@ -60168,7 +60165,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> Semaphore: PartialEq,
-    for<'hack> ExternalSemaphoreHandleTypeFlag: PartialEq,
+    for<'hack> ExternalSemaphoreHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -60973,7 +60970,7 @@ pub struct MemoryGetRemoteAddressInfoNV {
     /// Optional
     pub p_next: *const c_void,
     pub memory: DeviceMemory,
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
 }
 unsafe impl Send for MemoryGetRemoteAddressInfoNV {}
 unsafe impl Sync for MemoryGetRemoteAddressInfoNV {}
@@ -60993,7 +60990,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> DeviceMemory: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -61423,7 +61420,7 @@ pub struct MultisampledRenderToSingleSampledInfoEXT {
     /// Optional
     pub p_next: *const c_void,
     pub multisampled_render_to_single_sampled_enable: Bool32,
-    pub rasterization_samples: SampleCountFlag,
+    pub rasterization_samples: SampleCountFlags,
 }
 unsafe impl Send for MultisampledRenderToSingleSampledInfoEXT {}
 unsafe impl Sync for MultisampledRenderToSingleSampledInfoEXT {}
@@ -61443,7 +61440,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> Bool32: PartialEq,
-    for<'hack> SampleCountFlag: PartialEq,
+    for<'hack> SampleCountFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -61918,10 +61915,10 @@ pub struct VideoEncodeSessionRgbConversionCreateInfoVALVE {
     pub s_type: StructureType,
     /// Optional
     pub p_next: *const c_void,
-    pub rgb_model: VideoEncodeRgbModelConversionFlagVALVE,
-    pub rgb_range: VideoEncodeRgbRangeCompressionFlagVALVE,
-    pub x_chroma_offset: VideoEncodeRgbChromaOffsetFlagVALVE,
-    pub y_chroma_offset: VideoEncodeRgbChromaOffsetFlagVALVE,
+    pub rgb_model: VideoEncodeRgbModelConversionFlagsVALVE,
+    pub rgb_range: VideoEncodeRgbRangeCompressionFlagsVALVE,
+    pub x_chroma_offset: VideoEncodeRgbChromaOffsetFlagsVALVE,
+    pub y_chroma_offset: VideoEncodeRgbChromaOffsetFlagsVALVE,
 }
 unsafe impl Send for VideoEncodeSessionRgbConversionCreateInfoVALVE {}
 unsafe impl Sync for VideoEncodeSessionRgbConversionCreateInfoVALVE {}
@@ -61942,9 +61939,9 @@ impl PartialEq for VideoEncodeSessionRgbConversionCreateInfoVALVE
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> VideoEncodeRgbModelConversionFlagVALVE: PartialEq,
-    for<'hack> VideoEncodeRgbRangeCompressionFlagVALVE: PartialEq,
-    for<'hack> VideoEncodeRgbChromaOffsetFlagVALVE: PartialEq,
+    for<'hack> VideoEncodeRgbModelConversionFlagsVALVE: PartialEq,
+    for<'hack> VideoEncodeRgbRangeCompressionFlagsVALVE: PartialEq,
+    for<'hack> VideoEncodeRgbChromaOffsetFlagsVALVE: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -67846,7 +67843,7 @@ pub struct PhysicalDeviceExternalTensorInfoARM {
     /// Optional
     pub flags: TensorCreateFlagsARM,
     pub p_description: *const TensorDescriptionARM,
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
 }
 unsafe impl Send for PhysicalDeviceExternalTensorInfoARM {}
 unsafe impl Sync for PhysicalDeviceExternalTensorInfoARM {}
@@ -67868,7 +67865,7 @@ where
     for<'hack> *const c_void: PartialEq,
     for<'hack> TensorCreateFlagsARM: PartialEq,
     for<'hack> *const TensorDescriptionARM: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -69547,7 +69544,7 @@ pub struct ShaderCreateInfoEXT {
     pub p_next: *const c_void,
     /// Optional
     pub flags: ShaderCreateFlagsEXT,
-    pub stage: ShaderStageFlag,
+    pub stage: ShaderStageFlags,
     /// Optional
     pub next_stage: ShaderStageFlags,
     pub code_type: ShaderCodeTypeEXT,
@@ -69593,7 +69590,6 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> ShaderCreateFlagsEXT: PartialEq,
-    for<'hack> ShaderStageFlag: PartialEq,
     for<'hack> ShaderStageFlags: PartialEq,
     for<'hack> ShaderCodeTypeEXT: PartialEq,
     for<'hack> usize: PartialEq,
@@ -76928,7 +76924,7 @@ where
 #[repr(C)]
 #[derive(Debug, Clone, Copy)]
 pub struct IndirectCommandsIndexBufferTokenEXT {
-    pub mode: IndirectCommandsInputModeFlagEXT,
+    pub mode: IndirectCommandsInputModeFlagsEXT,
 }
 unsafe impl Send for IndirectCommandsIndexBufferTokenEXT {}
 unsafe impl Sync for IndirectCommandsIndexBufferTokenEXT {}
@@ -76942,7 +76938,7 @@ impl Default for IndirectCommandsIndexBufferTokenEXT {
 }
 impl PartialEq for IndirectCommandsIndexBufferTokenEXT
 where
-    for<'hack> IndirectCommandsInputModeFlagEXT: PartialEq,
+    for<'hack> IndirectCommandsInputModeFlagsEXT: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.mode == other.mode
@@ -78385,7 +78381,7 @@ pub struct ImportMemoryMetalHandleInfoEXT {
     /// Optional
     pub p_next: *const c_void,
     /// Optional
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
     /// Optional
     pub handle: *mut c_void,
 }
@@ -78406,7 +78402,7 @@ impl PartialEq for ImportMemoryMetalHandleInfoEXT
 where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
     for<'hack> *mut c_void: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -78484,7 +78480,7 @@ pub struct MemoryGetMetalHandleInfoEXT {
     /// Optional
     pub p_next: *const c_void,
     pub memory: DeviceMemory,
-    pub handle_type: ExternalMemoryHandleTypeFlag,
+    pub handle_type: ExternalMemoryHandleTypeFlags,
 }
 unsafe impl Send for MemoryGetMetalHandleInfoEXT {}
 unsafe impl Sync for MemoryGetMetalHandleInfoEXT {}
@@ -78504,7 +78500,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *const c_void: PartialEq,
     for<'hack> DeviceMemory: PartialEq,
-    for<'hack> ExternalMemoryHandleTypeFlag: PartialEq,
+    for<'hack> ExternalMemoryHandleTypeFlags: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.s_type == other.s_type
@@ -82513,7 +82509,7 @@ pub struct VideoEncodeQualityLevelDownsampledPicturesPropertiesNV {
     pub p_next: *mut c_void,
     pub prefers_downsampled_pictures: Bool32,
     /// Optional
-    pub preferred_reference_source: VideoEncodeDownsampledReferenceSourceFlagNV,
+    pub preferred_reference_source: VideoEncodeDownsampledReferenceSourceFlagsNV,
     /// Optional
     pub used_downsample_factors: VideoEncodeDownsampleFactorFlagsNV,
 }
@@ -82536,7 +82532,7 @@ where
     for<'hack> StructureType: PartialEq,
     for<'hack> *mut c_void: PartialEq,
     for<'hack> Bool32: PartialEq,
-    for<'hack> VideoEncodeDownsampledReferenceSourceFlagNV: PartialEq,
+    for<'hack> VideoEncodeDownsampledReferenceSourceFlagsNV: PartialEq,
     for<'hack> VideoEncodeDownsampleFactorFlagsNV: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
@@ -82578,7 +82574,7 @@ pub struct VideoEncodeDownsampledPicturesInfoNV {
     pub p_downsampled_input_pictures: *const VideoPictureResourceInfoKHR,
     pub filter_class: VideoEncodeDownsamplingFilterClassNV,
     /// Optional
-    pub reference_source: VideoEncodeDownsampledReferenceSourceFlagNV,
+    pub reference_source: VideoEncodeDownsampledReferenceSourceFlagsNV,
     pub components: VideoEncodeDownsampledPictureComponentFlagsNV,
 }
 unsafe impl Send for VideoEncodeDownsampledPicturesInfoNV {}
@@ -82606,7 +82602,7 @@ where
     for<'hack> u32: PartialEq,
     for<'hack> *const VideoPictureResourceInfoKHR: PartialEq,
     for<'hack> VideoEncodeDownsamplingFilterClassNV: PartialEq,
-    for<'hack> VideoEncodeDownsampledReferenceSourceFlagNV: PartialEq,
+    for<'hack> VideoEncodeDownsampledReferenceSourceFlagsNV: PartialEq,
     for<'hack> VideoEncodeDownsampledPictureComponentFlagsNV: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {

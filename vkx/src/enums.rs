@@ -6655,7 +6655,7 @@ impl Extension {
     }
 }
 
-/// Enumeration of all global commands.
+/// Enum of all global commands.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 #[non_exhaustive]
 pub enum GlobalCommand {
@@ -6687,7 +6687,7 @@ impl GlobalCommand {
     }
 }
 
-/// Enumeration of all instance-level dispatchable commands.
+/// Enum of all instance-level dispatchable commands.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 #[non_exhaustive]
 pub enum InstanceCommand {
@@ -7189,7 +7189,7 @@ impl InstanceCommand {
     }
 }
 
-/// Enumeration of all device-level dispatchable commands.
+/// Enum of all device-level dispatchable commands.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 #[non_exhaustive]
 pub enum DeviceCommand {

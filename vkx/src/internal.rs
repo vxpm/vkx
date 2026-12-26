@@ -514,7 +514,7 @@ impl<F: Flag, T: Into<FlagSet<F>>> std::ops::BitXorAssign<T> for FlagSet<F> {
 macro_rules! __vkx_internal_flags {
     (
         $(#[$ty_meta:meta])*
-        $vis:vis enum $name:ident: $inner:ty {
+        $vis:vis flags $name:ident: $inner:ty {
             $(
                 $(#[$variant_meta:meta])*
                 $variant:ident = $value:expr
@@ -522,71 +522,169 @@ macro_rules! __vkx_internal_flags {
         }
     ) => {
         $(#[$ty_meta])*
-        #[derive(Copy, Clone, Debug, PartialEq, Eq)]
-        #[repr($inner)]
-        $vis enum $name {
+        #[derive(Copy, Clone, PartialEq, Eq, Default)]
+        #[repr(transparent)]
+        $vis struct $name(pub $inner);
+
+        /// Flags.
+        impl $name {
             $(
                 $(#[$variant_meta])*
-                $variant = $value
-            ),*
+                pub const $variant: Self = Self($value);
+            )*
         }
 
-        const _: () = {
-            $(
-                let value: $inner = $value;
-                assert!(
-                    value == 0 || value.count_ones() == 1,
-                    "flag variants must only have one bit set"
-                );
-            )*
-        };
-
-        impl $crate::Flag for $name {
-            type Inner = $inner;
-
-            const VARIANTS: &[Self] = {
+        /// Flag methods.
+        impl $name {
+            /// List of all known flags.
+            pub fn list() -> &'static [Self] {
                 &[$($name::$variant),*]
-            };
+            }
 
+            /// Returns a set with every known flag set.
             #[inline(always)]
-            fn to_inner(self) -> Self::Inner {
-                self as $inner
+            pub fn all() -> Self {
+                let mut result = Default::default();
+                for variant in Self::list().iter().copied() {
+                    result |= variant;
+                }
+
+                result
+            }
+
+            /// Truncates this set, keeping only known flags of `F`.
+            #[must_use]
+            #[inline(always)]
+            pub fn truncated(self) -> Self {
+                let mut result = self;
+                for variant in Self::list().iter().copied() {
+                    result &= variant;
+                }
+
+                result
+            }
+
+            /// Returns the size of this set, i.e. how many flags it contains. This method counts _all_
+            /// flags, not just known ones.
+            #[inline(always)]
+            pub fn size(self) -> u8 {
+                self.0.count_ones() as u8
+            }
+
+            /// Returns whether this set is empty, i.e. contains no flags. This method considers _all_
+            /// flags, not just known ones.
+            pub fn is_empty(self) -> bool {
+                self.size() == 0
+            }
+
+            /// Returns whether this set is a superset of `other`, i.e. it contains every flag in `other`
+            /// and possibly more.
+            #[inline(always)]
+            pub fn is_superset(self, other: impl Into<Self>) -> bool {
+                let other = other.into();
+                self & other == other
+            }
+
+            /// Returns whether this set is a subset of `other`, i.e. `other` contains every flag in it
+            /// and possibly more.
+            #[inline(always)]
+            pub fn is_subset(self, other: impl Into<Self>) -> bool {
+                other.into().is_superset(self)
+            }
+
+            /// Returns whether this set contains `other`. This is an alias of [`Self::is_superset`].
+            #[inline(always)]
+            pub fn contains(self, other: impl Into<Self>) -> bool {
+                self.is_superset(other)
+            }
+
+            /// Returns a set representing the difference between `self` and `other`: it contains every
+            /// flag that is in `self` but **not** in `other`.
+            #[inline(always)]
+            pub fn difference(self, other: impl Into<Self>) -> Self {
+                let other = other.into();
+                self & !other
+            }
+
+            /// Returns a set representing the symmetric difference between `self` and `other`: it contains
+            /// every flag that is in either `self` or `other`, but **not both**.
+            #[inline(always)]
+            pub fn symmetric_difference(self, other: impl Into<Self>) -> Self {
+                let other = other.into();
+                self ^ other
             }
         }
 
         impl ::std::ops::Not for $name {
-            type Output = $crate::FlagSet<$name>;
+            type Output = Self;
 
             #[inline(always)]
             fn not(self) -> Self::Output {
-                !$crate::FlagSet::from(self)
+                Self(!self.0)
             }
         }
 
-        impl<T: Into<$crate::FlagSet<$name>>> ::std::ops::BitAnd<T> for $name {
-            type Output = $crate::FlagSet<$name>;
+        impl<T: Into<$name>> ::std::ops::BitAnd<T> for $name {
+            type Output = Self;
 
             #[inline(always)]
             fn bitand(self, rhs: T) -> Self::Output {
-                $crate::FlagSet::from(self) & rhs
+                Self(self.0 & rhs.into().0)
             }
         }
 
-        impl<T: Into<$crate::FlagSet<$name>>> ::std::ops::BitOr<T> for $name {
-            type Output = $crate::FlagSet<$name>;
+        impl<T: Into<$name>> std::ops::BitAndAssign<T> for $name {
+            #[inline(always)]
+            fn bitand_assign(&mut self, rhs: T) {
+                self.0 &= rhs.into().0;
+            }
+        }
+
+        impl<T: Into<$name>> ::std::ops::BitOr<T> for $name {
+            type Output = Self;
 
             #[inline(always)]
             fn bitor(self, rhs: T) -> Self::Output {
-                $crate::FlagSet::from(self) | rhs
+                Self(self.0 | rhs.into().0)
             }
         }
 
-        impl<T: Into<$crate::FlagSet<$name>>> std::ops::BitXor<T> for $name {
-            type Output = $crate::FlagSet<$name>;
+        impl<T: Into<$name>> std::ops::BitOrAssign<T> for $name {
+            #[inline(always)]
+            fn bitor_assign(&mut self, rhs: T) {
+                self.0 |= rhs.into().0;
+            }
+        }
+
+        impl<T: Into<$name>> ::std::ops::BitXor<T> for $name {
+            type Output = Self;
 
             #[inline(always)]
             fn bitxor(self, rhs: T) -> Self::Output {
-                $crate::FlagSet::from(self) ^ rhs
+                Self(self.0 ^ rhs.into().0)
+            }
+        }
+
+        impl<T: Into<$name>> std::ops::BitXorAssign<T> for $name {
+            #[inline(always)]
+            fn bitxor_assign(&mut self, rhs: T) {
+                self.0 ^= rhs.into().0;
+            }
+        }
+
+        impl std::fmt::Debug for $name {
+            fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+                write!(f, stringify!($name))?;
+
+                let mut set = f.debug_set();
+
+                $(
+                    if self.contains(Self::$variant) {
+                        set.entry(&stringify!($variant));
+                    }
+                )*
+
+                set.finish()
             }
         }
     };

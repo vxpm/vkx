@@ -1097,7 +1097,7 @@ pub type FnGetPhysicalDeviceSparseImageFormatProperties = unsafe extern "C" fn(
     PhysicalDeviceHandle,
     Format,
     ImageType,
-    SampleCountFlag,
+    SampleCountFlags,
     ImageUsageFlags,
     ImageTiling,
     *mut u32,
@@ -1119,7 +1119,7 @@ impl PhysicalDevice {
         &self,
         format: Format,
         type_: ImageType,
-        samples: SampleCountFlag,
+        samples: SampleCountFlags,
         usage: ImageUsageFlags,
         tiling: ImageTiling,
         p_property_count: *mut u32,
@@ -1156,7 +1156,7 @@ impl Queue {
     /// [`vkQueueBindSparse`](https://docs.vulkan.org/refpages/latest/refpages/source/vkQueueBindSparse.html)
     ///
     /// # Allowed queues
-    /// - [`SPARSE_BINDING`](QueueFlag::SPARSE_BINDING)
+    /// - [`SPARSE_BINDING`](QueueFlags::SPARSE_BINDING)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -2072,9 +2072,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyBuffer")]
     #[inline(always)]
@@ -2117,9 +2117,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyImage")]
     #[inline(always)]
@@ -2173,9 +2173,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyBufferToImage")]
     #[inline(always)]
@@ -2227,9 +2227,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyImageToBuffer")]
     #[inline(always)]
@@ -2275,9 +2275,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -2319,9 +2319,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -2380,11 +2380,11 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdPipelineBarrier")]
     #[inline(always)]
@@ -2439,10 +2439,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdBeginQuery")]
     #[inline(always)]
@@ -2477,10 +2477,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdEndQuery")]
     #[inline(always)]
@@ -2509,11 +2509,11 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
-    /// - [`OPTICAL_FLOW_NV`](QueueFlag::OPTICAL_FLOW_NV)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
+    /// - [`OPTICAL_FLOW_NV`](QueueFlags::OPTICAL_FLOW_NV)
     ///
     #[doc(alias = "vkCmdResetQueryPool")]
     #[inline(always)]
@@ -2536,7 +2536,7 @@ impl CommandBuffer {
 /// [`vkCmdWriteTimestamp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp.html)
 ///
 pub type FnCmdWriteTimestamp =
-    unsafe extern "C" fn(CommandBufferHandle, PipelineStageFlag, QueryPool, u32);
+    unsafe extern "C" fn(CommandBufferHandle, PipelineStageFlags, QueryPool, u32);
 impl CommandBuffer {
     /// [`vkCmdWriteTimestamp`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteTimestamp.html)
     ///
@@ -2555,18 +2555,18 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
-    /// - [`OPTICAL_FLOW_NV`](QueueFlag::OPTICAL_FLOW_NV)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
+    /// - [`OPTICAL_FLOW_NV`](QueueFlags::OPTICAL_FLOW_NV)
     ///
     #[doc(alias = "vkCmdWriteTimestamp")]
     #[inline(always)]
     pub unsafe fn cmd_write_timestamp(
         &self,
-        pipeline_stage: PipelineStageFlag,
+        pipeline_stage: PipelineStageFlags,
         query_pool: QueryPool,
         query: u32,
     ) {
@@ -2603,8 +2603,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -2660,9 +2660,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdExecuteCommands")]
     #[inline(always)]
@@ -3712,9 +3712,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`DATA_GRAPH_ARM`](QueueFlag::DATA_GRAPH_ARM)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`DATA_GRAPH_ARM`](QueueFlags::DATA_GRAPH_ARM)
     ///
     #[doc(alias = "vkCmdBindPipeline")]
     #[inline(always)]
@@ -3756,9 +3756,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`DATA_GRAPH_ARM`](QueueFlag::DATA_GRAPH_ARM)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`DATA_GRAPH_ARM`](QueueFlags::DATA_GRAPH_ARM)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -3818,8 +3818,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdClearColorImage")]
     #[inline(always)]
@@ -3864,7 +3864,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdDispatch")]
     #[inline(always)]
@@ -3893,7 +3893,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -3935,10 +3935,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdSetEvent")]
     #[inline(always)]
@@ -3974,10 +3974,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdResetEvent")]
     #[inline(always)]
@@ -4025,10 +4025,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdWaitEvents")]
     #[inline(always)]
@@ -4090,8 +4090,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -4385,7 +4385,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetViewport")]
     #[inline(always)]
@@ -4419,7 +4419,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetScissor")]
     #[inline(always)]
@@ -4453,7 +4453,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetLineWidth")]
     #[inline(always)]
@@ -4482,7 +4482,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthBias")]
     #[inline(always)]
@@ -4524,7 +4524,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetBlendConstants")]
     #[inline(always)]
@@ -4553,7 +4553,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthBounds")]
     #[inline(always)]
@@ -4583,7 +4583,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetStencilCompareMask")]
     #[inline(always)]
@@ -4617,7 +4617,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetStencilWriteMask")]
     #[inline(always)]
@@ -4647,7 +4647,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetStencilReference")]
     #[inline(always)]
@@ -4677,7 +4677,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBindIndexBuffer")]
     #[inline(always)]
@@ -4712,7 +4712,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBindVertexBuffers")]
     #[inline(always)]
@@ -4755,7 +4755,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDraw")]
     #[inline(always)]
@@ -4798,7 +4798,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawIndexed")]
     #[inline(always)]
@@ -4844,7 +4844,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -4886,7 +4886,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -4936,7 +4936,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBlitImage")]
     #[inline(always)]
@@ -4992,7 +4992,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdClearDepthStencilImage")]
     #[inline(always)]
@@ -5038,7 +5038,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdClearAttachments")]
     #[inline(always)]
@@ -5089,7 +5089,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdResolveImage")]
     #[inline(always)]
@@ -5145,7 +5145,7 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBeginRenderPass")]
     #[inline(always)]
@@ -5186,7 +5186,7 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdNextSubpass")]
     #[inline(always)]
@@ -5223,7 +5223,7 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdEndRenderPass")]
     #[inline(always)]
@@ -5400,9 +5400,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     #[doc(alias = "vkCmdSetDeviceMask")]
     #[inline(always)]
@@ -6019,7 +6019,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdDispatchBase")]
     #[inline(always)]
@@ -6546,7 +6546,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -6606,7 +6606,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -6728,7 +6728,7 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBeginRenderPass2")]
     #[inline(always)]
@@ -6775,7 +6775,7 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdNextSubpass2")]
     #[inline(always)]
@@ -6821,7 +6821,7 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdEndRenderPass2")]
     #[inline(always)]
@@ -7075,11 +7075,11 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdPipelineBarrier2")]
     #[inline(always)]
@@ -7115,11 +7115,11 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdWriteTimestamp2")]
     #[inline(always)]
@@ -7205,9 +7205,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -7248,9 +7248,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyImage2")]
     #[inline(always)]
@@ -7286,9 +7286,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -7333,9 +7333,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -7489,10 +7489,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdSetEvent2")]
     #[inline(always)]
@@ -7527,10 +7527,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdResetEvent2")]
     #[inline(always)]
@@ -7566,10 +7566,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdWaitEvents2")]
     #[inline(always)]
@@ -7609,7 +7609,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBlitImage2")]
     #[inline(always)]
@@ -7644,7 +7644,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdResolveImage2")]
     #[inline(always)]
@@ -7680,7 +7680,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBeginRendering")]
     #[inline(always)]
@@ -7716,7 +7716,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdEndRendering")]
     #[inline(always)]
@@ -7751,7 +7751,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetCullMode")]
     #[inline(always)]
@@ -7786,7 +7786,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetFrontFace")]
     #[inline(always)]
@@ -7821,7 +7821,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetPrimitiveTopology")]
     #[inline(always)]
@@ -7857,7 +7857,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetViewportWithCount")]
     #[inline(always)]
@@ -7896,7 +7896,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetScissorWithCount")]
     #[inline(always)]
@@ -7939,7 +7939,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBindVertexBuffers2")]
     #[inline(always)]
@@ -7992,7 +7992,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthTestEnable")]
     #[inline(always)]
@@ -8027,7 +8027,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthWriteEnable")]
     #[inline(always)]
@@ -8062,7 +8062,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthCompareOp")]
     #[inline(always)]
@@ -8097,7 +8097,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthBoundsTestEnable")]
     #[inline(always)]
@@ -8132,7 +8132,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetStencilTestEnable")]
     #[inline(always)]
@@ -8174,7 +8174,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetStencilOp")]
     #[inline(always)]
@@ -8225,7 +8225,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetRasterizerDiscardEnable")]
     #[inline(always)]
@@ -8260,7 +8260,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthBiasEnable")]
     #[inline(always)]
@@ -8295,7 +8295,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetPrimitiveRestartEnable")]
     #[inline(always)]
@@ -8617,8 +8617,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdPushDescriptorSet")]
     #[inline(always)]
@@ -8675,8 +8675,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdPushDescriptorSetWithTemplate")]
     #[inline(always)]
@@ -8718,8 +8718,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -8761,8 +8761,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -8802,8 +8802,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdPushDescriptorSet2")]
     #[inline(always)]
@@ -8842,8 +8842,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdPushDescriptorSetWithTemplate2")]
     #[inline(always)]
@@ -8881,7 +8881,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetLineStipple")]
     #[inline(always)]
@@ -8917,7 +8917,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -9003,7 +9003,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetRenderingAttachmentLocations")]
     #[inline(always)]
@@ -9042,7 +9042,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetRenderingInputAttachmentIndices")]
     #[inline(always)]
@@ -10947,8 +10947,8 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdBeginVideoCodingKHR")]
     #[inline(always)]
@@ -10984,8 +10984,8 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdEndVideoCodingKHR")]
     #[inline(always)]
@@ -11020,8 +11020,8 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdControlVideoCodingKHR")]
     #[inline(always)]
@@ -11058,7 +11058,7 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
     ///
     #[doc(alias = "vkCmdDecodeVideoKHR")]
     #[inline(always)]
@@ -11095,7 +11095,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBeginRenderingKHR")]
     #[inline(always)]
@@ -11132,7 +11132,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdEndRenderingKHR")]
     #[inline(always)]
@@ -11462,9 +11462,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     #[doc(alias = "vkCmdSetDeviceMaskKHR")]
     #[inline(always)]
@@ -11501,7 +11501,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdDispatchBaseKHR")]
     #[inline(always)]
@@ -11702,7 +11702,7 @@ impl Device {
 ///
 pub type FnGetMemoryWin32HandlePropertiesKHR = unsafe extern "C" fn(
     DeviceHandle,
-    ExternalMemoryHandleTypeFlag,
+    ExternalMemoryHandleTypeFlags,
     HANDLE,
     *mut MemoryWin32HandlePropertiesKHR,
 ) -> ResultCode;
@@ -11725,7 +11725,7 @@ impl Device {
     #[inline(always)]
     pub unsafe fn get_memory_win_32_handle_properties_khr(
         &self,
-        handle_type: ExternalMemoryHandleTypeFlag,
+        handle_type: ExternalMemoryHandleTypeFlags,
         handle: HANDLE,
         p_memory_win_32_handle_properties: *mut MemoryWin32HandlePropertiesKHR,
     ) -> Result<(), ErrorCode> {
@@ -11787,7 +11787,7 @@ impl Device {
 ///
 pub type FnGetMemoryFdPropertiesKHR = unsafe extern "C" fn(
     DeviceHandle,
-    ExternalMemoryHandleTypeFlag,
+    ExternalMemoryHandleTypeFlags,
     c_int,
     *mut MemoryFdPropertiesKHR,
 ) -> ResultCode;
@@ -11810,7 +11810,7 @@ impl Device {
     #[inline(always)]
     pub unsafe fn get_memory_fd_properties_khr(
         &self,
-        handle_type: ExternalMemoryHandleTypeFlag,
+        handle_type: ExternalMemoryHandleTypeFlags,
         fd: c_int,
         p_memory_fd_properties: *mut MemoryFdPropertiesKHR,
     ) -> Result<(), ErrorCode> {
@@ -12039,8 +12039,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdPushDescriptorSetKHR")]
     #[inline(always)]
@@ -12099,8 +12099,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdPushDescriptorSetWithTemplateKHR")]
     #[inline(always)]
@@ -12322,7 +12322,7 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBeginRenderPass2KHR")]
     #[inline(always)]
@@ -12364,7 +12364,7 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdNextSubpass2KHR")]
     #[inline(always)]
@@ -12405,7 +12405,7 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdEndRenderPass2KHR")]
     #[inline(always)]
@@ -13426,7 +13426,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawIndirectCountKHR")]
     #[inline(always)]
@@ -13481,7 +13481,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawIndexedIndirectCountKHR")]
     #[inline(always)]
@@ -13705,7 +13705,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetFragmentShadingRateKHR")]
     #[inline(always)]
@@ -13746,7 +13746,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetRenderingAttachmentLocationsKHR")]
     #[inline(always)]
@@ -13788,7 +13788,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetRenderingInputAttachmentIndicesKHR")]
     #[inline(always)]
@@ -14500,7 +14500,7 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdEncodeVideoKHR")]
     #[inline(always)]
@@ -14537,10 +14537,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdSetEvent2KHR")]
     #[inline(always)]
@@ -14581,10 +14581,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdResetEvent2KHR")]
     #[inline(always)]
@@ -14625,10 +14625,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdWaitEvents2KHR")]
     #[inline(always)]
@@ -14670,11 +14670,11 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdPipelineBarrier2KHR")]
     #[inline(always)]
@@ -14711,11 +14711,11 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdWriteTimestamp2KHR")]
     #[inline(always)]
@@ -14803,7 +14803,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBindIndexBuffer3KHR")]
     #[inline(always)]
@@ -14839,7 +14839,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBindVertexBuffers3KHR")]
     #[inline(always)]
@@ -14880,7 +14880,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawIndirect2KHR")]
     #[inline(always)]
@@ -14916,7 +14916,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawIndexedIndirect2KHR")]
     #[inline(always)]
@@ -14952,7 +14952,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdDispatchIndirect2KHR")]
     #[inline(always)]
@@ -14988,7 +14988,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     #[doc(alias = "vkCmdCopyMemoryKHR")]
     #[inline(always)]
@@ -15027,7 +15027,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     #[doc(alias = "vkCmdCopyMemoryToImageKHR")]
     #[inline(always)]
@@ -15066,7 +15066,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     #[doc(alias = "vkCmdCopyImageToMemoryKHR")]
     #[inline(always)]
@@ -15110,7 +15110,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     #[doc(alias = "vkCmdUpdateMemoryKHR")]
     #[inline(always)]
@@ -15164,7 +15164,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     #[doc(alias = "vkCmdFillMemoryKHR")]
     #[inline(always)]
@@ -15219,8 +15219,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyQueryPoolResultsToMemoryKHR")]
     #[inline(always)]
@@ -15274,7 +15274,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawIndirectCount2KHR")]
     #[inline(always)]
@@ -15310,7 +15310,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawIndexedIndirectCount2KHR")]
     #[inline(always)]
@@ -15350,8 +15350,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBeginConditionalRendering2EXT")]
     #[inline(always)]
@@ -15390,7 +15390,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -15444,7 +15444,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -15496,7 +15496,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -15554,7 +15554,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -15610,7 +15610,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawMeshTasksIndirect2EXT")]
     #[inline(always)]
@@ -15646,7 +15646,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawMeshTasksIndirectCount2EXT")]
     #[inline(always)]
@@ -15685,9 +15685,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     #[doc(alias = "vkCmdWriteMarkerToMemoryAMD")]
     #[inline(always)]
@@ -15772,9 +15772,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyBuffer2KHR")]
     #[inline(always)]
@@ -15810,9 +15810,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyImage2KHR")]
     #[inline(always)]
@@ -15849,9 +15849,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyBufferToImage2KHR")]
     #[inline(always)]
@@ -15891,9 +15891,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyImageToBuffer2KHR")]
     #[inline(always)]
@@ -15932,7 +15932,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBlitImage2KHR")]
     #[inline(always)]
@@ -15969,7 +15969,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdResolveImage2KHR")]
     #[inline(always)]
@@ -16004,7 +16004,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdTraceRaysIndirect2KHR")]
     #[inline(always)]
@@ -16158,7 +16158,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBindIndexBuffer2KHR")]
     #[inline(always)]
@@ -16660,7 +16660,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetLineStippleKHR")]
     #[inline(always)]
@@ -16802,8 +16802,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBindDescriptorSets2KHR")]
     #[inline(always)]
@@ -16843,8 +16843,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdPushConstants2KHR")]
     #[inline(always)]
@@ -16881,8 +16881,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdPushDescriptorSet2KHR")]
     #[inline(always)]
@@ -16922,8 +16922,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdPushDescriptorSetWithTemplate2KHR")]
     #[inline(always)]
@@ -16965,9 +16965,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`DATA_GRAPH_ARM`](QueueFlag::DATA_GRAPH_ARM)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`DATA_GRAPH_ARM`](QueueFlags::DATA_GRAPH_ARM)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -17011,8 +17011,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -17057,9 +17057,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyMemoryIndirectKHR")]
     #[inline(always)]
@@ -17098,9 +17098,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyMemoryToImageIndirectKHR")]
     #[inline(always)]
@@ -17228,7 +17228,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdEndRendering2KHR")]
     #[inline(always)]
@@ -17481,12 +17481,12 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
-    /// - [`OPTICAL_FLOW_NV`](QueueFlag::OPTICAL_FLOW_NV)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
+    /// - [`OPTICAL_FLOW_NV`](QueueFlags::OPTICAL_FLOW_NV)
     ///
     #[doc(alias = "vkCmdDebugMarkerBeginEXT")]
     #[inline(always)]
@@ -17525,12 +17525,12 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
-    /// - [`OPTICAL_FLOW_NV`](QueueFlag::OPTICAL_FLOW_NV)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
+    /// - [`OPTICAL_FLOW_NV`](QueueFlags::OPTICAL_FLOW_NV)
     ///
     #[doc(alias = "vkCmdDebugMarkerEndEXT")]
     #[inline(always)]
@@ -17567,12 +17567,12 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
-    /// - [`OPTICAL_FLOW_NV`](QueueFlag::OPTICAL_FLOW_NV)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
+    /// - [`OPTICAL_FLOW_NV`](QueueFlags::OPTICAL_FLOW_NV)
     ///
     #[doc(alias = "vkCmdDebugMarkerInsertEXT")]
     #[inline(always)]
@@ -17617,7 +17617,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -17673,7 +17673,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -17727,7 +17727,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -17782,10 +17782,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdBeginQueryIndexedEXT")]
     #[inline(always)]
@@ -17835,10 +17835,10 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
     ///
     #[doc(alias = "vkCmdEndQueryIndexedEXT")]
     #[inline(always)]
@@ -17874,7 +17874,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -18089,8 +18089,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCuLaunchKernelNVX")]
     #[inline(always)]
@@ -18249,7 +18249,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawIndirectCountAMD")]
     #[inline(always)]
@@ -18304,7 +18304,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawIndexedIndirectCountAMD")]
     #[inline(always)]
@@ -18342,7 +18342,7 @@ impl CommandBuffer {
 pub type FnGetShaderInfoAMD = unsafe extern "C" fn(
     DeviceHandle,
     Pipeline,
-    ShaderStageFlag,
+    ShaderStageFlags,
     ShaderInfoTypeAMD,
     *mut usize,
     *mut c_void,
@@ -18371,7 +18371,7 @@ impl Device {
     pub unsafe fn get_shader_info_amd(
         &self,
         pipeline: Pipeline,
-        shader_stage: ShaderStageFlag,
+        shader_stage: ShaderStageFlags,
         info_type: ShaderInfoTypeAMD,
         p_info_size: *mut usize,
         p_info: Option<*mut c_void>,
@@ -18625,8 +18625,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -18671,8 +18671,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdEndConditionalRenderingEXT")]
     #[inline(always)]
@@ -18708,7 +18708,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetViewportWScalingNV")]
     #[inline(always)]
@@ -19018,8 +19018,12 @@ impl Device {
 
 /// [`vkGetSwapchainCounterEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainCounterEXT.html)
 ///
-pub type FnGetSwapchainCounterEXT =
-    unsafe extern "C" fn(DeviceHandle, SwapchainKHR, SurfaceCounterFlagEXT, *mut u64) -> ResultCode;
+pub type FnGetSwapchainCounterEXT = unsafe extern "C" fn(
+    DeviceHandle,
+    SwapchainKHR,
+    SurfaceCounterFlagsEXT,
+    *mut u64,
+) -> ResultCode;
 impl Device {
     /// [`vkGetSwapchainCounterEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetSwapchainCounterEXT.html)
     ///
@@ -19041,7 +19045,7 @@ impl Device {
     pub unsafe fn get_swapchain_counter_ext(
         &self,
         swapchain: SwapchainKHR,
-        counter: SurfaceCounterFlagEXT,
+        counter: SurfaceCounterFlagsEXT,
         p_counter_value: *mut u64,
     ) -> Result<(), ErrorCode> {
         let command = unsafe {
@@ -19167,7 +19171,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDiscardRectangleEXT")]
     #[inline(always)]
@@ -19214,7 +19218,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDiscardRectangleEnableEXT")]
     #[inline(always)]
@@ -19250,7 +19254,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDiscardRectangleModeEXT")]
     #[inline(always)]
@@ -19569,12 +19573,12 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
-    /// - [`OPTICAL_FLOW_NV`](QueueFlag::OPTICAL_FLOW_NV)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
+    /// - [`OPTICAL_FLOW_NV`](QueueFlags::OPTICAL_FLOW_NV)
     ///
     #[doc(alias = "vkCmdBeginDebugUtilsLabelEXT")]
     #[inline(always)]
@@ -19609,12 +19613,12 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
-    /// - [`OPTICAL_FLOW_NV`](QueueFlag::OPTICAL_FLOW_NV)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
+    /// - [`OPTICAL_FLOW_NV`](QueueFlags::OPTICAL_FLOW_NV)
     ///
     #[doc(alias = "vkCmdEndDebugUtilsLabelEXT")]
     #[inline(always)]
@@ -19650,12 +19654,12 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`VIDEO_DECODE_KHR`](QueueFlag::VIDEO_DECODE_KHR)
-    /// - [`VIDEO_ENCODE_KHR`](QueueFlag::VIDEO_ENCODE_KHR)
-    /// - [`OPTICAL_FLOW_NV`](QueueFlag::OPTICAL_FLOW_NV)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`VIDEO_DECODE_KHR`](QueueFlags::VIDEO_DECODE_KHR)
+    /// - [`VIDEO_ENCODE_KHR`](QueueFlags::VIDEO_ENCODE_KHR)
+    /// - [`OPTICAL_FLOW_NV`](QueueFlags::OPTICAL_FLOW_NV)
     ///
     #[doc(alias = "vkCmdInsertDebugUtilsLabelEXT")]
     #[inline(always)]
@@ -19758,7 +19762,7 @@ impl Instance {
 ///
 pub type FnSubmitDebugUtilsMessageEXT = unsafe extern "C" fn(
     InstanceHandle,
-    DebugUtilsMessageSeverityFlagEXT,
+    DebugUtilsMessageSeverityFlagsEXT,
     DebugUtilsMessageTypeFlagsEXT,
     *const DebugUtilsMessengerCallbackDataEXT,
 );
@@ -19775,7 +19779,7 @@ impl Instance {
     #[inline(always)]
     pub unsafe fn submit_debug_utils_message_ext(
         &self,
-        message_severity: DebugUtilsMessageSeverityFlagEXT,
+        message_severity: DebugUtilsMessageSeverityFlagsEXT,
         message_types: DebugUtilsMessageTypeFlagsEXT,
         p_callback_data: *const DebugUtilsMessengerCallbackDataEXT,
     ) {
@@ -20055,8 +20059,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -20102,8 +20106,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -20153,8 +20157,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Errors
     /// - [`OUT_OF_HOST_MEMORY`](ResultCode::ERROR_OUT_OF_HOST_MEMORY)
@@ -20209,8 +20213,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdEndGpaSampleAMD")]
     #[inline(always)]
@@ -20361,9 +20365,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     #[doc(alias = "vkCmdCopyGpaSessionResultsAMD")]
     #[inline(always)]
@@ -20547,8 +20551,8 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdInitializeGraphScratchMemoryAMDX")]
     #[inline(always)]
@@ -20596,8 +20600,8 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdDispatchGraphAMDX")]
     #[inline(always)]
@@ -20643,8 +20647,8 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdDispatchGraphIndirectAMDX")]
     #[inline(always)]
@@ -20686,8 +20690,8 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdDispatchGraphIndirectCountAMDX")]
     #[inline(always)]
@@ -20810,8 +20814,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBindSamplerHeapEXT")]
     #[inline(always)]
@@ -20847,8 +20851,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBindResourceHeapEXT")]
     #[inline(always)]
@@ -20883,8 +20887,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdPushDataEXT")]
     #[inline(always)]
@@ -21092,7 +21096,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetSampleLocationsEXT")]
     #[inline(always)]
@@ -21113,7 +21117,7 @@ impl CommandBuffer {
 /// [`vkGetPhysicalDeviceMultisamplePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMultisamplePropertiesEXT.html)
 ///
 pub type FnGetPhysicalDeviceMultisamplePropertiesEXT =
-    unsafe extern "C" fn(PhysicalDeviceHandle, SampleCountFlag, *mut MultisamplePropertiesEXT);
+    unsafe extern "C" fn(PhysicalDeviceHandle, SampleCountFlags, *mut MultisamplePropertiesEXT);
 impl PhysicalDevice {
     /// [`vkGetPhysicalDeviceMultisamplePropertiesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkGetPhysicalDeviceMultisamplePropertiesEXT.html)
     ///
@@ -21127,7 +21131,7 @@ impl PhysicalDevice {
     #[inline(always)]
     pub unsafe fn get_multisample_properties_ext(
         &self,
-        samples: SampleCountFlag,
+        samples: SampleCountFlags,
         p_multisample_properties: *mut MultisamplePropertiesEXT,
     ) {
         let command = unsafe {
@@ -21377,7 +21381,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBindShadingRateImageNV")]
     #[inline(always)]
@@ -21417,7 +21421,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetViewportShadingRatePaletteNV")]
     #[inline(always)]
@@ -21469,7 +21473,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetCoarseSampleOrderNV")]
     #[inline(always)]
@@ -21689,7 +21693,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBuildAccelerationStructureNV")]
     #[inline(always)]
@@ -21752,7 +21756,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyAccelerationStructureNV")]
     #[inline(always)]
@@ -21809,7 +21813,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdTraceRaysNV")]
     #[inline(always)]
@@ -22084,7 +22088,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdWriteAccelerationStructuresPropertiesNV")]
     #[inline(always)]
@@ -22157,7 +22161,7 @@ impl Device {
 ///
 pub type FnGetMemoryHostPointerPropertiesEXT = unsafe extern "C" fn(
     DeviceHandle,
-    ExternalMemoryHandleTypeFlag,
+    ExternalMemoryHandleTypeFlags,
     *const c_void,
     *mut MemoryHostPointerPropertiesEXT,
 ) -> ResultCode;
@@ -22180,7 +22184,7 @@ impl Device {
     #[inline(always)]
     pub unsafe fn get_memory_host_pointer_properties_ext(
         &self,
-        handle_type: ExternalMemoryHandleTypeFlag,
+        handle_type: ExternalMemoryHandleTypeFlags,
         p_host_pointer: *const c_void,
         p_memory_host_pointer_properties: *mut MemoryHostPointerPropertiesEXT,
     ) -> Result<(), ErrorCode> {
@@ -22205,7 +22209,7 @@ impl Device {
 /// [`vkCmdWriteBufferMarkerAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteBufferMarkerAMD.html)
 ///
 pub type FnCmdWriteBufferMarkerAMD =
-    unsafe extern "C" fn(CommandBufferHandle, PipelineStageFlag, Buffer, DeviceSize, u32);
+    unsafe extern "C" fn(CommandBufferHandle, PipelineStageFlags, Buffer, DeviceSize, u32);
 impl CommandBuffer {
     /// [`vkCmdWriteBufferMarkerAMD`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdWriteBufferMarkerAMD.html)
     ///
@@ -22223,15 +22227,15 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdWriteBufferMarkerAMD")]
     #[inline(always)]
     pub unsafe fn cmd_write_buffer_marker_amd(
         &self,
-        pipeline_stage: Option<PipelineStageFlag>,
+        pipeline_stage: Option<PipelineStageFlags>,
         dst_buffer: Buffer,
         dst_offset: DeviceSize,
         marker: u32,
@@ -22275,9 +22279,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -22435,7 +22439,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawMeshTasksNV")]
     #[inline(always)]
@@ -22471,7 +22475,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawMeshTasksIndirectNV")]
     #[inline(always)]
@@ -22513,7 +22517,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawMeshTasksIndirectCountNV")]
     #[inline(always)]
@@ -22567,7 +22571,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetExclusiveScissorEnableNV")]
     #[inline(always)]
@@ -22615,7 +22619,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetExclusiveScissorNV")]
     #[inline(always)]
@@ -22662,9 +22666,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     #[doc(alias = "vkCmdSetCheckpointNV")]
     #[inline(always)]
@@ -23036,9 +23040,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     /// # Errors
     /// - [`TOO_MANY_OBJECTS`](ResultCode::ERROR_TOO_MANY_OBJECTS)
@@ -23086,9 +23090,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     /// # Errors
     /// - [`TOO_MANY_OBJECTS`](ResultCode::ERROR_TOO_MANY_OBJECTS)
@@ -23133,9 +23137,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
     ///
     /// # Errors
     /// - [`TOO_MANY_OBJECTS`](ResultCode::ERROR_TOO_MANY_OBJECTS)
@@ -23869,7 +23873,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetLineStippleEXT")]
     #[inline(always)]
@@ -23941,7 +23945,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetCullModeEXT")]
     #[inline(always)]
@@ -23978,7 +23982,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetFrontFaceEXT")]
     #[inline(always)]
@@ -24016,7 +24020,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetPrimitiveTopologyEXT")]
     #[inline(always)]
@@ -24054,7 +24058,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetViewportWithCountEXT")]
     #[inline(always)]
@@ -24096,7 +24100,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetScissorWithCountEXT")]
     #[inline(always)]
@@ -24145,7 +24149,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -24206,7 +24210,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthTestEnableEXT")]
     #[inline(always)]
@@ -24243,7 +24247,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthWriteEnableEXT")]
     #[inline(always)]
@@ -24280,7 +24284,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthCompareOpEXT")]
     #[inline(always)]
@@ -24317,7 +24321,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthBoundsTestEnableEXT")]
     #[inline(always)]
@@ -24354,7 +24358,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetStencilTestEnableEXT")]
     #[inline(always)]
@@ -24398,7 +24402,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetStencilOpEXT")]
     #[inline(always)]
@@ -24706,8 +24710,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdPreprocessGeneratedCommandsNV")]
     #[inline(always)]
@@ -24747,8 +24751,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdExecuteGeneratedCommandsNV")]
     #[inline(always)]
@@ -24788,8 +24792,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBindPipelineShaderGroupNV")]
     #[inline(always)]
@@ -24914,7 +24918,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthBias2EXT")]
     #[inline(always)]
@@ -25448,8 +25452,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCudaLaunchKernelNV")]
     #[inline(always)]
@@ -25485,7 +25489,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdDispatchTileQCOM")]
     #[inline(always)]
@@ -25521,8 +25525,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBeginPerTileExecutionQCOM")]
     #[inline(always)]
@@ -25561,8 +25565,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdEndPerTileExecutionQCOM")]
     #[inline(always)]
@@ -25934,9 +25938,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`DATA_GRAPH_ARM`](QueueFlag::DATA_GRAPH_ARM)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`DATA_GRAPH_ARM`](QueueFlags::DATA_GRAPH_ARM)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -25988,9 +25992,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`DATA_GRAPH_ARM`](QueueFlag::DATA_GRAPH_ARM)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`DATA_GRAPH_ARM`](QueueFlags::DATA_GRAPH_ARM)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -26049,8 +26053,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     /// # Legacy API (`legacy-descriptor-sets`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -26332,7 +26336,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetFragmentShadingRateEnumNV")]
     #[inline(always)]
@@ -26579,7 +26583,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetVertexInputEXT")]
     #[inline(always)]
@@ -26651,7 +26655,7 @@ impl Device {
 ///
 pub type FnGetMemoryZirconHandlePropertiesFUCHSIA = unsafe extern "C" fn(
     DeviceHandle,
-    ExternalMemoryHandleTypeFlag,
+    ExternalMemoryHandleTypeFlags,
     zx_handle_t,
     *mut MemoryZirconHandlePropertiesFUCHSIA,
 ) -> ResultCode;
@@ -26673,7 +26677,7 @@ impl Device {
     #[inline(always)]
     pub unsafe fn get_memory_zircon_handle_properties_fuchsia(
         &self,
-        handle_type: ExternalMemoryHandleTypeFlag,
+        handle_type: ExternalMemoryHandleTypeFlags,
         zircon_handle: zx_handle_t,
         p_memory_zircon_handle_properties: *mut MemoryZirconHandlePropertiesFUCHSIA,
     ) -> Result<(), ErrorCode> {
@@ -27035,7 +27039,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSubpassShadingHUAWEI")]
     #[inline(always)]
@@ -27071,7 +27075,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBindInvocationMaskHUAWEI")]
     #[inline(always)]
@@ -27185,7 +27189,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetPatchControlPointsEXT")]
     #[inline(always)]
@@ -27222,7 +27226,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetRasterizerDiscardEnableEXT")]
     #[inline(always)]
@@ -27259,7 +27263,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthBiasEnableEXT")]
     #[inline(always)]
@@ -27296,7 +27300,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetLogicOpEXT")]
     #[inline(always)]
@@ -27333,7 +27337,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetPrimitiveRestartEnableEXT")]
     #[inline(always)]
@@ -27450,7 +27454,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetColorWriteEnableEXT")]
     #[inline(always)]
@@ -27490,7 +27494,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawMultiEXT")]
     #[inline(always)]
@@ -27549,7 +27553,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawMultiIndexedEXT")]
     #[inline(always)]
@@ -27691,7 +27695,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBuildMicromapsEXT")]
     #[inline(always)]
@@ -28011,7 +28015,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyMicromapEXT")]
     #[inline(always)]
@@ -28048,7 +28052,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyMicromapToMemoryEXT")]
     #[inline(always)]
@@ -28088,7 +28092,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyMemoryToMicromapEXT")]
     #[inline(always)]
@@ -28128,7 +28132,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdWriteMicromapsPropertiesEXT")]
     #[inline(always)]
@@ -28249,7 +28253,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawClusterHUAWEI")]
     #[inline(always)]
@@ -28290,7 +28294,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawClusterIndirectHUAWEI")]
     #[inline(always)]
@@ -28351,7 +28355,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdSetDispatchParametersARM")]
     #[inline(always)]
@@ -28456,9 +28460,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyMemoryIndirectNV")]
     #[inline(always)]
@@ -28507,9 +28511,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyMemoryToImageIndirectNV")]
     #[inline(always)]
@@ -28564,8 +28568,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdDecompressMemoryNV")]
     #[inline(always)]
@@ -28612,8 +28616,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdDecompressMemoryIndirectCountNV")]
     #[inline(always)]
@@ -28693,9 +28697,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdUpdatePipelineIndirectBufferNV")]
     #[inline(always)]
@@ -28923,7 +28927,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthClampEnableEXT")]
     #[inline(always)]
@@ -28959,7 +28963,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetPolygonModeEXT")]
     #[inline(always)]
@@ -28977,7 +28981,7 @@ impl CommandBuffer {
 /// [`vkCmdSetRasterizationSamplesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizationSamplesEXT.html)
 ///
 pub type FnCmdSetRasterizationSamplesEXT =
-    unsafe extern "C" fn(CommandBufferHandle, SampleCountFlag);
+    unsafe extern "C" fn(CommandBufferHandle, SampleCountFlags);
 impl CommandBuffer {
     /// [`vkCmdSetRasterizationSamplesEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetRasterizationSamplesEXT.html)
     ///
@@ -28996,11 +29000,14 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetRasterizationSamplesEXT")]
     #[inline(always)]
-    pub unsafe fn cmd_set_rasterization_samples_ext(&self, rasterization_samples: SampleCountFlag) {
+    pub unsafe fn cmd_set_rasterization_samples_ext(
+        &self,
+        rasterization_samples: SampleCountFlags,
+    ) {
         let command = unsafe {
             std::mem::transmute::<FnVoidFunction, FnCmdSetRasterizationSamplesEXT>(vtable_get(
                 self.vtable(),
@@ -29014,7 +29021,7 @@ impl CommandBuffer {
 /// [`vkCmdSetSampleMaskEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleMaskEXT.html)
 ///
 pub type FnCmdSetSampleMaskEXT =
-    unsafe extern "C" fn(CommandBufferHandle, SampleCountFlag, *const SampleMask);
+    unsafe extern "C" fn(CommandBufferHandle, SampleCountFlags, *const SampleMask);
 impl CommandBuffer {
     /// [`vkCmdSetSampleMaskEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetSampleMaskEXT.html)
     ///
@@ -29033,13 +29040,13 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetSampleMaskEXT")]
     #[inline(always)]
     pub unsafe fn cmd_set_sample_mask_ext(
         &self,
-        samples: SampleCountFlag,
+        samples: SampleCountFlags,
         p_sample_mask: Option<*const SampleMask>,
     ) {
         let command = unsafe {
@@ -29073,7 +29080,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetAlphaToCoverageEnableEXT")]
     #[inline(always)]
@@ -29109,7 +29116,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetAlphaToOneEnableEXT")]
     #[inline(always)]
@@ -29145,7 +29152,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetLogicOpEnableEXT")]
     #[inline(always)]
@@ -29182,7 +29189,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetColorBlendEnableEXT")]
     #[inline(always)]
@@ -29231,7 +29238,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetColorBlendEquationEXT")]
     #[inline(always)]
@@ -29280,7 +29287,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetColorWriteMaskEXT")]
     #[inline(always)]
@@ -29329,7 +29336,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetTessellationDomainOriginEXT")]
     #[inline(always)]
@@ -29368,7 +29375,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-transform-feedback`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -29409,7 +29416,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetConservativeRasterizationModeEXT")]
     #[inline(always)]
@@ -29451,7 +29458,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetExtraPrimitiveOverestimationSizeEXT")]
     #[inline(always)]
@@ -29492,7 +29499,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthClipEnableEXT")]
     #[inline(always)]
@@ -29528,7 +29535,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetSampleLocationsEnableEXT")]
     #[inline(always)]
@@ -29565,7 +29572,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetColorBlendAdvancedEXT")]
     #[inline(always)]
@@ -29614,7 +29621,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetProvokingVertexModeEXT")]
     #[inline(always)]
@@ -29654,7 +29661,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetLineRasterizationModeEXT")]
     #[inline(always)]
@@ -29693,7 +29700,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetLineStippleEnableEXT")]
     #[inline(always)]
@@ -29729,7 +29736,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthClipNegativeOneToOneEXT")]
     #[inline(always)]
@@ -29765,7 +29772,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetViewportWScalingEnableNV")]
     #[inline(always)]
@@ -29802,7 +29809,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetViewportSwizzleNV")]
     #[inline(always)]
@@ -29850,7 +29857,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetCoverageToColorEnableNV")]
     #[inline(always)]
@@ -29886,7 +29893,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetCoverageToColorLocationNV")]
     #[inline(always)]
@@ -29923,7 +29930,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetCoverageModulationModeNV")]
     #[inline(always)]
@@ -29963,7 +29970,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetCoverageModulationTableEnableNV")]
     #[inline(always)]
@@ -30005,7 +30012,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetCoverageModulationTableNV")]
     #[inline(always)]
@@ -30051,7 +30058,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetShadingRateImageEnableNV")]
     #[inline(always)]
@@ -30088,7 +30095,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetRepresentativeFragmentTestEnableNV")]
     #[inline(always)]
@@ -30130,7 +30137,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetCoverageReductionModeNV")]
     #[inline(always)]
@@ -30442,9 +30449,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`TRANSFER`](QueueFlag::TRANSFER)
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`TRANSFER`](QueueFlags::TRANSFER)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyTensorARM")]
     #[inline(always)]
@@ -30858,7 +30865,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`OPTICAL_FLOW_NV`](QueueFlag::OPTICAL_FLOW_NV)
+    /// - [`OPTICAL_FLOW_NV`](QueueFlags::OPTICAL_FLOW_NV)
     ///
     #[doc(alias = "vkCmdOpticalFlowExecuteNV")]
     #[inline(always)]
@@ -31039,7 +31046,7 @@ impl Device {
 /// [`vkCmdBindShadersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindShadersEXT.html)
 ///
 pub type FnCmdBindShadersEXT =
-    unsafe extern "C" fn(CommandBufferHandle, u32, *const ShaderStageFlag, *const ShaderEXT);
+    unsafe extern "C" fn(CommandBufferHandle, u32, *const ShaderStageFlags, *const ShaderEXT);
 impl CommandBuffer {
     /// [`vkCmdBindShadersEXT`](https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdBindShadersEXT.html)
     ///
@@ -31057,15 +31064,15 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBindShadersEXT")]
     #[inline(always)]
     pub unsafe fn cmd_bind_shaders_ext(
         &self,
         stage_count: u32,
-        p_stages: *const ShaderStageFlag,
+        p_stages: *const ShaderStageFlags,
         p_shaders: Option<*const ShaderEXT>,
     ) {
         let command = unsafe {
@@ -31107,7 +31114,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetDepthClampRangeEXT")]
     #[inline(always)]
@@ -31414,8 +31421,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdConvertCooperativeVectorMatrixEXT")]
     #[inline(always)]
@@ -31458,8 +31465,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdConvertCooperativeVectorMatrixNV")]
     #[inline(always)]
@@ -31933,7 +31940,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`DATA_GRAPH_ARM`](QueueFlag::DATA_GRAPH_ARM)
+    /// - [`DATA_GRAPH_ARM`](QueueFlags::DATA_GRAPH_ARM)
     ///
     #[doc(alias = "vkCmdDispatchDataGraphARM")]
     #[inline(always)]
@@ -32221,7 +32228,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetAttachmentFeedbackLoopEnableEXT")]
     #[inline(always)]
@@ -32301,8 +32308,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBindTileMemoryQCOM")]
     #[inline(always)]
@@ -32341,8 +32348,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdDecompressMemoryEXT")]
     #[inline(always)]
@@ -32387,8 +32394,8 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdDecompressMemoryIndirectCountEXT")]
     #[inline(always)]
@@ -32588,7 +32595,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBuildClusterAccelerationStructureIndirectNV")]
     #[inline(always)]
@@ -32664,7 +32671,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBuildPartitionedAccelerationStructuresNV")]
     #[inline(always)]
@@ -32739,8 +32746,8 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdPreprocessGeneratedCommandsEXT")]
     #[inline(always)]
@@ -32780,8 +32787,8 @@ impl CommandBuffer {
     /// - Primary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdExecuteGeneratedCommandsEXT")]
     #[inline(always)]
@@ -33205,7 +33212,7 @@ impl Device {
 ///
 pub type FnGetMemoryMetalHandlePropertiesEXT = unsafe extern "C" fn(
     DeviceHandle,
-    ExternalMemoryHandleTypeFlag,
+    ExternalMemoryHandleTypeFlags,
     *const c_void,
     *mut MemoryMetalHandlePropertiesEXT,
 ) -> ResultCode;
@@ -33228,7 +33235,7 @@ impl Device {
     #[inline(always)]
     pub unsafe fn get_memory_metal_handle_properties_ext(
         &self,
-        handle_type: ExternalMemoryHandleTypeFlag,
+        handle_type: ExternalMemoryHandleTypeFlags,
         p_handle: *const c_void,
         p_memory_metal_handle_properties: *mut MemoryMetalHandlePropertiesEXT,
     ) -> Result<(), ErrorCode> {
@@ -33474,9 +33481,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`DATA_GRAPH_ARM`](QueueFlag::DATA_GRAPH_ARM)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`DATA_GRAPH_ARM`](QueueFlags::DATA_GRAPH_ARM)
     ///
     #[doc(alias = "vkCmdBeginShaderInstrumentationARM")]
     #[inline(always)]
@@ -33515,9 +33522,9 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
-    /// - [`DATA_GRAPH_ARM`](QueueFlag::DATA_GRAPH_ARM)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
+    /// - [`DATA_GRAPH_ARM`](QueueFlags::DATA_GRAPH_ARM)
     ///
     #[doc(alias = "vkCmdEndShaderInstrumentationARM")]
     #[inline(always)]
@@ -33641,7 +33648,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdEndRendering2EXT")]
     #[inline(always)]
@@ -33680,7 +33687,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdBeginCustomResolveEXT")]
     #[inline(always)]
@@ -33784,7 +33791,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdSetComputeOccupancyPriorityNV")]
     #[inline(always)]
@@ -34060,7 +34067,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdSetPrimitiveRestartIndexEXT")]
     #[inline(always)]
@@ -34191,7 +34198,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBuildAccelerationStructuresKHR")]
     #[inline(always)]
@@ -34238,7 +34245,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdBuildAccelerationStructuresIndirectKHR")]
     #[inline(always)]
@@ -34575,7 +34582,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyAccelerationStructureKHR")]
     #[inline(always)]
@@ -34614,7 +34621,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyAccelerationStructureToMemoryKHR")]
     #[inline(always)]
@@ -34655,7 +34662,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdCopyMemoryToAccelerationStructureKHR")]
     #[inline(always)]
@@ -34735,7 +34742,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdWriteAccelerationStructuresPropertiesKHR")]
     #[inline(always)]
@@ -34879,7 +34886,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdTraceRaysKHR")]
     #[inline(always)]
@@ -35057,7 +35064,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdTraceRaysIndirectKHR")]
     #[inline(always)]
@@ -35141,7 +35148,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`COMPUTE`](QueueFlag::COMPUTE)
+    /// - [`COMPUTE`](QueueFlags::COMPUTE)
     ///
     #[doc(alias = "vkCmdSetRayTracingPipelineStackSizeKHR")]
     #[inline(always)]
@@ -35178,7 +35185,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     #[doc(alias = "vkCmdDrawMeshTasksEXT")]
     #[inline(always)]
@@ -35219,7 +35226,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:
@@ -35267,7 +35274,7 @@ impl CommandBuffer {
     /// - Secondary
     ///
     /// # Allowed queues
-    /// - [`GRAPHICS`](QueueFlag::GRAPHICS)
+    /// - [`GRAPHICS`](QueueFlags::GRAPHICS)
     ///
     /// # Legacy API (`legacy-buffer-commands`)
     /// This command is legacy when any of the following extensions are enabled:

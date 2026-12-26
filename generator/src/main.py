@@ -381,7 +381,7 @@ class Context:
             out.writeln("/// # Allowed queues")
             for queue in command.queues:
                 name = names.flag_variant(queue, "QUEUE")
-                out.writeln(f"/// - [`{name}`](QueueFlag::{name})")
+                out.writeln(f"/// - [`{name}`](QueueFlags::{name})")
 
             out.writeln("///")
 
@@ -451,8 +451,12 @@ class Context:
 
     # Generates a struct (or union) definition from a vulkan struct.
     def generate_struct(self, x: vkobj.Struct) -> str:
-        assert self.vk.videoStd is not None
         out = CodeWriter()
+
+        # for member in x.members:
+        #     if member.bitFieldWidth is not None:
+        #         print(x.name)
+        #         break
 
         type_name = names.struct(x.name)
         s_type = (
@@ -867,11 +871,12 @@ class Context:
     def generate_flags(self, x: vkobj.Bitmask) -> str:
         out = CodeWriter()
 
-        flag_set_name = names.flag_set(x.flagName)
-        flag_enum_name = names.flag_enum(x.name)
-        flag_prefix = self.remove_vendor_tag(
-            textcase.snake(x.name.removeprefix("Vk").replace("FlagBits", "")).upper()
-        )
+        flags_name = names.flags(x.name)
+        flag_prefix = self.remove_vendor_tag(names.flags_prefix(x.name))
+
+        if flags_name == "CompositeAlphaFlagsKHR":
+            print(x.name, x.flagName, flags_name, flag_prefix)
+
         repr_type = "u32" if x.bitWidth == 32 else "u64"
 
         out.writeln("crate::__vkx_internal_flags! {")
@@ -884,37 +889,19 @@ class Context:
 
         # definition
         out.writeln(f'#[doc(alias = "{x.name}")]')
-        out.writeln("#[derive(Default)]")
-        out.writeln("#[non_exhaustive]")
-        out.writeln(f"pub enum {flag_enum_name}: {repr_type} {{")
+        out.writeln(f'#[doc(alias = "{x.flagName}")]')
+        out.writeln(f"pub flags {flags_name}: {repr_type} {{")
         out.indent()
 
-        first_flag = True
-        set_consts: list[vkobj.Flag] = []
-        flag_aliases: list[tuple[str, str]] = []
+        flag_aliases: list[tuple[vkobj.Flag, str]] = []
         for flag in x.flags:
-            # check if this is actually a set constant
-            if flag.value.bit_count() > 1:
-                set_consts.append(flag)
-                continue
-
             name = names.flag_variant(flag.name, flag_prefix)
             for alias in flag.aliases:
-                flag_aliases.append((name, alias))
+                flag_aliases.append((flag, alias))
 
             self.requirements_doc_header(out, None, flag.extensions, x.protect)
             out.writeln(f'#[doc(alias = "{flag.name}")]')
-
-            if first_flag:
-                out.writeln("#[default]")
-                first_flag = False
-
             out.writeln(f"{name} = {flag.value},")
-
-        if len(x.flags) == 0:
-            out.writeln("#[default]")
-            out.writeln("#[doc(hidden)]")
-            out.writeln("__PLACEHOLDER = 0,")
 
         out.deindent()
         out.writeln("}")
@@ -923,56 +910,38 @@ class Context:
 
         # aliases
         for alias in x.aliases:
-            alias_name = names.flag_enum(alias)
+            alias_name = names.flags(alias)
             self.vulkan_doc_header(out, alias)
             out.writeln(f'#[doc(alias = "{alias}")]')
-            out.writeln(f"pub type {alias_name} = {flag_enum_name};")
+            out.writeln(f"pub type {alias_name} = {flags_name};")
 
-        if len(flag_aliases) > 0 or len(set_consts) > 0:
-            out.writeln(f"impl {flag_enum_name} {{")
+        # variant aliases
+        if len(flag_aliases) > 0:
+            out.writeln("/// Flag aliases.")
+            out.writeln(f"impl {flags_name} {{")
             out.indent()
 
             generated_aliases: list[str] = []
             for flag, alias in flag_aliases:
+                flag_name = names.flag_variant(flag.name, flag_prefix)
                 alias_name = names.flag_variant(alias, flag_prefix)
-                if alias_name == flag or alias_name in generated_aliases:
+                if alias_name == flag_name or alias_name in generated_aliases:
                     continue
 
                 generated_aliases.append(alias_name)
-                self.vulkan_doc_header(out, alias)
-                out.writeln(f'#[doc(alias = "{alias}")]')
-                out.writeln(f"pub const {alias_name}: Self = Self::{flag};")
-
-            for flag in set_consts:
-                name = names.flag_variant(flag.name, flag_prefix)
                 self.requirements_doc_header(out, None, flag.extensions, x.protect)
-                out.writeln(f'#[doc(alias = "{flag.name}")]')
-                out.writeln(f"pub const {name}: FlagSet<Self> = FlagSet({flag.value});")
+                out.writeln(f'#[doc(alias = "{alias}")]')
+                out.writeln(f"pub const {alias_name}: Self = Self::{flag_name};")
 
             out.deindent()
             out.writeln("}")
-
-        # flag set
-        flag_set = self.vk.flags[x.flagName]
-        self.vulkan_doc_header(out, flag_set.name)
-        self.requirements_doc_header(out, None, flag_set.extensions, x.protect)
-        self.returned_only_doc_header(out, flag_set.returnedOnly)
-        out.writeln(f'#[doc(alias = "{x.flagName}")]')
-        out.writeln(f"pub type {flag_set_name} = FlagSet<{flag_enum_name}>;")
-
-        # flag set aliases
-        for alias in flag_set.aliases:
-            alias_name = names.flag_set(alias)
-            self.vulkan_doc_header(out, alias)
-            out.writeln(f'#[doc(alias = "{alias}")]')
-            out.writeln(f"pub type {alias_name} = {flag_set_name};")
 
         return out.content
 
     def generate_anon_flag_set(self, x: vkobj.Flags) -> str:
         out = CodeWriter()
 
-        flag_set_name = names.flag_set(x.name)
+        flag_set_name = names.flags(x.name)
         repr_type = "u32" if x.bitWidth == 32 else "u64"
 
         # docs
@@ -986,8 +955,10 @@ class Context:
 
         # aliases
         for alias in x.aliases:
-            alias_name = names.flag_set(alias)
+            alias_name = names.flags(alias)
             self.vulkan_doc_header(out, alias)
+            self.requirements_doc_header(out, None, x.extensions, x.protect)
+            self.returned_only_doc_header(out, x.returnedOnly)
             out.writeln(f'#[doc(alias = "{alias}")]')
             out.writeln(f"pub type {alias_name} = {flag_set_name};")
 
@@ -1526,16 +1497,16 @@ class Context:
         success_enum, error_enum, split_impl = self.generate_success_and_error_enums()
         extensions_enum = self.generate_extension_enum()
         global_commands_enum = self.generate_commands_enum(
-            "GlobalCommand", "Enumeration of all global commands.", self.global_commands
+            "GlobalCommand", "Enum of all global commands.", self.global_commands
         )
         instance_commands_enum = self.generate_commands_enum(
             "InstanceCommand",
-            "Enumeration of all instance-level dispatchable commands.",
+            "Enum of all instance-level dispatchable commands.",
             self.instance_commands,
         )
         device_commands_enum = self.generate_commands_enum(
             "DeviceCommand",
-            "Enumeration of all device-level dispatchable commands.",
+            "Enum of all device-level dispatchable commands.",
             self.device_commands,
         )
         return "\n".join(  # noqa: FLY002
