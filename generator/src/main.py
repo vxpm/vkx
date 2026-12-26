@@ -241,10 +241,10 @@ class Context:
     ):
         if video:
             out.writeln(
-                f"/// {desc} [`{name}`]({self.vulkan_doc_link(name, True)}) (Vulkan Video)"
+                f"/// [`{name}`]({self.vulkan_doc_link(name, True)}) ({desc}, Vulkan Video)"
             )
         else:
-            out.writeln(f"/// {desc} [`{name}`]({self.vulkan_doc_link(name, False)})")
+            out.writeln(f"/// [`{name}`]({self.vulkan_doc_link(name, False)}) ({desc})")
 
         out.writeln("///")
 
@@ -1094,7 +1094,7 @@ class Context:
             else:
                 self.instance_commands.append(x.name)
 
-            self.vulkan_doc_header(out, "Command function pointer", x.name)
+            self.vulkan_doc_header(out, "Command", x.name)
             out.writeln(
                 f'pub type {command_fn_type_name} = unsafe extern "C" fn({handle}Handle, {", ".join(str(x[1]) for x in params)}) {return_str_raw};'
             )
@@ -1149,7 +1149,7 @@ class Context:
         else:
             # free function
             self.global_commands.append(x.name)
-            self.vulkan_doc_header(out, "Command function pointer", x.name)
+            self.vulkan_doc_header(out, "Command", x.name)
             out.writeln(
                 f'pub type {command_fn_type_name} = unsafe extern "C" fn({", ".join(str(x[1]) for x in params)}) {return_str_raw};'
             )
