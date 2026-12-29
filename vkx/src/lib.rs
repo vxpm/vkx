@@ -11,7 +11,7 @@
 //! `vkx` does not try to "rustify" the Vulkan API too much - arguments are kept as pointers, and
 //! return values through out parameters are kept like that. It also does _not_ introduce lifetimes
 //! into structures to add some pseudo-safety to structure chains. However, whenever something can
-//! make ethe API nicer, clearly improving ergonomics, without introducing hidden costs, `vkx` will
+//! make the API nicer, clearly improving ergonomics, without introducing hidden costs, `vkx` will
 //! not shy away from doing it.
 //!
 //! This version of `vkx` has been built against Vulkan

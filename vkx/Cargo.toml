@@ -1,7 +1,15 @@
 [package]
 name = "vkx"
+description = "Auto-generated Vulkan bindings with utilities and a loader."
+license = "MIT"
+
 version = "0.1.0+1.4.372"
 edition = "2024"
+
+readme = "README.md"
+repository = "https://github.com/vxpm/vkx"
+keywords = ["bindings", "graphics", "vulkan"]
+categories = ["external-ffi-bindings", "graphics", "rendering::graphics-api"]
 
 [package.metadata.cargo-semver-checks.lints]
 # reason: variants are often renamed

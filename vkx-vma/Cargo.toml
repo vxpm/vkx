@@ -1,10 +1,19 @@
 [package]
 name = "vkx-vma"
+description = "Auto-generated Vulkan Memory Allocator (VMA) bindings for usage with `vkx`."
+license = "MIT"
+
 version = "0.1.0"
 edition = "2024"
 
+repository = "https://github.com/vxpm/vkx"
+keywords = ["bindings", "graphics", "vulkan"]
+categories = ["external-ffi-bindings", "graphics", "rendering::graphics-api"]
+
+links = "vma"
+
 [dependencies]
-vkx = { path = "../vkx" }
+vkx = { path = "../vkx", version = "0.1.0" }
 
 [build-dependencies]
 bindgen = "0.73.2"
