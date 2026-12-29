@@ -28,14 +28,6 @@ class CTypeParser:
             "double": "f64",
             "char": "c_char",
             "void": "c_void",
-            # special
-            # "VkResult": "ResultCode",
-            # "VkInstance": "InstanceHandle",
-            # "VkPhysicalDevice": "PhysicalDeviceHandle",
-            # "VkDevice": "DeviceHandle",
-            # "VkQueue": "QueueHandle",
-            # "VkCommandBuffer": "CommandBufferHandle",
-            # "VkExternalComputeQueueNV": "ExternalComputeQueueNVHandle",
         }
 
     def add_mapping(self, key: str, value: str):
@@ -78,8 +70,8 @@ class CTypeParser:
 
 # A rust type.
 class RustType:
-    def array(self, size: str) -> RustArray:
-        return RustArray(self, size)
+    def array(self, len: str) -> RustArray:
+        return RustArray(self, len)
 
 
 # A rust type that cannot be broken down further.
@@ -107,8 +99,8 @@ class RustPointer(RustType):
 @dataclass
 class RustArray(RustType):
     inner: RustType
-    size: str
+    len: str
 
     @override
     def __str__(self) -> str:
-        return f"[{self.inner}; {self.size} as usize]"
+        return f"[{self.inner}; {self.len} as usize]"

@@ -319,6 +319,18 @@ macro_rules! __vkx_internal_flags {
 
         /// Flag methods.
         impl $name {
+            #[doc(hidden)]
+            #[inline(always)]
+            pub const fn from_bits(value: $inner) -> Self {
+                Self(value)
+            }
+
+            #[doc(hidden)]
+            #[inline(always)]
+            pub const fn into_bits(self) -> $inner {
+                self.0
+            }
+
             /// List of all known flags.
             pub fn list() -> &'static [Self] {
                 &[$($name::$variant),*]

@@ -1,9 +1,10 @@
 from __future__ import annotations
 
 import ast
+import dataclasses
+import math
 import os
 import sys
-from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, override
 
@@ -41,6 +42,8 @@ use crate::flags::*;
 use crate::fn_ptrs::*;
 use crate::handles::*;
 use crate::internal::*;
+
+use bitfield_struct::bitfield;
 """
 
 CONSTS_MODULE_PREFIX: str = """
@@ -72,7 +75,21 @@ use crate::internal::FormatBlock;
 """
 
 
-@dataclass
+def next_byte_multiple_bits(value: int) -> int:
+    return max(int(2 ** (math.ceil(math.log2(value)))), 8)
+
+
+@dataclasses.dataclass
+class CollapsedBitfields:
+    fields: list[vkobj.Member]
+    idx: int
+
+    def size(self) -> int:
+        width: list[int] = [field.bitFieldWidth for field in self.fields]  # pyright: ignore[reportAssignmentType]
+        return sum(width)
+
+
+@dataclasses.dataclass
 class RequirementVersion:
     version_number: str
 
@@ -81,7 +98,7 @@ class RequirementVersion:
         return f"Version {self.version_number} with appropriate features"
 
 
-@dataclass
+@dataclasses.dataclass
 class RequirementExtension:
     ext: str
 
@@ -90,7 +107,7 @@ class RequirementExtension:
         return f"Extension [`{self.ext}`](Extension::{self.ext})"
 
 
-@dataclass
+@dataclasses.dataclass
 class RequirementOp:
     op: str
     values: list[RequirementVersion | RequirementExtension | RequirementOp]
@@ -180,16 +197,16 @@ class CodeWriter:
         self.newline = True
 
 
-@dataclass
+@dataclasses.dataclass
 class Registry:
-    constants: list[str] = field(default_factory=list)
-    constants_inner: list[str] = field(default_factory=list)
-    enums: list[str] = field(default_factory=list)
-    flags: list[str] = field(default_factory=list)
-    fnptrs: list[str] = field(default_factory=list)
-    handles: list[str] = field(default_factory=list)
-    structs: list[str] = field(default_factory=list)
-    commands: list[str] = field(default_factory=list)
+    constants: list[str] = dataclasses.field(default_factory=list)
+    constants_inner: list[str] = dataclasses.field(default_factory=list)
+    enums: list[str] = dataclasses.field(default_factory=list)
+    flags: list[str] = dataclasses.field(default_factory=list)
+    fnptrs: list[str] = dataclasses.field(default_factory=list)
+    handles: list[str] = dataclasses.field(default_factory=list)
+    structs: list[str] = dataclasses.field(default_factory=list)
+    commands: list[str] = dataclasses.field(default_factory=list)
 
 
 def version_number(ver: str) -> str:
@@ -453,6 +470,64 @@ class Context:
             x.sType.removeprefix("VK_STRUCTURE_TYPE_") if x.sType is not None else None
         )
 
+        # deal with fields by collapsing sequential bitfields
+        is_bitfield = True  # whether the whole struct can be treated as a bitfield
+        effective_fields: list[vkobj.Member | CollapsedBitfields] = []
+        sequential_bitfields: list[vkobj.Member] = []
+        all_bitfields: list[CollapsedBitfields] = []
+
+        for field in x.members:
+            if field.bitFieldWidth is not None:
+                sequential_bitfields.append(field)
+                continue
+
+            is_bitfield = False
+
+            if len(sequential_bitfields) > 0:
+                collapsed = CollapsedBitfields(sequential_bitfields, len(all_bitfields))
+                effective_fields.append(collapsed)
+                all_bitfields.append(collapsed)
+                sequential_bitfields = []
+
+            effective_fields.append(field)
+
+        if len(sequential_bitfields) > 0:
+            collapsed = CollapsedBitfields(sequential_bitfields, len(all_bitfields))
+            effective_fields.append(collapsed)
+            all_bitfields.append(collapsed)
+            sequential_bitfields = []
+
+        # bitfield definitions
+        for idx, bitfield in enumerate(all_bitfields):
+            size = bitfield.size()
+            size_valid = next_byte_multiple_bits(size)
+            bitfield_padding = size_valid - size
+
+            out.writeln(
+                f"/// Bitfield of [`{type_name}`] containing the following fields:"
+            )
+            for field in bitfield.fields:
+                field_name = names.struct_field(field.name)
+                out.writeln(f"/// - `{field_name}`")
+
+            out.writeln(f"#[bitfield(u{size_valid})]")
+            out.writeln("#[derive(PartialEq, Eq)]")
+            out.writeln(f"pub struct {type_name}Bitfield{idx} {'{'}")
+            out.indent()
+
+            for field in bitfield.fields:
+                field_name = names.struct_field(field.name)
+                type = self.ty_parser.parse(field.fullType)
+                out.writeln(f"#[bits({field.bitFieldWidth})]")
+                out.writeln(f"pub {field_name}: {type},")
+
+            if bitfield_padding > 0:
+                out.writeln(f"#[bits({bitfield_padding})]")
+                out.writeln("pub _padding: u32,")
+
+            out.deindent()
+            out.writeln("}")
+
         # docs
         self.vulkan_doc_header(out, "Struct", x.name, x.videoStdHeader is not None)
         self.requirements_doc_header(out, x.version, x.extensions, x.protect)
@@ -471,33 +546,60 @@ class Context:
 
         # definition
         out.writeln(f'#[doc(alias = "{x.name}")]')
-        out.writeln("#[repr(C)]")
-        if x.union:
+
+        bitfield_padding = 0
+        if is_bitfield:
+            inner = effective_fields[0]
+            assert isinstance(inner, CollapsedBitfields)
+
+            size = inner.size()
+            size_valid = next_byte_multiple_bits(size)
+            bitfield_padding = size_valid - size
+            effective_fields = inner.fields  # pyright: ignore[reportAssignmentType]
+
+            out.writeln(f"#[bitfield(u{size_valid})]")
+            out.writeln("#[derive(PartialEq, Eq)]")
+            out.writeln(f"pub struct {type_name} {'{'}")
+        elif x.union:
+            out.writeln("#[repr(C)]")
             out.writeln("#[derive(Clone, Copy)]")
             out.writeln(f"pub union {type_name} {'{'}")
         else:
+            out.writeln("#[repr(C)]")
             out.writeln("#[derive(Debug, Clone, Copy)]")
             out.writeln(f"pub struct {type_name} {'{'}")
 
         out.indent()
 
         has_p_next = False
-        for member in x.members:
-            field_name = names.struct_field(member.name)
-            if field_name == "p_next":
-                has_p_next = True
+        for field in effective_fields:
+            if isinstance(field, vkobj.Member):
+                field_name = names.struct_field(field.name)
+                if field_name == "p_next":
+                    has_p_next = True
 
-            type = self.ty_parser.parse(member.fullType)
-            for size in member.fixedSizeArray:
-                type = type.array(size)
+                type = self.ty_parser.parse(field.fullType)
+                for size in field.fixedSizeArray:
+                    type = type.array(size)
 
-            if member.optional:
-                out.writeln("/// Optional")
+                if field.optional:
+                    out.writeln("/// Optional")
 
-            if member.nullTerminated:
-                out.writeln("/// Null terminated")
+                if field.nullTerminated:
+                    out.writeln("/// Null terminated")
 
-            out.writeln(f"pub {field_name}: {type},")
+                if is_bitfield:
+                    out.writeln(f"#[bits({field.bitFieldWidth})]")
+
+                out.writeln(f"pub {field_name}: {type},")
+            else:
+                out.writeln("/// Collapsed bitfield")
+                out.writeln(f"pub bitfield{field.idx}: {type_name}Bitfield{field.idx},")
+
+        if bitfield_padding > 0:
+            out.writeln(f"#[bits({bitfield_padding})]")
+            out.writeln("pub _padding: u32,")
+
         out.deindent()
         out.writeln("}")
 
@@ -532,7 +634,7 @@ class Context:
             out.writeln("}")
             out.deindent()
             out.writeln("}")
-        else:
+        elif not is_bitfield:
             out.writeln(f"impl Default for {type_name} {{")
             out.indent()
             out.writeln("#[inline(always)]")
@@ -541,20 +643,24 @@ class Context:
 
             out.writeln("Self {")
             out.indent()
-            for member in x.members:
-                field_name = names.struct_field(member.name)
+            for field in effective_fields:
+                if isinstance(field, CollapsedBitfields):
+                    out.writeln(f"bitfield{field.idx}: Default::default(),")
+                    continue
+
+                field_name = names.struct_field(field.name)
                 if field_name == "s_type" and s_type is not None:
                     out.writeln(f"{field_name}: StructureType::{s_type},")
                     continue
 
-                if member.pointer:
+                if field.pointer:
                     out.writeln(
                         f"{field_name}: unsafe {{ std::mem::transmute(std::ptr::null::<()>()) }},"
                     )
                     continue
 
                 default = "Default::default()"
-                for _ in range(len(member.fixedSizeArray)):
+                for _ in range(len(field.fixedSizeArray)):
                     default = f"[{default}; _]"
 
                 out.writeln(f"{field_name}: {default},")
@@ -567,14 +673,17 @@ class Context:
             out.writeln("}")
 
         # partialeq impl
-        if not x.union:
+        if not is_bitfield and not x.union:
             out.writeln(f"impl PartialEq for {type_name}")
             out.writeln("where")
             out.indent()
 
             checked_types: set[str] = set()
-            for member in x.members:
-                type = self.ty_parser.parse(member.fullType)
+            for field in effective_fields:
+                if isinstance(field, CollapsedBitfields):
+                    continue
+
+                type = self.ty_parser.parse(field.fullType)
                 type_str = str(type)
 
                 if type_str in checked_types:
@@ -589,14 +698,20 @@ class Context:
             out.writeln("fn eq(&self, other: &Self) -> bool {")
             out.indent()
 
-            first_member = True
-            for member in x.members:
-                field_name = names.struct_field(member.name)
-
-                if first_member:
-                    first_member = False
+            first_field = True
+            for field in effective_fields:
+                if first_field:
+                    first_field = False
                 else:
                     out.write("&& ")
+
+                if isinstance(field, CollapsedBitfields):
+                    out.writeln(
+                        f"self.bitfield{field.idx} == other.bitfield{field.idx}"
+                    )
+                    continue
+
+                field_name = names.struct_field(field.name)
 
                 # HACK: work around function pointer comparisons
                 if field_name.startswith("pfn_"):

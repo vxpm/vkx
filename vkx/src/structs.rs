@@ -14,6 +14,8 @@ use crate::fn_ptrs::*;
 use crate::handles::*;
 use crate::internal::*;
 
+use bitfield_struct::bitfield;
+
 /// [`VkExtent2D`](https://docs.vulkan.org/refpages/latest/refpages/source/VkExtent2D.html) (Struct)
 ///
 #[doc(alias = "VkExtent2D")]
@@ -48258,6 +48260,23 @@ where
 #[doc(alias = "VkAabbPositionsNV")]
 pub type AabbPositionsNV = AabbPositionsKHR;
 
+/// Bitfield of [`AccelerationStructureInstanceKHR`] containing the following fields:
+/// - `instance_custom_index`
+/// - `mask`
+/// - `instance_shader_binding_table_record_offset`
+/// - `flags`
+#[bitfield(u64)]
+#[derive(PartialEq, Eq)]
+pub struct AccelerationStructureInstanceKHRBitfield0 {
+    #[bits(24)]
+    pub instance_custom_index: u32,
+    #[bits(8)]
+    pub mask: u32,
+    #[bits(24)]
+    pub instance_shader_binding_table_record_offset: u32,
+    #[bits(8)]
+    pub flags: GeometryInstanceFlagsKHR,
+}
 /// [`VkAccelerationStructureInstanceKHR`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureInstanceKHR.html) (Struct)
 ///
 /// # Requirements
@@ -48273,11 +48292,8 @@ pub type AabbPositionsNV = AabbPositionsKHR;
 #[derive(Debug, Clone, Copy)]
 pub struct AccelerationStructureInstanceKHR {
     pub transform: TransformMatrixKHR,
-    pub instance_custom_index: u32,
-    pub mask: u32,
-    pub instance_shader_binding_table_record_offset: u32,
-    /// Optional
-    pub flags: GeometryInstanceFlagsKHR,
+    /// Collapsed bitfield
+    pub bitfield0: AccelerationStructureInstanceKHRBitfield0,
     pub acceleration_structure_reference: u64,
 }
 unsafe impl Send for AccelerationStructureInstanceKHR {}
@@ -48287,10 +48303,7 @@ impl Default for AccelerationStructureInstanceKHR {
     fn default() -> Self {
         Self {
             transform: Default::default(),
-            instance_custom_index: Default::default(),
-            mask: Default::default(),
-            instance_shader_binding_table_record_offset: Default::default(),
-            flags: Default::default(),
+            bitfield0: Default::default(),
             acceleration_structure_reference: Default::default(),
         }
     }
@@ -48298,17 +48311,11 @@ impl Default for AccelerationStructureInstanceKHR {
 impl PartialEq for AccelerationStructureInstanceKHR
 where
     for<'hack> TransformMatrixKHR: PartialEq,
-    for<'hack> u32: PartialEq,
-    for<'hack> GeometryInstanceFlagsKHR: PartialEq,
     for<'hack> u64: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.transform == other.transform
-            && self.instance_custom_index == other.instance_custom_index
-            && self.mask == other.mask
-            && self.instance_shader_binding_table_record_offset
-                == other.instance_shader_binding_table_record_offset
-            && self.flags == other.flags
+            && self.bitfield0 == other.bitfield0
             && self.acceleration_structure_reference == other.acceleration_structure_reference
     }
 }
@@ -57654,6 +57661,23 @@ unsafe impl Extendable for AccelerationStructureMotionInfoNV {
 }
 unsafe impl Extends<AccelerationStructureCreateInfoKHR> for AccelerationStructureMotionInfoNV {}
 
+/// Bitfield of [`AccelerationStructureMatrixMotionInstanceNV`] containing the following fields:
+/// - `instance_custom_index`
+/// - `mask`
+/// - `instance_shader_binding_table_record_offset`
+/// - `flags`
+#[bitfield(u64)]
+#[derive(PartialEq, Eq)]
+pub struct AccelerationStructureMatrixMotionInstanceNVBitfield0 {
+    #[bits(24)]
+    pub instance_custom_index: u32,
+    #[bits(8)]
+    pub mask: u32,
+    #[bits(24)]
+    pub instance_shader_binding_table_record_offset: u32,
+    #[bits(8)]
+    pub flags: GeometryInstanceFlagsKHR,
+}
 /// [`VkAccelerationStructureMatrixMotionInstanceNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureMatrixMotionInstanceNV.html) (Struct)
 ///
 /// # Requirements
@@ -57668,11 +57692,8 @@ unsafe impl Extends<AccelerationStructureCreateInfoKHR> for AccelerationStructur
 pub struct AccelerationStructureMatrixMotionInstanceNV {
     pub transform_t_0: TransformMatrixKHR,
     pub transform_t_1: TransformMatrixKHR,
-    pub instance_custom_index: u32,
-    pub mask: u32,
-    pub instance_shader_binding_table_record_offset: u32,
-    /// Optional
-    pub flags: GeometryInstanceFlagsKHR,
+    /// Collapsed bitfield
+    pub bitfield0: AccelerationStructureMatrixMotionInstanceNVBitfield0,
     pub acceleration_structure_reference: u64,
 }
 unsafe impl Send for AccelerationStructureMatrixMotionInstanceNV {}
@@ -57683,10 +57704,7 @@ impl Default for AccelerationStructureMatrixMotionInstanceNV {
         Self {
             transform_t_0: Default::default(),
             transform_t_1: Default::default(),
-            instance_custom_index: Default::default(),
-            mask: Default::default(),
-            instance_shader_binding_table_record_offset: Default::default(),
-            flags: Default::default(),
+            bitfield0: Default::default(),
             acceleration_structure_reference: Default::default(),
         }
     }
@@ -57694,18 +57712,12 @@ impl Default for AccelerationStructureMatrixMotionInstanceNV {
 impl PartialEq for AccelerationStructureMatrixMotionInstanceNV
 where
     for<'hack> TransformMatrixKHR: PartialEq,
-    for<'hack> u32: PartialEq,
-    for<'hack> GeometryInstanceFlagsKHR: PartialEq,
     for<'hack> u64: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.transform_t_0 == other.transform_t_0
             && self.transform_t_1 == other.transform_t_1
-            && self.instance_custom_index == other.instance_custom_index
-            && self.mask == other.mask
-            && self.instance_shader_binding_table_record_offset
-                == other.instance_shader_binding_table_record_offset
-            && self.flags == other.flags
+            && self.bitfield0 == other.bitfield0
             && self.acceleration_structure_reference == other.acceleration_structure_reference
     }
 }
@@ -57788,6 +57800,23 @@ where
     }
 }
 
+/// Bitfield of [`AccelerationStructureSRTMotionInstanceNV`] containing the following fields:
+/// - `instance_custom_index`
+/// - `mask`
+/// - `instance_shader_binding_table_record_offset`
+/// - `flags`
+#[bitfield(u64)]
+#[derive(PartialEq, Eq)]
+pub struct AccelerationStructureSRTMotionInstanceNVBitfield0 {
+    #[bits(24)]
+    pub instance_custom_index: u32,
+    #[bits(8)]
+    pub mask: u32,
+    #[bits(24)]
+    pub instance_shader_binding_table_record_offset: u32,
+    #[bits(8)]
+    pub flags: GeometryInstanceFlagsKHR,
+}
 /// [`VkAccelerationStructureSRTMotionInstanceNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkAccelerationStructureSRTMotionInstanceNV.html) (Struct)
 ///
 /// # Requirements
@@ -57802,11 +57831,8 @@ where
 pub struct AccelerationStructureSRTMotionInstanceNV {
     pub transform_t_0: SRTDataNV,
     pub transform_t_1: SRTDataNV,
-    pub instance_custom_index: u32,
-    pub mask: u32,
-    pub instance_shader_binding_table_record_offset: u32,
-    /// Optional
-    pub flags: GeometryInstanceFlagsKHR,
+    /// Collapsed bitfield
+    pub bitfield0: AccelerationStructureSRTMotionInstanceNVBitfield0,
     pub acceleration_structure_reference: u64,
 }
 unsafe impl Send for AccelerationStructureSRTMotionInstanceNV {}
@@ -57817,10 +57843,7 @@ impl Default for AccelerationStructureSRTMotionInstanceNV {
         Self {
             transform_t_0: Default::default(),
             transform_t_1: Default::default(),
-            instance_custom_index: Default::default(),
-            mask: Default::default(),
-            instance_shader_binding_table_record_offset: Default::default(),
-            flags: Default::default(),
+            bitfield0: Default::default(),
             acceleration_structure_reference: Default::default(),
         }
     }
@@ -57828,18 +57851,12 @@ impl Default for AccelerationStructureSRTMotionInstanceNV {
 impl PartialEq for AccelerationStructureSRTMotionInstanceNV
 where
     for<'hack> SRTDataNV: PartialEq,
-    for<'hack> u32: PartialEq,
-    for<'hack> GeometryInstanceFlagsKHR: PartialEq,
     for<'hack> u64: PartialEq,
 {
     fn eq(&self, other: &Self) -> bool {
         self.transform_t_0 == other.transform_t_0
             && self.transform_t_1 == other.transform_t_1
-            && self.instance_custom_index == other.instance_custom_index
-            && self.mask == other.mask
-            && self.instance_shader_binding_table_record_offset
-                == other.instance_shader_binding_table_record_offset
-            && self.flags == other.flags
+            && self.bitfield0 == other.bitfield0
             && self.acceleration_structure_reference == other.acceleration_structure_reference
     }
 }
@@ -74691,6 +74708,20 @@ where
     }
 }
 
+/// Bitfield of [`ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV`] containing the following fields:
+/// - `geometry_index`
+/// - `reserved`
+/// - `geometry_flags`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNVBitfield0 {
+    #[bits(24)]
+    pub geometry_index: u32,
+    #[bits(5)]
+    pub reserved: u32,
+    #[bits(3)]
+    pub geometry_flags: u32,
+}
 /// [`VkClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV.html) (Struct)
 ///
 /// # Requirements
@@ -74700,35 +74731,18 @@ where
 /// Note this list might not be exhaustive. For more information check vulkan documentation.
 ///
 #[doc(alias = "VkClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV {
+    #[bits(24)]
     pub geometry_index: u32,
+    #[bits(5)]
     pub reserved: u32,
+    #[bits(3)]
     pub geometry_flags: u32,
 }
 unsafe impl Send for ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV {}
 unsafe impl Sync for ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV {}
-impl Default for ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            geometry_index: Default::default(),
-            reserved: Default::default(),
-            geometry_flags: Default::default(),
-        }
-    }
-}
-impl PartialEq for ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.geometry_index == other.geometry_index
-            && self.reserved == other.reserved
-            && self.geometry_flags == other.geometry_flags
-    }
-}
 
 /// [`VkClusterAccelerationStructureMoveObjectsInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureMoveObjectsInfoNV.html) (Struct)
 ///
@@ -74803,6 +74817,26 @@ where
     }
 }
 
+/// Bitfield of [`ClusterAccelerationStructureBuildTriangleClusterInfoNV`] containing the following fields:
+/// - `triangle_count`
+/// - `vertex_count`
+/// - `position_truncate_bit_count`
+/// - `index_type`
+/// - `opacity_micromap_index_type`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct ClusterAccelerationStructureBuildTriangleClusterInfoNVBitfield0 {
+    #[bits(9)]
+    pub triangle_count: u32,
+    #[bits(9)]
+    pub vertex_count: u32,
+    #[bits(6)]
+    pub position_truncate_bit_count: u32,
+    #[bits(4)]
+    pub index_type: u32,
+    #[bits(4)]
+    pub opacity_micromap_index_type: u32,
+}
 /// [`VkClusterAccelerationStructureBuildTriangleClusterInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureBuildTriangleClusterInfoNV.html) (Struct)
 ///
 /// # Requirements
@@ -74818,11 +74852,8 @@ pub struct ClusterAccelerationStructureBuildTriangleClusterInfoNV {
     pub cluster_id: u32,
     /// Optional
     pub cluster_flags: ClusterAccelerationStructureClusterFlagsNV,
-    pub triangle_count: u32,
-    pub vertex_count: u32,
-    pub position_truncate_bit_count: u32,
-    pub index_type: u32,
-    pub opacity_micromap_index_type: u32,
+    /// Collapsed bitfield
+    pub bitfield0: ClusterAccelerationStructureBuildTriangleClusterInfoNVBitfield0,
     pub base_geometry_index_and_geometry_flags:
         ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV,
     pub index_buffer_stride: u16,
@@ -74846,11 +74877,7 @@ impl Default for ClusterAccelerationStructureBuildTriangleClusterInfoNV {
         Self {
             cluster_id: Default::default(),
             cluster_flags: Default::default(),
-            triangle_count: Default::default(),
-            vertex_count: Default::default(),
-            position_truncate_bit_count: Default::default(),
-            index_type: Default::default(),
-            opacity_micromap_index_type: Default::default(),
+            bitfield0: Default::default(),
             base_geometry_index_and_geometry_flags: Default::default(),
             index_buffer_stride: Default::default(),
             vertex_buffer_stride: Default::default(),
@@ -74875,11 +74902,7 @@ where
     fn eq(&self, other: &Self) -> bool {
         self.cluster_id == other.cluster_id
             && self.cluster_flags == other.cluster_flags
-            && self.triangle_count == other.triangle_count
-            && self.vertex_count == other.vertex_count
-            && self.position_truncate_bit_count == other.position_truncate_bit_count
-            && self.index_type == other.index_type
-            && self.opacity_micromap_index_type == other.opacity_micromap_index_type
+            && self.bitfield0 == other.bitfield0
             && self.base_geometry_index_and_geometry_flags
                 == other.base_geometry_index_and_geometry_flags
             && self.index_buffer_stride == other.index_buffer_stride
@@ -74896,6 +74919,26 @@ where
     }
 }
 
+/// Bitfield of [`ClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV`] containing the following fields:
+/// - `triangle_count`
+/// - `vertex_count`
+/// - `position_truncate_bit_count`
+/// - `index_type`
+/// - `opacity_micromap_index_type`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct ClusterAccelerationStructureBuildTriangleClusterTemplateInfoNVBitfield0 {
+    #[bits(9)]
+    pub triangle_count: u32,
+    #[bits(9)]
+    pub vertex_count: u32,
+    #[bits(6)]
+    pub position_truncate_bit_count: u32,
+    #[bits(4)]
+    pub index_type: u32,
+    #[bits(4)]
+    pub opacity_micromap_index_type: u32,
+}
 /// [`VkClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV.html) (Struct)
 ///
 /// # Requirements
@@ -74911,11 +74954,8 @@ pub struct ClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV {
     pub cluster_id: u32,
     /// Optional
     pub cluster_flags: ClusterAccelerationStructureClusterFlagsNV,
-    pub triangle_count: u32,
-    pub vertex_count: u32,
-    pub position_truncate_bit_count: u32,
-    pub index_type: u32,
-    pub opacity_micromap_index_type: u32,
+    /// Collapsed bitfield
+    pub bitfield0: ClusterAccelerationStructureBuildTriangleClusterTemplateInfoNVBitfield0,
     pub base_geometry_index_and_geometry_flags:
         ClusterAccelerationStructureGeometryIndexAndGeometryFlagsNV,
     pub index_buffer_stride: u16,
@@ -74942,11 +74982,7 @@ impl Default for ClusterAccelerationStructureBuildTriangleClusterTemplateInfoNV 
         Self {
             cluster_id: Default::default(),
             cluster_flags: Default::default(),
-            triangle_count: Default::default(),
-            vertex_count: Default::default(),
-            position_truncate_bit_count: Default::default(),
-            index_type: Default::default(),
-            opacity_micromap_index_type: Default::default(),
+            bitfield0: Default::default(),
             base_geometry_index_and_geometry_flags: Default::default(),
             index_buffer_stride: Default::default(),
             vertex_buffer_stride: Default::default(),
@@ -74972,11 +75008,7 @@ where
     fn eq(&self, other: &Self) -> bool {
         self.cluster_id == other.cluster_id
             && self.cluster_flags == other.cluster_flags
-            && self.triangle_count == other.triangle_count
-            && self.vertex_count == other.vertex_count
-            && self.position_truncate_bit_count == other.position_truncate_bit_count
-            && self.index_type == other.index_type
-            && self.opacity_micromap_index_type == other.opacity_micromap_index_type
+            && self.bitfield0 == other.bitfield0
             && self.base_geometry_index_and_geometry_flags
                 == other.base_geometry_index_and_geometry_flags
             && self.index_buffer_stride == other.index_buffer_stride
@@ -74994,6 +75026,17 @@ where
     }
 }
 
+/// Bitfield of [`ClusterAccelerationStructureInstantiateClusterInfoNV`] containing the following fields:
+/// - `geometry_index_offset`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct ClusterAccelerationStructureInstantiateClusterInfoNVBitfield0 {
+    #[bits(24)]
+    pub geometry_index_offset: u32,
+    #[bits(8)]
+    pub reserved: u32,
+}
 /// [`VkClusterAccelerationStructureInstantiateClusterInfoNV`](https://docs.vulkan.org/refpages/latest/refpages/source/VkClusterAccelerationStructureInstantiateClusterInfoNV.html) (Struct)
 ///
 /// # Requirements
@@ -75007,8 +75050,8 @@ where
 #[derive(Debug, Clone, Copy)]
 pub struct ClusterAccelerationStructureInstantiateClusterInfoNV {
     pub cluster_id_offset: u32,
-    pub geometry_index_offset: u32,
-    pub reserved: u32,
+    /// Collapsed bitfield
+    pub bitfield0: ClusterAccelerationStructureInstantiateClusterInfoNVBitfield0,
     pub cluster_template_address: DeviceAddress,
     pub vertex_buffer: StridedDeviceAddressNV,
 }
@@ -75019,8 +75062,7 @@ impl Default for ClusterAccelerationStructureInstantiateClusterInfoNV {
     fn default() -> Self {
         Self {
             cluster_id_offset: Default::default(),
-            geometry_index_offset: Default::default(),
-            reserved: Default::default(),
+            bitfield0: Default::default(),
             cluster_template_address: Default::default(),
             vertex_buffer: Default::default(),
         }
@@ -75034,8 +75076,7 @@ where
 {
     fn eq(&self, other: &Self) -> bool {
         self.cluster_id_offset == other.cluster_id_offset
-            && self.geometry_index_offset == other.geometry_index_offset
-            && self.reserved == other.reserved
+            && self.bitfield0 == other.bitfield0
             && self.cluster_template_address == other.cluster_template_address
             && self.vertex_buffer == other.vertex_buffer
     }
@@ -84029,65 +84070,84 @@ where
     }
 }
 
+/// Bitfield of [`H264SpsVuiFlags`] containing the following fields:
+/// - `aspect_ratio_info_present_flag`
+/// - `overscan_info_present_flag`
+/// - `overscan_appropriate_flag`
+/// - `video_signal_type_present_flag`
+/// - `video_full_range_flag`
+/// - `color_description_present_flag`
+/// - `chroma_loc_info_present_flag`
+/// - `timing_info_present_flag`
+/// - `fixed_frame_rate_flag`
+/// - `bitstream_restriction_flag`
+/// - `nal_hrd_parameters_present_flag`
+/// - `vcl_hrd_parameters_present_flag`
+#[bitfield(u16)]
+#[derive(PartialEq, Eq)]
+pub struct H264SpsVuiFlagsBitfield0 {
+    #[bits(1)]
+    pub aspect_ratio_info_present_flag: u32,
+    #[bits(1)]
+    pub overscan_info_present_flag: u32,
+    #[bits(1)]
+    pub overscan_appropriate_flag: u32,
+    #[bits(1)]
+    pub video_signal_type_present_flag: u32,
+    #[bits(1)]
+    pub video_full_range_flag: u32,
+    #[bits(1)]
+    pub color_description_present_flag: u32,
+    #[bits(1)]
+    pub chroma_loc_info_present_flag: u32,
+    #[bits(1)]
+    pub timing_info_present_flag: u32,
+    #[bits(1)]
+    pub fixed_frame_rate_flag: u32,
+    #[bits(1)]
+    pub bitstream_restriction_flag: u32,
+    #[bits(1)]
+    pub nal_hrd_parameters_present_flag: u32,
+    #[bits(1)]
+    pub vcl_hrd_parameters_present_flag: u32,
+    #[bits(4)]
+    pub _padding: u32,
+}
 /// [`StdVideoH264SpsVuiFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoH264SpsVuiFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u16)]
+#[derive(PartialEq, Eq)]
 pub struct H264SpsVuiFlags {
+    #[bits(1)]
     pub aspect_ratio_info_present_flag: u32,
+    #[bits(1)]
     pub overscan_info_present_flag: u32,
+    #[bits(1)]
     pub overscan_appropriate_flag: u32,
+    #[bits(1)]
     pub video_signal_type_present_flag: u32,
+    #[bits(1)]
     pub video_full_range_flag: u32,
+    #[bits(1)]
     pub color_description_present_flag: u32,
+    #[bits(1)]
     pub chroma_loc_info_present_flag: u32,
+    #[bits(1)]
     pub timing_info_present_flag: u32,
+    #[bits(1)]
     pub fixed_frame_rate_flag: u32,
+    #[bits(1)]
     pub bitstream_restriction_flag: u32,
+    #[bits(1)]
     pub nal_hrd_parameters_present_flag: u32,
+    #[bits(1)]
     pub vcl_hrd_parameters_present_flag: u32,
+    #[bits(4)]
+    pub _padding: u32,
 }
 unsafe impl Send for H264SpsVuiFlags {}
 unsafe impl Sync for H264SpsVuiFlags {}
-impl Default for H264SpsVuiFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            aspect_ratio_info_present_flag: Default::default(),
-            overscan_info_present_flag: Default::default(),
-            overscan_appropriate_flag: Default::default(),
-            video_signal_type_present_flag: Default::default(),
-            video_full_range_flag: Default::default(),
-            color_description_present_flag: Default::default(),
-            chroma_loc_info_present_flag: Default::default(),
-            timing_info_present_flag: Default::default(),
-            fixed_frame_rate_flag: Default::default(),
-            bitstream_restriction_flag: Default::default(),
-            nal_hrd_parameters_present_flag: Default::default(),
-            vcl_hrd_parameters_present_flag: Default::default(),
-        }
-    }
-}
-impl PartialEq for H264SpsVuiFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.aspect_ratio_info_present_flag == other.aspect_ratio_info_present_flag
-            && self.overscan_info_present_flag == other.overscan_info_present_flag
-            && self.overscan_appropriate_flag == other.overscan_appropriate_flag
-            && self.video_signal_type_present_flag == other.video_signal_type_present_flag
-            && self.video_full_range_flag == other.video_full_range_flag
-            && self.color_description_present_flag == other.color_description_present_flag
-            && self.chroma_loc_info_present_flag == other.chroma_loc_info_present_flag
-            && self.timing_info_present_flag == other.timing_info_present_flag
-            && self.fixed_frame_rate_flag == other.fixed_frame_rate_flag
-            && self.bitstream_restriction_flag == other.bitstream_restriction_flag
-            && self.nal_hrd_parameters_present_flag == other.nal_hrd_parameters_present_flag
-            && self.vcl_hrd_parameters_present_flag == other.vcl_hrd_parameters_present_flag
-    }
-}
 
 /// [`StdVideoH264HrdParameters`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -84226,79 +84286,100 @@ where
     }
 }
 
+/// Bitfield of [`H264SpsFlags`] containing the following fields:
+/// - `constraint_set_0_flag`
+/// - `constraint_set_1_flag`
+/// - `constraint_set_2_flag`
+/// - `constraint_set_3_flag`
+/// - `constraint_set_4_flag`
+/// - `constraint_set_5_flag`
+/// - `direct_8_x_8_inference_flag`
+/// - `mb_adaptive_frame_field_flag`
+/// - `frame_mbs_only_flag`
+/// - `delta_pic_order_always_zero_flag`
+/// - `separate_colour_plane_flag`
+/// - `gaps_in_frame_num_value_allowed_flag`
+/// - `qpprime_y_zero_transform_bypass_flag`
+/// - `frame_cropping_flag`
+/// - `seq_scaling_matrix_present_flag`
+/// - `vui_parameters_present_flag`
+#[bitfield(u16)]
+#[derive(PartialEq, Eq)]
+pub struct H264SpsFlagsBitfield0 {
+    #[bits(1)]
+    pub constraint_set_0_flag: u32,
+    #[bits(1)]
+    pub constraint_set_1_flag: u32,
+    #[bits(1)]
+    pub constraint_set_2_flag: u32,
+    #[bits(1)]
+    pub constraint_set_3_flag: u32,
+    #[bits(1)]
+    pub constraint_set_4_flag: u32,
+    #[bits(1)]
+    pub constraint_set_5_flag: u32,
+    #[bits(1)]
+    pub direct_8_x_8_inference_flag: u32,
+    #[bits(1)]
+    pub mb_adaptive_frame_field_flag: u32,
+    #[bits(1)]
+    pub frame_mbs_only_flag: u32,
+    #[bits(1)]
+    pub delta_pic_order_always_zero_flag: u32,
+    #[bits(1)]
+    pub separate_colour_plane_flag: u32,
+    #[bits(1)]
+    pub gaps_in_frame_num_value_allowed_flag: u32,
+    #[bits(1)]
+    pub qpprime_y_zero_transform_bypass_flag: u32,
+    #[bits(1)]
+    pub frame_cropping_flag: u32,
+    #[bits(1)]
+    pub seq_scaling_matrix_present_flag: u32,
+    #[bits(1)]
+    pub vui_parameters_present_flag: u32,
+}
 /// [`StdVideoH264SpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoH264SpsFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u16)]
+#[derive(PartialEq, Eq)]
 pub struct H264SpsFlags {
+    #[bits(1)]
     pub constraint_set_0_flag: u32,
+    #[bits(1)]
     pub constraint_set_1_flag: u32,
+    #[bits(1)]
     pub constraint_set_2_flag: u32,
+    #[bits(1)]
     pub constraint_set_3_flag: u32,
+    #[bits(1)]
     pub constraint_set_4_flag: u32,
+    #[bits(1)]
     pub constraint_set_5_flag: u32,
+    #[bits(1)]
     pub direct_8_x_8_inference_flag: u32,
+    #[bits(1)]
     pub mb_adaptive_frame_field_flag: u32,
+    #[bits(1)]
     pub frame_mbs_only_flag: u32,
+    #[bits(1)]
     pub delta_pic_order_always_zero_flag: u32,
+    #[bits(1)]
     pub separate_colour_plane_flag: u32,
+    #[bits(1)]
     pub gaps_in_frame_num_value_allowed_flag: u32,
+    #[bits(1)]
     pub qpprime_y_zero_transform_bypass_flag: u32,
+    #[bits(1)]
     pub frame_cropping_flag: u32,
+    #[bits(1)]
     pub seq_scaling_matrix_present_flag: u32,
+    #[bits(1)]
     pub vui_parameters_present_flag: u32,
 }
 unsafe impl Send for H264SpsFlags {}
 unsafe impl Sync for H264SpsFlags {}
-impl Default for H264SpsFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            constraint_set_0_flag: Default::default(),
-            constraint_set_1_flag: Default::default(),
-            constraint_set_2_flag: Default::default(),
-            constraint_set_3_flag: Default::default(),
-            constraint_set_4_flag: Default::default(),
-            constraint_set_5_flag: Default::default(),
-            direct_8_x_8_inference_flag: Default::default(),
-            mb_adaptive_frame_field_flag: Default::default(),
-            frame_mbs_only_flag: Default::default(),
-            delta_pic_order_always_zero_flag: Default::default(),
-            separate_colour_plane_flag: Default::default(),
-            gaps_in_frame_num_value_allowed_flag: Default::default(),
-            qpprime_y_zero_transform_bypass_flag: Default::default(),
-            frame_cropping_flag: Default::default(),
-            seq_scaling_matrix_present_flag: Default::default(),
-            vui_parameters_present_flag: Default::default(),
-        }
-    }
-}
-impl PartialEq for H264SpsFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.constraint_set_0_flag == other.constraint_set_0_flag
-            && self.constraint_set_1_flag == other.constraint_set_1_flag
-            && self.constraint_set_2_flag == other.constraint_set_2_flag
-            && self.constraint_set_3_flag == other.constraint_set_3_flag
-            && self.constraint_set_4_flag == other.constraint_set_4_flag
-            && self.constraint_set_5_flag == other.constraint_set_5_flag
-            && self.direct_8_x_8_inference_flag == other.direct_8_x_8_inference_flag
-            && self.mb_adaptive_frame_field_flag == other.mb_adaptive_frame_field_flag
-            && self.frame_mbs_only_flag == other.frame_mbs_only_flag
-            && self.delta_pic_order_always_zero_flag == other.delta_pic_order_always_zero_flag
-            && self.separate_colour_plane_flag == other.separate_colour_plane_flag
-            && self.gaps_in_frame_num_value_allowed_flag
-                == other.gaps_in_frame_num_value_allowed_flag
-            && self.qpprime_y_zero_transform_bypass_flag
-                == other.qpprime_y_zero_transform_bypass_flag
-            && self.frame_cropping_flag == other.frame_cropping_flag
-            && self.seq_scaling_matrix_present_flag == other.seq_scaling_matrix_present_flag
-            && self.vui_parameters_present_flag == other.vui_parameters_present_flag
-    }
-}
 
 /// [`StdVideoH264ScalingLists`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -84451,55 +84532,60 @@ where
     }
 }
 
+/// Bitfield of [`H264PpsFlags`] containing the following fields:
+/// - `transform_8_x_8_mode_flag`
+/// - `redundant_pic_cnt_present_flag`
+/// - `constrained_intra_pred_flag`
+/// - `deblocking_filter_control_present_flag`
+/// - `weighted_pred_flag`
+/// - `bottom_field_pic_order_in_frame_present_flag`
+/// - `entropy_coding_mode_flag`
+/// - `pic_scaling_matrix_present_flag`
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
+pub struct H264PpsFlagsBitfield0 {
+    #[bits(1)]
+    pub transform_8_x_8_mode_flag: u32,
+    #[bits(1)]
+    pub redundant_pic_cnt_present_flag: u32,
+    #[bits(1)]
+    pub constrained_intra_pred_flag: u32,
+    #[bits(1)]
+    pub deblocking_filter_control_present_flag: u32,
+    #[bits(1)]
+    pub weighted_pred_flag: u32,
+    #[bits(1)]
+    pub bottom_field_pic_order_in_frame_present_flag: u32,
+    #[bits(1)]
+    pub entropy_coding_mode_flag: u32,
+    #[bits(1)]
+    pub pic_scaling_matrix_present_flag: u32,
+}
 /// [`StdVideoH264PpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoH264PpsFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
 pub struct H264PpsFlags {
+    #[bits(1)]
     pub transform_8_x_8_mode_flag: u32,
+    #[bits(1)]
     pub redundant_pic_cnt_present_flag: u32,
+    #[bits(1)]
     pub constrained_intra_pred_flag: u32,
+    #[bits(1)]
     pub deblocking_filter_control_present_flag: u32,
+    #[bits(1)]
     pub weighted_pred_flag: u32,
+    #[bits(1)]
     pub bottom_field_pic_order_in_frame_present_flag: u32,
+    #[bits(1)]
     pub entropy_coding_mode_flag: u32,
+    #[bits(1)]
     pub pic_scaling_matrix_present_flag: u32,
 }
 unsafe impl Send for H264PpsFlags {}
 unsafe impl Sync for H264PpsFlags {}
-impl Default for H264PpsFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            transform_8_x_8_mode_flag: Default::default(),
-            redundant_pic_cnt_present_flag: Default::default(),
-            constrained_intra_pred_flag: Default::default(),
-            deblocking_filter_control_present_flag: Default::default(),
-            weighted_pred_flag: Default::default(),
-            bottom_field_pic_order_in_frame_present_flag: Default::default(),
-            entropy_coding_mode_flag: Default::default(),
-            pic_scaling_matrix_present_flag: Default::default(),
-        }
-    }
-}
-impl PartialEq for H264PpsFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.transform_8_x_8_mode_flag == other.transform_8_x_8_mode_flag
-            && self.redundant_pic_cnt_present_flag == other.redundant_pic_cnt_present_flag
-            && self.constrained_intra_pred_flag == other.constrained_intra_pred_flag
-            && self.deblocking_filter_control_present_flag
-                == other.deblocking_filter_control_present_flag
-            && self.weighted_pred_flag == other.weighted_pred_flag
-            && self.bottom_field_pic_order_in_frame_present_flag
-                == other.bottom_field_pic_order_in_frame_present_flag
-            && self.entropy_coding_mode_flag == other.entropy_coding_mode_flag
-            && self.pic_scaling_matrix_present_flag == other.pic_scaling_matrix_present_flag
-    }
-}
 
 /// [`StdVideoH264PictureParameterSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -84565,47 +84651,54 @@ where
     }
 }
 
+/// Bitfield of [`DecodeH264PictureInfoFlags`] containing the following fields:
+/// - `field_pic_flag`
+/// - `is_intra`
+/// - `idr_pic_flag`
+/// - `bottom_field_flag`
+/// - `is_reference`
+/// - `complementary_field_pair`
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
+pub struct DecodeH264PictureInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub field_pic_flag: u32,
+    #[bits(1)]
+    pub is_intra: u32,
+    #[bits(1)]
+    pub idr_pic_flag: u32,
+    #[bits(1)]
+    pub bottom_field_flag: u32,
+    #[bits(1)]
+    pub is_reference: u32,
+    #[bits(1)]
+    pub complementary_field_pair: u32,
+    #[bits(2)]
+    pub _padding: u32,
+}
 /// [`StdVideoDecodeH264PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeH264PictureInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
 pub struct DecodeH264PictureInfoFlags {
+    #[bits(1)]
     pub field_pic_flag: u32,
+    #[bits(1)]
     pub is_intra: u32,
+    #[bits(1)]
     pub idr_pic_flag: u32,
+    #[bits(1)]
     pub bottom_field_flag: u32,
+    #[bits(1)]
     pub is_reference: u32,
+    #[bits(1)]
     pub complementary_field_pair: u32,
+    #[bits(2)]
+    pub _padding: u32,
 }
 unsafe impl Send for DecodeH264PictureInfoFlags {}
 unsafe impl Sync for DecodeH264PictureInfoFlags {}
-impl Default for DecodeH264PictureInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            field_pic_flag: Default::default(),
-            is_intra: Default::default(),
-            idr_pic_flag: Default::default(),
-            bottom_field_flag: Default::default(),
-            is_reference: Default::default(),
-            complementary_field_pair: Default::default(),
-        }
-    }
-}
-impl PartialEq for DecodeH264PictureInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.field_pic_flag == other.field_pic_flag
-            && self.is_intra == other.is_intra
-            && self.idr_pic_flag == other.idr_pic_flag
-            && self.bottom_field_flag == other.bottom_field_flag
-            && self.is_reference == other.is_reference
-            && self.complementary_field_pair == other.complementary_field_pair
-    }
-}
 
 /// [`StdVideoDecodeH264PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -84658,41 +84751,44 @@ where
     }
 }
 
+/// Bitfield of [`DecodeH264ReferenceInfoFlags`] containing the following fields:
+/// - `top_field_flag`
+/// - `bottom_field_flag`
+/// - `used_for_long_term_reference`
+/// - `is_non_existing`
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
+pub struct DecodeH264ReferenceInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub top_field_flag: u32,
+    #[bits(1)]
+    pub bottom_field_flag: u32,
+    #[bits(1)]
+    pub used_for_long_term_reference: u32,
+    #[bits(1)]
+    pub is_non_existing: u32,
+    #[bits(4)]
+    pub _padding: u32,
+}
 /// [`StdVideoDecodeH264ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeH264ReferenceInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
 pub struct DecodeH264ReferenceInfoFlags {
+    #[bits(1)]
     pub top_field_flag: u32,
+    #[bits(1)]
     pub bottom_field_flag: u32,
+    #[bits(1)]
     pub used_for_long_term_reference: u32,
+    #[bits(1)]
     pub is_non_existing: u32,
+    #[bits(4)]
+    pub _padding: u32,
 }
 unsafe impl Send for DecodeH264ReferenceInfoFlags {}
 unsafe impl Sync for DecodeH264ReferenceInfoFlags {}
-impl Default for DecodeH264ReferenceInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            top_field_flag: Default::default(),
-            bottom_field_flag: Default::default(),
-            used_for_long_term_reference: Default::default(),
-            is_non_existing: Default::default(),
-        }
-    }
-}
-impl PartialEq for DecodeH264ReferenceInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.top_field_flag == other.top_field_flag
-            && self.bottom_field_flag == other.bottom_field_flag
-            && self.used_for_long_term_reference == other.used_for_long_term_reference
-            && self.is_non_existing == other.is_non_existing
-    }
-}
 
 /// [`StdVideoDecodeH264ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -84831,143 +84927,135 @@ where
     }
 }
 
+/// Bitfield of [`EncodeH264SliceHeaderFlags`] containing the following fields:
+/// - `direct_spatial_mv_pred_flag`
+/// - `num_ref_idx_active_override_flag`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct EncodeH264SliceHeaderFlagsBitfield0 {
+    #[bits(1)]
+    pub direct_spatial_mv_pred_flag: u32,
+    #[bits(1)]
+    pub num_ref_idx_active_override_flag: u32,
+    #[bits(30)]
+    pub reserved: u32,
+}
 /// [`StdVideoEncodeH264SliceHeaderFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264SliceHeaderFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct EncodeH264SliceHeaderFlags {
+    #[bits(1)]
     pub direct_spatial_mv_pred_flag: u32,
+    #[bits(1)]
     pub num_ref_idx_active_override_flag: u32,
+    #[bits(30)]
     pub reserved: u32,
 }
 unsafe impl Send for EncodeH264SliceHeaderFlags {}
 unsafe impl Sync for EncodeH264SliceHeaderFlags {}
-impl Default for EncodeH264SliceHeaderFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            direct_spatial_mv_pred_flag: Default::default(),
-            num_ref_idx_active_override_flag: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for EncodeH264SliceHeaderFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.direct_spatial_mv_pred_flag == other.direct_spatial_mv_pred_flag
-            && self.num_ref_idx_active_override_flag == other.num_ref_idx_active_override_flag
-            && self.reserved == other.reserved
-    }
-}
 
+/// Bitfield of [`EncodeH264PictureInfoFlags`] containing the following fields:
+/// - `idr_pic_flag`
+/// - `is_reference`
+/// - `no_output_of_prior_pics_flag`
+/// - `long_term_reference_flag`
+/// - `adaptive_ref_pic_marking_mode_flag`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct EncodeH264PictureInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub idr_pic_flag: u32,
+    #[bits(1)]
+    pub is_reference: u32,
+    #[bits(1)]
+    pub no_output_of_prior_pics_flag: u32,
+    #[bits(1)]
+    pub long_term_reference_flag: u32,
+    #[bits(1)]
+    pub adaptive_ref_pic_marking_mode_flag: u32,
+    #[bits(27)]
+    pub reserved: u32,
+}
 /// [`StdVideoEncodeH264PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264PictureInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct EncodeH264PictureInfoFlags {
+    #[bits(1)]
     pub idr_pic_flag: u32,
+    #[bits(1)]
     pub is_reference: u32,
+    #[bits(1)]
     pub no_output_of_prior_pics_flag: u32,
+    #[bits(1)]
     pub long_term_reference_flag: u32,
+    #[bits(1)]
     pub adaptive_ref_pic_marking_mode_flag: u32,
+    #[bits(27)]
     pub reserved: u32,
 }
 unsafe impl Send for EncodeH264PictureInfoFlags {}
 unsafe impl Sync for EncodeH264PictureInfoFlags {}
-impl Default for EncodeH264PictureInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            idr_pic_flag: Default::default(),
-            is_reference: Default::default(),
-            no_output_of_prior_pics_flag: Default::default(),
-            long_term_reference_flag: Default::default(),
-            adaptive_ref_pic_marking_mode_flag: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for EncodeH264PictureInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.idr_pic_flag == other.idr_pic_flag
-            && self.is_reference == other.is_reference
-            && self.no_output_of_prior_pics_flag == other.no_output_of_prior_pics_flag
-            && self.long_term_reference_flag == other.long_term_reference_flag
-            && self.adaptive_ref_pic_marking_mode_flag == other.adaptive_ref_pic_marking_mode_flag
-            && self.reserved == other.reserved
-    }
-}
 
+/// Bitfield of [`EncodeH264ReferenceInfoFlags`] containing the following fields:
+/// - `used_for_long_term_reference`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct EncodeH264ReferenceInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub used_for_long_term_reference: u32,
+    #[bits(31)]
+    pub reserved: u32,
+}
 /// [`StdVideoEncodeH264ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264ReferenceInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct EncodeH264ReferenceInfoFlags {
+    #[bits(1)]
     pub used_for_long_term_reference: u32,
+    #[bits(31)]
     pub reserved: u32,
 }
 unsafe impl Send for EncodeH264ReferenceInfoFlags {}
 unsafe impl Sync for EncodeH264ReferenceInfoFlags {}
-impl Default for EncodeH264ReferenceInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            used_for_long_term_reference: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for EncodeH264ReferenceInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.used_for_long_term_reference == other.used_for_long_term_reference
-            && self.reserved == other.reserved
-    }
-}
 
+/// Bitfield of [`EncodeH264ReferenceListsInfoFlags`] containing the following fields:
+/// - `ref_pic_list_modification_flag_l_0`
+/// - `ref_pic_list_modification_flag_l_1`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct EncodeH264ReferenceListsInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub ref_pic_list_modification_flag_l_0: u32,
+    #[bits(1)]
+    pub ref_pic_list_modification_flag_l_1: u32,
+    #[bits(30)]
+    pub reserved: u32,
+}
 /// [`StdVideoEncodeH264ReferenceListsInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH264ReferenceListsInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct EncodeH264ReferenceListsInfoFlags {
+    #[bits(1)]
     pub ref_pic_list_modification_flag_l_0: u32,
+    #[bits(1)]
     pub ref_pic_list_modification_flag_l_1: u32,
+    #[bits(30)]
     pub reserved: u32,
 }
 unsafe impl Send for EncodeH264ReferenceListsInfoFlags {}
 unsafe impl Sync for EncodeH264ReferenceListsInfoFlags {}
-impl Default for EncodeH264ReferenceListsInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            ref_pic_list_modification_flag_l_0: Default::default(),
-            ref_pic_list_modification_flag_l_1: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for EncodeH264ReferenceListsInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.ref_pic_list_modification_flag_l_0 == other.ref_pic_list_modification_flag_l_0
-            && self.ref_pic_list_modification_flag_l_1 == other.ref_pic_list_modification_flag_l_1
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoEncodeH264RefListModEntry`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -85352,51 +85440,59 @@ where
     }
 }
 
+/// Bitfield of [`H265HrdFlags`] containing the following fields:
+/// - `nal_hrd_parameters_present_flag`
+/// - `vcl_hrd_parameters_present_flag`
+/// - `sub_pic_hrd_params_present_flag`
+/// - `sub_pic_cpb_params_in_pic_timing_sei_flag`
+/// - `fixed_pic_rate_general_flag`
+/// - `fixed_pic_rate_within_cvs_flag`
+/// - `low_delay_hrd_flag`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct H265HrdFlagsBitfield0 {
+    #[bits(1)]
+    pub nal_hrd_parameters_present_flag: u32,
+    #[bits(1)]
+    pub vcl_hrd_parameters_present_flag: u32,
+    #[bits(1)]
+    pub sub_pic_hrd_params_present_flag: u32,
+    #[bits(1)]
+    pub sub_pic_cpb_params_in_pic_timing_sei_flag: u32,
+    #[bits(8)]
+    pub fixed_pic_rate_general_flag: u32,
+    #[bits(8)]
+    pub fixed_pic_rate_within_cvs_flag: u32,
+    #[bits(8)]
+    pub low_delay_hrd_flag: u32,
+    #[bits(4)]
+    pub _padding: u32,
+}
 /// [`StdVideoH265HrdFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265HrdFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct H265HrdFlags {
+    #[bits(1)]
     pub nal_hrd_parameters_present_flag: u32,
+    #[bits(1)]
     pub vcl_hrd_parameters_present_flag: u32,
+    #[bits(1)]
     pub sub_pic_hrd_params_present_flag: u32,
+    #[bits(1)]
     pub sub_pic_cpb_params_in_pic_timing_sei_flag: u32,
+    #[bits(8)]
     pub fixed_pic_rate_general_flag: u32,
+    #[bits(8)]
     pub fixed_pic_rate_within_cvs_flag: u32,
+    #[bits(8)]
     pub low_delay_hrd_flag: u32,
+    #[bits(4)]
+    pub _padding: u32,
 }
 unsafe impl Send for H265HrdFlags {}
 unsafe impl Sync for H265HrdFlags {}
-impl Default for H265HrdFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            nal_hrd_parameters_present_flag: Default::default(),
-            vcl_hrd_parameters_present_flag: Default::default(),
-            sub_pic_hrd_params_present_flag: Default::default(),
-            sub_pic_cpb_params_in_pic_timing_sei_flag: Default::default(),
-            fixed_pic_rate_general_flag: Default::default(),
-            fixed_pic_rate_within_cvs_flag: Default::default(),
-            low_delay_hrd_flag: Default::default(),
-        }
-    }
-}
-impl PartialEq for H265HrdFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.nal_hrd_parameters_present_flag == other.nal_hrd_parameters_present_flag
-            && self.vcl_hrd_parameters_present_flag == other.vcl_hrd_parameters_present_flag
-            && self.sub_pic_hrd_params_present_flag == other.sub_pic_hrd_params_present_flag
-            && self.sub_pic_cpb_params_in_pic_timing_sei_flag
-                == other.sub_pic_cpb_params_in_pic_timing_sei_flag
-            && self.fixed_pic_rate_general_flag == other.fixed_pic_rate_general_flag
-            && self.fixed_pic_rate_within_cvs_flag == other.fixed_pic_rate_within_cvs_flag
-            && self.low_delay_hrd_flag == other.low_delay_hrd_flag
-    }
-}
 
 /// [`StdVideoH265HrdParameters`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -85474,81 +85570,88 @@ where
     }
 }
 
+/// Bitfield of [`H265VpsFlags`] containing the following fields:
+/// - `vps_temporal_id_nesting_flag`
+/// - `vps_sub_layer_ordering_info_present_flag`
+/// - `vps_timing_info_present_flag`
+/// - `vps_poc_proportional_to_timing_flag`
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
+pub struct H265VpsFlagsBitfield0 {
+    #[bits(1)]
+    pub vps_temporal_id_nesting_flag: u32,
+    #[bits(1)]
+    pub vps_sub_layer_ordering_info_present_flag: u32,
+    #[bits(1)]
+    pub vps_timing_info_present_flag: u32,
+    #[bits(1)]
+    pub vps_poc_proportional_to_timing_flag: u32,
+    #[bits(4)]
+    pub _padding: u32,
+}
 /// [`StdVideoH265VpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265VpsFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
 pub struct H265VpsFlags {
+    #[bits(1)]
     pub vps_temporal_id_nesting_flag: u32,
+    #[bits(1)]
     pub vps_sub_layer_ordering_info_present_flag: u32,
+    #[bits(1)]
     pub vps_timing_info_present_flag: u32,
+    #[bits(1)]
     pub vps_poc_proportional_to_timing_flag: u32,
+    #[bits(4)]
+    pub _padding: u32,
 }
 unsafe impl Send for H265VpsFlags {}
 unsafe impl Sync for H265VpsFlags {}
-impl Default for H265VpsFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            vps_temporal_id_nesting_flag: Default::default(),
-            vps_sub_layer_ordering_info_present_flag: Default::default(),
-            vps_timing_info_present_flag: Default::default(),
-            vps_poc_proportional_to_timing_flag: Default::default(),
-        }
-    }
-}
-impl PartialEq for H265VpsFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.vps_temporal_id_nesting_flag == other.vps_temporal_id_nesting_flag
-            && self.vps_sub_layer_ordering_info_present_flag
-                == other.vps_sub_layer_ordering_info_present_flag
-            && self.vps_timing_info_present_flag == other.vps_timing_info_present_flag
-            && self.vps_poc_proportional_to_timing_flag == other.vps_poc_proportional_to_timing_flag
-    }
-}
 
+/// Bitfield of [`H265ProfileTierLevelFlags`] containing the following fields:
+/// - `general_tier_flag`
+/// - `general_progressive_source_flag`
+/// - `general_interlaced_source_flag`
+/// - `general_non_packed_constraint_flag`
+/// - `general_frame_only_constraint_flag`
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
+pub struct H265ProfileTierLevelFlagsBitfield0 {
+    #[bits(1)]
+    pub general_tier_flag: u32,
+    #[bits(1)]
+    pub general_progressive_source_flag: u32,
+    #[bits(1)]
+    pub general_interlaced_source_flag: u32,
+    #[bits(1)]
+    pub general_non_packed_constraint_flag: u32,
+    #[bits(1)]
+    pub general_frame_only_constraint_flag: u32,
+    #[bits(3)]
+    pub _padding: u32,
+}
 /// [`StdVideoH265ProfileTierLevelFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265ProfileTierLevelFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
 pub struct H265ProfileTierLevelFlags {
+    #[bits(1)]
     pub general_tier_flag: u32,
+    #[bits(1)]
     pub general_progressive_source_flag: u32,
+    #[bits(1)]
     pub general_interlaced_source_flag: u32,
+    #[bits(1)]
     pub general_non_packed_constraint_flag: u32,
+    #[bits(1)]
     pub general_frame_only_constraint_flag: u32,
+    #[bits(3)]
+    pub _padding: u32,
 }
 unsafe impl Send for H265ProfileTierLevelFlags {}
 unsafe impl Sync for H265ProfileTierLevelFlags {}
-impl Default for H265ProfileTierLevelFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            general_tier_flag: Default::default(),
-            general_progressive_source_flag: Default::default(),
-            general_interlaced_source_flag: Default::default(),
-            general_non_packed_constraint_flag: Default::default(),
-            general_frame_only_constraint_flag: Default::default(),
-        }
-    }
-}
-impl PartialEq for H265ProfileTierLevelFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.general_tier_flag == other.general_tier_flag
-            && self.general_progressive_source_flag == other.general_progressive_source_flag
-            && self.general_interlaced_source_flag == other.general_interlaced_source_flag
-            && self.general_non_packed_constraint_flag == other.general_non_packed_constraint_flag
-            && self.general_frame_only_constraint_flag == other.general_frame_only_constraint_flag
-    }
-}
 
 /// [`StdVideoH265ProfileTierLevel`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -85699,84 +85802,114 @@ where
     }
 }
 
+/// Bitfield of [`H265SpsVuiFlags`] containing the following fields:
+/// - `aspect_ratio_info_present_flag`
+/// - `overscan_info_present_flag`
+/// - `overscan_appropriate_flag`
+/// - `video_signal_type_present_flag`
+/// - `video_full_range_flag`
+/// - `colour_description_present_flag`
+/// - `chroma_loc_info_present_flag`
+/// - `neutral_chroma_indication_flag`
+/// - `field_seq_flag`
+/// - `frame_field_info_present_flag`
+/// - `default_display_window_flag`
+/// - `vui_timing_info_present_flag`
+/// - `vui_poc_proportional_to_timing_flag`
+/// - `vui_hrd_parameters_present_flag`
+/// - `bitstream_restriction_flag`
+/// - `tiles_fixed_structure_flag`
+/// - `motion_vectors_over_pic_boundaries_flag`
+/// - `restricted_ref_pic_lists_flag`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct H265SpsVuiFlagsBitfield0 {
+    #[bits(1)]
+    pub aspect_ratio_info_present_flag: u32,
+    #[bits(1)]
+    pub overscan_info_present_flag: u32,
+    #[bits(1)]
+    pub overscan_appropriate_flag: u32,
+    #[bits(1)]
+    pub video_signal_type_present_flag: u32,
+    #[bits(1)]
+    pub video_full_range_flag: u32,
+    #[bits(1)]
+    pub colour_description_present_flag: u32,
+    #[bits(1)]
+    pub chroma_loc_info_present_flag: u32,
+    #[bits(1)]
+    pub neutral_chroma_indication_flag: u32,
+    #[bits(1)]
+    pub field_seq_flag: u32,
+    #[bits(1)]
+    pub frame_field_info_present_flag: u32,
+    #[bits(1)]
+    pub default_display_window_flag: u32,
+    #[bits(1)]
+    pub vui_timing_info_present_flag: u32,
+    #[bits(1)]
+    pub vui_poc_proportional_to_timing_flag: u32,
+    #[bits(1)]
+    pub vui_hrd_parameters_present_flag: u32,
+    #[bits(1)]
+    pub bitstream_restriction_flag: u32,
+    #[bits(1)]
+    pub tiles_fixed_structure_flag: u32,
+    #[bits(1)]
+    pub motion_vectors_over_pic_boundaries_flag: u32,
+    #[bits(1)]
+    pub restricted_ref_pic_lists_flag: u32,
+    #[bits(14)]
+    pub _padding: u32,
+}
 /// [`StdVideoH265SpsVuiFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265SpsVuiFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct H265SpsVuiFlags {
+    #[bits(1)]
     pub aspect_ratio_info_present_flag: u32,
+    #[bits(1)]
     pub overscan_info_present_flag: u32,
+    #[bits(1)]
     pub overscan_appropriate_flag: u32,
+    #[bits(1)]
     pub video_signal_type_present_flag: u32,
+    #[bits(1)]
     pub video_full_range_flag: u32,
+    #[bits(1)]
     pub colour_description_present_flag: u32,
+    #[bits(1)]
     pub chroma_loc_info_present_flag: u32,
+    #[bits(1)]
     pub neutral_chroma_indication_flag: u32,
+    #[bits(1)]
     pub field_seq_flag: u32,
+    #[bits(1)]
     pub frame_field_info_present_flag: u32,
+    #[bits(1)]
     pub default_display_window_flag: u32,
+    #[bits(1)]
     pub vui_timing_info_present_flag: u32,
+    #[bits(1)]
     pub vui_poc_proportional_to_timing_flag: u32,
+    #[bits(1)]
     pub vui_hrd_parameters_present_flag: u32,
+    #[bits(1)]
     pub bitstream_restriction_flag: u32,
+    #[bits(1)]
     pub tiles_fixed_structure_flag: u32,
+    #[bits(1)]
     pub motion_vectors_over_pic_boundaries_flag: u32,
+    #[bits(1)]
     pub restricted_ref_pic_lists_flag: u32,
+    #[bits(14)]
+    pub _padding: u32,
 }
 unsafe impl Send for H265SpsVuiFlags {}
 unsafe impl Sync for H265SpsVuiFlags {}
-impl Default for H265SpsVuiFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            aspect_ratio_info_present_flag: Default::default(),
-            overscan_info_present_flag: Default::default(),
-            overscan_appropriate_flag: Default::default(),
-            video_signal_type_present_flag: Default::default(),
-            video_full_range_flag: Default::default(),
-            colour_description_present_flag: Default::default(),
-            chroma_loc_info_present_flag: Default::default(),
-            neutral_chroma_indication_flag: Default::default(),
-            field_seq_flag: Default::default(),
-            frame_field_info_present_flag: Default::default(),
-            default_display_window_flag: Default::default(),
-            vui_timing_info_present_flag: Default::default(),
-            vui_poc_proportional_to_timing_flag: Default::default(),
-            vui_hrd_parameters_present_flag: Default::default(),
-            bitstream_restriction_flag: Default::default(),
-            tiles_fixed_structure_flag: Default::default(),
-            motion_vectors_over_pic_boundaries_flag: Default::default(),
-            restricted_ref_pic_lists_flag: Default::default(),
-        }
-    }
-}
-impl PartialEq for H265SpsVuiFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.aspect_ratio_info_present_flag == other.aspect_ratio_info_present_flag
-            && self.overscan_info_present_flag == other.overscan_info_present_flag
-            && self.overscan_appropriate_flag == other.overscan_appropriate_flag
-            && self.video_signal_type_present_flag == other.video_signal_type_present_flag
-            && self.video_full_range_flag == other.video_full_range_flag
-            && self.colour_description_present_flag == other.colour_description_present_flag
-            && self.chroma_loc_info_present_flag == other.chroma_loc_info_present_flag
-            && self.neutral_chroma_indication_flag == other.neutral_chroma_indication_flag
-            && self.field_seq_flag == other.field_seq_flag
-            && self.frame_field_info_present_flag == other.frame_field_info_present_flag
-            && self.default_display_window_flag == other.default_display_window_flag
-            && self.vui_timing_info_present_flag == other.vui_timing_info_present_flag
-            && self.vui_poc_proportional_to_timing_flag == other.vui_poc_proportional_to_timing_flag
-            && self.vui_hrd_parameters_present_flag == other.vui_hrd_parameters_present_flag
-            && self.bitstream_restriction_flag == other.bitstream_restriction_flag
-            && self.tiles_fixed_structure_flag == other.tiles_fixed_structure_flag
-            && self.motion_vectors_over_pic_boundaries_flag
-                == other.motion_vectors_over_pic_boundaries_flag
-            && self.restricted_ref_pic_lists_flag == other.restricted_ref_pic_lists_flag
-    }
-}
 
 /// [`StdVideoH265SequenceParameterSetVui`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -85915,154 +86048,203 @@ where
     }
 }
 
+/// Bitfield of [`H265SpsFlags`] containing the following fields:
+/// - `sps_temporal_id_nesting_flag`
+/// - `separate_colour_plane_flag`
+/// - `conformance_window_flag`
+/// - `sps_sub_layer_ordering_info_present_flag`
+/// - `scaling_list_enabled_flag`
+/// - `sps_scaling_list_data_present_flag`
+/// - `amp_enabled_flag`
+/// - `sample_adaptive_offset_enabled_flag`
+/// - `pcm_enabled_flag`
+/// - `pcm_loop_filter_disabled_flag`
+/// - `long_term_ref_pics_present_flag`
+/// - `sps_temporal_mvp_enabled_flag`
+/// - `strong_intra_smoothing_enabled_flag`
+/// - `vui_parameters_present_flag`
+/// - `sps_extension_present_flag`
+/// - `sps_range_extension_flag`
+/// - `transform_skip_rotation_enabled_flag`
+/// - `transform_skip_context_enabled_flag`
+/// - `implicit_rdpcm_enabled_flag`
+/// - `explicit_rdpcm_enabled_flag`
+/// - `extended_precision_processing_flag`
+/// - `intra_smoothing_disabled_flag`
+/// - `high_precision_offsets_enabled_flag`
+/// - `persistent_rice_adaptation_enabled_flag`
+/// - `cabac_bypass_alignment_enabled_flag`
+/// - `sps_scc_extension_flag`
+/// - `sps_curr_pic_ref_enabled_flag`
+/// - `palette_mode_enabled_flag`
+/// - `sps_palette_predictor_initializers_present_flag`
+/// - `intra_boundary_filtering_disabled_flag`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct H265SpsFlagsBitfield0 {
+    #[bits(1)]
+    pub sps_temporal_id_nesting_flag: u32,
+    #[bits(1)]
+    pub separate_colour_plane_flag: u32,
+    #[bits(1)]
+    pub conformance_window_flag: u32,
+    #[bits(1)]
+    pub sps_sub_layer_ordering_info_present_flag: u32,
+    #[bits(1)]
+    pub scaling_list_enabled_flag: u32,
+    #[bits(1)]
+    pub sps_scaling_list_data_present_flag: u32,
+    #[bits(1)]
+    pub amp_enabled_flag: u32,
+    #[bits(1)]
+    pub sample_adaptive_offset_enabled_flag: u32,
+    #[bits(1)]
+    pub pcm_enabled_flag: u32,
+    #[bits(1)]
+    pub pcm_loop_filter_disabled_flag: u32,
+    #[bits(1)]
+    pub long_term_ref_pics_present_flag: u32,
+    #[bits(1)]
+    pub sps_temporal_mvp_enabled_flag: u32,
+    #[bits(1)]
+    pub strong_intra_smoothing_enabled_flag: u32,
+    #[bits(1)]
+    pub vui_parameters_present_flag: u32,
+    #[bits(1)]
+    pub sps_extension_present_flag: u32,
+    #[bits(1)]
+    pub sps_range_extension_flag: u32,
+    #[bits(1)]
+    pub transform_skip_rotation_enabled_flag: u32,
+    #[bits(1)]
+    pub transform_skip_context_enabled_flag: u32,
+    #[bits(1)]
+    pub implicit_rdpcm_enabled_flag: u32,
+    #[bits(1)]
+    pub explicit_rdpcm_enabled_flag: u32,
+    #[bits(1)]
+    pub extended_precision_processing_flag: u32,
+    #[bits(1)]
+    pub intra_smoothing_disabled_flag: u32,
+    #[bits(1)]
+    pub high_precision_offsets_enabled_flag: u32,
+    #[bits(1)]
+    pub persistent_rice_adaptation_enabled_flag: u32,
+    #[bits(1)]
+    pub cabac_bypass_alignment_enabled_flag: u32,
+    #[bits(1)]
+    pub sps_scc_extension_flag: u32,
+    #[bits(1)]
+    pub sps_curr_pic_ref_enabled_flag: u32,
+    #[bits(1)]
+    pub palette_mode_enabled_flag: u32,
+    #[bits(1)]
+    pub sps_palette_predictor_initializers_present_flag: u32,
+    #[bits(1)]
+    pub intra_boundary_filtering_disabled_flag: u32,
+    #[bits(2)]
+    pub _padding: u32,
+}
 /// [`StdVideoH265SpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265SpsFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct H265SpsFlags {
+    #[bits(1)]
     pub sps_temporal_id_nesting_flag: u32,
+    #[bits(1)]
     pub separate_colour_plane_flag: u32,
+    #[bits(1)]
     pub conformance_window_flag: u32,
+    #[bits(1)]
     pub sps_sub_layer_ordering_info_present_flag: u32,
+    #[bits(1)]
     pub scaling_list_enabled_flag: u32,
+    #[bits(1)]
     pub sps_scaling_list_data_present_flag: u32,
+    #[bits(1)]
     pub amp_enabled_flag: u32,
+    #[bits(1)]
     pub sample_adaptive_offset_enabled_flag: u32,
+    #[bits(1)]
     pub pcm_enabled_flag: u32,
+    #[bits(1)]
     pub pcm_loop_filter_disabled_flag: u32,
+    #[bits(1)]
     pub long_term_ref_pics_present_flag: u32,
+    #[bits(1)]
     pub sps_temporal_mvp_enabled_flag: u32,
+    #[bits(1)]
     pub strong_intra_smoothing_enabled_flag: u32,
+    #[bits(1)]
     pub vui_parameters_present_flag: u32,
+    #[bits(1)]
     pub sps_extension_present_flag: u32,
+    #[bits(1)]
     pub sps_range_extension_flag: u32,
+    #[bits(1)]
     pub transform_skip_rotation_enabled_flag: u32,
+    #[bits(1)]
     pub transform_skip_context_enabled_flag: u32,
+    #[bits(1)]
     pub implicit_rdpcm_enabled_flag: u32,
+    #[bits(1)]
     pub explicit_rdpcm_enabled_flag: u32,
+    #[bits(1)]
     pub extended_precision_processing_flag: u32,
+    #[bits(1)]
     pub intra_smoothing_disabled_flag: u32,
+    #[bits(1)]
     pub high_precision_offsets_enabled_flag: u32,
+    #[bits(1)]
     pub persistent_rice_adaptation_enabled_flag: u32,
+    #[bits(1)]
     pub cabac_bypass_alignment_enabled_flag: u32,
+    #[bits(1)]
     pub sps_scc_extension_flag: u32,
+    #[bits(1)]
     pub sps_curr_pic_ref_enabled_flag: u32,
+    #[bits(1)]
     pub palette_mode_enabled_flag: u32,
+    #[bits(1)]
     pub sps_palette_predictor_initializers_present_flag: u32,
+    #[bits(1)]
     pub intra_boundary_filtering_disabled_flag: u32,
+    #[bits(2)]
+    pub _padding: u32,
 }
 unsafe impl Send for H265SpsFlags {}
 unsafe impl Sync for H265SpsFlags {}
-impl Default for H265SpsFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            sps_temporal_id_nesting_flag: Default::default(),
-            separate_colour_plane_flag: Default::default(),
-            conformance_window_flag: Default::default(),
-            sps_sub_layer_ordering_info_present_flag: Default::default(),
-            scaling_list_enabled_flag: Default::default(),
-            sps_scaling_list_data_present_flag: Default::default(),
-            amp_enabled_flag: Default::default(),
-            sample_adaptive_offset_enabled_flag: Default::default(),
-            pcm_enabled_flag: Default::default(),
-            pcm_loop_filter_disabled_flag: Default::default(),
-            long_term_ref_pics_present_flag: Default::default(),
-            sps_temporal_mvp_enabled_flag: Default::default(),
-            strong_intra_smoothing_enabled_flag: Default::default(),
-            vui_parameters_present_flag: Default::default(),
-            sps_extension_present_flag: Default::default(),
-            sps_range_extension_flag: Default::default(),
-            transform_skip_rotation_enabled_flag: Default::default(),
-            transform_skip_context_enabled_flag: Default::default(),
-            implicit_rdpcm_enabled_flag: Default::default(),
-            explicit_rdpcm_enabled_flag: Default::default(),
-            extended_precision_processing_flag: Default::default(),
-            intra_smoothing_disabled_flag: Default::default(),
-            high_precision_offsets_enabled_flag: Default::default(),
-            persistent_rice_adaptation_enabled_flag: Default::default(),
-            cabac_bypass_alignment_enabled_flag: Default::default(),
-            sps_scc_extension_flag: Default::default(),
-            sps_curr_pic_ref_enabled_flag: Default::default(),
-            palette_mode_enabled_flag: Default::default(),
-            sps_palette_predictor_initializers_present_flag: Default::default(),
-            intra_boundary_filtering_disabled_flag: Default::default(),
-        }
-    }
-}
-impl PartialEq for H265SpsFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.sps_temporal_id_nesting_flag == other.sps_temporal_id_nesting_flag
-            && self.separate_colour_plane_flag == other.separate_colour_plane_flag
-            && self.conformance_window_flag == other.conformance_window_flag
-            && self.sps_sub_layer_ordering_info_present_flag
-                == other.sps_sub_layer_ordering_info_present_flag
-            && self.scaling_list_enabled_flag == other.scaling_list_enabled_flag
-            && self.sps_scaling_list_data_present_flag == other.sps_scaling_list_data_present_flag
-            && self.amp_enabled_flag == other.amp_enabled_flag
-            && self.sample_adaptive_offset_enabled_flag == other.sample_adaptive_offset_enabled_flag
-            && self.pcm_enabled_flag == other.pcm_enabled_flag
-            && self.pcm_loop_filter_disabled_flag == other.pcm_loop_filter_disabled_flag
-            && self.long_term_ref_pics_present_flag == other.long_term_ref_pics_present_flag
-            && self.sps_temporal_mvp_enabled_flag == other.sps_temporal_mvp_enabled_flag
-            && self.strong_intra_smoothing_enabled_flag == other.strong_intra_smoothing_enabled_flag
-            && self.vui_parameters_present_flag == other.vui_parameters_present_flag
-            && self.sps_extension_present_flag == other.sps_extension_present_flag
-            && self.sps_range_extension_flag == other.sps_range_extension_flag
-            && self.transform_skip_rotation_enabled_flag
-                == other.transform_skip_rotation_enabled_flag
-            && self.transform_skip_context_enabled_flag == other.transform_skip_context_enabled_flag
-            && self.implicit_rdpcm_enabled_flag == other.implicit_rdpcm_enabled_flag
-            && self.explicit_rdpcm_enabled_flag == other.explicit_rdpcm_enabled_flag
-            && self.extended_precision_processing_flag == other.extended_precision_processing_flag
-            && self.intra_smoothing_disabled_flag == other.intra_smoothing_disabled_flag
-            && self.high_precision_offsets_enabled_flag == other.high_precision_offsets_enabled_flag
-            && self.persistent_rice_adaptation_enabled_flag
-                == other.persistent_rice_adaptation_enabled_flag
-            && self.cabac_bypass_alignment_enabled_flag == other.cabac_bypass_alignment_enabled_flag
-            && self.sps_scc_extension_flag == other.sps_scc_extension_flag
-            && self.sps_curr_pic_ref_enabled_flag == other.sps_curr_pic_ref_enabled_flag
-            && self.palette_mode_enabled_flag == other.palette_mode_enabled_flag
-            && self.sps_palette_predictor_initializers_present_flag
-                == other.sps_palette_predictor_initializers_present_flag
-            && self.intra_boundary_filtering_disabled_flag
-                == other.intra_boundary_filtering_disabled_flag
-    }
-}
 
+/// Bitfield of [`H265ShortTermRefPicSetFlags`] containing the following fields:
+/// - `inter_ref_pic_set_prediction_flag`
+/// - `delta_rps_sign`
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
+pub struct H265ShortTermRefPicSetFlagsBitfield0 {
+    #[bits(1)]
+    pub inter_ref_pic_set_prediction_flag: u32,
+    #[bits(1)]
+    pub delta_rps_sign: u32,
+    #[bits(6)]
+    pub _padding: u32,
+}
 /// [`StdVideoH265ShortTermRefPicSetFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265ShortTermRefPicSetFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
 pub struct H265ShortTermRefPicSetFlags {
+    #[bits(1)]
     pub inter_ref_pic_set_prediction_flag: u32,
+    #[bits(1)]
     pub delta_rps_sign: u32,
+    #[bits(6)]
+    pub _padding: u32,
 }
 unsafe impl Send for H265ShortTermRefPicSetFlags {}
 unsafe impl Sync for H265ShortTermRefPicSetFlags {}
-impl Default for H265ShortTermRefPicSetFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            inter_ref_pic_set_prediction_flag: Default::default(),
-            delta_rps_sign: Default::default(),
-        }
-    }
-}
-impl PartialEq for H265ShortTermRefPicSetFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.inter_ref_pic_set_prediction_flag == other.inter_ref_pic_set_prediction_flag
-            && self.delta_rps_sign == other.delta_rps_sign
-    }
-}
 
 /// [`StdVideoH265ShortTermRefPicSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -86328,132 +86510,179 @@ where
     }
 }
 
+/// Bitfield of [`H265PpsFlags`] containing the following fields:
+/// - `dependent_slice_segments_enabled_flag`
+/// - `output_flag_present_flag`
+/// - `sign_data_hiding_enabled_flag`
+/// - `cabac_init_present_flag`
+/// - `constrained_intra_pred_flag`
+/// - `transform_skip_enabled_flag`
+/// - `cu_qp_delta_enabled_flag`
+/// - `pps_slice_chroma_qp_offsets_present_flag`
+/// - `weighted_pred_flag`
+/// - `weighted_bipred_flag`
+/// - `transquant_bypass_enabled_flag`
+/// - `tiles_enabled_flag`
+/// - `entropy_coding_sync_enabled_flag`
+/// - `uniform_spacing_flag`
+/// - `loop_filter_across_tiles_enabled_flag`
+/// - `pps_loop_filter_across_slices_enabled_flag`
+/// - `deblocking_filter_control_present_flag`
+/// - `deblocking_filter_override_enabled_flag`
+/// - `pps_deblocking_filter_disabled_flag`
+/// - `pps_scaling_list_data_present_flag`
+/// - `lists_modification_present_flag`
+/// - `slice_segment_header_extension_present_flag`
+/// - `pps_extension_present_flag`
+/// - `cross_component_prediction_enabled_flag`
+/// - `chroma_qp_offset_list_enabled_flag`
+/// - `pps_curr_pic_ref_enabled_flag`
+/// - `residual_adaptive_colour_transform_enabled_flag`
+/// - `pps_slice_act_qp_offsets_present_flag`
+/// - `pps_palette_predictor_initializers_present_flag`
+/// - `monochrome_palette_flag`
+/// - `pps_range_extension_flag`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct H265PpsFlagsBitfield0 {
+    #[bits(1)]
+    pub dependent_slice_segments_enabled_flag: u32,
+    #[bits(1)]
+    pub output_flag_present_flag: u32,
+    #[bits(1)]
+    pub sign_data_hiding_enabled_flag: u32,
+    #[bits(1)]
+    pub cabac_init_present_flag: u32,
+    #[bits(1)]
+    pub constrained_intra_pred_flag: u32,
+    #[bits(1)]
+    pub transform_skip_enabled_flag: u32,
+    #[bits(1)]
+    pub cu_qp_delta_enabled_flag: u32,
+    #[bits(1)]
+    pub pps_slice_chroma_qp_offsets_present_flag: u32,
+    #[bits(1)]
+    pub weighted_pred_flag: u32,
+    #[bits(1)]
+    pub weighted_bipred_flag: u32,
+    #[bits(1)]
+    pub transquant_bypass_enabled_flag: u32,
+    #[bits(1)]
+    pub tiles_enabled_flag: u32,
+    #[bits(1)]
+    pub entropy_coding_sync_enabled_flag: u32,
+    #[bits(1)]
+    pub uniform_spacing_flag: u32,
+    #[bits(1)]
+    pub loop_filter_across_tiles_enabled_flag: u32,
+    #[bits(1)]
+    pub pps_loop_filter_across_slices_enabled_flag: u32,
+    #[bits(1)]
+    pub deblocking_filter_control_present_flag: u32,
+    #[bits(1)]
+    pub deblocking_filter_override_enabled_flag: u32,
+    #[bits(1)]
+    pub pps_deblocking_filter_disabled_flag: u32,
+    #[bits(1)]
+    pub pps_scaling_list_data_present_flag: u32,
+    #[bits(1)]
+    pub lists_modification_present_flag: u32,
+    #[bits(1)]
+    pub slice_segment_header_extension_present_flag: u32,
+    #[bits(1)]
+    pub pps_extension_present_flag: u32,
+    #[bits(1)]
+    pub cross_component_prediction_enabled_flag: u32,
+    #[bits(1)]
+    pub chroma_qp_offset_list_enabled_flag: u32,
+    #[bits(1)]
+    pub pps_curr_pic_ref_enabled_flag: u32,
+    #[bits(1)]
+    pub residual_adaptive_colour_transform_enabled_flag: u32,
+    #[bits(1)]
+    pub pps_slice_act_qp_offsets_present_flag: u32,
+    #[bits(1)]
+    pub pps_palette_predictor_initializers_present_flag: u32,
+    #[bits(1)]
+    pub monochrome_palette_flag: u32,
+    #[bits(1)]
+    pub pps_range_extension_flag: u32,
+    #[bits(1)]
+    pub _padding: u32,
+}
 /// [`StdVideoH265PpsFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoH265PpsFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct H265PpsFlags {
+    #[bits(1)]
     pub dependent_slice_segments_enabled_flag: u32,
+    #[bits(1)]
     pub output_flag_present_flag: u32,
+    #[bits(1)]
     pub sign_data_hiding_enabled_flag: u32,
+    #[bits(1)]
     pub cabac_init_present_flag: u32,
+    #[bits(1)]
     pub constrained_intra_pred_flag: u32,
+    #[bits(1)]
     pub transform_skip_enabled_flag: u32,
+    #[bits(1)]
     pub cu_qp_delta_enabled_flag: u32,
+    #[bits(1)]
     pub pps_slice_chroma_qp_offsets_present_flag: u32,
+    #[bits(1)]
     pub weighted_pred_flag: u32,
+    #[bits(1)]
     pub weighted_bipred_flag: u32,
+    #[bits(1)]
     pub transquant_bypass_enabled_flag: u32,
+    #[bits(1)]
     pub tiles_enabled_flag: u32,
+    #[bits(1)]
     pub entropy_coding_sync_enabled_flag: u32,
+    #[bits(1)]
     pub uniform_spacing_flag: u32,
+    #[bits(1)]
     pub loop_filter_across_tiles_enabled_flag: u32,
+    #[bits(1)]
     pub pps_loop_filter_across_slices_enabled_flag: u32,
+    #[bits(1)]
     pub deblocking_filter_control_present_flag: u32,
+    #[bits(1)]
     pub deblocking_filter_override_enabled_flag: u32,
+    #[bits(1)]
     pub pps_deblocking_filter_disabled_flag: u32,
+    #[bits(1)]
     pub pps_scaling_list_data_present_flag: u32,
+    #[bits(1)]
     pub lists_modification_present_flag: u32,
+    #[bits(1)]
     pub slice_segment_header_extension_present_flag: u32,
+    #[bits(1)]
     pub pps_extension_present_flag: u32,
+    #[bits(1)]
     pub cross_component_prediction_enabled_flag: u32,
+    #[bits(1)]
     pub chroma_qp_offset_list_enabled_flag: u32,
+    #[bits(1)]
     pub pps_curr_pic_ref_enabled_flag: u32,
+    #[bits(1)]
     pub residual_adaptive_colour_transform_enabled_flag: u32,
+    #[bits(1)]
     pub pps_slice_act_qp_offsets_present_flag: u32,
+    #[bits(1)]
     pub pps_palette_predictor_initializers_present_flag: u32,
+    #[bits(1)]
     pub monochrome_palette_flag: u32,
+    #[bits(1)]
     pub pps_range_extension_flag: u32,
+    #[bits(1)]
+    pub _padding: u32,
 }
 unsafe impl Send for H265PpsFlags {}
 unsafe impl Sync for H265PpsFlags {}
-impl Default for H265PpsFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            dependent_slice_segments_enabled_flag: Default::default(),
-            output_flag_present_flag: Default::default(),
-            sign_data_hiding_enabled_flag: Default::default(),
-            cabac_init_present_flag: Default::default(),
-            constrained_intra_pred_flag: Default::default(),
-            transform_skip_enabled_flag: Default::default(),
-            cu_qp_delta_enabled_flag: Default::default(),
-            pps_slice_chroma_qp_offsets_present_flag: Default::default(),
-            weighted_pred_flag: Default::default(),
-            weighted_bipred_flag: Default::default(),
-            transquant_bypass_enabled_flag: Default::default(),
-            tiles_enabled_flag: Default::default(),
-            entropy_coding_sync_enabled_flag: Default::default(),
-            uniform_spacing_flag: Default::default(),
-            loop_filter_across_tiles_enabled_flag: Default::default(),
-            pps_loop_filter_across_slices_enabled_flag: Default::default(),
-            deblocking_filter_control_present_flag: Default::default(),
-            deblocking_filter_override_enabled_flag: Default::default(),
-            pps_deblocking_filter_disabled_flag: Default::default(),
-            pps_scaling_list_data_present_flag: Default::default(),
-            lists_modification_present_flag: Default::default(),
-            slice_segment_header_extension_present_flag: Default::default(),
-            pps_extension_present_flag: Default::default(),
-            cross_component_prediction_enabled_flag: Default::default(),
-            chroma_qp_offset_list_enabled_flag: Default::default(),
-            pps_curr_pic_ref_enabled_flag: Default::default(),
-            residual_adaptive_colour_transform_enabled_flag: Default::default(),
-            pps_slice_act_qp_offsets_present_flag: Default::default(),
-            pps_palette_predictor_initializers_present_flag: Default::default(),
-            monochrome_palette_flag: Default::default(),
-            pps_range_extension_flag: Default::default(),
-        }
-    }
-}
-impl PartialEq for H265PpsFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.dependent_slice_segments_enabled_flag == other.dependent_slice_segments_enabled_flag
-            && self.output_flag_present_flag == other.output_flag_present_flag
-            && self.sign_data_hiding_enabled_flag == other.sign_data_hiding_enabled_flag
-            && self.cabac_init_present_flag == other.cabac_init_present_flag
-            && self.constrained_intra_pred_flag == other.constrained_intra_pred_flag
-            && self.transform_skip_enabled_flag == other.transform_skip_enabled_flag
-            && self.cu_qp_delta_enabled_flag == other.cu_qp_delta_enabled_flag
-            && self.pps_slice_chroma_qp_offsets_present_flag
-                == other.pps_slice_chroma_qp_offsets_present_flag
-            && self.weighted_pred_flag == other.weighted_pred_flag
-            && self.weighted_bipred_flag == other.weighted_bipred_flag
-            && self.transquant_bypass_enabled_flag == other.transquant_bypass_enabled_flag
-            && self.tiles_enabled_flag == other.tiles_enabled_flag
-            && self.entropy_coding_sync_enabled_flag == other.entropy_coding_sync_enabled_flag
-            && self.uniform_spacing_flag == other.uniform_spacing_flag
-            && self.loop_filter_across_tiles_enabled_flag
-                == other.loop_filter_across_tiles_enabled_flag
-            && self.pps_loop_filter_across_slices_enabled_flag
-                == other.pps_loop_filter_across_slices_enabled_flag
-            && self.deblocking_filter_control_present_flag
-                == other.deblocking_filter_control_present_flag
-            && self.deblocking_filter_override_enabled_flag
-                == other.deblocking_filter_override_enabled_flag
-            && self.pps_deblocking_filter_disabled_flag == other.pps_deblocking_filter_disabled_flag
-            && self.pps_scaling_list_data_present_flag == other.pps_scaling_list_data_present_flag
-            && self.lists_modification_present_flag == other.lists_modification_present_flag
-            && self.slice_segment_header_extension_present_flag
-                == other.slice_segment_header_extension_present_flag
-            && self.pps_extension_present_flag == other.pps_extension_present_flag
-            && self.cross_component_prediction_enabled_flag
-                == other.cross_component_prediction_enabled_flag
-            && self.chroma_qp_offset_list_enabled_flag == other.chroma_qp_offset_list_enabled_flag
-            && self.pps_curr_pic_ref_enabled_flag == other.pps_curr_pic_ref_enabled_flag
-            && self.residual_adaptive_colour_transform_enabled_flag
-                == other.residual_adaptive_colour_transform_enabled_flag
-            && self.pps_slice_act_qp_offsets_present_flag
-                == other.pps_slice_act_qp_offsets_present_flag
-            && self.pps_palette_predictor_initializers_present_flag
-                == other.pps_palette_predictor_initializers_present_flag
-            && self.monochrome_palette_flag == other.monochrome_palette_flag
-            && self.pps_range_extension_flag == other.pps_range_extension_flag
-    }
-}
 
 /// [`StdVideoH265PictureParameterSet`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -86599,41 +86828,44 @@ where
     }
 }
 
+/// Bitfield of [`DecodeH265PictureInfoFlags`] containing the following fields:
+/// - `irap_pic_flag`
+/// - `idr_pic_flag`
+/// - `is_reference`
+/// - `short_term_ref_pic_set_sps_flag`
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
+pub struct DecodeH265PictureInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub irap_pic_flag: u32,
+    #[bits(1)]
+    pub idr_pic_flag: u32,
+    #[bits(1)]
+    pub is_reference: u32,
+    #[bits(1)]
+    pub short_term_ref_pic_set_sps_flag: u32,
+    #[bits(4)]
+    pub _padding: u32,
+}
 /// [`StdVideoDecodeH265PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeH265PictureInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
 pub struct DecodeH265PictureInfoFlags {
+    #[bits(1)]
     pub irap_pic_flag: u32,
+    #[bits(1)]
     pub idr_pic_flag: u32,
+    #[bits(1)]
     pub is_reference: u32,
+    #[bits(1)]
     pub short_term_ref_pic_set_sps_flag: u32,
+    #[bits(4)]
+    pub _padding: u32,
 }
 unsafe impl Send for DecodeH265PictureInfoFlags {}
 unsafe impl Sync for DecodeH265PictureInfoFlags {}
-impl Default for DecodeH265PictureInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            irap_pic_flag: Default::default(),
-            idr_pic_flag: Default::default(),
-            is_reference: Default::default(),
-            short_term_ref_pic_set_sps_flag: Default::default(),
-        }
-    }
-}
-impl PartialEq for DecodeH265PictureInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.irap_pic_flag == other.irap_pic_flag
-            && self.idr_pic_flag == other.idr_pic_flag
-            && self.is_reference == other.is_reference
-            && self.short_term_ref_pic_set_sps_flag == other.short_term_ref_pic_set_sps_flag
-    }
-}
 
 /// [`StdVideoDecodeH265PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -86696,35 +86928,34 @@ where
     }
 }
 
+/// Bitfield of [`DecodeH265ReferenceInfoFlags`] containing the following fields:
+/// - `used_for_long_term_reference`
+/// - `unused_for_reference`
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
+pub struct DecodeH265ReferenceInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub used_for_long_term_reference: u32,
+    #[bits(1)]
+    pub unused_for_reference: u32,
+    #[bits(6)]
+    pub _padding: u32,
+}
 /// [`StdVideoDecodeH265ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeH265ReferenceInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u8)]
+#[derive(PartialEq, Eq)]
 pub struct DecodeH265ReferenceInfoFlags {
+    #[bits(1)]
     pub used_for_long_term_reference: u32,
+    #[bits(1)]
     pub unused_for_reference: u32,
+    #[bits(6)]
+    pub _padding: u32,
 }
 unsafe impl Send for DecodeH265ReferenceInfoFlags {}
 unsafe impl Sync for DecodeH265ReferenceInfoFlags {}
-impl Default for DecodeH265ReferenceInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            used_for_long_term_reference: Default::default(),
-            unused_for_reference: Default::default(),
-        }
-    }
-}
-impl PartialEq for DecodeH265ReferenceInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.used_for_long_term_reference == other.used_for_long_term_reference
-            && self.unused_for_reference == other.unused_for_reference
-    }
-}
 
 /// [`StdVideoDecodeH265ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -86855,70 +87086,85 @@ where
     }
 }
 
+/// Bitfield of [`EncodeH265SliceSegmentHeaderFlags`] containing the following fields:
+/// - `first_slice_segment_in_pic_flag`
+/// - `dependent_slice_segment_flag`
+/// - `slice_sao_luma_flag`
+/// - `slice_sao_chroma_flag`
+/// - `num_ref_idx_active_override_flag`
+/// - `mvd_l_1_zero_flag`
+/// - `cabac_init_flag`
+/// - `cu_chroma_qp_offset_enabled_flag`
+/// - `deblocking_filter_override_flag`
+/// - `slice_deblocking_filter_disabled_flag`
+/// - `collocated_from_l_0_flag`
+/// - `slice_loop_filter_across_slices_enabled_flag`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct EncodeH265SliceSegmentHeaderFlagsBitfield0 {
+    #[bits(1)]
+    pub first_slice_segment_in_pic_flag: u32,
+    #[bits(1)]
+    pub dependent_slice_segment_flag: u32,
+    #[bits(1)]
+    pub slice_sao_luma_flag: u32,
+    #[bits(1)]
+    pub slice_sao_chroma_flag: u32,
+    #[bits(1)]
+    pub num_ref_idx_active_override_flag: u32,
+    #[bits(1)]
+    pub mvd_l_1_zero_flag: u32,
+    #[bits(1)]
+    pub cabac_init_flag: u32,
+    #[bits(1)]
+    pub cu_chroma_qp_offset_enabled_flag: u32,
+    #[bits(1)]
+    pub deblocking_filter_override_flag: u32,
+    #[bits(1)]
+    pub slice_deblocking_filter_disabled_flag: u32,
+    #[bits(1)]
+    pub collocated_from_l_0_flag: u32,
+    #[bits(1)]
+    pub slice_loop_filter_across_slices_enabled_flag: u32,
+    #[bits(20)]
+    pub reserved: u32,
+}
 /// [`StdVideoEncodeH265SliceSegmentHeaderFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265SliceSegmentHeaderFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct EncodeH265SliceSegmentHeaderFlags {
+    #[bits(1)]
     pub first_slice_segment_in_pic_flag: u32,
+    #[bits(1)]
     pub dependent_slice_segment_flag: u32,
+    #[bits(1)]
     pub slice_sao_luma_flag: u32,
+    #[bits(1)]
     pub slice_sao_chroma_flag: u32,
+    #[bits(1)]
     pub num_ref_idx_active_override_flag: u32,
+    #[bits(1)]
     pub mvd_l_1_zero_flag: u32,
+    #[bits(1)]
     pub cabac_init_flag: u32,
+    #[bits(1)]
     pub cu_chroma_qp_offset_enabled_flag: u32,
+    #[bits(1)]
     pub deblocking_filter_override_flag: u32,
+    #[bits(1)]
     pub slice_deblocking_filter_disabled_flag: u32,
+    #[bits(1)]
     pub collocated_from_l_0_flag: u32,
+    #[bits(1)]
     pub slice_loop_filter_across_slices_enabled_flag: u32,
+    #[bits(20)]
     pub reserved: u32,
 }
 unsafe impl Send for EncodeH265SliceSegmentHeaderFlags {}
 unsafe impl Sync for EncodeH265SliceSegmentHeaderFlags {}
-impl Default for EncodeH265SliceSegmentHeaderFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            first_slice_segment_in_pic_flag: Default::default(),
-            dependent_slice_segment_flag: Default::default(),
-            slice_sao_luma_flag: Default::default(),
-            slice_sao_chroma_flag: Default::default(),
-            num_ref_idx_active_override_flag: Default::default(),
-            mvd_l_1_zero_flag: Default::default(),
-            cabac_init_flag: Default::default(),
-            cu_chroma_qp_offset_enabled_flag: Default::default(),
-            deblocking_filter_override_flag: Default::default(),
-            slice_deblocking_filter_disabled_flag: Default::default(),
-            collocated_from_l_0_flag: Default::default(),
-            slice_loop_filter_across_slices_enabled_flag: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for EncodeH265SliceSegmentHeaderFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.first_slice_segment_in_pic_flag == other.first_slice_segment_in_pic_flag
-            && self.dependent_slice_segment_flag == other.dependent_slice_segment_flag
-            && self.slice_sao_luma_flag == other.slice_sao_luma_flag
-            && self.slice_sao_chroma_flag == other.slice_sao_chroma_flag
-            && self.num_ref_idx_active_override_flag == other.num_ref_idx_active_override_flag
-            && self.mvd_l_1_zero_flag == other.mvd_l_1_zero_flag
-            && self.cabac_init_flag == other.cabac_init_flag
-            && self.cu_chroma_qp_offset_enabled_flag == other.cu_chroma_qp_offset_enabled_flag
-            && self.deblocking_filter_override_flag == other.deblocking_filter_override_flag
-            && self.slice_deblocking_filter_disabled_flag
-                == other.slice_deblocking_filter_disabled_flag
-            && self.collocated_from_l_0_flag == other.collocated_from_l_0_flag
-            && self.slice_loop_filter_across_slices_enabled_flag
-                == other.slice_loop_filter_across_slices_enabled_flag
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoEncodeH265SliceSegmentHeader`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -86996,38 +87242,35 @@ where
     }
 }
 
+/// Bitfield of [`EncodeH265ReferenceListsInfoFlags`] containing the following fields:
+/// - `ref_pic_list_modification_flag_l_0`
+/// - `ref_pic_list_modification_flag_l_1`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct EncodeH265ReferenceListsInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub ref_pic_list_modification_flag_l_0: u32,
+    #[bits(1)]
+    pub ref_pic_list_modification_flag_l_1: u32,
+    #[bits(30)]
+    pub reserved: u32,
+}
 /// [`StdVideoEncodeH265ReferenceListsInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265ReferenceListsInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct EncodeH265ReferenceListsInfoFlags {
+    #[bits(1)]
     pub ref_pic_list_modification_flag_l_0: u32,
+    #[bits(1)]
     pub ref_pic_list_modification_flag_l_1: u32,
+    #[bits(30)]
     pub reserved: u32,
 }
 unsafe impl Send for EncodeH265ReferenceListsInfoFlags {}
 unsafe impl Sync for EncodeH265ReferenceListsInfoFlags {}
-impl Default for EncodeH265ReferenceListsInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            ref_pic_list_modification_flag_l_0: Default::default(),
-            ref_pic_list_modification_flag_l_1: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for EncodeH265ReferenceListsInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.ref_pic_list_modification_flag_l_0 == other.ref_pic_list_modification_flag_l_0
-            && self.ref_pic_list_modification_flag_l_1 == other.ref_pic_list_modification_flag_l_1
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoEncodeH265ReferenceListsInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -87075,59 +87318,70 @@ where
     }
 }
 
+/// Bitfield of [`EncodeH265PictureInfoFlags`] containing the following fields:
+/// - `is_reference`
+/// - `irap_pic_flag`
+/// - `used_for_long_term_reference`
+/// - `discardable_flag`
+/// - `cross_layer_bla_flag`
+/// - `pic_output_flag`
+/// - `no_output_of_prior_pics_flag`
+/// - `short_term_ref_pic_set_sps_flag`
+/// - `slice_temporal_mvp_enabled_flag`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct EncodeH265PictureInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub is_reference: u32,
+    #[bits(1)]
+    pub irap_pic_flag: u32,
+    #[bits(1)]
+    pub used_for_long_term_reference: u32,
+    #[bits(1)]
+    pub discardable_flag: u32,
+    #[bits(1)]
+    pub cross_layer_bla_flag: u32,
+    #[bits(1)]
+    pub pic_output_flag: u32,
+    #[bits(1)]
+    pub no_output_of_prior_pics_flag: u32,
+    #[bits(1)]
+    pub short_term_ref_pic_set_sps_flag: u32,
+    #[bits(1)]
+    pub slice_temporal_mvp_enabled_flag: u32,
+    #[bits(23)]
+    pub reserved: u32,
+}
 /// [`StdVideoEncodeH265PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265PictureInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct EncodeH265PictureInfoFlags {
+    #[bits(1)]
     pub is_reference: u32,
+    #[bits(1)]
     pub irap_pic_flag: u32,
+    #[bits(1)]
     pub used_for_long_term_reference: u32,
+    #[bits(1)]
     pub discardable_flag: u32,
+    #[bits(1)]
     pub cross_layer_bla_flag: u32,
+    #[bits(1)]
     pub pic_output_flag: u32,
+    #[bits(1)]
     pub no_output_of_prior_pics_flag: u32,
+    #[bits(1)]
     pub short_term_ref_pic_set_sps_flag: u32,
+    #[bits(1)]
     pub slice_temporal_mvp_enabled_flag: u32,
+    #[bits(23)]
     pub reserved: u32,
 }
 unsafe impl Send for EncodeH265PictureInfoFlags {}
 unsafe impl Sync for EncodeH265PictureInfoFlags {}
-impl Default for EncodeH265PictureInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            is_reference: Default::default(),
-            irap_pic_flag: Default::default(),
-            used_for_long_term_reference: Default::default(),
-            discardable_flag: Default::default(),
-            cross_layer_bla_flag: Default::default(),
-            pic_output_flag: Default::default(),
-            no_output_of_prior_pics_flag: Default::default(),
-            short_term_ref_pic_set_sps_flag: Default::default(),
-            slice_temporal_mvp_enabled_flag: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for EncodeH265PictureInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.is_reference == other.is_reference
-            && self.irap_pic_flag == other.irap_pic_flag
-            && self.used_for_long_term_reference == other.used_for_long_term_reference
-            && self.discardable_flag == other.discardable_flag
-            && self.cross_layer_bla_flag == other.cross_layer_bla_flag
-            && self.pic_output_flag == other.pic_output_flag
-            && self.no_output_of_prior_pics_flag == other.no_output_of_prior_pics_flag
-            && self.short_term_ref_pic_set_sps_flag == other.short_term_ref_pic_set_sps_flag
-            && self.slice_temporal_mvp_enabled_flag == other.slice_temporal_mvp_enabled_flag
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoEncodeH265LongTermRefPics`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -87244,38 +87498,35 @@ where
     }
 }
 
+/// Bitfield of [`EncodeH265ReferenceInfoFlags`] containing the following fields:
+/// - `used_for_long_term_reference`
+/// - `unused_for_reference`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct EncodeH265ReferenceInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub used_for_long_term_reference: u32,
+    #[bits(1)]
+    pub unused_for_reference: u32,
+    #[bits(30)]
+    pub reserved: u32,
+}
 /// [`StdVideoEncodeH265ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeH265ReferenceInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct EncodeH265ReferenceInfoFlags {
+    #[bits(1)]
     pub used_for_long_term_reference: u32,
+    #[bits(1)]
     pub unused_for_reference: u32,
+    #[bits(30)]
     pub reserved: u32,
 }
 unsafe impl Send for EncodeH265ReferenceInfoFlags {}
 unsafe impl Sync for EncodeH265ReferenceInfoFlags {}
-impl Default for EncodeH265ReferenceInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            used_for_long_term_reference: Default::default(),
-            unused_for_reference: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for EncodeH265ReferenceInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.used_for_long_term_reference == other.used_for_long_term_reference
-            && self.unused_for_reference == other.unused_for_reference
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoEncodeH265ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -87316,44 +87567,45 @@ where
     }
 }
 
+/// Bitfield of [`AV1ColorConfigFlags`] containing the following fields:
+/// - `mono_chrome`
+/// - `color_range`
+/// - `separate_uv_delta_q`
+/// - `color_description_present_flag`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct AV1ColorConfigFlagsBitfield0 {
+    #[bits(1)]
+    pub mono_chrome: u32,
+    #[bits(1)]
+    pub color_range: u32,
+    #[bits(1)]
+    pub separate_uv_delta_q: u32,
+    #[bits(1)]
+    pub color_description_present_flag: u32,
+    #[bits(28)]
+    pub reserved: u32,
+}
 /// [`StdVideoAV1ColorConfigFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1ColorConfigFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct AV1ColorConfigFlags {
+    #[bits(1)]
     pub mono_chrome: u32,
+    #[bits(1)]
     pub color_range: u32,
+    #[bits(1)]
     pub separate_uv_delta_q: u32,
+    #[bits(1)]
     pub color_description_present_flag: u32,
+    #[bits(28)]
     pub reserved: u32,
 }
 unsafe impl Send for AV1ColorConfigFlags {}
 unsafe impl Sync for AV1ColorConfigFlags {}
-impl Default for AV1ColorConfigFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            mono_chrome: Default::default(),
-            color_range: Default::default(),
-            separate_uv_delta_q: Default::default(),
-            color_description_present_flag: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for AV1ColorConfigFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.mono_chrome == other.mono_chrome
-            && self.color_range == other.color_range
-            && self.separate_uv_delta_q == other.separate_uv_delta_q
-            && self.color_description_present_flag == other.color_description_present_flag
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoAV1ColorConfig`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -87411,35 +87663,30 @@ where
     }
 }
 
+/// Bitfield of [`AV1TimingInfoFlags`] containing the following fields:
+/// - `equal_picture_interval`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct AV1TimingInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub equal_picture_interval: u32,
+    #[bits(31)]
+    pub reserved: u32,
+}
 /// [`StdVideoAV1TimingInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1TimingInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct AV1TimingInfoFlags {
+    #[bits(1)]
     pub equal_picture_interval: u32,
+    #[bits(31)]
     pub reserved: u32,
 }
 unsafe impl Send for AV1TimingInfoFlags {}
 unsafe impl Sync for AV1TimingInfoFlags {}
-impl Default for AV1TimingInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            equal_picture_interval: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for AV1TimingInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.equal_picture_interval == other.equal_picture_interval
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoAV1TimingInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -87478,38 +87725,35 @@ where
     }
 }
 
+/// Bitfield of [`AV1LoopFilterFlags`] containing the following fields:
+/// - `loop_filter_delta_enabled`
+/// - `loop_filter_delta_update`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct AV1LoopFilterFlagsBitfield0 {
+    #[bits(1)]
+    pub loop_filter_delta_enabled: u32,
+    #[bits(1)]
+    pub loop_filter_delta_update: u32,
+    #[bits(30)]
+    pub reserved: u32,
+}
 /// [`StdVideoAV1LoopFilterFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1LoopFilterFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct AV1LoopFilterFlags {
+    #[bits(1)]
     pub loop_filter_delta_enabled: u32,
+    #[bits(1)]
     pub loop_filter_delta_update: u32,
+    #[bits(30)]
     pub reserved: u32,
 }
 unsafe impl Send for AV1LoopFilterFlags {}
 unsafe impl Sync for AV1LoopFilterFlags {}
-impl Default for AV1LoopFilterFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            loop_filter_delta_enabled: Default::default(),
-            loop_filter_delta_update: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for AV1LoopFilterFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.loop_filter_delta_enabled == other.loop_filter_delta_enabled
-            && self.loop_filter_delta_update == other.loop_filter_delta_update
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoAV1LoopFilter`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -87558,38 +87802,35 @@ where
     }
 }
 
+/// Bitfield of [`AV1QuantizationFlags`] containing the following fields:
+/// - `using_qmatrix`
+/// - `diff_uv_delta`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct AV1QuantizationFlagsBitfield0 {
+    #[bits(1)]
+    pub using_qmatrix: u32,
+    #[bits(1)]
+    pub diff_uv_delta: u32,
+    #[bits(30)]
+    pub reserved: u32,
+}
 /// [`StdVideoAV1QuantizationFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1QuantizationFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct AV1QuantizationFlags {
+    #[bits(1)]
     pub using_qmatrix: u32,
+    #[bits(1)]
     pub diff_uv_delta: u32,
+    #[bits(30)]
     pub reserved: u32,
 }
 unsafe impl Send for AV1QuantizationFlags {}
 unsafe impl Sync for AV1QuantizationFlags {}
-impl Default for AV1QuantizationFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            using_qmatrix: Default::default(),
-            diff_uv_delta: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for AV1QuantizationFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.using_qmatrix == other.using_qmatrix
-            && self.diff_uv_delta == other.diff_uv_delta
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoAV1Quantization`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -87678,35 +87919,30 @@ where
     }
 }
 
+/// Bitfield of [`AV1TileInfoFlags`] containing the following fields:
+/// - `uniform_tile_spacing_flag`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct AV1TileInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub uniform_tile_spacing_flag: u32,
+    #[bits(31)]
+    pub reserved: u32,
+}
 /// [`StdVideoAV1TileInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1TileInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct AV1TileInfoFlags {
+    #[bits(1)]
     pub uniform_tile_spacing_flag: u32,
+    #[bits(31)]
     pub reserved: u32,
 }
 unsafe impl Send for AV1TileInfoFlags {}
 unsafe impl Sync for AV1TileInfoFlags {}
-impl Default for AV1TileInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            uniform_tile_spacing_flag: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for AV1TileInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.uniform_tile_spacing_flag == other.uniform_tile_spacing_flag
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoAV1TileInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -87869,44 +88105,45 @@ where
     }
 }
 
+/// Bitfield of [`AV1FilmGrainFlags`] containing the following fields:
+/// - `chroma_scaling_from_luma`
+/// - `overlap_flag`
+/// - `clip_to_restricted_range`
+/// - `update_grain`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct AV1FilmGrainFlagsBitfield0 {
+    #[bits(1)]
+    pub chroma_scaling_from_luma: u32,
+    #[bits(1)]
+    pub overlap_flag: u32,
+    #[bits(1)]
+    pub clip_to_restricted_range: u32,
+    #[bits(1)]
+    pub update_grain: u32,
+    #[bits(28)]
+    pub reserved: u32,
+}
 /// [`StdVideoAV1FilmGrainFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1FilmGrainFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct AV1FilmGrainFlags {
+    #[bits(1)]
     pub chroma_scaling_from_luma: u32,
+    #[bits(1)]
     pub overlap_flag: u32,
+    #[bits(1)]
     pub clip_to_restricted_range: u32,
+    #[bits(1)]
     pub update_grain: u32,
+    #[bits(28)]
     pub reserved: u32,
 }
 unsafe impl Send for AV1FilmGrainFlags {}
 unsafe impl Sync for AV1FilmGrainFlags {}
-impl Default for AV1FilmGrainFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            chroma_scaling_from_luma: Default::default(),
-            overlap_flag: Default::default(),
-            clip_to_restricted_range: Default::default(),
-            update_grain: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for AV1FilmGrainFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.chroma_scaling_from_luma == other.chroma_scaling_from_luma
-            && self.overlap_flag == other.overlap_flag
-            && self.clip_to_restricted_range == other.clip_to_restricted_range
-            && self.update_grain == other.update_grain
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoAV1FilmGrain`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -88010,89 +88247,120 @@ where
     }
 }
 
+/// Bitfield of [`AV1SequenceHeaderFlags`] containing the following fields:
+/// - `still_picture`
+/// - `reduced_still_picture_header`
+/// - `use_128_x_128_superblock`
+/// - `enable_filter_intra`
+/// - `enable_intra_edge_filter`
+/// - `enable_interintra_compound`
+/// - `enable_masked_compound`
+/// - `enable_warped_motion`
+/// - `enable_dual_filter`
+/// - `enable_order_hint`
+/// - `enable_jnt_comp`
+/// - `enable_ref_frame_mvs`
+/// - `frame_id_numbers_present_flag`
+/// - `enable_superres`
+/// - `enable_cdef`
+/// - `enable_restoration`
+/// - `film_grain_params_present`
+/// - `timing_info_present_flag`
+/// - `initial_display_delay_present_flag`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct AV1SequenceHeaderFlagsBitfield0 {
+    #[bits(1)]
+    pub still_picture: u32,
+    #[bits(1)]
+    pub reduced_still_picture_header: u32,
+    #[bits(1)]
+    pub use_128_x_128_superblock: u32,
+    #[bits(1)]
+    pub enable_filter_intra: u32,
+    #[bits(1)]
+    pub enable_intra_edge_filter: u32,
+    #[bits(1)]
+    pub enable_interintra_compound: u32,
+    #[bits(1)]
+    pub enable_masked_compound: u32,
+    #[bits(1)]
+    pub enable_warped_motion: u32,
+    #[bits(1)]
+    pub enable_dual_filter: u32,
+    #[bits(1)]
+    pub enable_order_hint: u32,
+    #[bits(1)]
+    pub enable_jnt_comp: u32,
+    #[bits(1)]
+    pub enable_ref_frame_mvs: u32,
+    #[bits(1)]
+    pub frame_id_numbers_present_flag: u32,
+    #[bits(1)]
+    pub enable_superres: u32,
+    #[bits(1)]
+    pub enable_cdef: u32,
+    #[bits(1)]
+    pub enable_restoration: u32,
+    #[bits(1)]
+    pub film_grain_params_present: u32,
+    #[bits(1)]
+    pub timing_info_present_flag: u32,
+    #[bits(1)]
+    pub initial_display_delay_present_flag: u32,
+    #[bits(13)]
+    pub reserved: u32,
+}
 /// [`StdVideoAV1SequenceHeaderFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoAV1SequenceHeaderFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct AV1SequenceHeaderFlags {
+    #[bits(1)]
     pub still_picture: u32,
+    #[bits(1)]
     pub reduced_still_picture_header: u32,
+    #[bits(1)]
     pub use_128_x_128_superblock: u32,
+    #[bits(1)]
     pub enable_filter_intra: u32,
+    #[bits(1)]
     pub enable_intra_edge_filter: u32,
+    #[bits(1)]
     pub enable_interintra_compound: u32,
+    #[bits(1)]
     pub enable_masked_compound: u32,
+    #[bits(1)]
     pub enable_warped_motion: u32,
+    #[bits(1)]
     pub enable_dual_filter: u32,
+    #[bits(1)]
     pub enable_order_hint: u32,
+    #[bits(1)]
     pub enable_jnt_comp: u32,
+    #[bits(1)]
     pub enable_ref_frame_mvs: u32,
+    #[bits(1)]
     pub frame_id_numbers_present_flag: u32,
+    #[bits(1)]
     pub enable_superres: u32,
+    #[bits(1)]
     pub enable_cdef: u32,
+    #[bits(1)]
     pub enable_restoration: u32,
+    #[bits(1)]
     pub film_grain_params_present: u32,
+    #[bits(1)]
     pub timing_info_present_flag: u32,
+    #[bits(1)]
     pub initial_display_delay_present_flag: u32,
+    #[bits(13)]
     pub reserved: u32,
 }
 unsafe impl Send for AV1SequenceHeaderFlags {}
 unsafe impl Sync for AV1SequenceHeaderFlags {}
-impl Default for AV1SequenceHeaderFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            still_picture: Default::default(),
-            reduced_still_picture_header: Default::default(),
-            use_128_x_128_superblock: Default::default(),
-            enable_filter_intra: Default::default(),
-            enable_intra_edge_filter: Default::default(),
-            enable_interintra_compound: Default::default(),
-            enable_masked_compound: Default::default(),
-            enable_warped_motion: Default::default(),
-            enable_dual_filter: Default::default(),
-            enable_order_hint: Default::default(),
-            enable_jnt_comp: Default::default(),
-            enable_ref_frame_mvs: Default::default(),
-            frame_id_numbers_present_flag: Default::default(),
-            enable_superres: Default::default(),
-            enable_cdef: Default::default(),
-            enable_restoration: Default::default(),
-            film_grain_params_present: Default::default(),
-            timing_info_present_flag: Default::default(),
-            initial_display_delay_present_flag: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for AV1SequenceHeaderFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.still_picture == other.still_picture
-            && self.reduced_still_picture_header == other.reduced_still_picture_header
-            && self.use_128_x_128_superblock == other.use_128_x_128_superblock
-            && self.enable_filter_intra == other.enable_filter_intra
-            && self.enable_intra_edge_filter == other.enable_intra_edge_filter
-            && self.enable_interintra_compound == other.enable_interintra_compound
-            && self.enable_masked_compound == other.enable_masked_compound
-            && self.enable_warped_motion == other.enable_warped_motion
-            && self.enable_dual_filter == other.enable_dual_filter
-            && self.enable_order_hint == other.enable_order_hint
-            && self.enable_jnt_comp == other.enable_jnt_comp
-            && self.enable_ref_frame_mvs == other.enable_ref_frame_mvs
-            && self.frame_id_numbers_present_flag == other.frame_id_numbers_present_flag
-            && self.enable_superres == other.enable_superres
-            && self.enable_cdef == other.enable_cdef
-            && self.enable_restoration == other.enable_restoration
-            && self.film_grain_params_present == other.film_grain_params_present
-            && self.timing_info_present_flag == other.timing_info_present_flag
-            && self.initial_display_delay_present_flag == other.initial_display_delay_present_flag
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoAV1SequenceHeader`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -88166,119 +88434,170 @@ where
     }
 }
 
+/// Bitfield of [`DecodeAV1PictureInfoFlags`] containing the following fields:
+/// - `error_resilient_mode`
+/// - `disable_cdf_update`
+/// - `use_superres`
+/// - `render_and_frame_size_different`
+/// - `allow_screen_content_tools`
+/// - `is_filter_switchable`
+/// - `force_integer_mv`
+/// - `frame_size_override_flag`
+/// - `buffer_removal_time_present_flag`
+/// - `allow_intrabc`
+/// - `frame_refs_short_signaling`
+/// - `allow_high_precision_mv`
+/// - `is_motion_mode_switchable`
+/// - `use_ref_frame_mvs`
+/// - `disable_frame_end_update_cdf`
+/// - `allow_warped_motion`
+/// - `reduced_tx_set`
+/// - `reference_select`
+/// - `skip_mode_present`
+/// - `delta_q_present`
+/// - `delta_lf_present`
+/// - `delta_lf_multi`
+/// - `segmentation_enabled`
+/// - `segmentation_update_map`
+/// - `segmentation_temporal_update`
+/// - `segmentation_update_data`
+/// - `uses_lr`
+/// - `uses_chroma_lr`
+/// - `apply_grain`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct DecodeAV1PictureInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub error_resilient_mode: u32,
+    #[bits(1)]
+    pub disable_cdf_update: u32,
+    #[bits(1)]
+    pub use_superres: u32,
+    #[bits(1)]
+    pub render_and_frame_size_different: u32,
+    #[bits(1)]
+    pub allow_screen_content_tools: u32,
+    #[bits(1)]
+    pub is_filter_switchable: u32,
+    #[bits(1)]
+    pub force_integer_mv: u32,
+    #[bits(1)]
+    pub frame_size_override_flag: u32,
+    #[bits(1)]
+    pub buffer_removal_time_present_flag: u32,
+    #[bits(1)]
+    pub allow_intrabc: u32,
+    #[bits(1)]
+    pub frame_refs_short_signaling: u32,
+    #[bits(1)]
+    pub allow_high_precision_mv: u32,
+    #[bits(1)]
+    pub is_motion_mode_switchable: u32,
+    #[bits(1)]
+    pub use_ref_frame_mvs: u32,
+    #[bits(1)]
+    pub disable_frame_end_update_cdf: u32,
+    #[bits(1)]
+    pub allow_warped_motion: u32,
+    #[bits(1)]
+    pub reduced_tx_set: u32,
+    #[bits(1)]
+    pub reference_select: u32,
+    #[bits(1)]
+    pub skip_mode_present: u32,
+    #[bits(1)]
+    pub delta_q_present: u32,
+    #[bits(1)]
+    pub delta_lf_present: u32,
+    #[bits(1)]
+    pub delta_lf_multi: u32,
+    #[bits(1)]
+    pub segmentation_enabled: u32,
+    #[bits(1)]
+    pub segmentation_update_map: u32,
+    #[bits(1)]
+    pub segmentation_temporal_update: u32,
+    #[bits(1)]
+    pub segmentation_update_data: u32,
+    #[bits(1)]
+    pub uses_lr: u32,
+    #[bits(1)]
+    pub uses_chroma_lr: u32,
+    #[bits(1)]
+    pub apply_grain: u32,
+    #[bits(3)]
+    pub reserved: u32,
+}
 /// [`StdVideoDecodeAV1PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeAV1PictureInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct DecodeAV1PictureInfoFlags {
+    #[bits(1)]
     pub error_resilient_mode: u32,
+    #[bits(1)]
     pub disable_cdf_update: u32,
+    #[bits(1)]
     pub use_superres: u32,
+    #[bits(1)]
     pub render_and_frame_size_different: u32,
+    #[bits(1)]
     pub allow_screen_content_tools: u32,
+    #[bits(1)]
     pub is_filter_switchable: u32,
+    #[bits(1)]
     pub force_integer_mv: u32,
+    #[bits(1)]
     pub frame_size_override_flag: u32,
+    #[bits(1)]
     pub buffer_removal_time_present_flag: u32,
+    #[bits(1)]
     pub allow_intrabc: u32,
+    #[bits(1)]
     pub frame_refs_short_signaling: u32,
+    #[bits(1)]
     pub allow_high_precision_mv: u32,
+    #[bits(1)]
     pub is_motion_mode_switchable: u32,
+    #[bits(1)]
     pub use_ref_frame_mvs: u32,
+    #[bits(1)]
     pub disable_frame_end_update_cdf: u32,
+    #[bits(1)]
     pub allow_warped_motion: u32,
+    #[bits(1)]
     pub reduced_tx_set: u32,
+    #[bits(1)]
     pub reference_select: u32,
+    #[bits(1)]
     pub skip_mode_present: u32,
+    #[bits(1)]
     pub delta_q_present: u32,
+    #[bits(1)]
     pub delta_lf_present: u32,
+    #[bits(1)]
     pub delta_lf_multi: u32,
+    #[bits(1)]
     pub segmentation_enabled: u32,
+    #[bits(1)]
     pub segmentation_update_map: u32,
+    #[bits(1)]
     pub segmentation_temporal_update: u32,
+    #[bits(1)]
     pub segmentation_update_data: u32,
+    #[bits(1)]
     pub uses_lr: u32,
+    #[bits(1)]
     pub uses_chroma_lr: u32,
+    #[bits(1)]
     pub apply_grain: u32,
+    #[bits(3)]
     pub reserved: u32,
 }
 unsafe impl Send for DecodeAV1PictureInfoFlags {}
 unsafe impl Sync for DecodeAV1PictureInfoFlags {}
-impl Default for DecodeAV1PictureInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            error_resilient_mode: Default::default(),
-            disable_cdf_update: Default::default(),
-            use_superres: Default::default(),
-            render_and_frame_size_different: Default::default(),
-            allow_screen_content_tools: Default::default(),
-            is_filter_switchable: Default::default(),
-            force_integer_mv: Default::default(),
-            frame_size_override_flag: Default::default(),
-            buffer_removal_time_present_flag: Default::default(),
-            allow_intrabc: Default::default(),
-            frame_refs_short_signaling: Default::default(),
-            allow_high_precision_mv: Default::default(),
-            is_motion_mode_switchable: Default::default(),
-            use_ref_frame_mvs: Default::default(),
-            disable_frame_end_update_cdf: Default::default(),
-            allow_warped_motion: Default::default(),
-            reduced_tx_set: Default::default(),
-            reference_select: Default::default(),
-            skip_mode_present: Default::default(),
-            delta_q_present: Default::default(),
-            delta_lf_present: Default::default(),
-            delta_lf_multi: Default::default(),
-            segmentation_enabled: Default::default(),
-            segmentation_update_map: Default::default(),
-            segmentation_temporal_update: Default::default(),
-            segmentation_update_data: Default::default(),
-            uses_lr: Default::default(),
-            uses_chroma_lr: Default::default(),
-            apply_grain: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for DecodeAV1PictureInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.error_resilient_mode == other.error_resilient_mode
-            && self.disable_cdf_update == other.disable_cdf_update
-            && self.use_superres == other.use_superres
-            && self.render_and_frame_size_different == other.render_and_frame_size_different
-            && self.allow_screen_content_tools == other.allow_screen_content_tools
-            && self.is_filter_switchable == other.is_filter_switchable
-            && self.force_integer_mv == other.force_integer_mv
-            && self.frame_size_override_flag == other.frame_size_override_flag
-            && self.buffer_removal_time_present_flag == other.buffer_removal_time_present_flag
-            && self.allow_intrabc == other.allow_intrabc
-            && self.frame_refs_short_signaling == other.frame_refs_short_signaling
-            && self.allow_high_precision_mv == other.allow_high_precision_mv
-            && self.is_motion_mode_switchable == other.is_motion_mode_switchable
-            && self.use_ref_frame_mvs == other.use_ref_frame_mvs
-            && self.disable_frame_end_update_cdf == other.disable_frame_end_update_cdf
-            && self.allow_warped_motion == other.allow_warped_motion
-            && self.reduced_tx_set == other.reduced_tx_set
-            && self.reference_select == other.reference_select
-            && self.skip_mode_present == other.skip_mode_present
-            && self.delta_q_present == other.delta_q_present
-            && self.delta_lf_present == other.delta_lf_present
-            && self.delta_lf_multi == other.delta_lf_multi
-            && self.segmentation_enabled == other.segmentation_enabled
-            && self.segmentation_update_map == other.segmentation_update_map
-            && self.segmentation_temporal_update == other.segmentation_temporal_update
-            && self.segmentation_update_data == other.segmentation_update_data
-            && self.uses_lr == other.uses_lr
-            && self.uses_chroma_lr == other.uses_chroma_lr
-            && self.apply_grain == other.apply_grain
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoDecodeAV1PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -88393,38 +88712,35 @@ where
     }
 }
 
+/// Bitfield of [`DecodeAV1ReferenceInfoFlags`] containing the following fields:
+/// - `disable_frame_end_update_cdf`
+/// - `segmentation_enabled`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct DecodeAV1ReferenceInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub disable_frame_end_update_cdf: u32,
+    #[bits(1)]
+    pub segmentation_enabled: u32,
+    #[bits(30)]
+    pub reserved: u32,
+}
 /// [`StdVideoDecodeAV1ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeAV1ReferenceInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct DecodeAV1ReferenceInfoFlags {
+    #[bits(1)]
     pub disable_frame_end_update_cdf: u32,
+    #[bits(1)]
     pub segmentation_enabled: u32,
+    #[bits(30)]
     pub reserved: u32,
 }
 unsafe impl Send for DecodeAV1ReferenceInfoFlags {}
 unsafe impl Sync for DecodeAV1ReferenceInfoFlags {}
-impl Default for DecodeAV1ReferenceInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            disable_frame_end_update_cdf: Default::default(),
-            segmentation_enabled: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for DecodeAV1ReferenceInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.disable_frame_end_update_cdf == other.disable_frame_end_update_cdf
-            && self.segmentation_enabled == other.segmentation_enabled
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoDecodeAV1ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -88536,42 +88852,40 @@ where
     }
 }
 
+/// Bitfield of [`EncodeAV1OperatingPointInfoFlags`] containing the following fields:
+/// - `decoder_model_present_for_this_op`
+/// - `low_delay_mode_flag`
+/// - `initial_display_delay_present_for_this_op`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct EncodeAV1OperatingPointInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub decoder_model_present_for_this_op: u32,
+    #[bits(1)]
+    pub low_delay_mode_flag: u32,
+    #[bits(1)]
+    pub initial_display_delay_present_for_this_op: u32,
+    #[bits(29)]
+    pub reserved: u32,
+}
 /// [`StdVideoEncodeAV1OperatingPointInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeAV1OperatingPointInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct EncodeAV1OperatingPointInfoFlags {
+    #[bits(1)]
     pub decoder_model_present_for_this_op: u32,
+    #[bits(1)]
     pub low_delay_mode_flag: u32,
+    #[bits(1)]
     pub initial_display_delay_present_for_this_op: u32,
+    #[bits(29)]
     pub reserved: u32,
 }
 unsafe impl Send for EncodeAV1OperatingPointInfoFlags {}
 unsafe impl Sync for EncodeAV1OperatingPointInfoFlags {}
-impl Default for EncodeAV1OperatingPointInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            decoder_model_present_for_this_op: Default::default(),
-            low_delay_mode_flag: Default::default(),
-            initial_display_delay_present_for_this_op: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for EncodeAV1OperatingPointInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.decoder_model_present_for_this_op == other.decoder_model_present_for_this_op
-            && self.low_delay_mode_flag == other.low_delay_mode_flag
-            && self.initial_display_delay_present_for_this_op
-                == other.initial_display_delay_present_for_this_op
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoEncodeAV1OperatingPointInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -88621,119 +88935,170 @@ where
     }
 }
 
+/// Bitfield of [`EncodeAV1PictureInfoFlags`] containing the following fields:
+/// - `error_resilient_mode`
+/// - `disable_cdf_update`
+/// - `use_superres`
+/// - `render_and_frame_size_different`
+/// - `allow_screen_content_tools`
+/// - `is_filter_switchable`
+/// - `force_integer_mv`
+/// - `frame_size_override_flag`
+/// - `buffer_removal_time_present_flag`
+/// - `allow_intrabc`
+/// - `frame_refs_short_signaling`
+/// - `allow_high_precision_mv`
+/// - `is_motion_mode_switchable`
+/// - `use_ref_frame_mvs`
+/// - `disable_frame_end_update_cdf`
+/// - `allow_warped_motion`
+/// - `reduced_tx_set`
+/// - `skip_mode_present`
+/// - `delta_q_present`
+/// - `delta_lf_present`
+/// - `delta_lf_multi`
+/// - `segmentation_enabled`
+/// - `segmentation_update_map`
+/// - `segmentation_temporal_update`
+/// - `segmentation_update_data`
+/// - `uses_lr`
+/// - `uses_chroma_lr`
+/// - `show_frame`
+/// - `showable_frame`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct EncodeAV1PictureInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub error_resilient_mode: u32,
+    #[bits(1)]
+    pub disable_cdf_update: u32,
+    #[bits(1)]
+    pub use_superres: u32,
+    #[bits(1)]
+    pub render_and_frame_size_different: u32,
+    #[bits(1)]
+    pub allow_screen_content_tools: u32,
+    #[bits(1)]
+    pub is_filter_switchable: u32,
+    #[bits(1)]
+    pub force_integer_mv: u32,
+    #[bits(1)]
+    pub frame_size_override_flag: u32,
+    #[bits(1)]
+    pub buffer_removal_time_present_flag: u32,
+    #[bits(1)]
+    pub allow_intrabc: u32,
+    #[bits(1)]
+    pub frame_refs_short_signaling: u32,
+    #[bits(1)]
+    pub allow_high_precision_mv: u32,
+    #[bits(1)]
+    pub is_motion_mode_switchable: u32,
+    #[bits(1)]
+    pub use_ref_frame_mvs: u32,
+    #[bits(1)]
+    pub disable_frame_end_update_cdf: u32,
+    #[bits(1)]
+    pub allow_warped_motion: u32,
+    #[bits(1)]
+    pub reduced_tx_set: u32,
+    #[bits(1)]
+    pub skip_mode_present: u32,
+    #[bits(1)]
+    pub delta_q_present: u32,
+    #[bits(1)]
+    pub delta_lf_present: u32,
+    #[bits(1)]
+    pub delta_lf_multi: u32,
+    #[bits(1)]
+    pub segmentation_enabled: u32,
+    #[bits(1)]
+    pub segmentation_update_map: u32,
+    #[bits(1)]
+    pub segmentation_temporal_update: u32,
+    #[bits(1)]
+    pub segmentation_update_data: u32,
+    #[bits(1)]
+    pub uses_lr: u32,
+    #[bits(1)]
+    pub uses_chroma_lr: u32,
+    #[bits(1)]
+    pub show_frame: u32,
+    #[bits(1)]
+    pub showable_frame: u32,
+    #[bits(3)]
+    pub reserved: u32,
+}
 /// [`StdVideoEncodeAV1PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeAV1PictureInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct EncodeAV1PictureInfoFlags {
+    #[bits(1)]
     pub error_resilient_mode: u32,
+    #[bits(1)]
     pub disable_cdf_update: u32,
+    #[bits(1)]
     pub use_superres: u32,
+    #[bits(1)]
     pub render_and_frame_size_different: u32,
+    #[bits(1)]
     pub allow_screen_content_tools: u32,
+    #[bits(1)]
     pub is_filter_switchable: u32,
+    #[bits(1)]
     pub force_integer_mv: u32,
+    #[bits(1)]
     pub frame_size_override_flag: u32,
+    #[bits(1)]
     pub buffer_removal_time_present_flag: u32,
+    #[bits(1)]
     pub allow_intrabc: u32,
+    #[bits(1)]
     pub frame_refs_short_signaling: u32,
+    #[bits(1)]
     pub allow_high_precision_mv: u32,
+    #[bits(1)]
     pub is_motion_mode_switchable: u32,
+    #[bits(1)]
     pub use_ref_frame_mvs: u32,
+    #[bits(1)]
     pub disable_frame_end_update_cdf: u32,
+    #[bits(1)]
     pub allow_warped_motion: u32,
+    #[bits(1)]
     pub reduced_tx_set: u32,
+    #[bits(1)]
     pub skip_mode_present: u32,
+    #[bits(1)]
     pub delta_q_present: u32,
+    #[bits(1)]
     pub delta_lf_present: u32,
+    #[bits(1)]
     pub delta_lf_multi: u32,
+    #[bits(1)]
     pub segmentation_enabled: u32,
+    #[bits(1)]
     pub segmentation_update_map: u32,
+    #[bits(1)]
     pub segmentation_temporal_update: u32,
+    #[bits(1)]
     pub segmentation_update_data: u32,
+    #[bits(1)]
     pub uses_lr: u32,
+    #[bits(1)]
     pub uses_chroma_lr: u32,
+    #[bits(1)]
     pub show_frame: u32,
+    #[bits(1)]
     pub showable_frame: u32,
+    #[bits(3)]
     pub reserved: u32,
 }
 unsafe impl Send for EncodeAV1PictureInfoFlags {}
 unsafe impl Sync for EncodeAV1PictureInfoFlags {}
-impl Default for EncodeAV1PictureInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            error_resilient_mode: Default::default(),
-            disable_cdf_update: Default::default(),
-            use_superres: Default::default(),
-            render_and_frame_size_different: Default::default(),
-            allow_screen_content_tools: Default::default(),
-            is_filter_switchable: Default::default(),
-            force_integer_mv: Default::default(),
-            frame_size_override_flag: Default::default(),
-            buffer_removal_time_present_flag: Default::default(),
-            allow_intrabc: Default::default(),
-            frame_refs_short_signaling: Default::default(),
-            allow_high_precision_mv: Default::default(),
-            is_motion_mode_switchable: Default::default(),
-            use_ref_frame_mvs: Default::default(),
-            disable_frame_end_update_cdf: Default::default(),
-            allow_warped_motion: Default::default(),
-            reduced_tx_set: Default::default(),
-            skip_mode_present: Default::default(),
-            delta_q_present: Default::default(),
-            delta_lf_present: Default::default(),
-            delta_lf_multi: Default::default(),
-            segmentation_enabled: Default::default(),
-            segmentation_update_map: Default::default(),
-            segmentation_temporal_update: Default::default(),
-            segmentation_update_data: Default::default(),
-            uses_lr: Default::default(),
-            uses_chroma_lr: Default::default(),
-            show_frame: Default::default(),
-            showable_frame: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for EncodeAV1PictureInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.error_resilient_mode == other.error_resilient_mode
-            && self.disable_cdf_update == other.disable_cdf_update
-            && self.use_superres == other.use_superres
-            && self.render_and_frame_size_different == other.render_and_frame_size_different
-            && self.allow_screen_content_tools == other.allow_screen_content_tools
-            && self.is_filter_switchable == other.is_filter_switchable
-            && self.force_integer_mv == other.force_integer_mv
-            && self.frame_size_override_flag == other.frame_size_override_flag
-            && self.buffer_removal_time_present_flag == other.buffer_removal_time_present_flag
-            && self.allow_intrabc == other.allow_intrabc
-            && self.frame_refs_short_signaling == other.frame_refs_short_signaling
-            && self.allow_high_precision_mv == other.allow_high_precision_mv
-            && self.is_motion_mode_switchable == other.is_motion_mode_switchable
-            && self.use_ref_frame_mvs == other.use_ref_frame_mvs
-            && self.disable_frame_end_update_cdf == other.disable_frame_end_update_cdf
-            && self.allow_warped_motion == other.allow_warped_motion
-            && self.reduced_tx_set == other.reduced_tx_set
-            && self.skip_mode_present == other.skip_mode_present
-            && self.delta_q_present == other.delta_q_present
-            && self.delta_lf_present == other.delta_lf_present
-            && self.delta_lf_multi == other.delta_lf_multi
-            && self.segmentation_enabled == other.segmentation_enabled
-            && self.segmentation_update_map == other.segmentation_update_map
-            && self.segmentation_temporal_update == other.segmentation_temporal_update
-            && self.segmentation_update_data == other.segmentation_update_data
-            && self.uses_lr == other.uses_lr
-            && self.uses_chroma_lr == other.uses_chroma_lr
-            && self.show_frame == other.show_frame
-            && self.showable_frame == other.showable_frame
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoEncodeAV1PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -88862,38 +89227,35 @@ where
     }
 }
 
+/// Bitfield of [`EncodeAV1ReferenceInfoFlags`] containing the following fields:
+/// - `disable_frame_end_update_cdf`
+/// - `segmentation_enabled`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct EncodeAV1ReferenceInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub disable_frame_end_update_cdf: u32,
+    #[bits(1)]
+    pub segmentation_enabled: u32,
+    #[bits(30)]
+    pub reserved: u32,
+}
 /// [`StdVideoEncodeAV1ReferenceInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoEncodeAV1ReferenceInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct EncodeAV1ReferenceInfoFlags {
+    #[bits(1)]
     pub disable_frame_end_update_cdf: u32,
+    #[bits(1)]
     pub segmentation_enabled: u32,
+    #[bits(30)]
     pub reserved: u32,
 }
 unsafe impl Send for EncodeAV1ReferenceInfoFlags {}
 unsafe impl Sync for EncodeAV1ReferenceInfoFlags {}
-impl Default for EncodeAV1ReferenceInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            disable_frame_end_update_cdf: Default::default(),
-            segmentation_enabled: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for EncodeAV1ReferenceInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.disable_frame_end_update_cdf == other.disable_frame_end_update_cdf
-            && self.segmentation_enabled == other.segmentation_enabled
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoEncodeAV1ReferenceInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -88942,34 +89304,30 @@ where
     }
 }
 
+/// Bitfield of [`VP9ColorConfigFlags`] containing the following fields:
+/// - `color_range`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct VP9ColorConfigFlagsBitfield0 {
+    #[bits(1)]
+    pub color_range: u32,
+    #[bits(31)]
+    pub reserved: u32,
+}
 /// [`StdVideoVP9ColorConfigFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoVP9ColorConfigFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct VP9ColorConfigFlags {
+    #[bits(1)]
     pub color_range: u32,
+    #[bits(31)]
     pub reserved: u32,
 }
 unsafe impl Send for VP9ColorConfigFlags {}
 unsafe impl Sync for VP9ColorConfigFlags {}
-impl Default for VP9ColorConfigFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            color_range: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for VP9ColorConfigFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.color_range == other.color_range && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoVP9ColorConfig`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -89015,38 +89373,35 @@ where
     }
 }
 
+/// Bitfield of [`VP9LoopFilterFlags`] containing the following fields:
+/// - `loop_filter_delta_enabled`
+/// - `loop_filter_delta_update`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct VP9LoopFilterFlagsBitfield0 {
+    #[bits(1)]
+    pub loop_filter_delta_enabled: u32,
+    #[bits(1)]
+    pub loop_filter_delta_update: u32,
+    #[bits(30)]
+    pub reserved: u32,
+}
 /// [`StdVideoVP9LoopFilterFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoVP9LoopFilterFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct VP9LoopFilterFlags {
+    #[bits(1)]
     pub loop_filter_delta_enabled: u32,
+    #[bits(1)]
     pub loop_filter_delta_update: u32,
+    #[bits(30)]
     pub reserved: u32,
 }
 unsafe impl Send for VP9LoopFilterFlags {}
 unsafe impl Sync for VP9LoopFilterFlags {}
-impl Default for VP9LoopFilterFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            loop_filter_delta_enabled: Default::default(),
-            loop_filter_delta_update: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for VP9LoopFilterFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.loop_filter_delta_enabled == other.loop_filter_delta_enabled
-            && self.loop_filter_delta_update == other.loop_filter_delta_update
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoVP9LoopFilter`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -89095,44 +89450,45 @@ where
     }
 }
 
+/// Bitfield of [`VP9SegmentationFlags`] containing the following fields:
+/// - `segmentation_update_map`
+/// - `segmentation_temporal_update`
+/// - `segmentation_update_data`
+/// - `segmentation_abs_or_delta_update`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct VP9SegmentationFlagsBitfield0 {
+    #[bits(1)]
+    pub segmentation_update_map: u32,
+    #[bits(1)]
+    pub segmentation_temporal_update: u32,
+    #[bits(1)]
+    pub segmentation_update_data: u32,
+    #[bits(1)]
+    pub segmentation_abs_or_delta_update: u32,
+    #[bits(28)]
+    pub reserved: u32,
+}
 /// [`StdVideoVP9SegmentationFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoVP9SegmentationFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct VP9SegmentationFlags {
+    #[bits(1)]
     pub segmentation_update_map: u32,
+    #[bits(1)]
     pub segmentation_temporal_update: u32,
+    #[bits(1)]
     pub segmentation_update_data: u32,
+    #[bits(1)]
     pub segmentation_abs_or_delta_update: u32,
+    #[bits(28)]
     pub reserved: u32,
 }
 unsafe impl Send for VP9SegmentationFlags {}
 unsafe impl Sync for VP9SegmentationFlags {}
-impl Default for VP9SegmentationFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            segmentation_update_map: Default::default(),
-            segmentation_temporal_update: Default::default(),
-            segmentation_update_data: Default::default(),
-            segmentation_abs_or_delta_update: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for VP9SegmentationFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.segmentation_update_map == other.segmentation_update_map
-            && self.segmentation_temporal_update == other.segmentation_temporal_update
-            && self.segmentation_update_data == other.segmentation_update_data
-            && self.segmentation_abs_or_delta_update == other.segmentation_abs_or_delta_update
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoVP9Segmentation`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
@@ -89176,56 +89532,65 @@ where
     }
 }
 
+/// Bitfield of [`DecodeVP9PictureInfoFlags`] containing the following fields:
+/// - `error_resilient_mode`
+/// - `intra_only`
+/// - `allow_high_precision_mv`
+/// - `refresh_frame_context`
+/// - `frame_parallel_decoding_mode`
+/// - `segmentation_enabled`
+/// - `show_frame`
+/// - `use_prev_frame_mvs`
+/// - `reserved`
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
+pub struct DecodeVP9PictureInfoFlagsBitfield0 {
+    #[bits(1)]
+    pub error_resilient_mode: u32,
+    #[bits(1)]
+    pub intra_only: u32,
+    #[bits(1)]
+    pub allow_high_precision_mv: u32,
+    #[bits(1)]
+    pub refresh_frame_context: u32,
+    #[bits(1)]
+    pub frame_parallel_decoding_mode: u32,
+    #[bits(1)]
+    pub segmentation_enabled: u32,
+    #[bits(1)]
+    pub show_frame: u32,
+    #[bits(1)]
+    pub use_prev_frame_mvs: u32,
+    #[bits(24)]
+    pub reserved: u32,
+}
 /// [`StdVideoDecodeVP9PictureInfoFlags`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
 #[doc(alias = "StdVideoDecodeVP9PictureInfoFlags")]
-#[repr(C)]
-#[derive(Debug, Clone, Copy)]
+#[bitfield(u32)]
+#[derive(PartialEq, Eq)]
 pub struct DecodeVP9PictureInfoFlags {
+    #[bits(1)]
     pub error_resilient_mode: u32,
+    #[bits(1)]
     pub intra_only: u32,
+    #[bits(1)]
     pub allow_high_precision_mv: u32,
+    #[bits(1)]
     pub refresh_frame_context: u32,
+    #[bits(1)]
     pub frame_parallel_decoding_mode: u32,
+    #[bits(1)]
     pub segmentation_enabled: u32,
+    #[bits(1)]
     pub show_frame: u32,
+    #[bits(1)]
     pub use_prev_frame_mvs: u32,
+    #[bits(24)]
     pub reserved: u32,
 }
 unsafe impl Send for DecodeVP9PictureInfoFlags {}
 unsafe impl Sync for DecodeVP9PictureInfoFlags {}
-impl Default for DecodeVP9PictureInfoFlags {
-    #[inline(always)]
-    fn default() -> Self {
-        Self {
-            error_resilient_mode: Default::default(),
-            intra_only: Default::default(),
-            allow_high_precision_mv: Default::default(),
-            refresh_frame_context: Default::default(),
-            frame_parallel_decoding_mode: Default::default(),
-            segmentation_enabled: Default::default(),
-            show_frame: Default::default(),
-            use_prev_frame_mvs: Default::default(),
-            reserved: Default::default(),
-        }
-    }
-}
-impl PartialEq for DecodeVP9PictureInfoFlags
-where
-    for<'hack> u32: PartialEq,
-{
-    fn eq(&self, other: &Self) -> bool {
-        self.error_resilient_mode == other.error_resilient_mode
-            && self.intra_only == other.intra_only
-            && self.allow_high_precision_mv == other.allow_high_precision_mv
-            && self.refresh_frame_context == other.refresh_frame_context
-            && self.frame_parallel_decoding_mode == other.frame_parallel_decoding_mode
-            && self.segmentation_enabled == other.segmentation_enabled
-            && self.show_frame == other.show_frame
-            && self.use_prev_frame_mvs == other.use_prev_frame_mvs
-            && self.reserved == other.reserved
-    }
-}
 
 /// [`StdVideoDecodeVP9PictureInfo`](https://docs.vulkan.org/spec/latest/chapters/videocoding.html) (Struct, Vulkan Video)
 ///
